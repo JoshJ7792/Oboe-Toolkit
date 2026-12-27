@@ -40,6 +40,5 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 
-# Not cleared for sharing; see README
-/public/sheet/
+# Audition packets are not cleared for sharing; see README
 *.pdf

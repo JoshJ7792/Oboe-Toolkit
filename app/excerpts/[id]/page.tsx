@@ -7,7 +7,7 @@ import { PracticeButton } from "@/components/practice-button";
 import { Recordings } from "@/components/recordings";
 import { SheetImage } from "@/components/sheet-image";
 import { auditionsAskingFor, excerpts } from "@/lib/data";
-import { capitalize, howOften, lastName, unique } from "@/lib/format";
+import { capitalize, howOften, lastName, placeOf, unique } from "@/lib/format";
 
 export const ensureStatic = "navigation";
 
@@ -20,7 +20,7 @@ export async function generateMetadata({ params }: PageProps<"/excerpts/[id]">):
   return { title: [`${lastName(e.composer)}, ${e.work}`, e.name || e.movement].filter(Boolean).join(": "), description: e.context };
 }
 
-const KINDS = { part: "Oboe part", score: "Full score", reduction: "Reduced score" };
+const ORDER = ["score", "reduction", "part"];
 
 export default async function ExcerptPage({ params }: PageProps<"/excerpts/[id]">) {
   const { id } = await params;
@@ -28,53 +28,52 @@ export default async function ExcerptPage({ params }: PageProps<"/excerpts/[id]"
   if (index < 0) notFound();
   const e = excerpts[index];
   const [previous, next] = [excerpts[index - 1], excerpts[index + 1]];
-  const images = (e.music ?? []).filter((m) => m.image);
-  const links = (e.music ?? []).filter((m) => !m.image);
+  const music = (e.music ?? []).toSorted((a, b) => ORDER.indexOf(a.kind) - ORDER.indexOf(b.kind));
+  const images = music.filter((m) => m.image);
+  const links = music.filter((m) => !m.image);
+  const KINDS = { part: `${capitalize(e.instrument)} part`, score: "Full score", reduction: "Reduced score" };
   const askedBy = auditionsAskingFor(id);
 
   return (
     <>
       <section className="head band">
         <Link className="back" href="/excerpts">All excerpts</Link>
-        <h1>{e.composer}, {e.work}</h1>
-        <p>{[e.movement, e.name, e.location].filter(Boolean).join(", ")}</p>
+        <h1>{e.work}</h1>
+        <p className="by">{e.composer}</p>
+        <p>{placeOf(e)}</p>
         <p><PracticeButton id={id} /></p>
+      </section>
+      <section className="band music">
+        <h2>Score and part</h2>
+        {images.map((m) => (
+          <figure key={m.image}>
+            <figcaption><h3>{KINDS[m.kind]}</h3></figcaption>
+            <SheetImage src={`/${m.image}`} alt={m.imageAlt || m.label} />
+            <p className="soft">
+              {[m.label, m.source].filter(Boolean).join(". ")}. {m.rights} <ExternalLink href={m.url}>Where it came from</ExternalLink>
+            </p>
+          </figure>
+        ))}
+        {links.length > 0 && (
+          <ul className="editions">
+            {links.map((m, i) => (
+              <li key={i}>
+                <h3>{KINDS[m.kind]}</h3>
+                <p className="soft">{[m.label, m.source].filter(Boolean).join(". ")}</p>
+                {m.rights && <p className="soft">{m.rights}</p>}
+                <div className="links">
+                  <ExternalLink href={m.fileUrl}>Open PDF</ExternalLink>
+                  <ExternalLink href={m.url}>{m.url?.includes("imslp.org") ? "IMSLP page" : "Open page"}</ExternalLink>
+                </div>
+              </li>
+            ))}
+          </ul>
+        )}
+        {!e.music?.length && <p className="empty">No sheet music linked yet.</p>}
       </section>
       <section className="band">
         <div className="detail">
           <div className="stackv">
-            <div className="block">
-              <h2>Sheet music</h2>
-              {images.map((m) => (
-                <figure key={m.image}>
-                  <SheetImage src={`/${m.image}`} alt={m.imageAlt || m.label} />
-                  <figcaption>
-                    {[m.label, m.source].filter(Boolean).join(". ")}. {m.rights}{" "}
-                    <ExternalLink href={m.url}>Where it came from</ExternalLink>
-                  </figcaption>
-                </figure>
-              ))}
-              {links.length > 0 && (
-                <ul className="rows">
-                  {links.map((m, i) => (
-                    <li key={i} className="row">
-                      <div>
-                        <h3>{KINDS[m.kind]}</h3>
-                        <div className="soft">{[m.label, m.source].filter(Boolean).join(". ")}</div>
-                        {m.rights && <div className="soft">{m.rights}</div>}
-                      </div>
-                      <div className="side">
-                        {m.fileUrl && <div><ExternalLink href={m.fileUrl}>Open PDF</ExternalLink></div>}
-                        {m.url && (
-                          <div><ExternalLink href={m.url}>{m.url.includes("imslp.org") ? "IMSLP page" : "Open page"}</ExternalLink></div>
-                        )}
-                      </div>
-                    </li>
-                  ))}
-                </ul>
-              )}
-              {!e.music?.length && <p className="empty">No sheet music linked yet.</p>}
-            </div>
             <div className="block">
               <h2>Recordings to learn from</h2>
               {e.recordings?.length ? <Recordings recordings={e.recordings} /> : <p className="empty">No recordings chosen yet.</p>}

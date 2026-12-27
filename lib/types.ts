@@ -19,6 +19,8 @@ export type Music = {
   url?: string;
   fileUrl?: string;
   image?: string;
+  /** True once the edition is identified and its rights are confirmed. */
+  imageCleared?: boolean;
   imageAlt?: string;
   source?: string;
   rights?: string;

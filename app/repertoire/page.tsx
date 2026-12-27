@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 export default function RepertoirePage() {
   return (
     <>
-      <PageHead title="Solo repertoire">Concertos, sonatas, unaccompanied works and more. Open a piece for its details.</PageHead>
+      <PageHead title="Solo repertoire">Concertos, sonatas, unaccompanied works and more, listed by composer. Open a piece for its details.</PageHead>
       <PieceList pieces={pieces} />
     </>
   );

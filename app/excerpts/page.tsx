@@ -15,8 +15,8 @@ export default function ExcerptsPage() {
   return (
     <>
       <PageHead title="Orchestral excerpts">
-        Each page brings together the music, recordings worth studying and what to listen for. The counts show how many
-        of {LISTS_SURVEYED} surveyed audition lists ask for that excerpt.
+        Listed by composer. Each page has the music, recordings worth studying and what to listen for. The counts show
+        how many of {LISTS_SURVEYED} surveyed audition lists ask for that excerpt.
       </PageHead>
       <ExcerptList excerpts={excerptSummaries} />
     </>

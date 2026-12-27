@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { capitalize, howOften } from "@/lib/format";
+import { capitalize, howOften, placeOf } from "@/lib/format";
 import { usePracticeList } from "@/lib/practice-list";
 import type { ExcerptSummary } from "@/lib/types";
 
@@ -12,7 +12,7 @@ export function ExcerptRow({ excerpt: e }: { excerpt: ExcerptSummary }) {
       <Link className="row" href={`/excerpts/${e.id}`}>
         <div>
           <h3>{e.composer}, {e.work}</h3>
-          <div className="soft">{[e.movement, e.name, e.location].filter(Boolean).join(", ")}</div>
+          <div className="soft">{placeOf(e)}</div>
         </div>
         <div className="side">
           {e.instrument !== "oboe" && <div>{capitalize(e.instrument)}</div>}

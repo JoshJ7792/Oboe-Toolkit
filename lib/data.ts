@@ -1,11 +1,26 @@
 import excerptData from "@/data/excerpts.json";
 import repertoireData from "@/data/repertoire.json";
 import auditionData from "@/data/audition-packets.json";
-import { byImportance } from "./format";
+import { indexName } from "./format";
 import type { Audition, AuditionPiece, AuditionView, Excerpt, ExcerptSummary, Piece } from "./types";
 
+const alphabetical = (a: string, b: string) => a.localeCompare(b, "en", { numeric: true });
+
+const NUMERALS = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X"];
+
+/** Orders excerpts by movement, then by the first bar or rehearsal mark. */
+function placeInWork(e: Excerpt) {
+  const movement = NUMERALS.indexOf(/\b[IVX]+\b/.exec(e.movement ?? "")?.[0] ?? "") + 1;
+  const start = e.location?.startsWith("Beginning") ? 0 : Number(/\d+/.exec(e.location ?? "")?.[0] ?? 999);
+  return movement * 1000 + start;
+}
+
 // scripts/check-data.mjs checks these files before every build.
-export const excerpts = (excerptData as unknown as Excerpt[]).toSorted(byImportance);
+/** In the order of the excerpts page: composer, work, then place in the work. */
+export const excerpts = (excerptData as unknown as Excerpt[]).toSorted(
+  (a, b) =>
+    alphabetical(indexName(a.composer), indexName(b.composer)) || alphabetical(a.work, b.work) || placeInWork(a) - placeInWork(b),
+);
 export const pieces = repertoireData as unknown as Piece[];
 export const auditions = auditionData as unknown as Audition[];
 

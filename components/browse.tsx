@@ -9,6 +9,8 @@ export type Filter<T> = {
   all: string;
   options: { value: string; label: string }[];
   test: (item: T, value: string) => boolean;
+  /** Shows the choices side by side instead of in a menu. */
+  buttons?: boolean;
 };
 
 type Props<T> = {
@@ -55,7 +57,8 @@ function BrowseList<T>({ items, filters, search, children, toggle, params }: Pro
   // Following a link here can change the filters. The field being typed in is always ahead of the address.
   useEffect(() => {
     for (const field of form.current!.querySelectorAll<HTMLInputElement | HTMLSelectElement>("input, select")) {
-      if (field !== document.activeElement) field.value = params.get(field.name) ?? "";
+      if (field.type === "radio") (field as HTMLInputElement).checked = field.value === (params.get(field.name) ?? "");
+      else if (field !== document.activeElement) field.value = params.get(field.name) ?? "";
     }
   }, [params]);
 
@@ -78,7 +81,17 @@ function BrowseList<T>({ items, filters, search, children, toggle, params }: Pro
         <div className="field wide">
           <label>Search<input type="search" name="q" defaultValue={query} autoComplete="off" /></label>
         </div>
-        {filters.map((f) => (
+        {filters.map((f) => f.buttons ? (
+          <fieldset className="choices" key={f.name}>
+            <legend>{f.label}</legend>
+            {[{ value: "", label: f.all }, ...f.options].map((o) => (
+              <label key={o.value}>
+                <input type="radio" name={f.name} value={o.value} defaultChecked={o.value === (params.get(f.name) ?? "")} />
+                <span>{o.label}</span>
+              </label>
+            ))}
+          </fieldset>
+        ) : (
           <div className="field" key={f.name}>
             <label>
               {f.label}

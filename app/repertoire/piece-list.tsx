@@ -1,11 +1,12 @@
 "use client";
 
 import { Browse } from "@/components/browse";
+import { ComposerIndex } from "@/components/composer-index";
 import { ExternalLink } from "@/components/external-link";
 import { Facts } from "@/components/facts";
 import { OpenFromAddress } from "@/components/open-from-address";
 import { Recordings } from "@/components/recordings";
-import { byLastName, capitalize, CATEGORIES, matches, PERIODS } from "@/lib/format";
+import { capitalize, CATEGORIES, matches } from "@/lib/format";
 import type { Piece } from "@/lib/types";
 
 export function PieceList({ pieces }: { pieces: Piece[] }) {
@@ -15,30 +16,19 @@ export function PieceList({ pieces }: { pieces: Piece[] }) {
       search={(p, q) => matches(q, [p.composer, p.title, p.category])}
       filters={[
         {
-          name: "category", label: "Type", all: "All types",
+          name: "category", label: "Type", all: "All", buttons: true,
           options: Object.entries(CATEGORIES).map(([value, label]) => ({ value, label })),
           test: (p, v) => p.category === v,
-        },
-        {
-          name: "period", label: "Period", all: "All periods",
-          options: PERIODS.map((p) => ({ value: p, label: capitalize(p) })),
-          test: (p, v) => p.period === v,
         },
       ]}
     >
       {(found) => (
         <>
-          {Object.entries(CATEGORIES).map(([category, label]) => {
-            const group = found
-              .filter((p) => p.category === category)
-              .sort((a, b) => byLastName(a.composer, b.composer) || (a.year ?? 0) - (b.year ?? 0));
-            return group.length > 0 && (
-              <div className="group" key={category}>
-                <h2>{label}</h2>
-                {group.map((p) => <PieceEntry key={p.id} piece={p} />)}
-              </div>
-            );
-          })}
+          <ComposerIndex items={found}>
+            {(byComposer) => byComposer
+              .toSorted((a, b) => a.title.localeCompare(b.title, "en", { numeric: true }))
+              .map((p) => <PieceEntry key={p.id} piece={p} />)}
+          </ComposerIndex>
           <OpenFromAddress />
         </>
       )}
@@ -46,17 +36,22 @@ export function PieceList({ pieces }: { pieces: Piece[] }) {
   );
 }
 
+const CATEGORY_OF_ONE: Record<string, string> = {
+  concerto: "Concerto", sonata: "Sonata", solo: "Solo oboe", "with piano": "With piano", chamber: "Chamber music", "english horn": "English horn",
+};
+
 function PieceEntry({ piece: p }: { piece: Piece }) {
   return (
     <details id={`r-${p.id}`}>
       <summary>
-        <div><h3>{p.title}</h3><div className="soft">{p.composer}{p.dates && ` (${p.dates})`}</div></div>
-        <div className="side">{p.yearText || p.year}</div>
+        <h3>{p.title}</h3>
+        <div className="side">{[CATEGORY_OF_ONE[p.category], p.yearText || p.year].filter(Boolean).join(", ")}</div>
       </summary>
       <div className="open">
         {p.note && <p>{p.note}</p>}
         <Facts
           rows={[
+            ["Composer", [p.composer, p.dates].filter(Boolean).join(", ")],
             ["For", capitalize(p.forces)],
             ["Key", p.key],
             ["Movements", p.movements?.length ? p.movements.map((m, i) => <div key={i}>{m}</div>) : null],

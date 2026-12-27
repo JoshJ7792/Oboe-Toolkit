@@ -4,7 +4,7 @@ import { HomeSearch } from "@/components/home-search";
 import { OboeDrawing } from "@/components/oboe-drawing";
 import { UpcomingDeadlines } from "@/components/upcoming-deadlines";
 import { auditions, excerptSummaries, pieces } from "@/lib/data";
-import { CATEGORIES } from "@/lib/format";
+import { byImportance, CATEGORIES } from "@/lib/format";
 
 export const ensureStatic = "navigation";
 
@@ -24,7 +24,7 @@ export default function Home() {
       <section className="band cols">
         <div>
           <h2>Excerpts to know first</h2>
-          <ul className="rows">{excerptSummaries.slice(0, 6).map((e) => <ExcerptRow key={e.id} excerpt={e} />)}</ul>
+          <ul className="rows">{excerptSummaries.toSorted(byImportance).slice(0, 6).map((e) => <ExcerptRow key={e.id} excerpt={e} />)}</ul>
           <Link className="more" href="/excerpts">See all excerpts</Link>
         </div>
         <div>

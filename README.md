@@ -26,4 +26,6 @@ Every page is made at build time, so new content appears after the next deploy. 
 
 ## What stays out of this repository
 
-The repository is public, so it holds no sheet music images and no audition packet PDFs. Pages link to the sites that host them. Images can go in `public/sheet/` once the edition and rights of each one are confirmed. `.gitignore` keeps that folder and all PDFs out until then.
+The repository is public, so audition packet PDFs stay out, and `.gitignore` blocks them. Pages link to the sites that host them.
+
+A sheet music image can go in `public/sheet/` only once its edition is identified and its rights are confirmed. Its entry in `excerpts.json` then has `"imageCleared": true`. The import script skips every other image, and the build fails if one gets in.

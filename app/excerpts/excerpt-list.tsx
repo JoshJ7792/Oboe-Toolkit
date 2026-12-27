@@ -1,8 +1,9 @@
 "use client";
 
+import Link from "next/link";
 import { Browse } from "@/components/browse";
-import { ExcerptRow } from "@/components/excerpt-row";
-import { byLastName, capitalize, matches, unique } from "@/lib/format";
+import { ComposerIndex } from "@/components/composer-index";
+import { capitalize, howOften, matches, placeOf, unique } from "@/lib/format";
 import { usePracticeList } from "@/lib/practice-list";
 import type { ExcerptSummary } from "@/lib/types";
 
@@ -14,18 +15,8 @@ export function ExcerptList({ excerpts }: { excerpts: ExcerptSummary[] }) {
       search={(e, q) => matches(q, [e.composer, e.work, e.movement, e.name, e.instrument, e.skills])}
       filters={[
         {
-          name: "composer", label: "Composer", all: "All composers",
-          options: unique(excerpts.map((e) => e.composer)).sort(byLastName).map((c) => ({ value: c, label: c })),
-          test: (e, v) => e.composer === v,
-        },
-        {
-          name: "skill", label: "What it tests", all: "Anything",
-          options: unique(excerpts.flatMap((e) => e.skills ?? [])).sort().map((s) => ({ value: s, label: capitalize(s) })),
-          test: (e, v) => !!e.skills?.includes(v),
-        },
-        {
-          name: "instrument", label: "Instrument", all: "All",
-          options: unique(excerpts.map((e) => e.instrument)).map((i) => ({ value: i, label: capitalize(i) })),
+          name: "instrument", label: "Instrument", all: "All", buttons: true,
+          options: unique(excerpts.map((e) => e.instrument)).sort().reverse().map((i) => ({ value: i, label: capitalize(i) })),
           test: (e, v) => e.instrument === v,
         },
       ]}
@@ -38,7 +29,28 @@ export function ExcerptList({ excerpts }: { excerpts: ExcerptSummary[] }) {
           : "Your practice list is empty. Open an excerpt and choose “Add to practice list”.",
       }}
     >
-      {(found) => <ul className="rows">{found.map((e) => <ExcerptRow key={e.id} excerpt={e} />)}</ul>}
+      {(found) => (
+        <ComposerIndex items={found}>
+          {(byComposer) => unique(byComposer.map((e) => e.work)).map((work) => (
+            <div key={work} className="work-entry">
+              <h3>{work}</h3>
+              <ul>
+                {byComposer.filter((e) => e.work === work).map((e) => (
+                  <li key={e.id}>
+                    <Link href={`/excerpts/${e.id}`}>
+                      {placeOf(e)}
+                    </Link>
+                    <span className="soft">
+                      {[e.instrument !== "oboe" && capitalize(e.instrument), howOften(e), saved.includes(e.id) && "On your practice list"]
+                        .filter(Boolean).join(", ")}
+                    </span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
+        </ComposerIndex>
+      )}
     </Browse>
   );
 }

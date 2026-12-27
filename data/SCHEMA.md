@@ -17,6 +17,7 @@ Every URL should be one you opened. Links go to the page that hosts the file (fo
 - focus: array of short strings, what a panel listens for or how to practise it
 - music: array of {kind*: "part" | "score" | "reduction", label*, url, image, imageAlt, source, rights}
     image = path of a PNG/JPEG/WebP under content/, e.g. "sheet/brahms-violin-concerto.png". Public domain scans only; say so in `rights`.
+    imageCleared = true only once the edition is identified and its rights are confirmed. The public site leaves out every other image.
 - recordings: array of {performers* ("Berlin Philharmonic / Karajan"), oboist, year, url, start ("9:14"), note (why it is worth hearing),
     spotifyUrl (open.spotify.com track), spotifyStart (whole seconds where the solo starts; 0 is valid; leave out if unknown), spotifyUnconfirmed (true if it may be another edition)}
 - pitfalls: array of {point*, who, sourceTitle, url, time}   <- masterclass findings; may be empty for now

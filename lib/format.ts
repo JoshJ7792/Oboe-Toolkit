@@ -13,6 +13,14 @@ export function lastName(name = "") {
   return s.endsWith("Vaughan Williams") ? "Vaughan Williams" : (s.split(" ").pop() ?? "");
 }
 
+/** "Johannes Brahms" as "Brahms, Johannes", for alphabetical lists. */
+export function indexName(name: string) {
+  const [, main, extra = ""] = /^(.*?)(?:,? ?\(?((?:arr\.|attributed)[^)]*)\)?)?$/.exec(name)!;
+  const last = lastName(main);
+  const first = main.slice(0, -last.length).trim();
+  return `${last}${first && `, ${first}`}${extra && ` (${extra})`}`;
+}
+
 export const byLastName = (a: string, b: string) => lastName(a).localeCompare(lastName(b), "en");
 
 /** True when every word typed appears somewhere in the given fields. */
@@ -33,6 +41,12 @@ export function monthName(month: string) {
 export function clock(time: string) {
   return new Date(`2000-01-01T${time}:00Z`).toLocaleTimeString("en-US", { timeStyle: "short", timeZone: "UTC" });
 }
+
+/** Where an excerpt comes in its work: movement, nickname and bars, without saying the same thing twice. */
+export const placeOf = (e: Pick<Excerpt, "movement" | "name" | "location">) =>
+  [e.movement, e.name, e.location]
+    .filter((part, i, all) => part && !all.slice(i + 1).some((later) => later?.startsWith(part)))
+    .join(", ");
 
 export const LISTS_SURVEYED = 16;
 
@@ -56,5 +70,3 @@ export const CATEGORIES: Record<string, string> = {
   chamber: "Chamber music",
   "english horn": "English horn",
 };
-
-export const PERIODS = ["baroque", "classical", "romantic", "20th century", "contemporary"];
