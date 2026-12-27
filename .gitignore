@@ -1,0 +1,5 @@
+.DS_Store
+node_modules/
+# Not cleared for sharing; see README
+data/sheet/
+*.pdf

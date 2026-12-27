@@ -1,0 +1,1822 @@
+[
+ {
+  "id": "albinoni-concerto-op7-no6",
+  "composer": "Tomaso Albinoni",
+  "dates": "1671-1751",
+  "title": "Concerto in D major, Op. 7 No. 6",
+  "year": 1715,
+  "category": "concerto",
+  "period": "baroque",
+  "key": "D major",
+  "level": "intermediate",
+  "note": "A common first Baroque concerto; Western University sets it in first year.",
+  "scoreUrl": "https://imslp.org/wiki/12_Concerti_a_cinque,_Op.7_(Albinoni,_Tomaso)",
+  "scoreSource": "IMSLP",
+  "sources": [
+   {
+    "title": "IMSLP",
+    "url": "https://imslp.org/wiki/12_Concerti_a_cinque,_Op.7_(Albinoni,_Tomaso)"
+   },
+   {
+    "title": "Western University oboe jury requirements",
+    "url": "https://music.uwo.ca/departments/music-performance/juryRequirements/OBOE%20jury%20requirements.pdf"
+   }
+  ]
+ },
+ {
+  "id": "albinoni-concerto-op9-no2",
+  "composer": "Tomaso Albinoni",
+  "dates": "1671-1751",
+  "title": "Concerto in D minor, Op. 9 No. 2",
+  "year": 1722,
+  "category": "concerto",
+  "period": "baroque",
+  "forces": "oboe, strings and continuo",
+  "key": "D minor",
+  "note": "From the 1722 set, where Nos. 2, 5, 8 and 11 are for one oboe. Best known for its long-breathed slow movement.",
+  "scoreUrl": "https://imslp.org/wiki/12_Concerti_a_cinque,_Op.9_(Albinoni,_Tomaso)",
+  "scoreSource": "IMSLP",
+  "sources": [
+   {
+    "title": "IMSLP",
+    "url": "https://imslp.org/wiki/12_Concerti_a_cinque,_Op.9_(Albinoni,_Tomaso)"
+   }
+  ]
+ },
+ {
+  "id": "marcello-concerto-d-minor",
+  "composer": "Alessandro Marcello",
+  "dates": "1673-1747",
+  "title": "Concerto in D minor",
+  "yearText": "published c. 1717",
+  "category": "concerto",
+  "period": "baroque",
+  "forces": "oboe, strings and continuo",
+  "key": "D minor",
+  "movements": [
+   "Andante e spiccato",
+   "Adagio",
+   "Presto"
+  ],
+  "level": "intermediate",
+  "note": "Bach arranged it for keyboard as BWV 974, a useful model for ornamenting the Adagio. A C minor version also circulates.",
+  "sources": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Oboe_Concerto_(Marcello)"
+   },
+   {
+    "title": "Western University oboe jury requirements",
+    "url": "https://music.uwo.ca/departments/music-performance/juryRequirements/OBOE%20jury%20requirements.pdf"
+   }
+  ],
+  "unverified": [
+   "birth year: sources give both 1669 and 1673",
+   "composer dates"
+  ]
+ },
+ {
+  "id": "vivaldi-concerto-rv461",
+  "composer": "Antonio Vivaldi",
+  "dates": "1678-1741",
+  "title": "Concerto in A minor, RV 461",
+  "category": "concerto",
+  "period": "baroque",
+  "forces": "oboe, strings and continuo",
+  "key": "A minor",
+  "note": "One of the most played of Vivaldi's oboe concertos, built on steady passagework.",
+  "scoreUrl": "https://imslp.org/wiki/Oboe_Concerto_in_A_minor%2C_RV_461_(Vivaldi%2C_Antonio)",
+  "scoreSource": "IMSLP",
+  "sources": [
+   {
+    "title": "IMSLP",
+    "url": "https://imslp.org/wiki/Oboe_Concerto_in_A_minor%2C_RV_461_(Vivaldi%2C_Antonio)"
+   }
+  ],
+  "unverified": [
+   "year: none given by the source"
+  ]
+ },
+ {
+  "id": "vivaldi-concerto-rv447",
+  "composer": "Antonio Vivaldi",
+  "dates": "1678-1741",
+  "title": "Concerto in C major, RV 447",
+  "yearText": "1720-24",
+  "category": "concerto",
+  "period": "baroque",
+  "forces": "oboe, strings and continuo",
+  "key": "C major",
+  "movements": [
+   "Allegro non molto",
+   "Larghetto",
+   "Menuet"
+  ],
+  "note": "A virtuoso concerto that tests endurance and clean articulation.",
+  "scoreUrl": "https://imslp.org/wiki/Oboe_Concerto_in_C_major,_RV_447_(Vivaldi,_Antonio)",
+  "scoreSource": "IMSLP",
+  "sources": [
+   {
+    "title": "IMSLP",
+    "url": "https://imslp.org/wiki/Oboe_Concerto_in_C_major,_RV_447_(Vivaldi,_Antonio)"
+   }
+  ]
+ },
+ {
+  "id": "handel-concerto-hwv287",
+  "composer": "George Frideric Handel",
+  "dates": "1685-1759",
+  "title": "Concerto No. 3 in G minor, HWV 287",
+  "yearText": "possibly 1704-05",
+  "category": "concerto",
+  "period": "baroque",
+  "forces": "oboe, strings and continuo",
+  "key": "G minor",
+  "movements": [
+   "Grave",
+   "Allegro",
+   "Largo",
+   "Allegro"
+  ],
+  "minutes": 10,
+  "note": "Short and approachable. Handel's authorship has been questioned, though early manuscript parts support it.",
+  "sources": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Oboe_Concerto_No._3_(Handel)"
+   }
+  ]
+ },
+ {
+  "id": "bach-concerto-bwv1060r",
+  "composer": "Johann Sebastian Bach",
+  "dates": "1685-1750",
+  "title": "Concerto for Oboe and Violin in C minor, BWV 1060R",
+  "category": "concerto",
+  "period": "baroque",
+  "forces": "oboe, violin, strings and continuo",
+  "key": "C minor",
+  "movements": [
+   "Allegro",
+   "Adagio",
+   "Allegro"
+  ],
+  "note": "A reconstruction of a lost concerto from Bach's version for two harpsichords, BWV 1060.",
+  "scoreUrl": "https://imslp.org/wiki/Concerto_for_Violin_and_Oboe_in_C_minor,_BWV_1060R_(Bach,_Johann_Sebastian)",
+  "scoreSource": "IMSLP",
+  "sources": [
+   {
+    "title": "IMSLP",
+    "url": "https://imslp.org/wiki/Concerto_for_Violin_and_Oboe_in_C_minor,_BWV_1060R_(Bach,_Johann_Sebastian)"
+   }
+  ],
+  "unverified": [
+   "year of the lost original"
+  ]
+ },
+ {
+  "id": "bach-concerto-bwv1055r",
+  "composer": "Johann Sebastian Bach",
+  "dates": "1685-1750",
+  "title": "Concerto for Oboe d'amore in A major, BWV 1055R",
+  "category": "concerto",
+  "period": "baroque",
+  "forces": "oboe d'amore, strings and continuo",
+  "key": "A major",
+  "note": "Reconstructed from the harpsichord concerto BWV 1055, and a central solo work for the oboe d'amore.",
+  "sources": [
+   {
+    "title": "Wikipedia: Bach reconstructions",
+    "url": "https://en.wikipedia.org/wiki/Reconstruction_of_music_by_Johann_Sebastian_Bach"
+   }
+  ]
+ },
+ {
+  "id": "sammartini-concerto-d-major",
+  "composer": "Giuseppe Sammartini",
+  "dates": "1695-1750",
+  "title": "Concerto in D major",
+  "category": "concerto",
+  "period": "baroque",
+  "key": "D major",
+  "note": "Set for the final round of the 2025 Gillet-Fox competition.",
+  "sources": [
+   {
+    "title": "2025 Gillet-Fox competition guidelines",
+    "url": "https://www.idrs.org/competitions/2025-gillet-fox/2025-gfic-guidelines/"
+   }
+  ],
+  "unverified": [
+   "year",
+   "scoring",
+   "composer dates"
+  ]
+ },
+ {
+  "id": "cpe-bach-concerto-wq165",
+  "composer": "Carl Philipp Emanuel Bach",
+  "dates": "1714-1788",
+  "title": "Concerto in E-flat major, Wq 165",
+  "year": 1765,
+  "category": "concerto",
+  "period": "classical",
+  "forces": "oboe, strings and continuo",
+  "key": "E-flat major",
+  "movements": [
+   "Allegro",
+   "Adagio ma non troppo",
+   "Allegro ma non troppo"
+  ],
+  "note": "Sits between Baroque and Classical style, with quick changes of mood. H. 468 in the Helm catalogue.",
+  "scoreUrl": "https://imslp.org/wiki/Oboe_Concerto_in_E-flat_major,_H.468_(Bach,_Carl_Philipp_Emanuel)",
+  "scoreSource": "IMSLP",
+  "sources": [
+   {
+    "title": "IMSLP",
+    "url": "https://imslp.org/wiki/Oboe_Concerto_in_E-flat_major,_H.468_(Bach,_Carl_Philipp_Emanuel)"
+   }
+  ],
+  "unverified": [
+   "composer dates"
+  ]
+ },
+ {
+  "id": "mozart-concerto-k314",
+  "composer": "Wolfgang Amadeus Mozart",
+  "dates": "1756-1791",
+  "title": "Concerto in C major, K. 314",
+  "year": 1777,
+  "category": "concerto",
+  "period": "classical",
+  "forces": "oboe, 2 oboes, 2 horns and strings",
+  "key": "C major",
+  "movements": [
+   "Allegro aperto",
+   "Adagio non troppo",
+   "Rondo: Allegretto"
+  ],
+  "level": "advanced",
+  "note": "The standard Classical concerto, and a fixture of orchestral auditions. Written for the oboist Giuseppe Ferlendis.",
+  "sources": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Oboe_Concerto_(Mozart)"
+   },
+   {
+    "title": "Western University oboe jury requirements",
+    "url": "https://music.uwo.ca/departments/music-performance/juryRequirements/OBOE%20jury%20requirements.pdf"
+   }
+  ]
+ },
+ {
+  "id": "haydn-attrib-concerto-c-major",
+  "composer": "Joseph Haydn (attributed)",
+  "title": "Concerto in C major, Hob. VIIg:C1",
+  "category": "concerto",
+  "period": "classical",
+  "key": "C major",
+  "movements": [
+   "Allegro spirituoso",
+   "Andante",
+   "Rondo: Allegretto"
+  ],
+  "minutes": 22,
+  "level": "advanced",
+  "note": "Scholars now agree Haydn did not write it, and some catalogues name Ignaz Malzat. It remains a big, showy Classical concerto.",
+  "sources": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Oboe_Concerto_(attributed_to_Haydn)"
+   },
+   {
+    "title": "Western University oboe jury requirements",
+    "url": "https://music.uwo.ca/departments/music-performance/juryRequirements/OBOE%20jury%20requirements.pdf"
+   }
+  ],
+  "unverified": [
+   "composer: attribution is disputed",
+   "year"
+  ]
+ },
+ {
+  "id": "lebrun-concerto-no1",
+  "composer": "Ludwig August Lebrun",
+  "dates": "1752-1790",
+  "title": "Concerto No. 1 in D minor",
+  "yearText": "published 1804",
+  "category": "concerto",
+  "period": "classical",
+  "forces": "oboe and orchestra",
+  "key": "D minor",
+  "note": "By a virtuoso oboist, and the best known of a set of six published in 1804.",
+  "scoreUrl": "https://imslp.org/wiki/6_Oboe_Concertos_(Lebrun,_Ludwig_August)",
+  "scoreSource": "IMSLP",
+  "sources": [
+   {
+    "title": "IMSLP",
+    "url": "https://imslp.org/wiki/6_Oboe_Concertos_(Lebrun,_Ludwig_August)"
+   }
+  ]
+ },
+ {
+  "id": "krommer-concerto-op52",
+  "composer": "Franz Krommer",
+  "dates": "1759-1831",
+  "title": "Concerto No. 2 in F major, Op. 52",
+  "year": 1805,
+  "category": "concerto",
+  "period": "classical",
+  "forces": "oboe and orchestra",
+  "key": "F major",
+  "note": "A bright late Classical concerto, useful as an alternative to Mozart.",
+  "scoreUrl": "https://imslp.org/wiki/Oboe_Concerto_No.2_in_F_major,_Op.52_(Krommer,_Franz)",
+  "scoreSource": "IMSLP",
+  "sources": [
+   {
+    "title": "IMSLP",
+    "url": "https://imslp.org/wiki/Oboe_Concerto_No.2_in_F_major,_Op.52_(Krommer,_Franz)"
+   }
+  ],
+  "unverified": [
+   "composer dates"
+  ]
+ },
+ {
+  "id": "bellini-concerto",
+  "composer": "Vincenzo Bellini",
+  "dates": "1801-1835",
+  "title": "Concerto in E-flat major",
+  "yearText": "c. 1823",
+  "category": "concerto",
+  "period": "romantic",
+  "forces": "oboe and orchestra",
+  "key": "E-flat major",
+  "movements": [
+   "Introduction",
+   "Larghetto cantabile",
+   "Allegro polonese"
+  ],
+  "note": "An opera scene in miniature: a singing Larghetto, then a polonaise.",
+  "scoreUrl": "https://imslp.org/wiki/Oboe_Concerto_in_E-flat_major_(Bellini,_Vincenzo)",
+  "scoreSource": "IMSLP",
+  "sources": [
+   {
+    "title": "IMSLP",
+    "url": "https://imslp.org/wiki/Oboe_Concerto_in_E-flat_major_(Bellini,_Vincenzo)"
+   }
+  ]
+ },
+ {
+  "id": "hummel-introduction-theme-variations",
+  "composer": "Johann Nepomuk Hummel",
+  "dates": "1778-1837",
+  "title": "Introduction, Theme and Variations, Op. 102",
+  "yearText": "published c. 1824",
+  "category": "concerto",
+  "period": "romantic",
+  "forces": "oboe and orchestra",
+  "key": "F major",
+  "note": "A showpiece of increasingly brilliant variations.",
+  "scoreUrl": "https://imslp.org/wiki/Introduction,_theme_et_variations,_Op.102_(Hummel,_Johann_Nepomuk)",
+  "scoreSource": "IMSLP",
+  "sources": [
+   {
+    "title": "IMSLP",
+    "url": "https://imslp.org/wiki/Introduction,_theme_et_variations,_Op.102_(Hummel,_Johann_Nepomuk)"
+   }
+  ],
+  "unverified": [
+   "composer dates"
+  ]
+ },
+ {
+  "id": "kalliwoda-concertino-op110",
+  "composer": "Johann Wenzel Kalliwoda",
+  "dates": "1801-1866",
+  "title": "Concertino in F major, Op. 110",
+  "yearText": "published 1841",
+  "category": "concerto",
+  "period": "romantic",
+  "forces": "oboe and orchestra",
+  "key": "F major",
+  "movements": [
+   "Allegro con fuoco",
+   "Romanze: Adagio",
+   "Vivace"
+  ],
+  "note": "One of the few original Romantic concertos for the oboe.",
+  "scoreUrl": "https://imslp.org/wiki/Oboe_Concertino,_Op.110_(Kalliwoda,_Johann_Wenzel)",
+  "scoreSource": "IMSLP",
+  "sources": [
+   {
+    "title": "IMSLP",
+    "url": "https://imslp.org/wiki/Oboe_Concertino,_Op.110_(Kalliwoda,_Johann_Wenzel)"
+   }
+  ],
+  "unverified": [
+   "composer dates"
+  ]
+ },
+ {
+  "id": "pasculli-la-favorita",
+  "composer": "Antonino Pasculli",
+  "dates": "1842-1924",
+  "title": "Concerto on Themes from Donizetti's La favorita",
+  "yearText": "published c. 1880",
+  "category": "concerto",
+  "period": "romantic",
+  "forces": "oboe and piano",
+  "key": "F major",
+  "note": "Extreme virtuosity on opera tunes. Continuous fast notes make circular breathing very useful.",
+  "scoreUrl": "https://imslp.org/wiki/Concerto_sopra_motivi_dell'opera_'La_favorita'_di_Donizetti_(Pasculli,_Antonino)",
+  "scoreSource": "IMSLP",
+  "sources": [
+   {
+    "title": "IMSLP",
+    "url": "https://imslp.org/wiki/Concerto_sopra_motivi_dell'opera_'La_favorita'_di_Donizetti_(Pasculli,_Antonino)"
+   }
+  ],
+  "unverified": [
+   "composer dates"
+  ]
+ },
+ {
+  "id": "goossens-concerto",
+  "composer": "Eugene Goossens",
+  "dates": "1893-1962",
+  "title": "Concerto in One Movement, Op. 45",
+  "year": 1927,
+  "category": "concerto",
+  "period": "20th century",
+  "forces": "oboe and orchestra",
+  "note": "Written for the composer's brother, the oboist Léon Goossens.",
+  "sources": [
+   {
+    "title": "IMSLP",
+    "url": "https://imslp.org/wiki/Oboe_Concerto,_Op.45_(Goossens,_Eugene)"
+   }
+  ],
+  "unverified": [
+   "composer dates"
+  ]
+ },
+ {
+  "id": "cimarosa-benjamin-concerto",
+  "composer": "Domenico Cimarosa, arr. Arthur Benjamin",
+  "title": "Concerto in C minor",
+  "yearText": "arranged 1942",
+  "category": "concerto",
+  "period": "20th century",
+  "forces": "oboe and strings",
+  "key": "C minor",
+  "level": "intermediate",
+  "note": "Benjamin freely adapted Cimarosa's keyboard sonatas. A favourite student concerto for tone and simple phrasing.",
+  "sources": [
+   {
+    "title": "IMSLP",
+    "url": "https://imslp.org/wiki/Concerto_on_Themes_by_Cimarosa_(Benjamin,_Arthur)"
+   },
+   {
+    "title": "Western University oboe jury requirements",
+    "url": "https://music.uwo.ca/departments/music-performance/juryRequirements/OBOE%20jury%20requirements.pdf"
+   }
+  ],
+  "unverified": [
+   "1942 is the publication year"
+  ]
+ },
+ {
+  "id": "gipps-concerto",
+  "composer": "Ruth Gipps",
+  "dates": "1921-1999",
+  "title": "Concerto in D minor, Op. 20",
+  "year": 1941,
+  "category": "concerto",
+  "period": "20th century",
+  "forces": "oboe and orchestra",
+  "key": "D minor",
+  "movements": [
+   "Allegro moderato",
+   "Andante",
+   "Allegro vivace"
+  ],
+  "note": "Gipps wrote it for her friend Marion Brough, who gave the premiere.",
+  "sources": [
+   {
+    "title": "IDRS article on Vivian Fine and Ruth Gipps",
+    "url": "https://assets.idrs.org/wp-content/uploads/2025/07/Hobbs-Featured-Article.pdf"
+   },
+   {
+    "title": "Gramophone review",
+    "url": "https://gramophone.co.uk/review/gipps-orchestral-works-gamba"
+   }
+  ],
+  "unverified": [
+   "composer dates"
+  ]
+ },
+ {
+  "id": "vaughan-williams-concerto",
+  "composer": "Ralph Vaughan Williams",
+  "dates": "1872-1958",
+  "title": "Concerto in A minor",
+  "yearText": "1943-44",
+  "category": "concerto",
+  "period": "20th century",
+  "forces": "oboe and strings",
+  "key": "A minor",
+  "note": "Pastoral and rhapsodic, written for Léon Goossens. On the 2027 Gillet-Fox competition list.",
+  "sources": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Oboe_Concerto_(Vaughan_Williams)"
+   },
+   {
+    "title": "2027 Gillet-Fox competition poster",
+    "url": "https://www.idrs.org/wp-content/uploads/2026/07/2027-IDRS-Competition-Posters-GFIC-1.pdf"
+   }
+  ]
+ },
+ {
+  "id": "strauss-concerto",
+  "composer": "Richard Strauss",
+  "dates": "1864-1949",
+  "title": "Concerto in D major",
+  "year": 1945,
+  "category": "concerto",
+  "period": "20th century",
+  "forces": "oboe and small orchestra",
+  "key": "D major",
+  "minutes": 25,
+  "level": "advanced",
+  "note": "The central 20th-century concerto, prompted by a 1945 meeting with the oboist John de Lancie. Its long opening solo is a famous test of breath and endurance.",
+  "sources": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Oboe_Concerto_(Strauss)"
+   },
+   {
+    "title": "University of Alabama document on John de Lancie's commissions",
+    "url": "https://ir-api.ua.edu/api/core/bitstreams/d4f6773d-23ff-42b6-be13-31477a410169/content"
+   },
+   {
+    "title": "Western University oboe jury requirements",
+    "url": "https://music.uwo.ca/departments/music-performance/juryRequirements/OBOE%20jury%20requirements.pdf"
+   }
+  ]
+ },
+ {
+  "id": "ibert-symphonie-concertante",
+  "composer": "Jacques Ibert",
+  "dates": "1890-1962",
+  "title": "Symphonie concertante",
+  "yearText": "1948-49",
+  "category": "concerto",
+  "period": "20th century",
+  "forces": "oboe and strings",
+  "movements": [
+   "Allegro con moto",
+   "Adagio ma non troppo",
+   "Allegro brillante"
+  ],
+  "minutes": 27,
+  "note": "A large three-movement work in which the strings are an equal partner.",
+  "sources": [
+   {
+    "title": "IMSLP",
+    "url": "https://imslp.org/wiki/Symphonie_concertante_(Ibert,_Jacques)"
+   }
+  ],
+  "unverified": [
+   "composer dates"
+  ]
+ },
+ {
+  "id": "arnold-concerto",
+  "composer": "Malcolm Arnold",
+  "dates": "1921-2006",
+  "title": "Concerto, Op. 39",
+  "year": 1952,
+  "category": "concerto",
+  "period": "20th century",
+  "forces": "oboe and strings",
+  "minutes": 15,
+  "note": "Compact and witty, commissioned by Léon Goossens.",
+  "sources": [
+   {
+    "title": "Wise Music Classical",
+    "url": "https://www.wisemusicclassical.com/work/12277/Concerto-for-Oboe--Strings--Malcolm-Arnold"
+   }
+  ],
+  "unverified": [
+   "composer dates"
+  ]
+ },
+ {
+  "id": "martinu-concerto",
+  "composer": "Bohuslav Martinů",
+  "dates": "1890-1959",
+  "title": "Concerto",
+  "year": 1955,
+  "category": "concerto",
+  "period": "20th century",
+  "forces": "oboe and small orchestra",
+  "movements": [
+   "Moderato",
+   "Poco andante",
+   "Poco allegro"
+  ],
+  "minutes": 16,
+  "note": "Written for Jiří Tancibudek, who premiered it in Sydney in 1956. The orchestra has a prominent piano part.",
+  "sources": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Oboe_Concerto_(Martin%C5%AF)"
+   }
+  ]
+ },
+ {
+  "id": "francaix-horloge-de-flore",
+  "composer": "Jean Françaix",
+  "dates": "1912-1997",
+  "title": "L'horloge de Flore",
+  "year": 1959,
+  "category": "concerto",
+  "period": "20th century",
+  "forces": "oboe and small orchestra",
+  "movements": [
+   "3 heures (Galant de jour)",
+   "5 heures (Cupidon bleu)",
+   "10 heures (Cierge à grandes fleurs)",
+   "12 heures (Nyctanthe du Malabar)",
+   "17 heures (Belle de nuit)",
+   "19 heures (Géranium triste)",
+   "21 heures (Silène noctiflore)"
+  ],
+  "note": "Seven linked movements, each named for a flower and the hour it opens. Commissioned by John de Lancie.",
+  "sources": [
+   {
+    "title": "University of Alabama document on John de Lancie's commissions",
+    "url": "https://ir-api.ua.edu/api/core/bitstreams/d4f6773d-23ff-42b6-be13-31477a410169/content"
+   }
+  ],
+  "unverified": [
+   "composer dates"
+  ]
+ },
+ {
+  "id": "lees-concerto",
+  "composer": "Benjamin Lees",
+  "dates": "1924-2010",
+  "title": "Concerto",
+  "year": 1963,
+  "category": "concerto",
+  "period": "20th century",
+  "forces": "oboe and orchestra",
+  "movements": [
+   "Allegro enfatico",
+   "Andante, ma con morbidezza",
+   "Allegro giocoso"
+  ],
+  "note": "Another John de Lancie commission, first played in Philadelphia in 1964.",
+  "sources": [
+   {
+    "title": "University of Alabama document on John de Lancie's commissions",
+    "url": "https://ir-api.ua.edu/api/core/bitstreams/d4f6773d-23ff-42b6-be13-31477a410169/content"
+   }
+  ],
+  "unverified": [
+   "composer dates"
+  ]
+ },
+ {
+  "id": "corigliano-concerto",
+  "composer": "John Corigliano",
+  "dates": "born 1938",
+  "title": "Concerto",
+  "year": 1975,
+  "category": "concerto",
+  "period": "20th century",
+  "forces": "oboe and orchestra",
+  "minutes": 26,
+  "note": "Five short movements that begin with the oboe's tuning A and use multiphonics and the sound of the Arabic oboe.",
+  "sources": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Oboe_Concerto_(Corigliano)"
+   }
+  ],
+  "unverified": [
+   "composer dates"
+  ]
+ },
+ {
+  "id": "lutoslawski-double-concerto",
+  "composer": "Witold Lutosławski",
+  "dates": "1913-1994",
+  "title": "Double Concerto for Oboe and Harp",
+  "yearText": "1979-80",
+  "category": "concerto",
+  "period": "20th century",
+  "forces": "oboe, harp, strings and percussion",
+  "movements": [
+   "Rapsodico",
+   "Dolente",
+   "Marciale e grotesco"
+  ],
+  "minutes": 20,
+  "note": "Commissioned by Paul Sacher and strongly associated with Heinz and Ursula Holliger.",
+  "sources": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Double_Concerto_(Lutos%C5%82awski)"
+   }
+  ],
+  "unverified": [
+   "association with the Holligers"
+  ]
+ },
+ {
+  "id": "yun-concerto",
+  "composer": "Isang Yun",
+  "dates": "1917-1995",
+  "title": "Concerto",
+  "year": 1990,
+  "category": "concerto",
+  "period": "20th century",
+  "forces": "oboe and orchestra",
+  "note": "The soloist changes to oboe d'amore in the second movement.",
+  "sources": [
+   {
+    "title": "Yinchi Chang, University of Oregon DMA document (2016)",
+    "url": "https://core.ac.uk/download/80855721.pdf"
+   }
+  ]
+ },
+ {
+  "id": "harbison-concerto",
+  "composer": "John Harbison",
+  "dates": "born 1938",
+  "title": "Concerto",
+  "year": 1991,
+  "category": "concerto",
+  "period": "20th century",
+  "forces": "oboe and orchestra",
+  "movements": [
+   "Aria",
+   "Passacaglia",
+   "Fantasia"
+  ],
+  "minutes": 21,
+  "note": "Commissioned by William Bennett of the San Francisco Symphony; the movements run without a break.",
+  "sources": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Oboe_Concerto_(Harbison)"
+   }
+  ],
+  "unverified": [
+   "composer dates"
+  ]
+ },
+ {
+  "id": "rouse-concerto",
+  "composer": "Christopher Rouse",
+  "dates": "1949-2019",
+  "title": "Concerto",
+  "year": 2004,
+  "category": "concerto",
+  "period": "contemporary",
+  "forces": "oboe and orchestra",
+  "note": "Three connected movements, fast, slow, fast. First played in 2009 by Basil Reeve and the Minnesota Orchestra.",
+  "sources": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Oboe_Concerto_(Rouse)"
+   }
+  ],
+  "unverified": [
+   "composer dates"
+  ]
+ },
+ {
+  "id": "handel-sonata-hwv366",
+  "composer": "George Frideric Handel",
+  "dates": "1685-1759",
+  "title": "Sonata in C minor, HWV 366 (Op. 1 No. 8)",
+  "yearText": "published c. 1727",
+  "category": "sonata",
+  "period": "baroque",
+  "forces": "oboe and continuo",
+  "key": "C minor",
+  "movements": [
+   "Largo",
+   "Allegro",
+   "Adagio",
+   "Allegro"
+  ],
+  "note": "A core Baroque sonata for learning ornamentation and phrasing over a bass line.",
+  "scoreUrl": "https://imslp.org/wiki/Oboe_Sonata_in_C_minor%2C_HWV_366_(Handel%2C_George_Frideric)",
+  "scoreSource": "IMSLP",
+  "sources": [
+   {
+    "title": "IMSLP",
+    "url": "https://imslp.org/wiki/Oboe_Sonata_in_C_minor%2C_HWV_366_(Handel%2C_George_Frideric)"
+   }
+  ]
+ },
+ {
+  "id": "telemann-sonata-twv41a3",
+  "composer": "Georg Philipp Telemann",
+  "dates": "1681-1767",
+  "title": "Sonata in A minor, TWV 41:a3",
+  "year": 1728,
+  "category": "sonata",
+  "period": "baroque",
+  "forces": "oboe and continuo",
+  "key": "A minor",
+  "level": "intermediate",
+  "note": "From Der getreue Music-Meister, opening with a Siciliana. Often a student's first Baroque sonata.",
+  "scoreUrl": "https://imslp.org/wiki/Oboe_Sonata,_TWV_41:a3_(Telemann,_Georg_Philipp)",
+  "scoreSource": "IMSLP",
+  "sources": [
+   {
+    "title": "IMSLP",
+    "url": "https://imslp.org/wiki/Oboe_Sonata,_TWV_41:a3_(Telemann,_Georg_Philipp)"
+   },
+   {
+    "title": "Western University oboe jury requirements",
+    "url": "https://music.uwo.ca/departments/music-performance/juryRequirements/OBOE%20jury%20requirements.pdf"
+   }
+  ],
+  "unverified": [
+   "that this is the A minor sonata meant on the Western University list"
+  ]
+ },
+ {
+  "id": "telemann-sonata-twv41g6",
+  "composer": "Georg Philipp Telemann",
+  "dates": "1681-1767",
+  "title": "Sonata in G minor, TWV 41:g6",
+  "year": 1733,
+  "category": "sonata",
+  "period": "baroque",
+  "forces": "oboe and continuo",
+  "key": "G minor",
+  "note": "From Part III of Tafelmusik, and more demanding than the A minor sonata.",
+  "sources": [
+   {
+    "title": "IMSLP",
+    "url": "https://cn.imslp.org/wiki/Oboe_Sonata,_TWV_41:g6_(Telemann,_Georg_Philipp)"
+   }
+  ]
+ },
+ {
+  "id": "bach-sonata-bwv1030b",
+  "composer": "Johann Sebastian Bach",
+  "dates": "1685-1750",
+  "title": "Sonata in G minor, BWV 1030b",
+  "yearText": "c. 1736",
+  "category": "sonata",
+  "period": "baroque",
+  "forces": "oboe and harpsichord",
+  "key": "G minor",
+  "movements": [
+   "(no tempo marking)",
+   "Siciliano",
+   "Presto"
+  ],
+  "level": "advanced",
+  "note": "The G minor version of the B minor flute sonata. Its long lines leave few places to breathe.",
+  "scoreUrl": "https://imslp.org/wiki/Oboe_Sonata_G_minor,_BWV_1030b_(Bach,_Johann_Sebastian)",
+  "scoreSource": "IMSLP",
+  "sources": [
+   {
+    "title": "IMSLP",
+    "url": "https://imslp.org/wiki/Oboe_Sonata_G_minor,_BWV_1030b_(Bach,_Johann_Sebastian)"
+   },
+   {
+    "title": "Western University oboe jury requirements",
+    "url": "https://music.uwo.ca/departments/music-performance/juryRequirements/OBOE%20jury%20requirements.pdf"
+   }
+  ],
+  "unverified": [
+   "year: marked uncertain by the source"
+  ]
+ },
+ {
+  "id": "cpe-bach-sonata-wq135",
+  "composer": "Carl Philipp Emanuel Bach",
+  "dates": "1714-1788",
+  "title": "Sonata in G minor, Wq 135",
+  "yearText": "c. 1735",
+  "category": "sonata",
+  "period": "baroque",
+  "forces": "oboe and continuo",
+  "key": "G minor",
+  "movements": [
+   "Adagio",
+   "Allegro",
+   "Vivace"
+  ],
+  "note": "An early work that already shows his expressive, speaking style. H. 549 in the Helm catalogue.",
+  "scoreUrl": "https://imslp.org/wiki/Oboe_Sonata_(Bach,_Carl_Philipp_Emanuel)",
+  "scoreSource": "IMSLP",
+  "sources": [
+   {
+    "title": "IMSLP",
+    "url": "https://imslp.org/wiki/Oboe_Sonata_(Bach,_Carl_Philipp_Emanuel)"
+   }
+  ],
+  "unverified": [
+   "composer dates"
+  ]
+ },
+ {
+  "id": "saint-saens-sonata",
+  "composer": "Camille Saint-Saëns",
+  "dates": "1835-1921",
+  "title": "Sonata in D major, Op. 166",
+  "year": 1921,
+  "category": "sonata",
+  "period": "20th century",
+  "forces": "oboe and piano",
+  "key": "D major",
+  "movements": [
+   "Andantino",
+   "Ad libitum - Allegretto",
+   "Molto allegro"
+  ],
+  "level": "advanced",
+  "note": "A late work and one of the two most played French oboe sonatas. The middle movement opens and closes freely, without strict time.",
+  "scoreUrl": "https://imslp.org/wiki/Oboe_Sonata,_Op.166_(Saint-Sa%C3%ABns,_Camille)",
+  "scoreSource": "IMSLP",
+  "sources": [
+   {
+    "title": "IMSLP",
+    "url": "https://imslp.org/wiki/Oboe_Sonata,_Op.166_(Saint-Sa%C3%ABns,_Camille)"
+   },
+   {
+    "title": "Western University oboe jury requirements",
+    "url": "https://music.uwo.ca/departments/music-performance/juryRequirements/OBOE%20jury%20requirements.pdf"
+   }
+  ]
+ },
+ {
+  "id": "bowen-sonata",
+  "composer": "York Bowen",
+  "dates": "1884-1961",
+  "title": "Sonata, Op. 85",
+  "year": 1927,
+  "category": "sonata",
+  "period": "20th century",
+  "forces": "oboe and piano",
+  "note": "A lush late Romantic sonata dedicated to Léon Goossens.",
+  "sources": [
+   {
+    "title": "IMSLP",
+    "url": "https://imslp.org/wiki/Oboe_Sonata,_Op.85_(Bowen,_York)"
+   }
+  ],
+  "unverified": [
+   "composer dates"
+  ]
+ },
+ {
+  "id": "bacewicz-sonata",
+  "composer": "Grażyna Bacewicz",
+  "dates": "1909-1969",
+  "title": "Sonata",
+  "category": "sonata",
+  "period": "20th century",
+  "forces": "oboe and piano",
+  "note": "Set for the final round of the 2025 Gillet-Fox competition.",
+  "sources": [
+   {
+    "title": "2025 Gillet-Fox competition guidelines",
+    "url": "https://www.idrs.org/competitions/2025-gillet-fox/2025-gfic-guidelines/"
+   }
+  ],
+  "unverified": [
+   "year: commonly given as 1937"
+  ]
+ },
+ {
+  "id": "hindemith-sonata",
+  "composer": "Paul Hindemith",
+  "dates": "1895-1963",
+  "title": "Sonata",
+  "year": 1938,
+  "category": "sonata",
+  "period": "20th century",
+  "forces": "oboe and piano",
+  "movements": [
+   "Munter",
+   "Sehr langsam"
+  ],
+  "level": "advanced",
+  "note": "Two movements. Rhythmic precision with the piano is the main challenge.",
+  "sources": [
+   {
+    "title": "IMSLP",
+    "url": "https://imslp.org/wiki/Oboe_Sonata_(Hindemith%2C_Paul)"
+   },
+   {
+    "title": "Western University oboe jury requirements",
+    "url": "https://music.uwo.ca/departments/music-performance/juryRequirements/OBOE%20jury%20requirements.pdf"
+   }
+  ]
+ },
+ {
+  "id": "dutilleux-sonata",
+  "composer": "Henri Dutilleux",
+  "dates": "1916-2013",
+  "title": "Sonata",
+  "year": 1947,
+  "category": "sonata",
+  "period": "20th century",
+  "forces": "oboe and piano",
+  "movements": [
+   "Aria: Grave",
+   "Scherzo: Vif",
+   "Final: Assez allant"
+  ],
+  "note": "A staple of French repertoire, moving from a dark Aria to a biting Scherzo and a singing finale.",
+  "sources": [
+   {
+    "title": "TrevCo Music",
+    "url": "https://www.trevcomusic.com/products/led-21159-dutilleux-sonate-ob-pn"
+   },
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/List_of_compositions_by_Henri_Dutilleux"
+   }
+  ]
+ },
+ {
+  "id": "poulenc-sonata",
+  "composer": "Francis Poulenc",
+  "dates": "1899-1963",
+  "title": "Sonata, FP 185",
+  "year": 1962,
+  "category": "sonata",
+  "period": "20th century",
+  "forces": "oboe and piano",
+  "movements": [
+   "Élégie",
+   "Scherzo",
+   "Déploration"
+  ],
+  "minutes": 14,
+  "level": "advanced",
+  "note": "Written in memory of Prokofiev. The closing Déploration demands control at the extremes of range and dynamic.",
+  "sources": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Oboe_Sonata_(Poulenc)"
+   },
+   {
+    "title": "Western University oboe jury requirements",
+    "url": "https://music.uwo.ca/departments/music-performance/juryRequirements/OBOE%20jury%20requirements.pdf"
+   }
+  ]
+ },
+ {
+  "id": "marais-folies-despagne",
+  "composer": "Marin Marais",
+  "dates": "1656-1728",
+  "title": "Les Folies d'Espagne",
+  "yearText": "published 1701",
+  "category": "solo",
+  "period": "baroque",
+  "forces": "solo oboe (originally viol and continuo)",
+  "note": "Variations written for viol and borrowed by wind players. On the 2027 Gillet-Fox competition list, without continuo.",
+  "scoreUrl": "https://imslp.org/wiki/Couplets_de_folies_(Marais,_Marin)",
+  "scoreSource": "IMSLP",
+  "sources": [
+   {
+    "title": "IMSLP",
+    "url": "https://imslp.org/wiki/Couplets_de_folies_(Marais,_Marin)"
+   },
+   {
+    "title": "2027 Gillet-Fox competition poster",
+    "url": "https://www.idrs.org/wp-content/uploads/2026/07/2027-IDRS-Competition-Posters-GFIC-1.pdf"
+   }
+  ],
+  "unverified": [
+   "composer dates"
+  ]
+ },
+ {
+  "id": "telemann-fantasias",
+  "composer": "Georg Philipp Telemann",
+  "dates": "1681-1767",
+  "title": "12 Fantasias, TWV 40:2-13",
+  "yearText": "published 1732-33",
+  "category": "solo",
+  "period": "baroque",
+  "forces": "solo oboe (originally flute)",
+  "note": "Written for flute and widely played on oboe. One instrument has to suggest several voices.",
+  "sources": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/12_Fantasias_for_Solo_Flute_(Telemann)"
+   },
+   {
+    "title": "Western University oboe jury requirements",
+    "url": "https://music.uwo.ca/departments/music-performance/juryRequirements/OBOE%20jury%20requirements.pdf"
+   }
+  ]
+ },
+ {
+  "id": "fine-solo-for-oboe",
+  "composer": "Vivian Fine",
+  "dates": "1913-2000",
+  "title": "Solo for Oboe",
+  "year": 1929,
+  "category": "solo",
+  "period": "20th century",
+  "forces": "solo oboe",
+  "movements": [
+   "Allegretto",
+   "Lento",
+   "Con spirito"
+  ],
+  "note": "An early modernist work for unaccompanied oboe, older than most of the solo repertoire.",
+  "sources": [
+   {
+    "title": "IDRS article on Vivian Fine and Ruth Gipps",
+    "url": "https://assets.idrs.org/wp-content/uploads/2025/07/Hobbs-Featured-Article.pdf"
+   }
+  ],
+  "unverified": [
+   "composer dates"
+  ]
+ },
+ {
+  "id": "gipps-piper-of-dreams",
+  "composer": "Ruth Gipps",
+  "dates": "1921-1999",
+  "title": "The Piper of Dreams, Op. 12b",
+  "year": 1940,
+  "category": "solo",
+  "period": "20th century",
+  "forces": "solo oboe",
+  "note": "A short unaccompanied piece by a composer who was herself an oboist.",
+  "sources": [
+   {
+    "title": "IDRS article on Vivian Fine and Ruth Gipps",
+    "url": "https://assets.idrs.org/wp-content/uploads/2025/07/Hobbs-Featured-Article.pdf"
+   }
+  ],
+  "unverified": [
+   "that Gipps played the oboe",
+   "composer dates"
+  ]
+ },
+ {
+  "id": "britten-six-metamorphoses",
+  "composer": "Benjamin Britten",
+  "dates": "1913-1976",
+  "title": "Six Metamorphoses after Ovid, Op. 49",
+  "year": 1951,
+  "category": "solo",
+  "period": "20th century",
+  "forces": "solo oboe",
+  "movements": [
+   "Pan",
+   "Phaeton",
+   "Niobe",
+   "Bacchus",
+   "Narcissus",
+   "Arethusa"
+  ],
+  "minutes": 13,
+  "level": "advanced",
+  "note": "The best-known work for solo oboe. Each movement portrays a character from Ovid, so storytelling matters as much as technique.",
+  "sources": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Six_Metamorphoses_after_Ovid"
+   },
+   {
+    "title": "Western University oboe jury requirements",
+    "url": "https://music.uwo.ca/departments/music-performance/juryRequirements/OBOE%20jury%20requirements.pdf"
+   }
+  ]
+ },
+ {
+  "id": "holliger-sonata",
+  "composer": "Heinz Holliger",
+  "dates": "born 1939",
+  "title": "Sonata for Solo Oboe",
+  "yearText": "1956-57",
+  "category": "solo",
+  "period": "20th century",
+  "forces": "solo oboe",
+  "movements": [
+   "Präludium",
+   "Capriccio",
+   "Aria",
+   "Finale"
+  ],
+  "note": "An early work by the leading oboist-composer of his time.",
+  "sources": [
+   {
+    "title": "Yinchi Chang, University of Oregon DMA document (2016)",
+    "url": "https://core.ac.uk/download/80855721.pdf"
+   }
+  ]
+ },
+ {
+  "id": "berio-sequenza-vii",
+  "composer": "Luciano Berio",
+  "dates": "1925-2003",
+  "title": "Sequenza VII",
+  "year": 1969,
+  "category": "solo",
+  "period": "20th century",
+  "forces": "solo oboe with drone",
+  "minutes": 8,
+  "note": "Written for Heinz Holliger over a sustained B natural drone. A landmark for multiphonics and alternate fingerings.",
+  "sources": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Sequenza_VII"
+   }
+  ]
+ },
+ {
+  "id": "yun-piri",
+  "composer": "Isang Yun",
+  "dates": "1917-1995",
+  "title": "Piri",
+  "year": 1971,
+  "category": "solo",
+  "period": "20th century",
+  "forces": "solo oboe",
+  "minutes": 11,
+  "note": "Named after a Korean double-reed instrument, whose bent and inflected notes it evokes.",
+  "sources": [
+   {
+    "title": "Boosey & Hawkes",
+    "url": "https://www.boosey.com/cr/music/Isang-Yun-Piri/3516"
+   }
+  ]
+ },
+ {
+  "id": "persichetti-parable",
+  "composer": "Vincent Persichetti",
+  "dates": "1915-1987",
+  "title": "Parable, Op. 109",
+  "category": "solo",
+  "period": "20th century",
+  "forces": "solo oboe",
+  "note": "One of Persichetti's series of Parables, many of them for a single instrument.",
+  "sources": [
+   {
+    "title": "Western University oboe jury requirements",
+    "url": "https://music.uwo.ca/departments/music-performance/juryRequirements/OBOE%20jury%20requirements.pdf"
+   }
+  ],
+  "unverified": [
+   "year",
+   "composer dates"
+  ]
+ },
+ {
+  "id": "dorati-five-pieces",
+  "composer": "Antal Doráti",
+  "dates": "1906-1988",
+  "title": "Five Pieces for Oboe",
+  "category": "solo",
+  "period": "20th century",
+  "forces": "solo oboe",
+  "note": "Character pieces by the conductor Antal Doráti, popular in recitals and competitions.",
+  "sources": [
+   {
+    "title": "Western University oboe jury requirements",
+    "url": "https://music.uwo.ca/departments/music-performance/juryRequirements/OBOE%20jury%20requirements.pdf"
+   }
+  ],
+  "unverified": [
+   "year",
+   "composer dates"
+  ]
+ },
+ {
+  "id": "silvestrini-six-etudes",
+  "composer": "Gilles Silvestrini",
+  "dates": "born 1961",
+  "title": "Six Études",
+  "year": 1997,
+  "category": "solo",
+  "period": "contemporary",
+  "forces": "solo oboe",
+  "movements": [
+   "Hôtel des Roches Noires à Trouville",
+   "Potager et arbres en fleurs",
+   "Boulevard des Capucines",
+   "Sentier dans les bois",
+   "Scène de plage, ciel d'orage",
+   "Le ballet espagnol"
+  ],
+  "note": "Concert études, each based on an Impressionist-era painting by Monet, Pissarro, Renoir, Boudin or Manet.",
+  "sources": [
+   {
+    "title": "TrevCo Music",
+    "url": "https://trevcomusic.com/products/rig-1870-silvestrini-6-etudes-ob-solo"
+   },
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Gilles_Silvestrini"
+   }
+  ]
+ },
+ {
+  "id": "schumann-three-romances",
+  "composer": "Robert Schumann",
+  "dates": "1810-1856",
+  "title": "Three Romances, Op. 94",
+  "year": 1849,
+  "category": "with piano",
+  "period": "romantic",
+  "forces": "oboe and piano",
+  "movements": [
+   "Nicht schnell",
+   "Einfach, innig",
+   "Nicht schnell"
+  ],
+  "level": "intermediate",
+  "note": "The central Romantic work for oboe and piano. The long phrases are a well-known breathing challenge.",
+  "scoreUrl": "https://imslp.org/wiki/3_Romanzen,_Op.94_(Schumann,_Robert)",
+  "scoreSource": "IMSLP",
+  "sources": [
+   {
+    "title": "IMSLP",
+    "url": "https://imslp.org/wiki/3_Romanzen,_Op.94_(Schumann,_Robert)"
+   },
+   {
+    "title": "Western University oboe jury requirements",
+    "url": "https://music.uwo.ca/departments/music-performance/juryRequirements/OBOE%20jury%20requirements.pdf"
+   }
+  ]
+ },
+ {
+  "id": "kalliwoda-morceau-de-salon",
+  "composer": "Johann Wenzel Kalliwoda",
+  "dates": "1801-1866",
+  "title": "Morceau de salon, Op. 228",
+  "year": 1859,
+  "category": "with piano",
+  "period": "romantic",
+  "forces": "oboe and piano",
+  "key": "G major",
+  "note": "A lyrical and brilliant salon piece, good for building Romantic style.",
+  "scoreUrl": "https://imslp.org/wiki/Morceau_de_salon,_Op.228_(Kalliwoda,_Johann_Wenzel)",
+  "scoreSource": "IMSLP",
+  "sources": [
+   {
+    "title": "IMSLP",
+    "url": "https://imslp.org/wiki/Morceau_de_salon,_Op.228_(Kalliwoda,_Johann_Wenzel)"
+   }
+  ],
+  "unverified": [
+   "composer dates"
+  ]
+ },
+ {
+  "id": "nielsen-fantasy-pieces",
+  "composer": "Carl Nielsen",
+  "dates": "1865-1931",
+  "title": "Fantasy Pieces, Op. 2",
+  "yearText": "1889-90",
+  "category": "with piano",
+  "period": "romantic",
+  "forces": "oboe and piano",
+  "movements": [
+   "Romance",
+   "Intermezzo"
+  ],
+  "level": "intermediate",
+  "note": "Two short contrasting pieces, dedicated to the oboist Olivo Krause.",
+  "sources": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Fantasy_Pieces_for_Oboe_and_Piano"
+   },
+   {
+    "title": "Western University oboe jury requirements",
+    "url": "https://music.uwo.ca/departments/music-performance/juryRequirements/OBOE%20jury%20requirements.pdf"
+   }
+  ]
+ },
+ {
+  "id": "britten-temporal-variations",
+  "composer": "Benjamin Britten",
+  "dates": "1913-1976",
+  "title": "Temporal Variations",
+  "year": 1936,
+  "category": "with piano",
+  "period": "20th century",
+  "forces": "oboe and piano",
+  "minutes": 13,
+  "note": "A biting set of variations, first played at Wigmore Hall in December 1936.",
+  "sources": [
+   {
+    "title": "IRCAM",
+    "url": "https://brahms.ircam.fr/en/works/work/22988"
+   }
+  ]
+ },
+ {
+  "id": "bozza-fantaisie-pastorale",
+  "composer": "Eugène Bozza",
+  "dates": "1905-1991",
+  "title": "Fantaisie pastorale, Op. 37",
+  "year": 1939,
+  "category": "with piano",
+  "period": "20th century",
+  "forces": "oboe and piano",
+  "note": "Opens with a free cadenza and ends in a sparkling fast section. Dedicated to Louis Bleuzet of the Paris Opéra.",
+  "sources": [
+   {
+    "title": "Aylesbury Lunchtime Music",
+    "url": "https://aylesburylunchtimemusic.co.uk/?p=3666"
+   }
+  ]
+ },
+ {
+  "id": "still-incantation-and-dance",
+  "composer": "William Grant Still",
+  "dates": "1895-1978",
+  "title": "Incantation and Dance",
+  "category": "with piano",
+  "period": "20th century",
+  "forces": "oboe and piano",
+  "note": "A free, chant-like opening followed by a lively dance.",
+  "sources": [
+   {
+    "title": "TrevCo Music",
+    "url": "https://www.trevcomusic.com/products/cf-1867-still-incantation-dance-ob-pn"
+   }
+  ],
+  "unverified": [
+   "year"
+  ]
+ },
+ {
+  "id": "morris-four-personalities",
+  "composer": "Alyssa Morris",
+  "title": "Four Personalities",
+  "category": "with piano",
+  "period": "contemporary",
+  "forces": "oboe and piano",
+  "movements": [
+   "Yellow",
+   "White",
+   "Blue",
+   "Red"
+  ],
+  "note": "Each movement paints a personality type as a colour. Very popular in student recitals.",
+  "sources": [
+   {
+    "title": "Escuela Superior de Música Reina Sofía",
+    "url": "https://www.escuelasuperiordemusicareinasofia.es/en/programaevento/alina-artemyeva-four-personalities-for-oboe-and-piano-piano/"
+   }
+  ],
+  "unverified": [
+   "year"
+  ]
+ },
+ {
+  "id": "mozart-quartet-k370",
+  "composer": "Wolfgang Amadeus Mozart",
+  "dates": "1756-1791",
+  "title": "Quartet in F major, K. 370",
+  "year": 1781,
+  "category": "chamber",
+  "period": "classical",
+  "forces": "oboe, violin, viola and cello",
+  "key": "F major",
+  "movements": [
+   "Allegro",
+   "Adagio",
+   "Rondeau: Allegro"
+  ],
+  "note": "Written for the Munich virtuoso Friedrich Ramm. Effectively a small concerto, reaching up to high F.",
+  "sources": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Oboe_Quartet_(Mozart)"
+   }
+  ]
+ },
+ {
+  "id": "reinecke-trio-op188",
+  "composer": "Carl Reinecke",
+  "dates": "1824-1910",
+  "title": "Trio in A minor, Op. 188",
+  "yearText": "published 1887",
+  "category": "chamber",
+  "period": "romantic",
+  "forces": "oboe, horn and piano",
+  "key": "A minor",
+  "movements": [
+   "Allegro moderato",
+   "Scherzo: Molto vivace",
+   "Adagio",
+   "Finale: Allegro ma non troppo"
+  ],
+  "note": "The main Romantic trio for this combination.",
+  "scoreUrl": "https://imslp.org/wiki/Trio,_Op.188_(Reinecke,_Carl)",
+  "scoreSource": "IMSLP",
+  "sources": [
+   {
+    "title": "IMSLP",
+    "url": "https://imslp.org/wiki/Trio,_Op.188_(Reinecke,_Carl)"
+   }
+  ],
+  "unverified": [
+   "composer dates"
+  ]
+ },
+ {
+  "id": "loeffler-two-rhapsodies",
+  "composer": "Charles Martin Loeffler",
+  "dates": "1861-1935",
+  "title": "Two Rhapsodies",
+  "year": 1901,
+  "category": "chamber",
+  "period": "20th century",
+  "forces": "oboe, viola and piano",
+  "movements": [
+   "L'étang",
+   "La cornemuse"
+  ],
+  "note": "Atmospheric and symbolist, with a rare pairing of oboe and viola.",
+  "scoreUrl": "https://imslp.org/wiki/2_Rhapsodies_(Loeffler,_Charles_Martin)",
+  "scoreSource": "IMSLP",
+  "sources": [
+   {
+    "title": "IMSLP",
+    "url": "https://imslp.org/wiki/2_Rhapsodies_(Loeffler,_Charles_Martin)"
+   }
+  ],
+  "unverified": [
+   "composer dates"
+  ]
+ },
+ {
+  "id": "bax-quintet",
+  "composer": "Arnold Bax",
+  "dates": "1883-1953",
+  "title": "Oboe Quintet",
+  "year": 1922,
+  "category": "chamber",
+  "period": "20th century",
+  "forces": "oboe and string quartet",
+  "minutes": 19,
+  "note": "Written for Léon Goossens.",
+  "sources": [
+   {
+    "title": "Chandos booklet, British Oboe Quintets",
+    "url": "https://www.chandos.net/chanimages/Booklets/CH20226.pdf"
+   }
+  ],
+  "unverified": [
+   "composer dates"
+  ]
+ },
+ {
+  "id": "poulenc-trio",
+  "composer": "Francis Poulenc",
+  "dates": "1899-1963",
+  "title": "Trio, FP 43",
+  "yearText": "1924-26",
+  "category": "chamber",
+  "period": "20th century",
+  "forces": "oboe, bassoon and piano",
+  "movements": [
+   "Presto",
+   "Andante con moto",
+   "Rondo: Très vif"
+  ],
+  "minutes": 14,
+  "note": "Witty and elegant, dedicated to Manuel de Falla.",
+  "sources": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Trio_for_oboe,_bassoon_and_piano"
+   }
+  ]
+ },
+ {
+  "id": "bliss-quintet",
+  "composer": "Arthur Bliss",
+  "dates": "1891-1975",
+  "title": "Oboe Quintet, F. 21",
+  "year": 1927,
+  "category": "chamber",
+  "period": "20th century",
+  "forces": "oboe and string quartet",
+  "minutes": 22,
+  "note": "Dedicated to the American patron Elizabeth Sprague Coolidge.",
+  "sources": [
+   {
+    "title": "Chandos booklet, British Oboe Quintets",
+    "url": "https://www.chandos.net/chanimages/Booklets/CH20226.pdf"
+   }
+  ],
+  "unverified": [
+   "composer dates"
+  ]
+ },
+ {
+  "id": "britten-phantasy-quartet",
+  "composer": "Benjamin Britten",
+  "dates": "1913-1976",
+  "title": "Phantasy Quartet, Op. 2",
+  "year": 1932,
+  "category": "chamber",
+  "period": "20th century",
+  "forces": "oboe, violin, viola and cello",
+  "note": "One movement in an arch shape that begins and ends with a march. Dedicated to Léon Goossens.",
+  "sources": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Phantasy_Quartet"
+   }
+  ]
+ },
+ {
+  "id": "finzi-interlude",
+  "composer": "Gerald Finzi",
+  "dates": "1901-1956",
+  "title": "Interlude, Op. 21",
+  "yearText": "1932-36",
+  "category": "chamber",
+  "period": "20th century",
+  "forces": "oboe and string quartet",
+  "minutes": 13,
+  "note": "A single reflective movement for Léon Goossens.",
+  "sources": [
+   {
+    "title": "Chandos booklet, British Oboe Quintets",
+    "url": "https://www.chandos.net/chanimages/Booklets/CH20226.pdf"
+   }
+  ],
+  "unverified": [
+   "composer dates"
+  ]
+ },
+ {
+  "id": "xenakis-dmaathen",
+  "composer": "Iannis Xenakis",
+  "dates": "1922-2001",
+  "title": "Dmaathen",
+  "year": 1976,
+  "category": "chamber",
+  "period": "20th century",
+  "forces": "oboe and percussion",
+  "note": "Raw and physical, with extended techniques throughout.",
+  "sources": [
+   {
+    "title": "Yinchi Chang, University of Oregon DMA document (2016)",
+    "url": "https://core.ac.uk/download/80855721.pdf"
+   }
+  ],
+  "unverified": [
+   "composer dates"
+  ]
+ },
+ {
+  "id": "takemitsu-entre-temps",
+  "composer": "Toru Takemitsu",
+  "dates": "1930-1996",
+  "title": "Entre-temps",
+  "year": 1986,
+  "category": "chamber",
+  "period": "20th century",
+  "forces": "oboe and string quartet",
+  "note": "A single span of quiet, shifting colour.",
+  "sources": [
+   {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Oboe_quintet"
+   }
+  ],
+  "unverified": [
+   "composer dates"
+  ]
+ },
+ {
+  "id": "donizetti-concertino",
+  "composer": "Gaetano Donizetti",
+  "dates": "1797-1848",
+  "title": "Concertino in G major",
+  "year": 1816,
+  "category": "english horn",
+  "period": "romantic",
+  "forces": "English horn and orchestra",
+  "key": "G major",
+  "note": "The usual first concerto for English horn players, close to opera in style.",
+  "scoreUrl": "https://imslp.org/wiki/English_Horn_Concertino,_A_459_(Donizetti,_Gaetano)",
+  "scoreSource": "IMSLP",
+  "sources": [
+   {
+    "title": "IMSLP",
+    "url": "https://imslp.org/wiki/English_Horn_Concertino,_A_459_(Donizetti,_Gaetano)"
+   }
+  ],
+  "unverified": [
+   "composer dates"
+  ]
+ },
+ {
+  "id": "hindemith-english-horn-sonata",
+  "composer": "Paul Hindemith",
+  "dates": "1895-1963",
+  "title": "Sonata for English Horn and Piano",
+  "year": 1941,
+  "category": "english horn",
+  "period": "20th century",
+  "forces": "English horn and piano",
+  "movements": [
+   "Langsam",
+   "Allegro pesante",
+   "Moderato",
+   "Scherzo, schnell",
+   "Moderato",
+   "Allegro pesante"
+  ],
+  "note": "One movement in six sections that alternate slow and fast material.",
+  "sources": [
+   {
+    "title": "IMSLP",
+    "url": "https://imslp.org/wiki/English_Horn_Sonata_(Hindemith,_Paul)"
+   }
+  ]
+ },
+ {
+  "id": "wolf-ferrari-concertino",
+  "composer": "Ermanno Wolf-Ferrari",
+  "dates": "1876-1948",
+  "title": "Concertino in A-flat major, Op. 34",
+  "year": 1947,
+  "category": "english horn",
+  "period": "20th century",
+  "forces": "English horn and orchestra",
+  "key": "A-flat major",
+  "note": "A lyrical late work by an opera composer.",
+  "sources": [
+   {
+    "title": "Wikipedia: concertos for English horn",
+    "url": "https://en.wikipedia.org/wiki/List_of_concertos_for_English_horn"
+   }
+  ],
+  "unverified": [
+   "composer dates"
+  ]
+ },
+ {
+  "id": "vasks-concerto",
+  "composer": "Pēteris Vasks",
+  "dates": "born 1946",
+  "title": "Concerto for English Horn",
+  "year": 1989,
+  "category": "english horn",
+  "period": "20th century",
+  "forces": "English horn and orchestra",
+  "note": "A modern Latvian concerto that suits the instrument's sustained, vocal side.",
+  "sources": [
+   {
+    "title": "Wikipedia: concertos for English horn",
+    "url": "https://en.wikipedia.org/wiki/List_of_concertos_for_English_horn"
+   }
+  ],
+  "unverified": [
+   "composer dates"
+  ]
+ },
+ {
+  "id": "rorem-concerto",
+  "composer": "Ned Rorem",
+  "dates": "1923-2022",
+  "title": "Concerto for English Horn",
+  "year": 1992,
+  "category": "english horn",
+  "period": "20th century",
+  "forces": "English horn and orchestra",
+  "note": "A substantial American addition to a small concerto repertoire.",
+  "sources": [
+   {
+    "title": "Wikipedia: concertos for English horn",
+    "url": "https://en.wikipedia.org/wiki/List_of_concertos_for_English_horn"
+   }
+  ],
+  "unverified": [
+   "composer dates"
+  ]
+ }
+]

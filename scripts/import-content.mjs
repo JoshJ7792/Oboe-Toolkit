@@ -1,0 +1,52 @@
+// Copies gathered content into data/: node scripts/import-content.mjs <content folder>
+// Drops working notes about sharing, and links audition repertoire to excerpts where the match is certain.
+import { readFileSync, writeFileSync, existsSync, cpSync } from 'node:fs';
+import { join, dirname } from 'node:path';
+import { fileURLToPath } from 'node:url';
+const from = process.argv[2], to = join(dirname(fileURLToPath(import.meta.url)), '../data');
+const read = p => JSON.parse(readFileSync(p, 'utf8')), save = (f, d) => writeFileSync(join(to, f), JSON.stringify(d, null, 1) + '\n');
+// This repository is public, so sheet music images are left out until their editions and rights are confirmed.
+const withoutImages = e => ({ ...e, music: (e.music || []).filter(m => !m.image), unverified: (e.unverified || []).filter(u => !/cropped image/.test(u)) });
+if (existsSync(join(from, 'excerpts.json'))) save('excerpts.json', read(join(from, 'excerpts.json')).map(withoutImages));
+if (existsSync(join(from, 'repertoire.json'))) save('repertoire.json', read(join(from, 'repertoire.json')));
+if (existsSync(join(from, 'SCHEMA.md'))) cpSync(join(from, 'SCHEMA.md'), join(to, 'SCHEMA.md'));
+if (existsSync(join(from, 'audition-packets.json'))) {
+  const norm = s => String(s || '').normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+  const surname = s => norm(s).split(' ').pop();
+  // Compare works by catalogue number when both have one, otherwise by title without nicknames or "Overture to".
+  const cat = s => (norm(s).match(/\b(op|bwv|d|k|kv|hob) (\d+)/) || []).slice(1).join(' ');
+  const bare = s => norm(String(s || '').replace(/\(.*?\)/g, '').replace(/, M\. ?\d+\w?/, '')).replace(/^overture to | (suite|overture)$/g, '');
+  const same = (a, b) => cat(a) && cat(b) ? cat(a) === cat(b) : bare(a) === bare(b);
+  const ranges = s => [...String(s || '').matchAll(/(\d+)-(\d+)/g)].map(m => [+m[1], +m[2]]);
+  const overlap = (a, b) => a.some(x => b.some(y => x[0] <= y[1] && y[0] <= x[1]));
+  const words = s => norm(s).split(' ').filter(w => w.length > 5 && !['andante', 'allegro', 'adagio', 'opening', 'rehearsal'].includes(w));
+  const roman = s => (String(s || '').match(/\b(IX|IV|V?I{1,3}|V)\b/g) || []);
+  const excerpts = read(join(to, 'excerpts.json')).filter(e => !e.sample), pieces = read(join(to, 'repertoire.json')).filter(e => !e.sample), log = [];
+  const packets = read(join(from, 'audition-packets.json')).map(({ rights, hosting, localFile, notes = '', ...p }) => {
+    const i = notes.search(/\bSharing:/), cut = i < 0 ? '' : notes.slice(i);
+    p.notes = ((i < 0 ? notes : notes.slice(0, i)).trim() + (/packet itself was not opened/.test(cut) ? ' The packet itself has not been checked.' : '')).trim() || undefined;
+    p.repertoire = (p.repertoire || []).map(r => {
+      if (!r.composer) return r;
+      if (r.type === 'solo') {
+        const m = pieces.filter(e => surname(e.composer) === surname(r.composer) && same(e.title, r.work));
+        return m.length === 1 ? { ...r, repertoireId: m[0].id } : r;
+      }
+      let hits = excerpts.filter(e => surname(e.composer) === surname(r.composer) && same(e.work, r.work));
+      const mv = roman(r.detail), bars = /mm\. ?\d/.test(r.detail || '') ? ranges(r.detail) : [];
+      if (mv.length) hits = hits.filter(e => { const m = roman(e.movement); return !m.length || mv.includes(m[0]); });
+      const named = hits.filter(e => words(`${e.movement || ''} ${e.name || ''}`).some(w => norm(r.detail).includes(w)));
+      if (named.length) hits = named;
+      let sure = hits.length === 1 || mv.length > 1 || named.length ? hits : [];
+      if (bars.length && mv.length < 2) {
+        const known = hits.filter(e => /mm\./.test(e.location || ''));
+        if (known.length) sure = known.filter(e => overlap(bars, ranges(e.location)));
+      }
+      const maybe = hits.filter(e => !sure.includes(e));
+      log.push(`${r.work} (${r.detail || ''}) -> ${sure.map(e => e.id).join(', ') || '-'}${!sure.length && maybe.length ? ' ? ' + maybe.map(e => e.id).join(', ') : ''}`);
+      return { ...r, ...(sure.length ? { excerptIds: sure.map(e => e.id) } : maybe.length ? { relatedIds: maybe.map(e => e.id) } : {}) };
+    });
+    return p;
+  });
+  save('audition-packets.json', packets);
+  console.log(log.join('\n'));
+}

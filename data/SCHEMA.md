@@ -1,0 +1,47 @@
+# Content fields the website reads
+
+Each file is one JSON array. Leave out any field you can't verify: the site hides missing fields, so never guess to fill one.
+`id` is lowercase letters, digits and hyphens, unique, and never changes once used. It becomes the page address.
+Every URL should be one you opened. Links go to the page that hosts the file (for example the IMSLP work page) unless the direct file is stable.
+
+## excerpts.json  (one record per excerpt, not per work)
+- id*, composer* ("Johannes Brahms"), work* ("Violin Concerto in D major, Op. 77"), movement ("II. Adagio"), year (number)
+- name: short nickname if a work has several ("Opening solo")
+- instrument*: "oboe" | "english horn" | "oboe d'amore"
+- part: "Oboe 1"
+- location: "mm. 3-32" or "Rehearsal A to B"
+- tempo: "Adagio, eighth = 72", key: "F major", meter: "2/4"
+- frequency: "core" | "common" | "occasional"
+- skills: short lowercase tags, reused across records: "legato line", "long phrases", "articulation", "low register", "high register", "intonation", "rhythm", "finger technique", "soft dynamics", "endurance", "colour"
+- context: 1-3 sentences: what is happening in the music and the orchestra around the solo
+- focus: array of short strings, what a panel listens for or how to practise it
+- music: array of {kind*: "part" | "score" | "reduction", label*, url, image, imageAlt, source, rights}
+    image = path of a PNG/JPEG/WebP under content/, e.g. "sheet/brahms-violin-concerto.png". Public domain scans only; say so in `rights`.
+- recordings: array of {performers* ("Berlin Philharmonic / Karajan"), oboist, year, url, start ("9:14"), note (why it is worth hearing),
+    spotifyUrl (open.spotify.com track), spotifyStart (whole seconds where the solo starts; 0 is valid; leave out if unknown), spotifyUnconfirmed (true if it may be another edition)}
+- pitfalls: array of {point*, who, sourceTitle, url, time}   <- masterclass findings; may be empty for now
+- listCount: number of the 16 surveyed audition lists that ask for it
+- unverified: array of short notes on details not confirmed; checked: date
+- music items may also have fileUrl (direct PDF) and imslp (file number)
+- sources: array of {title*, url*}
+
+## repertoire.json  (one record per piece)
+- id*, composer*, dates ("1756-1791"), title*, year (number) or yearText ("c. 1715")
+- category*: "concerto" | "sonata" | "solo" | "with piano" | "chamber" | "english horn"
+- period*: "baroque" | "classical" | "romantic" | "20th century" | "contemporary"
+- forces: "oboe and strings", key, movements (array of strings), minutes (number)
+- level: "intermediate" | "advanced" | "professional"
+- note: one or two sentences, why it matters or what it asks of the player
+- unverified: array of short strings naming details not yet confirmed ("composer dates")
+- scoreUrl, scoreSource ("IMSLP"), recordings (same shape as above), sources
+
+## audition-packets.json  (one record per audition or festival per year)
+- id*, organization*, kind*: "orchestra" | "festival" | "youth orchestra" | "school"
+- position ("Second Oboe / English Horn"), year* (number), season ("2026-27"), date ("2027-03-14"), deadline ("2027-01-20")
+- endDate: last day of an audition that starts on `date`
+- deadlineTime ("23:59"), deadlineZone ("America/New_York", only when the organization states one)
+- moreDates: array of {type*: "deadline" | "recording" | "audition", date*, endDate, label, time, zone}
+- missingDates: array of strings for dates not posted yet ("Audition date"); datesUrl: page where the dates were read
+- place ("Victoria, BC, Canada"), pageUrl, packetUrl (the PDF), 
+- repertoire: array of {composer, work*, detail ("II, opening to m. 32"), type: "solo" | "excerpt", (excerptIds, relatedIds and repertoireId are added by site/scripts/import-content.mjs)}
+- notes, checked ("2026-12-27")

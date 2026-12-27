@@ -1,0 +1,3212 @@
+[
+ {
+  "id": "brahms-violin-concerto-adagio",
+  "composer": "Johannes Brahms",
+  "work": "Violin Concerto in D major, Op. 77",
+  "year": 1878,
+  "instrument": "oboe",
+  "movement": "II. Adagio",
+  "name": "Opening solo",
+  "part": "Oboe 1",
+  "location": "mm. 3-32",
+  "tempo": "Adagio",
+  "key": "F major",
+  "meter": "2/4",
+  "skills": [
+   "long phrases",
+   "legato line",
+   "intonation",
+   "endurance"
+  ],
+  "context": "The oboe carries the whole theme over a choir of winds before the solo violin has played a note of the movement. The violin then enters with its own version of the tune.",
+  "focus": [
+   "Plan every breath so the line never sounds interrupted",
+   "Keep the pulse moving; the wind chords underneath need a steady line to follow",
+   "Match pitch to a wind chord, not only to a tuner",
+   "Save color and volume for the middle of the solo"
+  ],
+  "recordings": [
+   {
+    "performers": "Philadelphia Orchestra / Ormandy, with Joseph Szigeti",
+    "url": "https://www.youtube.com/watch?v=iM6NuGFCLCU",
+    "oboist": "Marcel Tabuteau",
+    "year": 1945,
+    "note": "The solo played by a founder of the American school of oboe playing",
+    "spotifyUrl": "https://open.spotify.com/track/6GNVgwpB7CFRQq0cTDOeMd"
+   },
+   {
+    "performers": "Berlin Philharmonic / Karajan, with Anne-Sophie Mutter",
+    "url": "https://www.youtube.com/watch?v=IDA0joXEvI0",
+    "year": 1982,
+    "spotifyUrl": "https://open.spotify.com/track/2fZaxFbDuluFruE5ZxT6de"
+   }
+  ],
+  "frequency": "core",
+  "listCount": 14,
+  "music": [
+   {
+    "kind": "part",
+    "label": "Oboe 1 and 2 part",
+    "url": "https://imslp.org/wiki/Violin_Concerto,_Op.77_(Brahms,_Johannes)",
+    "imslp": "43064",
+    "source": "Breitkopf & Härtel, ca. 1927, reprinted by Kalmus",
+    "rights": "Public domain (IMSLP listing)",
+    "fileUrl": "https://imslp.org/images/a/a0/PMLP06518-Brahms-Op077.Oboe.pdf"
+   },
+   {
+    "kind": "score",
+    "label": "Full score",
+    "url": "https://imslp.org/wiki/Violin_Concerto,_Op.77_(Brahms,_Johannes)",
+    "imslp": "23107",
+    "source": "First edition, Simrock, 1879",
+    "rights": "Public domain (IMSLP listing)",
+    "fileUrl": "https://imslp.org/images/0/03/PMLP06518-BraWV%2C_S._328.pdf"
+   },
+   {
+    "kind": "reduction",
+    "label": "Piano reduction (Klengel)",
+    "url": "https://imslp.org/wiki/Violin_Concerto,_Op.77_(Brahms,_Johannes)",
+    "imslp": "07847",
+    "source": "Simrock, 1923",
+    "rights": "Public domain (IMSLP listing)",
+    "fileUrl": "https://imslp.org/images/e/e7/Brahms_Violin_Concerto_op.77_2hands.pdf"
+   }
+  ],
+  "pitfalls": [],
+  "sources": [
+   {
+    "title": "Victoria Symphony, principal oboe, 2023",
+    "url": "https://victoriasymphony.ca/wp-content/uploads/2023/03/Principal-Oboe-repertoire-list.pdf"
+   },
+   {
+    "title": "Boston Symphony, associate principal oboe, 2026",
+    "url": "https://cdn.bso.org/uploads/000-Associate-Principal-Oboe-FINAL_2026-02-04-205229_vqcj.pdf"
+   },
+   {
+    "title": "Symphony San Jose, principal oboe, 2026",
+    "url": "https://www.symphonysanjose.org/wp-content/uploads/2025/10/SSJ_Principal_Oboe_January2026.pdf"
+   },
+   {
+    "title": "National Philharmonic, principal oboe, 2023",
+    "url": "https://nationalphilharmonic.org/wp-content/uploads/2023/03/National-Philharmonic-Principal-Oboe-Audition-Repertoire-List.pdf"
+   },
+   {
+    "title": "Amarillo Symphony, principal oboe, 2026",
+    "url": "https://www.amarillosymphony.org/wp-content/uploads/2025/12/Principal-Oboe-Audition-Excerpts-January-2026.pdf"
+   },
+   {
+    "title": "Colorado Springs Philharmonic, principal oboe, 2023",
+    "url": "https://csphilharmonic.org/wp-content/uploads/2023/03/Oboe-Audition-repertoire-2023.pdf"
+   },
+   {
+    "title": "Colorado Springs Philharmonic, associate principal / English horn, 2024",
+    "url": "https://csphilharmonic.org/wp-content/uploads/2024/03/Associate-Principal-Oboe-II-English-Horn-Audition-Repertoire-2024.pdf"
+   },
+   {
+    "title": "HKSL oboe / English horn list, 2025",
+    "url": "https://hksl.org/wp-content/uploads/2025/12/2025_Oboe-English-Horn_list.pdf"
+   },
+   {
+    "title": "Verbier Festival Orchestra, 2024",
+    "url": "https://www.verbierfestival.com/app/uploads/2023/10/VFO-Oboe-English-Horn-Excerpts-Verbier-Festival-Orchestra-2024.pdf"
+   },
+   {
+    "title": "Irish National Opera Orchestra, 2026",
+    "url": "https://www.irishnationalopera.ie/content/files/INO-Orchestra-Auditions-2026.pdf"
+   },
+   {
+    "title": "Boston University, oboe",
+    "url": "https://www.bu.edu/cfa/files/2024/07/02-Oboe.pdf"
+   },
+   {
+    "title": "Gävle Symphony Orchestra, oboe, 2022",
+    "url": "https://www.gavlesymfoniorkester.se/contentassets/912ec4e677c14cd89fc7e307ec8b4add/oboe-2022-excerpts.pdf"
+   },
+   {
+    "title": "National Orchestral Institute, oboe, 2025",
+    "url": "https://theclarice.umd.edu/sites/default/files/NOI%20Oboe%20Excerpts.pdf"
+   },
+   {
+    "title": "University of Melbourne, oboe / cor anglais, 2024",
+    "url": "https://finearts-music.unimelb.edu.au/__data/assets/pdf_file/0018/411147/2024Oboe-and-CA_FINAL.pdf"
+   },
+   {
+    "title": "orchestraexcerpts.com oboe list",
+    "url": "http://orchestraexcerpts.com/oboe/"
+   }
+  ],
+  "unverified": [],
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "ravel-tombeau-prelude",
+  "composer": "Maurice Ravel",
+  "work": "Le tombeau de Couperin, M. 68a",
+  "year": 1919,
+  "instrument": "oboe",
+  "movement": "I. Prélude",
+  "part": "Oboe 1",
+  "location": "Beginning to rehearsal 2; 6 bars after rehearsal 8 to rehearsal 9",
+  "tempo": "Vif",
+  "key": "E minor",
+  "meter": "12/16",
+  "skills": [
+   "finger technique",
+   "legato line",
+   "soft dynamics",
+   "rhythm"
+  ],
+  "context": "The oboe spins nearly continuous sixteenth notes above light strings and answering winds. Ravel orchestrated the suite from his own piano pieces.",
+  "focus": [
+   "Even fingers at a soft dynamic matter more than speed",
+   "Place the ornaments on the beat and keep them light",
+   "Practise in rhythms and small groups to find uneven fingerings",
+   "Decide in advance where to breathe, since the writing offers few gaps"
+  ],
+  "recordings": [
+   {
+    "performers": "Cleveland Orchestra / Boulez",
+    "url": "https://www.youtube.com/watch?v=lmFm88v2WHw",
+    "year": 2002,
+    "spotifyUrl": "https://open.spotify.com/track/1CkNCnOkc1fq2Bth93puU0",
+    "spotifyStart": 0
+   },
+   {
+    "performers": "Orchestre national de France / Măcelaru",
+    "url": "https://www.youtube.com/watch?v=0kmopRd6dfE",
+    "note": "Concert video of the whole suite, from the broadcaster's own channel"
+   }
+  ],
+  "frequency": "core",
+  "listCount": 13,
+  "music": [
+   {
+    "kind": "part",
+    "label": "Oboe 1 and 2 part (also English horn)",
+    "url": "https://imslp.org/wiki/Le_tombeau_de_Couperin,_M.68a_(Ravel,_Maurice)",
+    "imslp": "48031",
+    "source": "Durand, 1919, reprinted by Kalmus",
+    "rights": "Public domain (IMSLP listing)",
+    "fileUrl": "https://imslp.org/images/8/88/PMLP80671-Ravel-Tombeau.Oboe.pdf"
+   },
+   {
+    "kind": "score",
+    "label": "Full score",
+    "url": "https://imslp.org/wiki/Le_tombeau_de_Couperin,_M.68a_(Ravel,_Maurice)",
+    "imslp": "231725",
+    "source": "Durand, 1919",
+    "rights": "Public domain (IMSLP listing)",
+    "fileUrl": "https://imslp.org/images/e/e9/SIBLEY1802.18420.c794-39087009320351score.pdf"
+   }
+  ],
+  "pitfalls": [],
+  "sources": [
+   {
+    "title": "Victoria Symphony, principal oboe, 2023",
+    "url": "https://victoriasymphony.ca/wp-content/uploads/2023/03/Principal-Oboe-repertoire-list.pdf"
+   },
+   {
+    "title": "Boston Symphony, associate principal oboe, 2026",
+    "url": "https://cdn.bso.org/uploads/000-Associate-Principal-Oboe-FINAL_2026-02-04-205229_vqcj.pdf"
+   },
+   {
+    "title": "Symphony San Jose, principal oboe, 2026",
+    "url": "https://www.symphonysanjose.org/wp-content/uploads/2025/10/SSJ_Principal_Oboe_January2026.pdf"
+   },
+   {
+    "title": "National Philharmonic, principal oboe, 2023",
+    "url": "https://nationalphilharmonic.org/wp-content/uploads/2023/03/National-Philharmonic-Principal-Oboe-Audition-Repertoire-List.pdf"
+   },
+   {
+    "title": "Greenville Symphony, principal oboe, 2026",
+    "url": "https://www.greenvillesymphony.org/wp-content/uploads/2026/03/2026-Principal-Oboe-Audition-Rep-List.pdf"
+   },
+   {
+    "title": "Colorado Springs Philharmonic, principal oboe, 2023",
+    "url": "https://csphilharmonic.org/wp-content/uploads/2023/03/Oboe-Audition-repertoire-2023.pdf"
+   },
+   {
+    "title": "Colorado Springs Philharmonic, associate principal / English horn, 2024",
+    "url": "https://csphilharmonic.org/wp-content/uploads/2024/03/Associate-Principal-Oboe-II-English-Horn-Audition-Repertoire-2024.pdf"
+   },
+   {
+    "title": "HKSL oboe / English horn list, 2025",
+    "url": "https://hksl.org/wp-content/uploads/2025/12/2025_Oboe-English-Horn_list.pdf"
+   },
+   {
+    "title": "Verbier Festival Orchestra, 2024",
+    "url": "https://www.verbierfestival.com/app/uploads/2023/10/VFO-Oboe-English-Horn-Excerpts-Verbier-Festival-Orchestra-2024.pdf"
+   },
+   {
+    "title": "Irish National Opera Orchestra, 2026",
+    "url": "https://www.irishnationalopera.ie/content/files/INO-Orchestra-Auditions-2026.pdf"
+   },
+   {
+    "title": "Gävle Symphony Orchestra, oboe, 2022",
+    "url": "https://www.gavlesymfoniorkester.se/contentassets/912ec4e677c14cd89fc7e307ec8b4add/oboe-2022-excerpts.pdf"
+   },
+   {
+    "title": "New England Conservatory, oboe / English horn",
+    "url": "https://necmusic.edu/wp-content/uploads/2025/03/OboeEnglish-Horn.pdf"
+   },
+   {
+    "title": "National Orchestral Institute, oboe, 2025",
+    "url": "https://theclarice.umd.edu/sites/default/files/NOI%20Oboe%20Excerpts.pdf"
+   },
+   {
+    "title": "orchestraexcerpts.com oboe list",
+    "url": "http://orchestraexcerpts.com/oboe/"
+   }
+  ],
+  "unverified": [],
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "ravel-tombeau-menuet",
+  "composer": "Maurice Ravel",
+  "work": "Le tombeau de Couperin, M. 68a",
+  "year": 1919,
+  "instrument": "oboe",
+  "movement": "III. Menuet",
+  "part": "Oboe 1",
+  "location": "Beginning to rehearsal 4",
+  "tempo": "Allegro moderato",
+  "key": "G major",
+  "meter": "3/4",
+  "skills": [
+   "legato line",
+   "soft dynamics",
+   "colour"
+  ],
+  "context": "A gentle dance in which the oboe has the tune from the first bar over quiet accompaniment.",
+  "focus": [
+   "Keep a dance pulse in three while the slurs stay smooth",
+   "Start the first note cleanly at a soft dynamic",
+   "Shape each phrase without swelling on every bar"
+  ],
+  "recordings": [
+   {
+    "performers": "Eugene Izotov, solo demonstration",
+    "url": "https://www.youtube.com/watch?v=3U_dsAQdNEI",
+    "oboist": "Eugene Izotov",
+    "note": "A principal oboist plays the solo on its own"
+   },
+   {
+    "performers": "Montreal Symphony / Dutoit",
+    "url": "https://www.youtube.com/watch?v=o3So1Au8iWo",
+    "year": 1984
+   }
+  ],
+  "frequency": "common",
+  "listCount": 4,
+  "music": [
+   {
+    "kind": "part",
+    "label": "Oboe 1 and 2 part (also English horn)",
+    "url": "https://imslp.org/wiki/Le_tombeau_de_Couperin,_M.68a_(Ravel,_Maurice)",
+    "imslp": "48031",
+    "source": "Durand, 1919, reprinted by Kalmus",
+    "rights": "Public domain (IMSLP listing)",
+    "fileUrl": "https://imslp.org/images/8/88/PMLP80671-Ravel-Tombeau.Oboe.pdf"
+   },
+   {
+    "kind": "score",
+    "label": "Full score",
+    "url": "https://imslp.org/wiki/Le_tombeau_de_Couperin,_M.68a_(Ravel,_Maurice)",
+    "imslp": "231725",
+    "source": "Durand, 1919",
+    "rights": "Public domain (IMSLP listing)",
+    "fileUrl": "https://imslp.org/images/e/e9/SIBLEY1802.18420.c794-39087009320351score.pdf"
+   }
+  ],
+  "pitfalls": [],
+  "sources": [
+   {
+    "title": "Boston Symphony, associate principal oboe, 2026",
+    "url": "https://cdn.bso.org/uploads/000-Associate-Principal-Oboe-FINAL_2026-02-04-205229_vqcj.pdf"
+   },
+   {
+    "title": "Symphony San Jose, principal oboe, 2026",
+    "url": "https://www.symphonysanjose.org/wp-content/uploads/2025/10/SSJ_Principal_Oboe_January2026.pdf"
+   },
+   {
+    "title": "Colorado Springs Philharmonic, principal oboe, 2023",
+    "url": "https://csphilharmonic.org/wp-content/uploads/2023/03/Oboe-Audition-repertoire-2023.pdf"
+   },
+   {
+    "title": "Colorado Springs Philharmonic, associate principal / English horn, 2024",
+    "url": "https://csphilharmonic.org/wp-content/uploads/2024/03/Associate-Principal-Oboe-II-English-Horn-Audition-Repertoire-2024.pdf"
+   }
+  ],
+  "checked": "2026-12-27",
+  "unverified": []
+ },
+ {
+  "id": "rossini-scala-di-seta-andantino",
+  "composer": "Gioachino Rossini",
+  "work": "Overture to La scala di seta",
+  "year": 1812,
+  "instrument": "oboe",
+  "movement": "Overture",
+  "name": "Slow solo",
+  "part": "Oboe 1",
+  "location": "mm. 5-21",
+  "tempo": "Andantino",
+  "key": "C major",
+  "skills": [
+   "long phrases",
+   "legato line",
+   "colour"
+  ],
+  "context": "After a rushing string opening, everything stops and the oboe sings like a character in the opera, with other winds answering.",
+  "focus": [
+   "Think of an operatic singer: free inside the beat, never late",
+   "Keep the ornaments part of the melody",
+   "Leave a clear change of character for the Allegro"
+  ],
+  "recordings": [
+   {
+    "performers": "Chamber Orchestra of Europe / Abbado",
+    "url": "https://www.youtube.com/watch?v=xvaT9vCWz8Q",
+    "year": 1991,
+    "spotifyUrl": "https://open.spotify.com/track/00o1fK4GY8FPslNqGnp9wt"
+   }
+  ],
+  "frequency": "core",
+  "listCount": 11,
+  "music": [
+   {
+    "kind": "part",
+    "label": "Oboe 1 part",
+    "url": "https://imslp.org/wiki/La_scala_di_seta_(Rossini,_Gioacchino)",
+    "imslp": "50258",
+    "source": "Typeset by Rutger Hofman",
+    "rights": "Creative Commons Attribution 3.0: credit Rutger Hofman when showing it",
+    "fileUrl": "https://imslp.org/images/f/f2/PMLP48518-Rossini-La_Scala_di_Seta_oboe-1.pdf"
+   },
+   {
+    "kind": "score",
+    "label": "Full score of the overture",
+    "url": "https://imslp.org/wiki/La_scala_di_seta_(Rossini,_Gioacchino)",
+    "imslp": "402056",
+    "source": "Dover reprint of an earlier edition, probably Ricordi",
+    "rights": "Public domain (IMSLP listing)",
+    "fileUrl": "https://imslp.org/images/9/9c/PMLP48518-Gioacchino_Rossini%2C_La_scala_di_seta_%281812%29.pdf"
+   },
+   {
+    "kind": "reduction",
+    "label": "Piano reduction of the overture",
+    "url": "https://imslp.org/wiki/La_scala_di_seta_(Rossini,_Gioacchino)",
+    "imslp": "439182",
+    "source": "Ricordi, reprinted by Kalmus",
+    "rights": "Public domain (IMSLP listing)",
+    "fileUrl": "https://imslp.org/images/b/b0/PMLP48518-Rossini-_La_scala_di_seta.pdf"
+   }
+  ],
+  "pitfalls": [],
+  "sources": [
+   {
+    "title": "Victoria Symphony, principal oboe, 2023",
+    "url": "https://victoriasymphony.ca/wp-content/uploads/2023/03/Principal-Oboe-repertoire-list.pdf"
+   },
+   {
+    "title": "Boston Symphony, associate principal oboe, 2026",
+    "url": "https://cdn.bso.org/uploads/000-Associate-Principal-Oboe-FINAL_2026-02-04-205229_vqcj.pdf"
+   },
+   {
+    "title": "Symphony San Jose, principal oboe, 2026",
+    "url": "https://www.symphonysanjose.org/wp-content/uploads/2025/10/SSJ_Principal_Oboe_January2026.pdf"
+   },
+   {
+    "title": "National Philharmonic, principal oboe, 2023",
+    "url": "https://nationalphilharmonic.org/wp-content/uploads/2023/03/National-Philharmonic-Principal-Oboe-Audition-Repertoire-List.pdf"
+   },
+   {
+    "title": "Colorado Springs Philharmonic, principal oboe, 2023",
+    "url": "https://csphilharmonic.org/wp-content/uploads/2023/03/Oboe-Audition-repertoire-2023.pdf"
+   },
+   {
+    "title": "Colorado Springs Philharmonic, associate principal / English horn, 2024",
+    "url": "https://csphilharmonic.org/wp-content/uploads/2024/03/Associate-Principal-Oboe-II-English-Horn-Audition-Repertoire-2024.pdf"
+   },
+   {
+    "title": "HKSL oboe / English horn list, 2025",
+    "url": "https://hksl.org/wp-content/uploads/2025/12/2025_Oboe-English-Horn_list.pdf"
+   },
+   {
+    "title": "Verbier Festival Orchestra, 2024",
+    "url": "https://www.verbierfestival.com/app/uploads/2023/10/VFO-Oboe-English-Horn-Excerpts-Verbier-Festival-Orchestra-2024.pdf"
+   },
+   {
+    "title": "Irish National Opera Orchestra, 2026",
+    "url": "https://www.irishnationalopera.ie/content/files/INO-Orchestra-Auditions-2026.pdf"
+   },
+   {
+    "title": "Boston University, oboe",
+    "url": "https://www.bu.edu/cfa/files/2024/07/02-Oboe.pdf"
+   },
+   {
+    "title": "National Orchestral Institute, oboe, 2025",
+    "url": "https://theclarice.umd.edu/sites/default/files/NOI%20Oboe%20Excerpts.pdf"
+   },
+   {
+    "title": "orchestraexcerpts.com oboe list",
+    "url": "http://orchestraexcerpts.com/oboe/"
+   }
+  ],
+  "unverified": [],
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "rossini-scala-di-seta-allegro",
+  "composer": "Gioachino Rossini",
+  "work": "Overture to La scala di seta",
+  "year": 1812,
+  "instrument": "oboe",
+  "movement": "Overture",
+  "name": "Fast solo",
+  "part": "Oboe 1",
+  "location": "mm. 37-54",
+  "tempo": "Allegro",
+  "key": "C major",
+  "skills": [
+   "articulation",
+   "finger technique",
+   "rhythm"
+  ],
+  "context": "The main theme of the Allegro, first in the violins and then in the oboe, at the same speed and lightness.",
+  "focus": [
+   "Find the tempo from your tongue on a bad day, then keep it",
+   "Keep air moving through short notes so they still have pitch",
+   "Line up tongue and fingers slowly before adding speed"
+  ],
+  "recordings": [
+   {
+    "performers": "Chamber Orchestra of Europe / Abbado",
+    "url": "https://www.youtube.com/watch?v=xvaT9vCWz8Q",
+    "year": 1991,
+    "spotifyUrl": "https://open.spotify.com/track/00o1fK4GY8FPslNqGnp9wt"
+   }
+  ],
+  "frequency": "core",
+  "listCount": 11,
+  "music": [
+   {
+    "kind": "part",
+    "label": "Oboe 1 part",
+    "url": "https://imslp.org/wiki/La_scala_di_seta_(Rossini,_Gioacchino)",
+    "imslp": "50258",
+    "source": "Typeset by Rutger Hofman",
+    "rights": "Creative Commons Attribution 3.0: credit Rutger Hofman when showing it",
+    "fileUrl": "https://imslp.org/images/f/f2/PMLP48518-Rossini-La_Scala_di_Seta_oboe-1.pdf"
+   },
+   {
+    "kind": "score",
+    "label": "Full score of the overture",
+    "url": "https://imslp.org/wiki/La_scala_di_seta_(Rossini,_Gioacchino)",
+    "imslp": "402056",
+    "source": "Dover reprint of an earlier edition, probably Ricordi",
+    "rights": "Public domain (IMSLP listing)",
+    "fileUrl": "https://imslp.org/images/9/9c/PMLP48518-Gioacchino_Rossini%2C_La_scala_di_seta_%281812%29.pdf"
+   },
+   {
+    "kind": "reduction",
+    "label": "Piano reduction of the overture",
+    "url": "https://imslp.org/wiki/La_scala_di_seta_(Rossini,_Gioacchino)",
+    "imslp": "439182",
+    "source": "Ricordi, reprinted by Kalmus",
+    "rights": "Public domain (IMSLP listing)",
+    "fileUrl": "https://imslp.org/images/b/b0/PMLP48518-Rossini-_La_scala_di_seta.pdf"
+   }
+  ],
+  "pitfalls": [],
+  "sources": [
+   {
+    "title": "Victoria Symphony, principal oboe, 2023",
+    "url": "https://victoriasymphony.ca/wp-content/uploads/2023/03/Principal-Oboe-repertoire-list.pdf"
+   },
+   {
+    "title": "Symphony San Jose, principal oboe, 2026",
+    "url": "https://www.symphonysanjose.org/wp-content/uploads/2025/10/SSJ_Principal_Oboe_January2026.pdf"
+   },
+   {
+    "title": "National Philharmonic, principal oboe, 2023",
+    "url": "https://nationalphilharmonic.org/wp-content/uploads/2023/03/National-Philharmonic-Principal-Oboe-Audition-Repertoire-List.pdf"
+   },
+   {
+    "title": "Amarillo Symphony, principal oboe, 2026",
+    "url": "https://www.amarillosymphony.org/wp-content/uploads/2025/12/Principal-Oboe-Audition-Excerpts-January-2026.pdf"
+   },
+   {
+    "title": "Colorado Springs Philharmonic, principal oboe, 2023",
+    "url": "https://csphilharmonic.org/wp-content/uploads/2023/03/Oboe-Audition-repertoire-2023.pdf"
+   },
+   {
+    "title": "Colorado Springs Philharmonic, associate principal / English horn, 2024",
+    "url": "https://csphilharmonic.org/wp-content/uploads/2024/03/Associate-Principal-Oboe-II-English-Horn-Audition-Repertoire-2024.pdf"
+   },
+   {
+    "title": "HKSL oboe / English horn list, 2025",
+    "url": "https://hksl.org/wp-content/uploads/2025/12/2025_Oboe-English-Horn_list.pdf"
+   },
+   {
+    "title": "Verbier Festival Orchestra, 2024",
+    "url": "https://www.verbierfestival.com/app/uploads/2023/10/VFO-Oboe-English-Horn-Excerpts-Verbier-Festival-Orchestra-2024.pdf"
+   },
+   {
+    "title": "Irish National Opera Orchestra, 2026",
+    "url": "https://www.irishnationalopera.ie/content/files/INO-Orchestra-Auditions-2026.pdf"
+   },
+   {
+    "title": "Boston University, oboe",
+    "url": "https://www.bu.edu/cfa/files/2024/07/02-Oboe.pdf"
+   },
+   {
+    "title": "National Orchestral Institute, oboe, 2025",
+    "url": "https://theclarice.umd.edu/sites/default/files/NOI%20Oboe%20Excerpts.pdf"
+   },
+   {
+    "title": "orchestraexcerpts.com oboe list",
+    "url": "http://orchestraexcerpts.com/oboe/"
+   }
+  ],
+  "unverified": [],
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "beethoven-3-funeral-march",
+  "composer": "Ludwig van Beethoven",
+  "work": "Symphony No. 3 in E-flat major, Op. 55 (Eroica)",
+  "year": 1804,
+  "instrument": "oboe",
+  "movement": "II. Marcia funebre",
+  "part": "Oboe 1",
+  "location": "mm. 8-16, 36-47 and 69-101",
+  "tempo": "Adagio assai",
+  "key": "C minor, with the C major Maggiore from m. 69",
+  "meter": "2/4",
+  "skills": [
+   "rhythm",
+   "legato line",
+   "colour",
+   "long phrases"
+  ],
+  "context": "The oboe takes over the funeral march theme from the violins, above strings that imitate muffled drums. The C major middle section brings a first ray of hope.",
+  "focus": [
+   "Keep dotted rhythms exact; they must not soften into triplets",
+   "Hold the slow pulse without dragging",
+   "Give the C major section a warmer color, not only a louder one"
+  ],
+  "recordings": [
+   {
+    "performers": "Eugene Izotov, talking through the excerpts",
+    "url": "https://www.youtube.com/watch?v=7n6GC7rAl8Q",
+    "oboist": "Eugene Izotov",
+    "note": "The San Francisco Symphony principal explains the second and third movement solos"
+   },
+   {
+    "performers": "Cleveland Orchestra / Szell",
+    "url": "https://www.youtube.com/watch?v=5TaiFswHARM",
+    "year": 1957,
+    "spotifyUrl": "https://open.spotify.com/track/69kv9HE2vRzZKwGdgCO6zm"
+   },
+   {
+    "performers": "Berlin Philharmonic / Karajan",
+    "url": "https://www.youtube.com/watch?v=MwmupVj_qxg",
+    "year": 1986,
+    "spotifyUrl": "https://open.spotify.com/track/4BZ4K2RAh9t9Aebq7T4QPd"
+   }
+  ],
+  "frequency": "core",
+  "listCount": 6,
+  "music": [
+   {
+    "kind": "score",
+    "label": "Scores and parts on IMSLP",
+    "url": "https://imslp.org/wiki/Symphony_No.3,_Op.55_(Beethoven,_Ludwig_van)",
+    "source": "IMSLP work page"
+   }
+  ],
+  "pitfalls": [],
+  "sources": [
+   {
+    "title": "Victoria Symphony, principal oboe, 2023",
+    "url": "https://victoriasymphony.ca/wp-content/uploads/2023/03/Principal-Oboe-repertoire-list.pdf"
+   },
+   {
+    "title": "Boston Symphony, associate principal oboe, 2026",
+    "url": "https://cdn.bso.org/uploads/000-Associate-Principal-Oboe-FINAL_2026-02-04-205229_vqcj.pdf"
+   },
+   {
+    "title": "Greenville Symphony, principal oboe, 2026",
+    "url": "https://www.greenvillesymphony.org/wp-content/uploads/2026/03/2026-Principal-Oboe-Audition-Rep-List.pdf"
+   },
+   {
+    "title": "Colorado Springs Philharmonic, principal oboe, 2023",
+    "url": "https://csphilharmonic.org/wp-content/uploads/2023/03/Oboe-Audition-repertoire-2023.pdf"
+   },
+   {
+    "title": "Colorado Springs Philharmonic, associate principal / English horn, 2024",
+    "url": "https://csphilharmonic.org/wp-content/uploads/2024/03/Associate-Principal-Oboe-II-English-Horn-Audition-Repertoire-2024.pdf"
+   },
+   {
+    "title": "Gävle Symphony Orchestra, oboe, 2022",
+    "url": "https://www.gavlesymfoniorkester.se/contentassets/912ec4e677c14cd89fc7e307ec8b4add/oboe-2022-excerpts.pdf"
+   },
+   {
+    "title": "orchestraexcerpts.com oboe list",
+    "url": "http://orchestraexcerpts.com/oboe/"
+   }
+  ],
+  "unverified": [
+   "music: the page was opened, but its list of scores and parts could not be read, so no specific edition or rights status is confirmed"
+  ],
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "beethoven-3-scherzo",
+  "composer": "Ludwig van Beethoven",
+  "work": "Symphony No. 3 in E-flat major, Op. 55 (Eroica)",
+  "year": 1804,
+  "instrument": "oboe",
+  "movement": "III. Scherzo",
+  "part": "Oboe 1",
+  "location": "mm. 7-28",
+  "tempo": "Allegro vivace",
+  "key": "E-flat major",
+  "meter": "3/4",
+  "skills": [
+   "articulation",
+   "soft dynamics",
+   "rhythm"
+  ],
+  "context": "Over whispering staccato strings, the oboe joins with the tune of the scherzo, very soft and very fast.",
+  "focus": [
+   "Stay truly soft; the surprise comes later",
+   "Feel one beat to the bar",
+   "Keep every short note the same length"
+  ],
+  "recordings": [
+   {
+    "performers": "Eugene Izotov, talking through the excerpts",
+    "url": "https://www.youtube.com/watch?v=7n6GC7rAl8Q",
+    "oboist": "Eugene Izotov",
+    "note": "The San Francisco Symphony principal explains the second and third movement solos"
+   },
+   {
+    "performers": "Berlin Philharmonic / Karajan",
+    "url": "https://www.youtube.com/watch?v=-KKGEk-gp-I",
+    "year": 1986,
+    "spotifyUrl": "https://open.spotify.com/track/0pIgjlmH1CiYVXB4Jdo7rO"
+   }
+  ],
+  "frequency": "common",
+  "listCount": 3,
+  "music": [
+   {
+    "kind": "score",
+    "label": "Scores and parts on IMSLP",
+    "url": "https://imslp.org/wiki/Symphony_No.3,_Op.55_(Beethoven,_Ludwig_van)",
+    "source": "IMSLP work page"
+   }
+  ],
+  "pitfalls": [],
+  "sources": [
+   {
+    "title": "Victoria Symphony, principal oboe, 2023",
+    "url": "https://victoriasymphony.ca/wp-content/uploads/2023/03/Principal-Oboe-repertoire-list.pdf"
+   },
+   {
+    "title": "Greenville Symphony, principal oboe, 2026",
+    "url": "https://www.greenvillesymphony.org/wp-content/uploads/2026/03/2026-Principal-Oboe-Audition-Rep-List.pdf"
+   },
+   {
+    "title": "HKSL oboe / English horn list, 2025",
+    "url": "https://hksl.org/wp-content/uploads/2025/12/2025_Oboe-English-Horn_list.pdf"
+   },
+   {
+    "title": "orchestraexcerpts.com oboe list",
+    "url": "http://orchestraexcerpts.com/oboe/"
+   }
+  ],
+  "unverified": [
+   "music: the page was opened, but its list of scores and parts could not be read, so no specific edition or rights status is confirmed"
+  ],
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "beethoven-3-finale",
+  "composer": "Ludwig van Beethoven",
+  "work": "Symphony No. 3 in E-flat major, Op. 55 (Eroica)",
+  "year": 1804,
+  "instrument": "oboe",
+  "movement": "IV. Finale",
+  "name": "Poco andante",
+  "part": "Oboe 1",
+  "location": "mm. 348-380",
+  "tempo": "Poco andante",
+  "key": "E-flat major",
+  "meter": "2/4",
+  "skills": [
+   "legato line",
+   "long phrases",
+   "intonation"
+  ],
+  "context": "The busy finale suddenly slows, and the oboe leads the winds in a hymn-like variation on the theme.",
+  "focus": [
+   "Lead the wind group; play as the top voice of a chord",
+   "Connect across the bar lines",
+   "Prepare the slower tempo in your head before the first note"
+  ],
+  "recordings": [
+   {
+    "performers": "Berlin Philharmonic / Karajan",
+    "url": "https://www.youtube.com/watch?v=A8F3VYZWGCo",
+    "year": 1963,
+    "spotifyUrl": "https://open.spotify.com/track/03FlEDhByPrXzLJLexJWhc"
+   }
+  ],
+  "frequency": "occasional",
+  "listCount": 1,
+  "music": [
+   {
+    "kind": "score",
+    "label": "Scores and parts on IMSLP",
+    "url": "https://imslp.org/wiki/Symphony_No.3,_Op.55_(Beethoven,_Ludwig_van)",
+    "source": "IMSLP work page"
+   }
+  ],
+  "pitfalls": [],
+  "sources": [
+   {
+    "title": "Boston Symphony, associate principal oboe, 2026",
+    "url": "https://cdn.bso.org/uploads/000-Associate-Principal-Oboe-FINAL_2026-02-04-205229_vqcj.pdf"
+   }
+  ],
+  "unverified": [
+   "music: the page was opened, but its list of scores and parts could not be read, so no specific edition or rights status is confirmed"
+  ],
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "beethoven-6-scherzo",
+  "composer": "Ludwig van Beethoven",
+  "work": "Symphony No. 6 in F major, Op. 68 (Pastoral)",
+  "year": 1808,
+  "instrument": "oboe",
+  "movement": "III. Merry gathering of country folk",
+  "part": "Oboe 1",
+  "location": "mm. 91-122",
+  "tempo": "Allegro",
+  "key": "F major",
+  "meter": "3/4",
+  "skills": [
+   "rhythm",
+   "articulation",
+   "legato line"
+  ],
+  "context": "Beethoven pictures a village band. The oboe's tune is syncopated against the violins, and the bassoon joins with only a few notes.",
+  "focus": [
+   "Feel the downbeats even though you rarely play them",
+   "Do not let the syncopations drift late",
+   "Keep it cheerful and unforced"
+  ],
+  "recordings": [
+   {
+    "performers": "Cleveland Orchestra / Dohnányi",
+    "url": "https://www.youtube.com/watch?v=mBNyyR8WU4c",
+    "year": 1987,
+    "spotifyUrl": "https://open.spotify.com/track/5HH8fU6xvJbqpzIFByCLk6"
+   }
+  ],
+  "frequency": "common",
+  "listCount": 3,
+  "music": [
+   {
+    "kind": "score",
+    "label": "Scores and parts on IMSLP",
+    "url": "https://imslp.org/wiki/Symphony_No.6,_Op.68_(Beethoven,_Ludwig_van)",
+    "source": "IMSLP work page"
+   }
+  ],
+  "pitfalls": [],
+  "sources": [
+   {
+    "title": "Boston Symphony, associate principal oboe, 2026",
+    "url": "https://cdn.bso.org/uploads/000-Associate-Principal-Oboe-FINAL_2026-02-04-205229_vqcj.pdf"
+   },
+   {
+    "title": "Amarillo Symphony, principal oboe, 2026",
+    "url": "https://www.amarillosymphony.org/wp-content/uploads/2025/12/Principal-Oboe-Audition-Excerpts-January-2026.pdf"
+   },
+   {
+    "title": "University of Melbourne, oboe / cor anglais, 2024",
+    "url": "https://finearts-music.unimelb.edu.au/__data/assets/pdf_file/0018/411147/2024Oboe-and-CA_FINAL.pdf"
+   }
+  ],
+  "unverified": [
+   "music: the page was opened, but its list of scores and parts could not be read, so no specific edition or rights status is confirmed"
+  ],
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "beethoven-7-first-movement",
+  "composer": "Ludwig van Beethoven",
+  "work": "Symphony No. 7 in A major, Op. 92",
+  "year": 1812,
+  "instrument": "oboe",
+  "movement": "I. Poco sostenuto - Vivace",
+  "part": "Oboe 1",
+  "location": "mm. 1-10 and 300-310",
+  "tempo": "Poco sostenuto, then Vivace",
+  "key": "A major",
+  "skills": [
+   "long phrases",
+   "soft dynamics",
+   "intonation"
+  ],
+  "context": "The oboe emerges from the very first orchestral chord with a long, calm line. Later it has a short exposed solo in the Vivace.",
+  "focus": [
+   "Move from the loud chord into the soft solo note without a bump",
+   "Keep long notes alive and in tune",
+   "Count the slow introduction in small beats"
+  ],
+  "recordings": [
+   {
+    "performers": "Vienna Philharmonic / Abbado",
+    "url": "https://www.youtube.com/watch?v=ZJmy7aGIkWU",
+    "year": 1988,
+    "note": "The opening solo is easy to hear at the start of the track"
+   }
+  ],
+  "frequency": "occasional",
+  "listCount": 1,
+  "music": [
+   {
+    "kind": "score",
+    "label": "Scores and parts on IMSLP",
+    "url": "https://imslp.org/wiki/Symphony_No.7,_Op.92_(Beethoven,_Ludwig_van)",
+    "source": "IMSLP work page"
+   }
+  ],
+  "pitfalls": [],
+  "sources": [
+   {
+    "title": "Greenville Symphony, principal oboe, 2026",
+    "url": "https://www.greenvillesymphony.org/wp-content/uploads/2026/03/2026-Principal-Oboe-Audition-Rep-List.pdf"
+   }
+  ],
+  "unverified": [
+   "music: the page was opened, but its list of scores and parts could not be read, so no specific edition or rights status is confirmed"
+  ],
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "tchaikovsky-4-andantino",
+  "composer": "Pyotr Ilyich Tchaikovsky",
+  "work": "Symphony No. 4 in F minor, Op. 36",
+  "year": 1878,
+  "instrument": "oboe",
+  "movement": "II. Andantino in modo di canzona",
+  "name": "Opening solo",
+  "part": "Oboe 1",
+  "location": "mm. 1-21",
+  "tempo": "Andantino in modo di canzona",
+  "key": "B-flat minor",
+  "meter": "2/4",
+  "skills": [
+   "long phrases",
+   "legato line",
+   "endurance"
+  ],
+  "context": "A plain, sad song for the oboe alone over plucked strings. Tchaikovsky marks it simple but graceful.",
+  "focus": [
+   "Simplicity is the marking: do not over-shape each bar",
+   "Keep the eighth notes even and connected",
+   "Practise releasing stale air as well as taking new air in"
+  ],
+  "recordings": [
+   {
+    "performers": "Leningrad Philharmonic / Mravinsky",
+    "url": "https://www.youtube.com/watch?v=TfVc2-w_nF4",
+    "year": 1961,
+    "spotifyUrl": "https://open.spotify.com/track/5uHDCr7d2FUwZ5prD2tI8J",
+    "spotifyStart": 0
+   },
+   {
+    "performers": "Berlin Philharmonic / Karajan",
+    "url": "https://www.youtube.com/watch?v=9EOSfnKUSQo",
+    "year": 1960,
+    "spotifyUrl": "https://open.spotify.com/track/3uEk4EDQ8nH9FFuYw67E6A",
+    "spotifyStart": 0
+   }
+  ],
+  "frequency": "core",
+  "listCount": 8,
+  "music": [
+   {
+    "kind": "part",
+    "label": "Oboe 1 part",
+    "url": "https://imslp.org/wiki/Symphony_No.4,_Op.36_(Tchaikovsky,_Pyotr)",
+    "imslp": "724021",
+    "source": "Jurgenson, reprinted by Kalmus",
+    "rights": "Public domain (IMSLP listing)",
+    "fileUrl": "https://imslp.org/images/d/dd/PMLP02735-2190-04.ob1.pdf"
+   },
+   {
+    "kind": "score",
+    "label": "Full score",
+    "url": "https://imslp.org/wiki/Symphony_No.4,_Op.36_(Tchaikovsky,_Pyotr)",
+    "imslp": "791970",
+    "source": "IMSLP scan",
+    "rights": "Public domain (IMSLP listing)"
+   }
+  ],
+  "pitfalls": [],
+  "sources": [
+   {
+    "title": "Victoria Symphony, principal oboe, 2023",
+    "url": "https://victoriasymphony.ca/wp-content/uploads/2023/03/Principal-Oboe-repertoire-list.pdf"
+   },
+   {
+    "title": "Boston Symphony, associate principal oboe, 2026",
+    "url": "https://cdn.bso.org/uploads/000-Associate-Principal-Oboe-FINAL_2026-02-04-205229_vqcj.pdf"
+   },
+   {
+    "title": "Symphony San Jose, principal oboe, 2026",
+    "url": "https://www.symphonysanjose.org/wp-content/uploads/2025/10/SSJ_Principal_Oboe_January2026.pdf"
+   },
+   {
+    "title": "Greenville Symphony, principal oboe, 2026",
+    "url": "https://www.greenvillesymphony.org/wp-content/uploads/2026/03/2026-Principal-Oboe-Audition-Rep-List.pdf"
+   },
+   {
+    "title": "Amarillo Symphony, principal oboe, 2026",
+    "url": "https://www.amarillosymphony.org/wp-content/uploads/2025/12/Principal-Oboe-Audition-Excerpts-January-2026.pdf"
+   },
+   {
+    "title": "Colorado Springs Philharmonic, principal oboe, 2023",
+    "url": "https://csphilharmonic.org/wp-content/uploads/2023/03/Oboe-Audition-repertoire-2023.pdf"
+   },
+   {
+    "title": "Colorado Springs Philharmonic, associate principal / English horn, 2024",
+    "url": "https://csphilharmonic.org/wp-content/uploads/2024/03/Associate-Principal-Oboe-II-English-Horn-Audition-Repertoire-2024.pdf"
+   },
+   {
+    "title": "Gävle Symphony Orchestra, oboe, 2022",
+    "url": "https://www.gavlesymfoniorkester.se/contentassets/912ec4e677c14cd89fc7e307ec8b4add/oboe-2022-excerpts.pdf"
+   },
+   {
+    "title": "orchestraexcerpts.com oboe list",
+    "url": "http://orchestraexcerpts.com/oboe/"
+   }
+  ],
+  "unverified": [],
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "tchaikovsky-4-scherzo",
+  "composer": "Pyotr Ilyich Tchaikovsky",
+  "work": "Symphony No. 4 in F minor, Op. 36",
+  "year": 1878,
+  "instrument": "oboe",
+  "movement": "III. Scherzo",
+  "name": "Trio",
+  "part": "Oboe 1",
+  "location": "mm. 133-145",
+  "tempo": "Meno mosso",
+  "key": "A major",
+  "meter": "2/4",
+  "skills": [
+   "articulation",
+   "finger technique",
+   "rhythm"
+  ],
+  "context": "After pages of plucked strings, the winds burst in like a tipsy street band, led by the oboes.",
+  "focus": [
+   "Enter with full character on the first note",
+   "Keep the quick notes clear and in rhythm",
+   "Know the pizzicato section so the entrance is never late"
+  ],
+  "recordings": [
+   {
+    "performers": "Leningrad Philharmonic / Mravinsky",
+    "url": "https://www.youtube.com/watch?v=M6Np2IghN4Q",
+    "year": 1961,
+    "spotifyUrl": "https://open.spotify.com/track/2ExqxsGeCyYnU5UpzIGpIN"
+   }
+  ],
+  "frequency": "common",
+  "listCount": 3,
+  "music": [
+   {
+    "kind": "part",
+    "label": "Oboe 1 part",
+    "url": "https://imslp.org/wiki/Symphony_No.4,_Op.36_(Tchaikovsky,_Pyotr)",
+    "imslp": "724021",
+    "source": "Jurgenson, reprinted by Kalmus",
+    "rights": "Public domain (IMSLP listing)",
+    "fileUrl": "https://imslp.org/images/d/dd/PMLP02735-2190-04.ob1.pdf"
+   },
+   {
+    "kind": "score",
+    "label": "Full score",
+    "url": "https://imslp.org/wiki/Symphony_No.4,_Op.36_(Tchaikovsky,_Pyotr)",
+    "imslp": "791970",
+    "source": "IMSLP scan",
+    "rights": "Public domain (IMSLP listing)"
+   }
+  ],
+  "pitfalls": [],
+  "sources": [
+   {
+    "title": "Boston Symphony, associate principal oboe, 2026",
+    "url": "https://cdn.bso.org/uploads/000-Associate-Principal-Oboe-FINAL_2026-02-04-205229_vqcj.pdf"
+   },
+   {
+    "title": "Greenville Symphony, principal oboe, 2026",
+    "url": "https://www.greenvillesymphony.org/wp-content/uploads/2026/03/2026-Principal-Oboe-Audition-Rep-List.pdf"
+   },
+   {
+    "title": "Gävle Symphony Orchestra, oboe, 2022",
+    "url": "https://www.gavlesymfoniorkester.se/contentassets/912ec4e677c14cd89fc7e307ec8b4add/oboe-2022-excerpts.pdf"
+   }
+  ],
+  "checked": "2026-12-27",
+  "unverified": []
+ },
+ {
+  "id": "stravinsky-pulcinella-serenata",
+  "composer": "Igor Stravinsky",
+  "work": "Pulcinella Suite",
+  "year": 1924,
+  "instrument": "oboe",
+  "movement": "II. Serenata",
+  "part": "Oboe 1",
+  "location": "Rehearsal 8 to 1 bar after rehearsal 10",
+  "tempo": "Larghetto",
+  "key": "C minor",
+  "meter": "12/8",
+  "skills": [
+   "legato line",
+   "rhythm",
+   "colour",
+   "long phrases"
+  ],
+  "context": "Stravinsky dresses up an 18th-century song as a swaying siciliana, with the oboe as the singer.",
+  "focus": [
+   "Keep the lilt of the dotted rhythm gentle and exact",
+   "Let the line float above a steady accompaniment",
+   "Treat grace notes as part of the style, not as decoration on top"
+  ],
+  "recordings": [
+   {
+    "performers": "Chamber Orchestra of Europe / Janiczek",
+    "url": "https://www.youtube.com/watch?v=DB5okmwApE8",
+    "year": 2009,
+    "spotifyUrl": "https://open.spotify.com/track/12USzyF2uFAPtcdrxZXwhR",
+    "spotifyStart": 0
+   },
+   {
+    "performers": "Suisse Romande Orchestra / Ansermet",
+    "url": "https://www.youtube.com/watch?v=A5ID9E6_w9g",
+    "year": 1956,
+    "note": "Ansermet conducted the ballet's premiere in 1920",
+    "spotifyUrl": "https://open.spotify.com/track/0SkHLbto3THllFXaYi7jha",
+    "spotifyStart": 0
+   }
+  ],
+  "frequency": "core",
+  "listCount": 7,
+  "music": [
+   {
+    "kind": "part",
+    "label": "Oboe 1 and 2 part (1924 version)",
+    "url": "https://imslp.org/wiki/Pulcinella_(suite),_K034_(Stravinsky,_Igor)",
+    "imslp": "608012",
+    "source": "Édition Russe de Musique, 1924",
+    "rights": "Public domain in the US and Canada; still under copyright in the EU and other life+70 countries (IMSLP listing)",
+    "fileUrl": "https://imslp.org/wiki/Special:ImagefromIndex/608012"
+   },
+   {
+    "kind": "score",
+    "label": "Full score (1949 version)",
+    "url": "https://imslp.org/wiki/Pulcinella_(suite),_K034_(Stravinsky,_Igor)",
+    "imslp": "757751",
+    "source": "Boosey & Hawkes, 1949",
+    "rights": "Public domain in the US and Canada; still under copyright in the EU and other life+70 countries (IMSLP listing)",
+    "fileUrl": "https://imslp.org/wiki/Special:ImagefromIndex/757751"
+   }
+  ],
+  "pitfalls": [],
+  "sources": [
+   {
+    "title": "Victoria Symphony, principal oboe, 2023",
+    "url": "https://victoriasymphony.ca/wp-content/uploads/2023/03/Principal-Oboe-repertoire-list.pdf"
+   },
+   {
+    "title": "Boston Symphony, associate principal oboe, 2026",
+    "url": "https://cdn.bso.org/uploads/000-Associate-Principal-Oboe-FINAL_2026-02-04-205229_vqcj.pdf"
+   },
+   {
+    "title": "Symphony San Jose, principal oboe, 2026",
+    "url": "https://www.symphonysanjose.org/wp-content/uploads/2025/10/SSJ_Principal_Oboe_January2026.pdf"
+   },
+   {
+    "title": "Greenville Symphony, principal oboe, 2026",
+    "url": "https://www.greenvillesymphony.org/wp-content/uploads/2026/03/2026-Principal-Oboe-Audition-Rep-List.pdf"
+   },
+   {
+    "title": "Colorado Springs Philharmonic, principal oboe, 2023",
+    "url": "https://csphilharmonic.org/wp-content/uploads/2023/03/Oboe-Audition-repertoire-2023.pdf"
+   },
+   {
+    "title": "Colorado Springs Philharmonic, associate principal / English horn, 2024",
+    "url": "https://csphilharmonic.org/wp-content/uploads/2024/03/Associate-Principal-Oboe-II-English-Horn-Audition-Repertoire-2024.pdf"
+   },
+   {
+    "title": "Gävle Symphony Orchestra, oboe, 2022",
+    "url": "https://www.gavlesymfoniorkester.se/contentassets/912ec4e677c14cd89fc7e307ec8b4add/oboe-2022-excerpts.pdf"
+   },
+   {
+    "title": "orchestraexcerpts.com oboe list",
+    "url": "http://orchestraexcerpts.com/oboe/"
+   }
+  ],
+  "checked": "2026-12-27",
+  "unverified": []
+ },
+ {
+  "id": "stravinsky-pulcinella-gavotta",
+  "composer": "Igor Stravinsky",
+  "work": "Pulcinella Suite",
+  "year": 1924,
+  "instrument": "oboe",
+  "movement": "VI. Gavotta con due variazioni",
+  "name": "Variation 1a",
+  "part": "Oboe 1",
+  "location": "Rehearsal 77 to 81",
+  "tempo": "Allegretto",
+  "key": "D major",
+  "meter": "6/8",
+  "skills": [
+   "articulation",
+   "finger technique",
+   "high register"
+  ],
+  "context": "The first variation on a gavotte, scored for winds alone, with the oboe on top.",
+  "focus": [
+   "Keep a light, steady dance pulse",
+   "Match articulation to the other winds",
+   "Check pitch at the top of the range"
+  ],
+  "recordings": [
+   {
+    "performers": "Academy of St Martin in the Fields / Marriner",
+    "url": "https://www.youtube.com/watch?v=AXU98WKbYG4",
+    "year": 1968,
+    "spotifyUrl": "https://open.spotify.com/track/2TkY7ZYo3i2yATm39m9th1"
+   }
+  ],
+  "frequency": "core",
+  "listCount": 8,
+  "music": [
+   {
+    "kind": "part",
+    "label": "Oboe 1 and 2 part (1924 version)",
+    "url": "https://imslp.org/wiki/Pulcinella_(suite),_K034_(Stravinsky,_Igor)",
+    "imslp": "608012",
+    "source": "Édition Russe de Musique, 1924",
+    "rights": "Public domain in the US and Canada; still under copyright in the EU and other life+70 countries (IMSLP listing)",
+    "fileUrl": "https://imslp.org/wiki/Special:ImagefromIndex/608012"
+   },
+   {
+    "kind": "score",
+    "label": "Full score (1949 version)",
+    "url": "https://imslp.org/wiki/Pulcinella_(suite),_K034_(Stravinsky,_Igor)",
+    "imslp": "757751",
+    "source": "Boosey & Hawkes, 1949",
+    "rights": "Public domain in the US and Canada; still under copyright in the EU and other life+70 countries (IMSLP listing)",
+    "fileUrl": "https://imslp.org/wiki/Special:ImagefromIndex/757751"
+   }
+  ],
+  "pitfalls": [],
+  "sources": [
+   {
+    "title": "Victoria Symphony, principal oboe, 2023",
+    "url": "https://victoriasymphony.ca/wp-content/uploads/2023/03/Principal-Oboe-repertoire-list.pdf"
+   },
+   {
+    "title": "Boston Symphony, associate principal oboe, 2026",
+    "url": "https://cdn.bso.org/uploads/000-Associate-Principal-Oboe-FINAL_2026-02-04-205229_vqcj.pdf"
+   },
+   {
+    "title": "Symphony San Jose, principal oboe, 2026",
+    "url": "https://www.symphonysanjose.org/wp-content/uploads/2025/10/SSJ_Principal_Oboe_January2026.pdf"
+   },
+   {
+    "title": "Greenville Symphony, principal oboe, 2026",
+    "url": "https://www.greenvillesymphony.org/wp-content/uploads/2026/03/2026-Principal-Oboe-Audition-Rep-List.pdf"
+   },
+   {
+    "title": "Colorado Springs Philharmonic, principal oboe, 2023",
+    "url": "https://csphilharmonic.org/wp-content/uploads/2023/03/Oboe-Audition-repertoire-2023.pdf"
+   },
+   {
+    "title": "Colorado Springs Philharmonic, associate principal / English horn, 2024",
+    "url": "https://csphilharmonic.org/wp-content/uploads/2024/03/Associate-Principal-Oboe-II-English-Horn-Audition-Repertoire-2024.pdf"
+   },
+   {
+    "title": "Gävle Symphony Orchestra, oboe, 2022",
+    "url": "https://www.gavlesymfoniorkester.se/contentassets/912ec4e677c14cd89fc7e307ec8b4add/oboe-2022-excerpts.pdf"
+   },
+   {
+    "title": "National Orchestral Institute, oboe, 2025",
+    "url": "https://theclarice.umd.edu/sites/default/files/NOI%20Oboe%20Excerpts.pdf"
+   },
+   {
+    "title": "orchestraexcerpts.com oboe list",
+    "url": "http://orchestraexcerpts.com/oboe/"
+   }
+  ],
+  "checked": "2026-12-27",
+  "unverified": []
+ },
+ {
+  "id": "mendelssohn-3-scherzo",
+  "composer": "Felix Mendelssohn",
+  "work": "Symphony No. 3 in A minor, Op. 56 (Scottish)",
+  "year": 1842,
+  "instrument": "oboe",
+  "movement": "II. Vivace non troppo",
+  "part": "Oboe 1",
+  "location": "mm. 32-67 and 83-100",
+  "tempo": "Vivace non troppo",
+  "key": "F major",
+  "meter": "2/4",
+  "skills": [
+   "articulation",
+   "finger technique",
+   "soft dynamics",
+   "rhythm"
+  ],
+  "context": "The clarinet introduces a Scottish-sounding tune, and the oboe picks it up at the same lively speed.",
+  "focus": [
+   "Start soft articulated notes without a hard attack",
+   "Keep the dotted figure from turning into a triplet",
+   "Stay light when the fingers get busy"
+  ],
+  "recordings": [
+   {
+    "performers": "London Symphony / Abbado",
+    "url": "https://www.youtube.com/watch?v=733aWbsPbMM",
+    "year": 1985,
+    "spotifyUrl": "https://open.spotify.com/track/3GAp42Lguu4bIbBWyeZONc"
+   },
+   {
+    "performers": "London Symphony / Abbado, earlier recording",
+    "url": "https://www.youtube.com/watch?v=Hnl0wrFSIow",
+    "year": 1968,
+    "note": "The same orchestra and conductor 17 years before",
+    "spotifyUrl": "https://open.spotify.com/track/4TdZCkJmqr0FeW8k6iA0yE"
+   }
+  ],
+  "frequency": "common",
+  "listCount": 5,
+  "music": [
+   {
+    "kind": "part",
+    "label": "Oboe 1 and 2 part",
+    "url": "https://imslp.org/wiki/Symphony_No.3,_Op.56_(Mendelssohn,_Felix)",
+    "imslp": "35393",
+    "source": "Breitkopf & Härtel, ca. 1890, reprinted by Kalmus",
+    "rights": "Public domain (IMSLP listing)",
+    "fileUrl": "https://imslp.org/images/d/d0/PMLP18973-Mendelssohn-Sym3.Oboe.pdf"
+   },
+   {
+    "kind": "score",
+    "label": "Full score",
+    "url": "https://imslp.org/wiki/Symphony_No.3,_Op.56_(Mendelssohn,_Felix)",
+    "imslp": "514187",
+    "source": "First edition, Breitkopf & Härtel, 1842",
+    "rights": "Public domain (IMSLP listing)",
+    "fileUrl": "https://imslp.org/images/f/f7/PMLP18973-Mendelssohn_-_Symphony_No.3_in_A_minor%2C_Op.56%3B_MWV_N_18%2C_%27Scottish%27.pdf"
+   }
+  ],
+  "pitfalls": [],
+  "sources": [
+   {
+    "title": "Victoria Symphony, principal oboe, 2023",
+    "url": "https://victoriasymphony.ca/wp-content/uploads/2023/03/Principal-Oboe-repertoire-list.pdf"
+   },
+   {
+    "title": "Boston Symphony, associate principal oboe, 2026",
+    "url": "https://cdn.bso.org/uploads/000-Associate-Principal-Oboe-FINAL_2026-02-04-205229_vqcj.pdf"
+   },
+   {
+    "title": "Symphony San Jose, principal oboe, 2026",
+    "url": "https://www.symphonysanjose.org/wp-content/uploads/2025/10/SSJ_Principal_Oboe_January2026.pdf"
+   },
+   {
+    "title": "National Philharmonic, principal oboe, 2023",
+    "url": "https://nationalphilharmonic.org/wp-content/uploads/2023/03/National-Philharmonic-Principal-Oboe-Audition-Repertoire-List.pdf"
+   },
+   {
+    "title": "Gävle Symphony Orchestra, oboe, 2022",
+    "url": "https://www.gavlesymfoniorkester.se/contentassets/912ec4e677c14cd89fc7e307ec8b4add/oboe-2022-excerpts.pdf"
+   },
+   {
+    "title": "orchestraexcerpts.com oboe list",
+    "url": "http://orchestraexcerpts.com/oboe/"
+   }
+  ],
+  "unverified": [],
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "strauss-don-juan-opening",
+  "composer": "Richard Strauss",
+  "work": "Don Juan, Op. 20",
+  "year": 1889,
+  "instrument": "oboe",
+  "name": "Opening",
+  "part": "Oboe 1",
+  "location": "Beginning to rehearsal B",
+  "tempo": "Allegro molto con brio",
+  "key": "E major",
+  "skills": [
+   "finger technique",
+   "rhythm",
+   "high register"
+  ],
+  "context": "The hero bursts in with the full orchestra, and the oboe joins the rushing figures.",
+  "focus": [
+   "Count rests exactly; the entrances come off the beat",
+   "Practise the runs from the last note backwards",
+   "Lead with energy, not volume alone"
+  ],
+  "recordings": [
+   {
+    "performers": "Berlin Philharmonic / Karajan",
+    "url": "https://www.youtube.com/watch?v=53J_U5R9AXA",
+    "year": 1973,
+    "spotifyUrl": "https://open.spotify.com/track/6FkwqlFVPSlQhkXYEzW5Ab",
+    "spotifyStart": 0
+   },
+   {
+    "performers": "Chicago Symphony / Solti",
+    "url": "https://www.youtube.com/watch?v=nClt5kOkbQE",
+    "year": 1975,
+    "spotifyUrl": "https://open.spotify.com/track/26RqueOVk0nGMQLUHiMn4S",
+    "spotifyStart": 0
+   }
+  ],
+  "frequency": "common",
+  "listCount": 5,
+  "music": [
+   {
+    "kind": "part",
+    "label": "Oboe 1 part",
+    "url": "https://imslp.org/wiki/Don_Juan,_Op.20_(Strauss,_Richard)",
+    "imslp": "962189",
+    "source": "IMSLP Orchestra Parts Project",
+    "rights": "Public domain (IMSLP listing)",
+    "fileUrl": "https://imslp.org/images/0/02/PMLP12183-ilovepdf_merged-16-20.pdf"
+   },
+   {
+    "kind": "score",
+    "label": "Full score",
+    "url": "https://imslp.org/wiki/Don_Juan,_Op.20_(Strauss,_Richard)",
+    "imslp": "18774",
+    "source": "Aibl first edition",
+    "rights": "Public domain (IMSLP listing)",
+    "fileUrl": "https://imslp.org/images/9/93/PMLP12183-Strauss_-_Don_Juan_%28orch._score%29.pdf"
+   },
+   {
+    "kind": "reduction",
+    "label": "Piano reduction (Singer)",
+    "url": "https://imslp.org/wiki/Don_Juan,_Op.20_(Strauss,_Richard)",
+    "imslp": "19608",
+    "source": "Aibl, 1903",
+    "rights": "Public domain (IMSLP listing)",
+    "fileUrl": "https://imslp.org/images/b/b6/PMLP12183-Strauss_-_Don_Juan_%28trans._Singer_-_piano%29.pdf"
+   }
+  ],
+  "pitfalls": [],
+  "sources": [
+   {
+    "title": "Victoria Symphony, principal oboe, 2023",
+    "url": "https://victoriasymphony.ca/wp-content/uploads/2023/03/Principal-Oboe-repertoire-list.pdf"
+   },
+   {
+    "title": "Boston Symphony, associate principal oboe, 2026",
+    "url": "https://cdn.bso.org/uploads/000-Associate-Principal-Oboe-FINAL_2026-02-04-205229_vqcj.pdf"
+   },
+   {
+    "title": "Symphony San Jose, principal oboe, 2026",
+    "url": "https://www.symphonysanjose.org/wp-content/uploads/2025/10/SSJ_Principal_Oboe_January2026.pdf"
+   },
+   {
+    "title": "Colorado Springs Philharmonic, principal oboe, 2023",
+    "url": "https://csphilharmonic.org/wp-content/uploads/2023/03/Oboe-Audition-repertoire-2023.pdf"
+   },
+   {
+    "title": "Colorado Springs Philharmonic, associate principal / English horn, 2024",
+    "url": "https://csphilharmonic.org/wp-content/uploads/2024/03/Associate-Principal-Oboe-II-English-Horn-Audition-Repertoire-2024.pdf"
+   },
+   {
+    "title": "orchestraexcerpts.com oboe list",
+    "url": "http://orchestraexcerpts.com/oboe/"
+   }
+  ],
+  "unverified": [],
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "strauss-don-juan-solo",
+  "composer": "Richard Strauss",
+  "work": "Don Juan, Op. 20",
+  "year": 1889,
+  "instrument": "oboe",
+  "name": "Love scene solo",
+  "part": "Oboe 1",
+  "location": "Rehearsal L to 17 bars after rehearsal M",
+  "key": "G major",
+  "skills": [
+   "long phrases",
+   "legato line",
+   "soft dynamics",
+   "endurance"
+  ],
+  "context": "The central love scene. The oboe has one of the longest solos in the repertoire over dark, quiet low strings.",
+  "focus": [
+   "Plan the breaths across the full page",
+   "Keep intensity up while the dynamic stays low",
+   "Let the phrase lead to its highest point only once"
+  ],
+  "recordings": [
+   {
+    "performers": "Berlin Philharmonic / Karajan",
+    "url": "https://www.youtube.com/watch?v=53J_U5R9AXA",
+    "year": 1973,
+    "spotifyUrl": "https://open.spotify.com/track/6FkwqlFVPSlQhkXYEzW5Ab"
+   },
+   {
+    "performers": "Chicago Symphony / Solti",
+    "url": "https://www.youtube.com/watch?v=nClt5kOkbQE",
+    "year": 1975,
+    "spotifyUrl": "https://open.spotify.com/track/26RqueOVk0nGMQLUHiMn4S"
+   }
+  ],
+  "frequency": "common",
+  "listCount": 2,
+  "music": [
+   {
+    "kind": "part",
+    "label": "Oboe 1 part",
+    "url": "https://imslp.org/wiki/Don_Juan,_Op.20_(Strauss,_Richard)",
+    "imslp": "962189",
+    "source": "IMSLP Orchestra Parts Project",
+    "rights": "Public domain (IMSLP listing)",
+    "fileUrl": "https://imslp.org/images/0/02/PMLP12183-ilovepdf_merged-16-20.pdf"
+   },
+   {
+    "kind": "score",
+    "label": "Full score",
+    "url": "https://imslp.org/wiki/Don_Juan,_Op.20_(Strauss,_Richard)",
+    "imslp": "18774",
+    "source": "Aibl first edition",
+    "rights": "Public domain (IMSLP listing)",
+    "fileUrl": "https://imslp.org/images/9/93/PMLP12183-Strauss_-_Don_Juan_%28orch._score%29.pdf"
+   },
+   {
+    "kind": "reduction",
+    "label": "Piano reduction (Singer)",
+    "url": "https://imslp.org/wiki/Don_Juan,_Op.20_(Strauss,_Richard)",
+    "imslp": "19608",
+    "source": "Aibl, 1903",
+    "rights": "Public domain (IMSLP listing)",
+    "fileUrl": "https://imslp.org/images/b/b6/PMLP12183-Strauss_-_Don_Juan_%28trans._Singer_-_piano%29.pdf"
+   }
+  ],
+  "pitfalls": [],
+  "sources": [
+   {
+    "title": "Victoria Symphony, principal oboe, 2023",
+    "url": "https://victoriasymphony.ca/wp-content/uploads/2023/03/Principal-Oboe-repertoire-list.pdf"
+   },
+   {
+    "title": "Greenville Symphony, principal oboe, 2026",
+    "url": "https://www.greenvillesymphony.org/wp-content/uploads/2026/03/2026-Principal-Oboe-Audition-Rep-List.pdf"
+   },
+   {
+    "title": "orchestraexcerpts.com oboe list",
+    "url": "http://orchestraexcerpts.com/oboe/"
+   }
+  ],
+  "unverified": [],
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "debussy-la-mer-jeux-de-vagues",
+  "composer": "Claude Debussy",
+  "work": "La mer",
+  "year": 1905,
+  "instrument": "oboe",
+  "movement": "II. Jeux de vagues",
+  "part": "Oboe 1",
+  "location": "Rehearsal 17 to 18; rehearsal 25 to 5 bars after 25",
+  "skills": [
+   "colour",
+   "rhythm",
+   "finger technique"
+  ],
+  "context": "Short, flickering solos pass around the orchestra like light on water, and the oboe gets several.",
+  "focus": [
+   "Know who plays just before and just after you",
+   "Keep triplets and duplets distinct",
+   "Change character quickly; each solo is only a few bars"
+  ],
+  "recordings": [
+   {
+    "performers": "Cleveland Orchestra / Boulez",
+    "url": "https://www.youtube.com/watch?v=Z4gWQ1j8Bwo",
+    "year": 1995,
+    "spotifyUrl": "https://open.spotify.com/track/2VLpQsC2LYnAcrCvqW4DSP"
+   },
+   {
+    "performers": "Lucerne Festival Orchestra / Abbado",
+    "url": "https://www.youtube.com/watch?v=SgSNgzA37To",
+    "year": 2003,
+    "note": "Concert video, so you can watch the players hand over"
+   }
+  ],
+  "frequency": "common",
+  "listCount": 4,
+  "music": [
+   {
+    "kind": "part",
+    "label": "Oboe 1 and 2 part",
+    "url": "https://imslp.org/wiki/La_mer_(Debussy,_Claude)",
+    "imslp": "970652",
+    "source": "Durand, 1909",
+    "rights": "Public domain (IMSLP listing)",
+    "fileUrl": "https://imslp.org/images/b/be/PMLP6033-Debussy-LaMer.Oboe1-2.pdf"
+   },
+   {
+    "kind": "score",
+    "label": "Full score",
+    "url": "https://imslp.org/wiki/La_mer_(Debussy,_Claude)",
+    "imslp": "15420",
+    "source": "Durand, 1909",
+    "rights": "Public domain (IMSLP listing)",
+    "fileUrl": "https://imslp.org/images/b/b6/Debussy_-_La_Mer_%28orch._score%29.pdf"
+   }
+  ],
+  "pitfalls": [],
+  "sources": [
+   {
+    "title": "Boston Symphony, associate principal oboe, 2026",
+    "url": "https://cdn.bso.org/uploads/000-Associate-Principal-Oboe-FINAL_2026-02-04-205229_vqcj.pdf"
+   },
+   {
+    "title": "Symphony San Jose, principal oboe, 2026",
+    "url": "https://www.symphonysanjose.org/wp-content/uploads/2025/10/SSJ_Principal_Oboe_January2026.pdf"
+   },
+   {
+    "title": "Greenville Symphony, principal oboe, 2026",
+    "url": "https://www.greenvillesymphony.org/wp-content/uploads/2026/03/2026-Principal-Oboe-Audition-Rep-List.pdf"
+   },
+   {
+    "title": "Boston University, oboe",
+    "url": "https://www.bu.edu/cfa/files/2024/07/02-Oboe.pdf"
+   },
+   {
+    "title": "orchestraexcerpts.com oboe list",
+    "url": "http://orchestraexcerpts.com/oboe/"
+   }
+  ],
+  "unverified": [],
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "rimsky-korsakov-scheherazade-kalendar-prince",
+  "composer": "Nikolai Rimsky-Korsakov",
+  "work": "Scheherazade, Op. 35",
+  "year": 1888,
+  "instrument": "oboe",
+  "movement": "II. The Story of the Kalendar Prince",
+  "part": "Oboe 1",
+  "location": "Rehearsal A to B",
+  "tempo": "Andantino",
+  "key": "B minor",
+  "meter": "3/8",
+  "skills": [
+   "legato line",
+   "rhythm",
+   "colour"
+  ],
+  "context": "The bassoon tells the prince's story first, and the oboe repeats it in a higher, brighter voice.",
+  "focus": [
+   "Make it a story: free, but with an underlying pulse",
+   "Keep the ornaments quick and relaxed",
+   "Offer something different from the bassoon's version"
+  ],
+  "recordings": [
+   {
+    "performers": "Eugene Izotov, talking through the solo",
+    "url": "https://www.youtube.com/watch?v=Tuls3URc-hY",
+    "oboist": "Eugene Izotov",
+    "note": "The San Francisco Symphony principal explains the solo"
+   },
+   {
+    "performers": "Chicago Symphony / Reiner",
+    "url": "https://www.youtube.com/watch?v=Yx3keUuPGJ8",
+    "year": 1960,
+    "spotifyUrl": "https://open.spotify.com/track/0bzh23v301YXCRuQbbGLBZ"
+   }
+  ],
+  "frequency": "common",
+  "listCount": 3,
+  "music": [
+   {
+    "kind": "part",
+    "label": "Oboe 1 and 2 part (also English horn)",
+    "url": "https://imslp.org/wiki/Scheherazade,_Op.35_(Rimsky-Korsakov,_Nikolay)",
+    "imslp": "40969",
+    "source": "Belaieff, 1889",
+    "rights": "Public domain (IMSLP listing)",
+    "fileUrl": "https://imslp.org/images/f/fd/PMLP04406-Rimsky-Op35.Oboe.pdf"
+   },
+   {
+    "kind": "score",
+    "label": "Full score",
+    "url": "https://imslp.org/wiki/Scheherazade,_Op.35_(Rimsky-Korsakov,_Nikolay)",
+    "imslp": "924692",
+    "source": "Belaieff first edition in a Dover reprint",
+    "rights": "Public domain (IMSLP listing)",
+    "fileUrl": "https://imslp.org/images/2/21/PMLP4406-Rimsky-Korsakov%2C_N._-_Scheherazade%2C_Symphonic_Suite%2C_Op._35_---_Full_Score_%28Dover_Reprint%29.pdf"
+   }
+  ],
+  "pitfalls": [],
+  "sources": [
+   {
+    "title": "Colorado Springs Philharmonic, principal oboe, 2023",
+    "url": "https://csphilharmonic.org/wp-content/uploads/2023/03/Oboe-Audition-repertoire-2023.pdf"
+   },
+   {
+    "title": "Colorado Springs Philharmonic, associate principal / English horn, 2024",
+    "url": "https://csphilharmonic.org/wp-content/uploads/2024/03/Associate-Principal-Oboe-II-English-Horn-Audition-Repertoire-2024.pdf"
+   },
+   {
+    "title": "University of Melbourne, oboe / cor anglais, 2024",
+    "url": "https://finearts-music.unimelb.edu.au/__data/assets/pdf_file/0018/411147/2024Oboe-and-CA_FINAL.pdf"
+   },
+   {
+    "title": "orchestraexcerpts.com oboe list",
+    "url": "http://orchestraexcerpts.com/oboe/"
+   }
+  ],
+  "checked": "2026-12-27",
+  "unverified": []
+ },
+ {
+  "id": "saint-saens-bacchanale",
+  "composer": "Camille Saint-Saëns",
+  "work": "Bacchanale from Samson et Dalila, Op. 47",
+  "year": 1877,
+  "instrument": "oboe",
+  "movement": "Act III, Bacchanale",
+  "name": "Opening cadenza",
+  "part": "Oboe 1",
+  "location": "Opening cadenza",
+  "skills": [
+   "colour",
+   "finger technique",
+   "rhythm"
+  ],
+  "context": "The oboe opens the wild dance alone, with a winding melody that sets the scene in the temple.",
+  "focus": [
+   "Free timing still needs a clear shape and direction",
+   "Bring out the unusual intervals in the scale",
+   "Vary the speed of repeated figures on purpose"
+  ],
+  "recordings": [
+   {
+    "performers": "Orchestre de Paris / Barenboim",
+    "url": "https://www.youtube.com/watch?v=E6AEg4qsCZo",
+    "year": 1979,
+    "note": "The cadenza is the very first thing you hear",
+    "spotifyUrl": "https://open.spotify.com/track/44zALmeZ6oVB4rSxedNW3i",
+    "spotifyStart": 0
+   }
+  ],
+  "frequency": "occasional",
+  "listCount": 2,
+  "music": [
+   {
+    "kind": "part",
+    "label": "Oboe 1 and 2 part (Bacchanale)",
+    "url": "https://imslp.org/wiki/Samson_et_Dalila,_Op.47_(Saint-Saëns,_Camille)",
+    "imslp": "561815",
+    "source": "IMSLP scan",
+    "rights": "Not confirmed: IMSLP hosts it, but its rights line could not be read",
+    "fileUrl": "https://imslp.org/images/e/e2/PMLP48364-Danse-Bacchanale-Saint-Saens-Oboe-I-and-II.pdf"
+   },
+   {
+    "kind": "score",
+    "label": "Full score of the opera",
+    "url": "https://imslp.org/wiki/Samson_et_Dalila,_Op.47_(Saint-Saëns,_Camille)",
+    "imslp": "517381",
+    "source": "Durand, reprinted by Kalmus",
+    "rights": "Public domain (IMSLP listing)",
+    "fileUrl": "https://imslp.org/images/4/4d/PMLP48364-SaintSaens-Samson%26DalilaFSa1_%28etc%29.pdf"
+   }
+  ],
+  "pitfalls": [],
+  "sources": [
+   {
+    "title": "Colorado Springs Philharmonic, principal oboe, 2023",
+    "url": "https://csphilharmonic.org/wp-content/uploads/2023/03/Oboe-Audition-repertoire-2023.pdf"
+   },
+   {
+    "title": "Colorado Springs Philharmonic, associate principal / English horn, 2024",
+    "url": "https://csphilharmonic.org/wp-content/uploads/2024/03/Associate-Principal-Oboe-II-English-Horn-Audition-Repertoire-2024.pdf"
+   }
+  ],
+  "unverified": [
+   "rights status of the oboe part"
+  ],
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "bach-ich-habe-genug",
+  "composer": "Johann Sebastian Bach",
+  "work": "Cantata No. 82, Ich habe genug, BWV 82",
+  "year": 1727,
+  "instrument": "oboe",
+  "movement": "I. Aria: Ich habe genug",
+  "part": "Oboe",
+  "location": "mm. 1-35",
+  "key": "C minor",
+  "meter": "3/8",
+  "skills": [
+   "long phrases",
+   "legato line",
+   "endurance"
+  ],
+  "context": "The oboe opens the cantata with the long melody that the bass singer later takes up, and the two share the aria as equals.",
+  "focus": [
+   "Know the German text; it explains the sighing figures",
+   "Shape small groups inside long phrases",
+   "Choose ornaments that suit the style and keep the pulse"
+  ],
+  "recordings": [
+   {
+    "performers": "Netherlands Bach Society / Mortensen",
+    "url": "https://www.youtube.com/watch?v=Q_5DG9BD-SU",
+    "year": 2014,
+    "note": "Period instruments, with video from the society's own channel"
+   },
+   {
+    "performers": "Berlin Baroque Soloists / Kussmaul, with Thomas Quasthoff",
+    "url": "https://www.youtube.com/watch?v=GS_8SRe6No4",
+    "year": 2004,
+    "note": "Modern instruments, for comparison",
+    "spotifyUrl": "https://open.spotify.com/track/4ifKCZ40mL9Ovd4HpU6rCt",
+    "spotifyStart": 0
+   }
+  ],
+  "frequency": "common",
+  "listCount": 2,
+  "music": [
+   {
+    "kind": "part",
+    "label": "Oboe part",
+    "url": "https://imslp.org/wiki/Ich_habe_genug,_BWV_82_(Bach,_Johann_Sebastian)",
+    "imslp": "715249",
+    "source": "Bach-Gesellschaft edition, 1872",
+    "rights": "Public domain (IMSLP listing)",
+    "fileUrl": "https://imslp.org/images/1/1b/PMLP149584-Bach_Ich_habe_genug%2C_BWV_82_-_Oboe.pdf"
+   },
+   {
+    "kind": "score",
+    "label": "Full score",
+    "url": "https://imslp.org/wiki/Ich_habe_genug,_BWV_82_(Bach,_Johann_Sebastian)",
+    "imslp": "1238",
+    "source": "Bach-Gesellschaft edition, 1872",
+    "rights": "Public domain (IMSLP listing)"
+   },
+   {
+    "kind": "reduction",
+    "label": "Vocal score (Todt)",
+    "url": "https://imslp.org/wiki/Ich_habe_genug,_BWV_82_(Bach,_Johann_Sebastian)",
+    "imslp": "24253",
+    "source": "Breitkopf & Härtel, ca. 1890",
+    "rights": "Public domain (IMSLP listing)",
+    "fileUrl": "https://imslp.org/images/c/c8/PMLP04161-bwv082.pdf"
+   }
+  ],
+  "pitfalls": [],
+  "sources": [
+   {
+    "title": "Victoria Symphony, principal oboe, 2023",
+    "url": "https://victoriasymphony.ca/wp-content/uploads/2023/03/Principal-Oboe-repertoire-list.pdf"
+   },
+   {
+    "title": "Symphony San Jose, principal oboe, 2026",
+    "url": "https://www.symphonysanjose.org/wp-content/uploads/2025/10/SSJ_Principal_Oboe_January2026.pdf"
+   },
+   {
+    "title": "orchestraexcerpts.com oboe list",
+    "url": "http://orchestraexcerpts.com/oboe/"
+   }
+  ],
+  "unverified": [],
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "brahms-1-andante",
+  "composer": "Johannes Brahms",
+  "work": "Symphony No. 1 in C minor, Op. 68",
+  "year": 1876,
+  "instrument": "oboe",
+  "movement": "II. Andante sostenuto",
+  "part": "Oboe 1",
+  "location": "mm. 17-23 and 38-43",
+  "tempo": "Andante sostenuto",
+  "key": "E major",
+  "meter": "3/4",
+  "skills": [
+   "long phrases",
+   "legato line",
+   "colour",
+   "intonation"
+  ],
+  "context": "The oboe rises out of warm strings with one of the great melodies of the symphony, then returns with a second solo.",
+  "focus": [
+   "Grow out of the string sound instead of starting on top of it",
+   "Carry the line over the long notes",
+   "Keep the high notes round"
+  ],
+  "recordings": [
+   {
+    "performers": "Berlin Philharmonic / Karajan",
+    "url": "https://www.youtube.com/watch?v=Zp4MQy9qgik",
+    "year": 1987,
+    "spotifyUrl": "https://open.spotify.com/track/1euu42SHq9HC6ubA9VUJZQ"
+   },
+   {
+    "performers": "Berlin Philharmonic / Abbado",
+    "url": "https://www.youtube.com/watch?v=Dlp1W4jNGzc",
+    "year": 1991,
+    "spotifyUrl": "https://open.spotify.com/track/13pqlrcWBJsiN4cEnPcK94"
+   }
+  ],
+  "frequency": "common",
+  "listCount": 1,
+  "music": [
+   {
+    "kind": "part",
+    "label": "Oboe 1 part",
+    "url": "https://imslp.org/wiki/Symphony_No.1,_Op.68_(Brahms,_Johannes)",
+    "imslp": "967105",
+    "source": "Breitkopf & Härtel, ca. 1927, reprinted by Kalmus",
+    "rights": "Public domain (IMSLP listing)",
+    "fileUrl": "https://imslp.org/images/a/a2/PMLP1662-Brahms-Op068.Oboe1.pdf"
+   },
+   {
+    "kind": "score",
+    "label": "Full score",
+    "url": "https://imslp.org/wiki/Symphony_No.1,_Op.68_(Brahms,_Johannes)",
+    "imslp": "23098",
+    "source": "IMSLP scan of an early edition",
+    "rights": "Public domain (IMSLP listing)",
+    "fileUrl": "https://imslp.org/images/6/69/PMLP01662-BraWV%2C_S._292.pdf"
+   }
+  ],
+  "pitfalls": [],
+  "sources": [
+   {
+    "title": "Gävle Symphony Orchestra, oboe, 2022",
+    "url": "https://www.gavlesymfoniorkester.se/contentassets/912ec4e677c14cd89fc7e307ec8b4add/oboe-2022-excerpts.pdf"
+   },
+   {
+    "title": "orchestraexcerpts.com oboe list",
+    "url": "http://orchestraexcerpts.com/oboe/"
+   }
+  ],
+  "checked": "2026-12-27",
+  "unverified": []
+ },
+ {
+  "id": "brahms-1-introduction",
+  "composer": "Johannes Brahms",
+  "work": "Symphony No. 1 in C minor, Op. 68",
+  "year": 1876,
+  "instrument": "oboe",
+  "movement": "I. Un poco sostenuto",
+  "part": "Oboe 1",
+  "location": "mm. 25-33",
+  "tempo": "Un poco sostenuto",
+  "key": "C minor",
+  "meter": "6/8",
+  "skills": [
+   "long phrases",
+   "legato line",
+   "intonation"
+  ],
+  "context": "After the pounding opening, the oboe is left with a quiet, searching solo that the flute and cellos continue.",
+  "focus": [
+   "Keep the tension of the opening, only softer",
+   "Measure the long notes carefully in six",
+   "Hand the line over to the next player"
+  ],
+  "recordings": [
+   {
+    "performers": "Berlin Philharmonic / Karajan",
+    "url": "https://www.youtube.com/watch?v=MIvEyGm7AKc",
+    "year": 1987,
+    "spotifyUrl": "https://open.spotify.com/track/1R3qEUwwggtivCYBD5uNkD"
+   },
+   {
+    "performers": "Berlin Philharmonic / Abbado",
+    "url": "https://www.youtube.com/watch?v=SHK95KzvtFE",
+    "year": 1991,
+    "spotifyUrl": "https://open.spotify.com/track/6NHod6mY3Z1uwlPKF0uLRH"
+   }
+  ],
+  "frequency": "common",
+  "listCount": 2,
+  "music": [
+   {
+    "kind": "part",
+    "label": "Oboe 1 part",
+    "url": "https://imslp.org/wiki/Symphony_No.1,_Op.68_(Brahms,_Johannes)",
+    "imslp": "967105",
+    "source": "Breitkopf & Härtel, ca. 1927, reprinted by Kalmus",
+    "rights": "Public domain (IMSLP listing)",
+    "fileUrl": "https://imslp.org/images/a/a2/PMLP1662-Brahms-Op068.Oboe1.pdf"
+   },
+   {
+    "kind": "score",
+    "label": "Full score",
+    "url": "https://imslp.org/wiki/Symphony_No.1,_Op.68_(Brahms,_Johannes)",
+    "imslp": "23098",
+    "source": "IMSLP scan of an early edition",
+    "rights": "Public domain (IMSLP listing)",
+    "fileUrl": "https://imslp.org/images/6/69/PMLP01662-BraWV%2C_S._292.pdf"
+   }
+  ],
+  "pitfalls": [],
+  "sources": [
+   {
+    "title": "Gävle Symphony Orchestra, oboe, 2022",
+    "url": "https://www.gavlesymfoniorkester.se/contentassets/912ec4e677c14cd89fc7e307ec8b4add/oboe-2022-excerpts.pdf"
+   },
+   {
+    "title": "New England Conservatory, oboe / English horn",
+    "url": "https://necmusic.edu/wp-content/uploads/2025/03/OboeEnglish-Horn.pdf"
+   },
+   {
+    "title": "orchestraexcerpts.com oboe list",
+    "url": "http://orchestraexcerpts.com/oboe/"
+   }
+  ],
+  "checked": "2026-12-27",
+  "unverified": []
+ },
+ {
+  "id": "brahms-2-allegretto",
+  "composer": "Johannes Brahms",
+  "work": "Symphony No. 2 in D major, Op. 73",
+  "year": 1877,
+  "instrument": "oboe",
+  "movement": "III. Allegretto grazioso",
+  "part": "Oboe 1",
+  "location": "mm. 1-27",
+  "tempo": "Allegretto grazioso (quasi andantino)",
+  "key": "G major",
+  "meter": "3/4",
+  "skills": [
+   "legato line",
+   "soft dynamics",
+   "rhythm"
+  ],
+  "context": "A graceful, folk-like tune for the oboe over plucked cellos, with clarinets and bassoon beside it.",
+  "focus": [
+   "Give the third beats their gentle weight without slowing",
+   "Keep the accompaniment's pluck in your ear",
+   "Stay graceful: small dynamics, clear phrases"
+  ],
+  "recordings": [
+   {
+    "performers": "Vienna Philharmonic / Giulini",
+    "url": "https://www.youtube.com/watch?v=JKLT-mIpGvQ",
+    "year": 1992,
+    "spotifyUrl": "https://open.spotify.com/track/2j8RufGkldA78pStHp2vHR",
+    "spotifyStart": 0
+   },
+   {
+    "performers": "Vienna Philharmonic / Kertész",
+    "url": "https://www.youtube.com/watch?v=1TNdlFNhItg",
+    "year": 1965
+   }
+  ],
+  "frequency": "common",
+  "listCount": 1,
+  "music": [
+   {
+    "kind": "part",
+    "label": "Oboe 1 and 2 part",
+    "url": "https://imslp.org/wiki/Symphony_No.2,_Op.73_(Brahms,_Johannes)",
+    "imslp": "37959",
+    "source": "Breitkopf & Härtel, ca. 1927, reprinted by Kalmus",
+    "rights": "Public domain (IMSLP listing)",
+    "fileUrl": "https://imslp.org/images/2/22/PMLP01697-Brahms-Op073.Oboe.pdf"
+   },
+   {
+    "kind": "score",
+    "label": "Full score",
+    "url": "https://imslp.org/wiki/Symphony_No.2,_Op.73_(Brahms,_Johannes)",
+    "imslp": "23103",
+    "source": "First edition, Simrock, 1878",
+    "rights": "Public domain (IMSLP listing)",
+    "fileUrl": "https://imslp.org/images/3/3c/PMLP01697-BraWV%2C_S._311.pdf"
+   }
+  ],
+  "pitfalls": [],
+  "sources": [
+   {
+    "title": "Victoria Symphony, principal oboe, 2023",
+    "url": "https://victoriasymphony.ca/wp-content/uploads/2023/03/Principal-Oboe-repertoire-list.pdf"
+   },
+   {
+    "title": "orchestraexcerpts.com oboe list",
+    "url": "http://orchestraexcerpts.com/oboe/"
+   }
+  ],
+  "unverified": [],
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "brahms-haydn-variations-theme",
+  "composer": "Johannes Brahms",
+  "work": "Variations on a Theme by Haydn, Op. 56a",
+  "year": 1873,
+  "instrument": "oboe",
+  "movement": "Theme: Chorale St. Antoni",
+  "part": "Oboe 1 and Oboe 2",
+  "location": "mm. 1-29",
+  "tempo": "Andante",
+  "key": "B-flat major",
+  "meter": "2/4",
+  "skills": [
+   "intonation",
+   "articulation",
+   "rhythm"
+  ],
+  "context": "Oboes and bassoons present the chorale like a small wind band. Auditions often ask for the second oboe part.",
+  "focus": [
+   "Match note lengths and releases with a partner",
+   "On second oboe, support from below and tune the thirds",
+   "Respect the five-bar phrases"
+  ],
+  "recordings": [
+   {
+    "performers": "Berlin Philharmonic / Karajan",
+    "url": "https://www.youtube.com/watch?v=NpJPDgqkBNY",
+    "year": 1964,
+    "note": "The theme on its own track",
+    "spotifyUrl": "https://open.spotify.com/track/5ZJU3JMOc1ehFeyEzEwMiz",
+    "spotifyStart": 0
+   },
+   {
+    "performers": "Staatskapelle Dresden / Abbado",
+    "url": "https://www.youtube.com/watch?v=AJoDVQq5KA8",
+    "year": 1974,
+    "note": "The theme on its own track, for comparison"
+   }
+  ],
+  "frequency": "common",
+  "listCount": 1,
+  "music": [
+   {
+    "kind": "part",
+    "label": "Oboe 1 and 2 part",
+    "url": "https://imslp.org/wiki/Variations_on_a_Theme_by_Haydn,_Op.56_(Brahms,_Johannes)",
+    "imslp": "44922",
+    "source": "Breitkopf & Härtel, ca. 1927",
+    "rights": "Public domain (IMSLP listing)",
+    "fileUrl": "https://imslp.org/wiki/File:PMLP03585-Brahms-Op056a.Oboe.pdf"
+   },
+   {
+    "kind": "score",
+    "label": "Full score",
+    "url": "https://imslp.org/wiki/Variations_on_a_Theme_by_Haydn,_Op.56_(Brahms,_Johannes)",
+    "imslp": "23074",
+    "source": "First edition, Simrock, 1874",
+    "rights": "Public domain (IMSLP listing)",
+    "fileUrl": "https://imslp.org/wiki/File:PMLP03585-BraWV,_S._235.pdf"
+   },
+   {
+    "kind": "reduction",
+    "label": "Brahms's own two-piano version, Op. 56b",
+    "url": "https://imslp.org/wiki/Variations_on_a_Theme_by_Haydn,_Op.56_(Brahms,_Johannes)",
+    "imslp": "23075",
+    "source": "First edition, Simrock, 1873",
+    "rights": "Public domain (IMSLP listing)",
+    "fileUrl": "https://imslp.org/wiki/File:PMLP03585-BraWV,_S._237.pdf"
+   }
+  ],
+  "pitfalls": [],
+  "sources": [
+   {
+    "title": "HKSL oboe / English horn list, 2025",
+    "url": "https://hksl.org/wp-content/uploads/2025/12/2025_Oboe-English-Horn_list.pdf"
+   },
+   {
+    "title": "orchestraexcerpts.com oboe list",
+    "url": "http://orchestraexcerpts.com/oboe/"
+   }
+  ],
+  "checked": "2026-12-27",
+  "unverified": []
+ },
+ {
+  "id": "haydn-96-trio",
+  "composer": "Joseph Haydn",
+  "work": "Symphony No. 96 in D major (Miracle)",
+  "year": 1791,
+  "instrument": "oboe",
+  "movement": "III. Menuetto",
+  "name": "Trio",
+  "part": "Oboe 1",
+  "location": "Trio, complete",
+  "tempo": "Allegretto",
+  "key": "D major",
+  "meter": "3/4",
+  "skills": [
+   "articulation",
+   "legato line",
+   "rhythm"
+  ],
+  "context": "The trio is a small oboe solo in the style of a country waltz, over a simple string accompaniment.",
+  "focus": [
+   "Let it dance: one relaxed bar at a time",
+   "Vary the repeats a little",
+   "Keep slurs and staccato clearly different"
+  ],
+  "recordings": [
+   {
+    "performers": "Berlin Philharmonic / Karajan",
+    "url": "https://www.youtube.com/watch?v=E6-2qlYGB-c",
+    "year": 1982,
+    "spotifyUrl": "https://open.spotify.com/track/72o4slTfHjFUAS3xZye4FK"
+   },
+   {
+    "performers": "Royal Philharmonic / Beecham",
+    "url": "https://www.youtube.com/watch?v=LUQxszTDe1Y",
+    "spotifyUrl": "https://open.spotify.com/track/4ZD4w1TL9W42BYRUbPwbNK",
+    "spotifyUnconfirmed": true
+   }
+  ],
+  "frequency": "occasional",
+  "listCount": 1,
+  "music": [
+   {
+    "kind": "part",
+    "label": "Oboe 1 and 2 part",
+    "url": "https://imslp.org/wiki/Symphony_No.96_in_D_major,_Hob.I:96_(Haydn,_Joseph)",
+    "imslp": "52208",
+    "source": "Breitkopf & Härtel, reprinted by Kalmus",
+    "rights": "Public domain (IMSLP listing)",
+    "fileUrl": "https://imslp.org/images/7/76/PMLP61606-Haydn-Sym096.Oboe.pdf"
+   },
+   {
+    "kind": "score",
+    "label": "Full scores on IMSLP",
+    "url": "https://imslp.org/wiki/Symphony_No.96_in_D_major,_Hob.I:96_(Haydn,_Joseph)",
+    "source": "IMSLP work page"
+   }
+  ],
+  "pitfalls": [],
+  "sources": [
+   {
+    "title": "Victoria Symphony, principal oboe, 2023",
+    "url": "https://victoriasymphony.ca/wp-content/uploads/2023/03/Principal-Oboe-repertoire-list.pdf"
+   }
+  ],
+  "unverified": [],
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "mozart-41-finale",
+  "composer": "Wolfgang Amadeus Mozart",
+  "work": "Symphony No. 41 in C major, K. 551 (Jupiter)",
+  "year": 1788,
+  "instrument": "oboe",
+  "movement": "IV. Molto allegro",
+  "part": "Oboe 1",
+  "location": "mm. 9-35",
+  "tempo": "Molto allegro",
+  "key": "C major",
+  "meter": "2/2",
+  "skills": [
+   "articulation",
+   "finger technique",
+   "rhythm"
+  ],
+  "context": "The winds take part in the finale's fast exchange of themes, where long notes and quick figures alternate.",
+  "focus": [
+   "Keep long notes from delaying the quick ones",
+   "Aim for clarity over power",
+   "Feel the bar in two"
+  ],
+  "recordings": [
+   {
+    "performers": "Berlin Philharmonic / Karajan",
+    "url": "https://www.youtube.com/watch?v=AVndcOyh5Ic",
+    "year": 1978,
+    "spotifyUrl": "https://open.spotify.com/track/3MZHYUyWrUjeuqREQYdVEi"
+   },
+   {
+    "performers": "Concertgebouw Orchestra / Krips",
+    "url": "https://www.youtube.com/watch?v=tsWw__IZJ98",
+    "year": 1972,
+    "spotifyUrl": "https://open.spotify.com/track/1BsrY6IsrKSfNDvFCraT16"
+   }
+  ],
+  "frequency": "common",
+  "listCount": 1,
+  "music": [
+   {
+    "kind": "part",
+    "label": "Oboe 1 and 2 part",
+    "url": "https://imslp.org/wiki/Symphony_No.41_in_C_major,_K.551_(Mozart,_Wolfgang_Amadeus)",
+    "imslp": "51181",
+    "source": "Breitkopf & Härtel",
+    "rights": "Public domain (IMSLP listing)",
+    "fileUrl": "https://imslp.org/images/8/87/PMLP01573-Mozart-K551.Oboe.pdf"
+   },
+   {
+    "kind": "score",
+    "label": "Full scores on IMSLP",
+    "url": "https://imslp.org/wiki/Symphony_No.41_in_C_major,_K.551_(Mozart,_Wolfgang_Amadeus)",
+    "source": "IMSLP work page"
+   }
+  ],
+  "pitfalls": [],
+  "sources": [
+   {
+    "title": "Amarillo Symphony, principal oboe, 2026",
+    "url": "https://www.amarillosymphony.org/wp-content/uploads/2025/12/Principal-Oboe-Audition-Excerpts-January-2026.pdf"
+   },
+   {
+    "title": "orchestraexcerpts.com oboe list",
+    "url": "http://orchestraexcerpts.com/oboe/"
+   }
+  ],
+  "checked": "2026-12-27",
+  "unverified": []
+ },
+ {
+  "id": "schubert-8-andante",
+  "composer": "Franz Schubert",
+  "work": "Symphony No. 8 in B minor, D. 759 (Unfinished)",
+  "year": 1822,
+  "instrument": "oboe",
+  "movement": "II. Andante con moto",
+  "part": "Oboe 1",
+  "location": "mm. 84-111",
+  "tempo": "Andante con moto",
+  "key": "E major",
+  "meter": "3/8",
+  "skills": [
+   "long phrases",
+   "soft dynamics",
+   "legato line"
+  ],
+  "context": "The clarinet sings a long solo over quiet syncopated strings, and the oboe answers with the same melody.",
+  "focus": [
+   "Listen to the clarinet's timing and continue it",
+   "Keep the softest dynamic full of air",
+   "Sit calmly above the off-beat strings"
+  ],
+  "recordings": [
+   {
+    "performers": "Vienna Philharmonic / Carlos Kleiber",
+    "url": "https://www.youtube.com/watch?v=G1eJxal5pZw",
+    "year": 1979,
+    "spotifyUrl": "https://open.spotify.com/track/6FzntMpL6K5MzGG3wgOF6y"
+   },
+   {
+    "performers": "Vienna Philharmonic / Abbado",
+    "url": "https://www.youtube.com/watch?v=XQMnVCHEoNY",
+    "spotifyUrl": "https://open.spotify.com/track/7GNeyHGHTyyLfXw2gI4kYm"
+   }
+  ],
+  "frequency": "occasional",
+  "listCount": 1,
+  "music": [
+   {
+    "kind": "part",
+    "label": "Oboe 1 and 2 part",
+    "url": "https://imslp.org/wiki/Symphony_No.8,_D.759_(Schubert,_Franz)",
+    "imslp": "36143",
+    "source": "Breitkopf & Härtel, ca. 1890, reprinted by Kalmus",
+    "rights": "Public domain (IMSLP listing)",
+    "fileUrl": "https://imslp.org/images/2/2b/PMLP05477-Schubert-Sym8.Oboe.pdf"
+   },
+   {
+    "kind": "score",
+    "label": "Full score",
+    "url": "https://imslp.org/wiki/Symphony_No.8,_D.759_(Schubert,_Franz)",
+    "imslp": "73284",
+    "source": "Breitkopf & Härtel, 1885",
+    "rights": "Public domain (IMSLP listing)",
+    "fileUrl": "https://imslp.org/images/2/20/PMLP05477-FS8.pdf"
+   }
+  ],
+  "pitfalls": [],
+  "sources": [
+   {
+    "title": "Victoria Symphony, principal oboe, 2023",
+    "url": "https://victoriasymphony.ca/wp-content/uploads/2023/03/Principal-Oboe-repertoire-list.pdf"
+   }
+  ],
+  "unverified": [],
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "schubert-9-andante",
+  "composer": "Franz Schubert",
+  "work": "Symphony No. 9 in C major, D. 944 (Great)",
+  "year": 1828,
+  "instrument": "oboe",
+  "movement": "II. Andante con moto",
+  "part": "Oboe 1",
+  "location": "m. 8 to rehearsal A",
+  "tempo": "Andante con moto",
+  "key": "A minor",
+  "meter": "2/4",
+  "skills": [
+   "rhythm",
+   "articulation",
+   "legato line"
+  ],
+  "context": "A walking march in the strings, over which the oboe plays a tune that is part song, part soldier's step.",
+  "focus": [
+   "Keep the march steady from first note to last",
+   "Separate short and long notes clearly",
+   "Turn to the major with a change of color, not of tempo"
+  ],
+  "recordings": [
+   {
+    "performers": "Cleveland Orchestra / Szell",
+    "url": "https://www.youtube.com/watch?v=s2vvn24wt-o",
+    "year": 1971
+   },
+   {
+    "performers": "Vienna Philharmonic / Kertész",
+    "url": "https://www.youtube.com/watch?v=X_F_Y4xSYVM",
+    "year": 1964
+   }
+  ],
+  "frequency": "common",
+  "listCount": 2,
+  "music": [
+   {
+    "kind": "part",
+    "label": "Oboe 1 and 2 part",
+    "url": "https://imslp.org/wiki/Symphony_No.9,_D.944_(Schubert,_Franz)",
+    "imslp": "36132",
+    "source": "Breitkopf & Härtel, ca. 1890",
+    "rights": "Public domain (IMSLP listing)",
+    "fileUrl": "https://imslp.org/images/9/95/PMLP25384-Schubert-Sym9.Oboe.pdf"
+   },
+   {
+    "kind": "score",
+    "label": "Full score",
+    "url": "https://imslp.org/wiki/Symphony_No.9,_D.944_(Schubert,_Franz)",
+    "imslp": "109708",
+    "source": "First edition, Breitkopf & Härtel, 1850",
+    "rights": "Public domain (IMSLP listing)",
+    "fileUrl": "https://imslp.org/images/1/1d/PMLP25384-FSchubert_Symphony_No.9%2C_D.944_fs.pdf"
+   }
+  ],
+  "pitfalls": [],
+  "sources": [
+   {
+    "title": "Verbier Festival Orchestra, 2024",
+    "url": "https://www.verbierfestival.com/app/uploads/2023/10/VFO-Oboe-English-Horn-Excerpts-Verbier-Festival-Orchestra-2024.pdf"
+   },
+   {
+    "title": "Gävle Symphony Orchestra, oboe, 2022",
+    "url": "https://www.gavlesymfoniorkester.se/contentassets/912ec4e677c14cd89fc7e307ec8b4add/oboe-2022-excerpts.pdf"
+   },
+   {
+    "title": "orchestraexcerpts.com oboe list",
+    "url": "http://orchestraexcerpts.com/oboe/"
+   }
+  ],
+  "unverified": [],
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "schumann-2-adagio",
+  "composer": "Robert Schumann",
+  "work": "Symphony No. 2 in C major, Op. 61",
+  "year": 1846,
+  "instrument": "oboe",
+  "movement": "III. Adagio espressivo",
+  "part": "Oboe 1",
+  "location": "mm. 8-19",
+  "tempo": "Adagio espressivo",
+  "key": "C minor",
+  "meter": "2/4",
+  "skills": [
+   "long phrases",
+   "legato line",
+   "colour",
+   "intonation"
+  ],
+  "context": "The violins begin a deeply sad melody, and the oboe repeats it as a solo before the bassoon joins.",
+  "focus": [
+   "Connect wide intervals with steady air",
+   "Do not let the off-beat accompaniment pull you around",
+   "Give each repeated sigh a slightly different weight"
+  ],
+  "recordings": [
+   {
+    "performers": "Vienna Philharmonic / Bernstein, live",
+    "url": "https://www.youtube.com/watch?v=K2k4zJKs45E",
+    "year": 1986,
+    "spotifyUrl": "https://open.spotify.com/track/6o2Bg69QaMiWB9HMFNU6x4"
+   },
+   {
+    "performers": "Cleveland Orchestra / Szell",
+    "url": "https://www.youtube.com/watch?v=xm8HAJ1Uvr8",
+    "year": 1960
+   }
+  ],
+  "frequency": "common",
+  "listCount": 1,
+  "music": [
+   {
+    "kind": "part",
+    "label": "Oboe 1 and 2 part",
+    "url": "https://imslp.org/wiki/Symphony_No.2,_Op.61_(Schumann,_Robert)",
+    "imslp": "39195",
+    "source": "Breitkopf & Härtel, ca. 1890",
+    "rights": "Public domain (IMSLP listing)",
+    "fileUrl": "https://imslp.org/images/c/c3/PMLP10836-Schumann-Op061.Oboe.pdf"
+   },
+   {
+    "kind": "score",
+    "label": "Full scores on IMSLP",
+    "url": "https://imslp.org/wiki/Symphony_No.2,_Op.61_(Schumann,_Robert)",
+    "source": "IMSLP work page"
+   }
+  ],
+  "pitfalls": [],
+  "sources": [
+   {
+    "title": "New England Conservatory, oboe / English horn",
+    "url": "https://necmusic.edu/wp-content/uploads/2025/03/OboeEnglish-Horn.pdf"
+   },
+   {
+    "title": "orchestraexcerpts.com oboe list",
+    "url": "http://orchestraexcerpts.com/oboe/"
+   }
+  ],
+  "unverified": [],
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "mahler-das-lied-der-einsame",
+  "composer": "Gustav Mahler",
+  "work": "Das Lied von der Erde",
+  "year": 1909,
+  "instrument": "oboe",
+  "movement": "II. Der Einsame im Herbst",
+  "part": "Oboe 1",
+  "location": "m. 3 to 1 bar after rehearsal 3",
+  "tempo": "Etwas schleichend. Ermüdet",
+  "key": "D minor",
+  "skills": [
+   "long phrases",
+   "soft dynamics",
+   "legato line",
+   "colour"
+  ],
+  "context": "Muted violins wander in even eighth notes like autumn mist, and the oboe sings the loneliness of the poem before the voice enters.",
+  "focus": [
+   "Stay tired and plain, as Mahler asks",
+   "Keep long notes from going flat at soft dynamics",
+   "Follow the wandering violins, which set the pulse"
+  ],
+  "recordings": [
+   {
+    "performers": "Philharmonia Orchestra / Klemperer, with Christa Ludwig",
+    "url": "https://www.youtube.com/watch?v=js-QuSX9yC4",
+    "year": 1967,
+    "spotifyUrl": "https://open.spotify.com/track/7p7LTwG0CvTYBuWYp7gzzN"
+   },
+   {
+    "performers": "Israel Philharmonic / Bernstein, with Christa Ludwig",
+    "url": "https://www.youtube.com/watch?v=bk8LKvIFoKM",
+    "year": 1974,
+    "note": "The same singer with another conductor"
+   }
+  ],
+  "frequency": "common",
+  "listCount": 2,
+  "music": [
+   {
+    "kind": "part",
+    "label": "Oboe 1 part",
+    "url": "https://imslp.org/wiki/Das_Lied_von_der_Erde_(Mahler,_Gustav)",
+    "imslp": "962026",
+    "source": "Universal Edition, 1912, reprinted by Kalmus",
+    "rights": "Public domain (IMSLP listing)",
+    "fileUrl": "https://imslp.org/images/c/ce/PMLP47886-Mahler-LiedvdErde.Oboe1.pdf"
+   },
+   {
+    "kind": "score",
+    "label": "Full score",
+    "url": "https://imslp.org/wiki/Das_Lied_von_der_Erde_(Mahler,_Gustav)",
+    "imslp": "20582",
+    "source": "Universal Edition, 1912",
+    "rights": "Public domain (IMSLP listing)",
+    "fileUrl": "https://imslp.org/images/6/65/PMLP47886-Mahler_-_Das_Lied_von_der_Erde_%28orch._score%29.pdf"
+   },
+   {
+    "kind": "reduction",
+    "label": "Vocal score (Wöss)",
+    "url": "https://imslp.org/wiki/Das_Lied_von_der_Erde_(Mahler,_Gustav)",
+    "imslp": "20579",
+    "source": "Universal Edition, 1911",
+    "rights": "Public domain (IMSLP listing)",
+    "fileUrl": "https://imslp.org/images/e/ef/PMLP47886-Mahler_-_Das_Lied_von_der_Erde_%28vocal_score%29.pdf"
+   }
+  ],
+  "pitfalls": [],
+  "sources": [
+   {
+    "title": "Boston Symphony, associate principal oboe, 2026",
+    "url": "https://cdn.bso.org/uploads/000-Associate-Principal-Oboe-FINAL_2026-02-04-205229_vqcj.pdf"
+   },
+   {
+    "title": "Greenville Symphony, principal oboe, 2026",
+    "url": "https://www.greenvillesymphony.org/wp-content/uploads/2026/03/2026-Principal-Oboe-Audition-Rep-List.pdf"
+   },
+   {
+    "title": "orchestraexcerpts.com oboe list",
+    "url": "http://orchestraexcerpts.com/oboe/"
+   }
+  ],
+  "checked": "2026-12-27",
+  "unverified": []
+ },
+ {
+  "id": "dvorak-cello-concerto-adagio",
+  "composer": "Antonín Dvořák",
+  "work": "Cello Concerto in B minor, Op. 104",
+  "year": 1895,
+  "instrument": "oboe",
+  "movement": "II. Adagio ma non troppo",
+  "part": "Oboe 2",
+  "location": "mm. 1-9",
+  "tempo": "Adagio ma non troppo",
+  "key": "G major",
+  "meter": "3/4",
+  "skills": [
+   "low register",
+   "soft dynamics",
+   "intonation"
+  ],
+  "context": "A small wind choir opens the slow movement. This is a standard test for second oboe, because the part sits low and must stay quiet.",
+  "focus": [
+   "Prepare a reed that speaks softly in the low register",
+   "Blend under the clarinet instead of leading",
+   "Tune the chord notes, especially thirds"
+  ],
+  "recordings": [
+   {
+    "performers": "Berlin Philharmonic / Karajan, with Mstislav Rostropovich",
+    "url": "https://www.youtube.com/watch?v=hyAMvctMEbI",
+    "year": 1969,
+    "note": "The wind opening is the first thing on the track",
+    "spotifyUrl": "https://open.spotify.com/track/3UIRoNPJdpPtWzYASEaPhs"
+   }
+  ],
+  "frequency": "common",
+  "listCount": 3,
+  "music": [
+   {
+    "kind": "part",
+    "label": "Oboe 2 part",
+    "url": "https://imslp.org/wiki/Cello_Concerto,_Op.104_(Dvořák,_Antonín)",
+    "imslp": "32076",
+    "source": "Simrock, 1896",
+    "rights": "Public domain (IMSLP listing)",
+    "fileUrl": "https://imslp.org/images/a/a6/PMLP14438-Oboe_II.pdf"
+   },
+   {
+    "kind": "score",
+    "label": "Full scores on IMSLP",
+    "url": "https://imslp.org/wiki/Cello_Concerto,_Op.104_(Dvořák,_Antonín)",
+    "source": "IMSLP work page"
+   }
+  ],
+  "pitfalls": [],
+  "sources": [
+   {
+    "title": "Colorado Springs Philharmonic, associate principal / English horn, 2024",
+    "url": "https://csphilharmonic.org/wp-content/uploads/2024/03/Associate-Principal-Oboe-II-English-Horn-Audition-Repertoire-2024.pdf"
+   },
+   {
+    "title": "HKSL oboe / English horn list, 2025",
+    "url": "https://hksl.org/wp-content/uploads/2025/12/2025_Oboe-English-Horn_list.pdf"
+   },
+   {
+    "title": "University of Melbourne, oboe / cor anglais, 2024",
+    "url": "https://finearts-music.unimelb.edu.au/__data/assets/pdf_file/0018/411147/2024Oboe-and-CA_FINAL.pdf"
+   }
+  ],
+  "checked": "2026-12-27",
+  "unverified": []
+ },
+ {
+  "id": "berlioz-roman-carnival",
+  "composer": "Hector Berlioz",
+  "work": "Roman Carnival Overture, Op. 9",
+  "year": 1844,
+  "instrument": "english horn",
+  "name": "Andante solo",
+  "part": "English horn",
+  "location": "14 bars before rehearsal 1 to 3 bars after rehearsal 1",
+  "tempo": "Andante sostenuto",
+  "key": "C major",
+  "meter": "3/4",
+  "skills": [
+   "long phrases",
+   "legato line",
+   "colour"
+  ],
+  "context": "The brilliant opening breaks off and the English horn sings a love melody that Berlioz took from his opera Benvenuto Cellini.",
+  "focus": [
+   "Sing it as an opera aria",
+   "Lead each phrase to its top note and relax afterwards",
+   "Keep the sound full in the middle register"
+  ],
+  "recordings": [
+   {
+    "performers": "London Symphony / Colin Davis",
+    "url": "https://www.youtube.com/watch?v=XWMnhFqZbmY",
+    "year": 1966,
+    "spotifyUrl": "https://open.spotify.com/track/4UzYXluP417qODFzeQNGNH",
+    "spotifyUnconfirmed": true
+   },
+   {
+    "performers": "Staatskapelle Dresden / Colin Davis",
+    "url": "https://www.youtube.com/watch?v=b4LOsojjUT0",
+    "year": 1998,
+    "spotifyUrl": "https://open.spotify.com/track/2Ejxhg58lmlrBRqmXrKg6t"
+   }
+  ],
+  "frequency": "core",
+  "listCount": 4,
+  "music": [
+   {
+    "kind": "part",
+    "label": "Oboe and English horn part",
+    "url": "https://imslp.org/wiki/Le_carnaval_romain,_H_95_(Berlioz,_Hector)",
+    "imslp": "47167",
+    "source": "Breitkopf & Härtel, ca. 1910, reprinted by Kalmus",
+    "rights": "Public domain (IMSLP listing)",
+    "fileUrl": "https://imslp.org/images/9/9e/PMLP27827-Berlioz-RomanCarnivalOv.Oboe.pdf"
+   },
+   {
+    "kind": "score",
+    "label": "Full score with measure numbers",
+    "url": "https://imslp.org/wiki/Le_carnaval_romain,_H_95_(Berlioz,_Hector)",
+    "imslp": "11357",
+    "source": "Breitkopf & Härtel, 1901",
+    "rights": "Public domain (IMSLP listing)",
+    "fileUrl": "https://imslp.org/images/a/aa/Berlioz_-_Roman_Carnival_Overture.pdf"
+   }
+  ],
+  "pitfalls": [],
+  "sources": [
+   {
+    "title": "Colorado Springs Philharmonic, associate principal / English horn, 2024",
+    "url": "https://csphilharmonic.org/wp-content/uploads/2024/03/Associate-Principal-Oboe-II-English-Horn-Audition-Repertoire-2024.pdf"
+   },
+   {
+    "title": "HKSL oboe / English horn list, 2025",
+    "url": "https://hksl.org/wp-content/uploads/2025/12/2025_Oboe-English-Horn_list.pdf"
+   },
+   {
+    "title": "Verbier Festival Orchestra, 2024",
+    "url": "https://www.verbierfestival.com/app/uploads/2023/10/VFO-Oboe-English-Horn-Excerpts-Verbier-Festival-Orchestra-2024.pdf"
+   },
+   {
+    "title": "New England Conservatory, oboe / English horn",
+    "url": "https://necmusic.edu/wp-content/uploads/2025/03/OboeEnglish-Horn.pdf"
+   },
+   {
+    "title": "orchestraexcerpts.com oboe list",
+    "url": "http://orchestraexcerpts.com/oboe/"
+   }
+  ],
+  "unverified": [],
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "dvorak-9-largo",
+  "composer": "Antonín Dvořák",
+  "work": "Symphony No. 9 in E minor, Op. 95 (From the New World)",
+  "year": 1893,
+  "instrument": "english horn",
+  "movement": "II. Largo",
+  "name": "Opening solo",
+  "part": "English horn",
+  "location": "mm. 7-18",
+  "tempo": "Largo",
+  "key": "D-flat major",
+  "meter": "4/4",
+  "skills": [
+   "legato line",
+   "soft dynamics",
+   "intonation",
+   "colour"
+  ],
+  "context": "After solemn brass chords, the English horn plays the best-known solo written for it, over muted strings.",
+  "focus": [
+   "Keep it simple; the tune does the work",
+   "Hold the dotted rhythm calm and exact",
+   "Start the first note from silence without a bump"
+  ],
+  "recordings": [
+   {
+    "performers": "Berlin Philharmonic / Abbado",
+    "url": "https://www.youtube.com/watch?v=acurczH-Yt8",
+    "year": 1998,
+    "spotifyUrl": "https://open.spotify.com/track/60rloMvY0lmWqhuT4wPpg0"
+   }
+  ],
+  "frequency": "core",
+  "listCount": 3,
+  "music": [
+   {
+    "kind": "part",
+    "label": "Oboe 2 and English horn part",
+    "url": "https://imslp.org/wiki/Symphony_No.9,_Op.95_(Dvořák,_Antonín)",
+    "imslp": "27735",
+    "source": "IMSLP scan",
+    "rights": "Public domain (IMSLP listing)",
+    "fileUrl": "https://imslp.org/images/5/5e/PMLP08710-Dvorak_-_Symphony_No._9_%28oboe_2_and_eh%29.pdf"
+   },
+   {
+    "kind": "score",
+    "label": "Full score",
+    "url": "https://imslp.org/wiki/Symphony_No.9,_Op.95_(Dvořák,_Antonín)",
+    "imslp": "405834",
+    "source": "First edition, Simrock, in a Dover reprint",
+    "rights": "Public domain (IMSLP listing)",
+    "fileUrl": "https://imslp.org/images/4/42/PMLP08710-DvorakSymph9.pdf"
+   }
+  ],
+  "pitfalls": [],
+  "sources": [
+   {
+    "title": "Colorado Springs Philharmonic, associate principal / English horn, 2024",
+    "url": "https://csphilharmonic.org/wp-content/uploads/2024/03/Associate-Principal-Oboe-II-English-Horn-Audition-Repertoire-2024.pdf"
+   },
+   {
+    "title": "Verbier Festival Orchestra, 2024",
+    "url": "https://www.verbierfestival.com/app/uploads/2023/10/VFO-Oboe-English-Horn-Excerpts-Verbier-Festival-Orchestra-2024.pdf"
+   },
+   {
+    "title": "New England Conservatory, oboe / English horn",
+    "url": "https://necmusic.edu/wp-content/uploads/2025/03/OboeEnglish-Horn.pdf"
+   },
+   {
+    "title": "orchestraexcerpts.com oboe list",
+    "url": "http://orchestraexcerpts.com/oboe/"
+   }
+  ],
+  "unverified": [],
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "rossini-william-tell",
+  "composer": "Gioachino Rossini",
+  "work": "Overture to William Tell",
+  "year": 1829,
+  "instrument": "english horn",
+  "movement": "Overture",
+  "name": "Ranz des vaches",
+  "part": "English horn",
+  "location": "Andante, from the solo to the change of key",
+  "tempo": "Andante",
+  "key": "G major",
+  "meter": "3/8",
+  "skills": [
+   "legato line",
+   "rhythm",
+   "colour"
+  ],
+  "context": "After the storm, the English horn plays a Swiss herdsman's call while the flute decorates it from above.",
+  "focus": [
+   "Keep the triplets relaxed and even",
+   "Leave space for the flute",
+   "Think outdoors: open sound, no hurry"
+  ],
+  "recordings": [
+   {
+    "performers": "Chamber Orchestra of Europe / Abbado",
+    "url": "https://www.youtube.com/watch?v=MbRuck5kTCM",
+    "year": 1991,
+    "spotifyUrl": "https://open.spotify.com/track/0NTSHo2YsLKtT1vZgNjIJl"
+   },
+   {
+    "performers": "Chicago Symphony / Reiner",
+    "url": "https://www.youtube.com/watch?v=Kt3Wn94Z0yk",
+    "year": 1959,
+    "spotifyUrl": "https://open.spotify.com/track/085QLVzFJjX6ypE2mXWBWf"
+   }
+  ],
+  "frequency": "core",
+  "listCount": 3,
+  "music": [
+   {
+    "kind": "part",
+    "label": "Oboe 2 and English horn part (whole opera)",
+    "url": "https://imslp.org/wiki/Guillaume_Tell_(Rossini,_Gioacchino)",
+    "imslp": "686653",
+    "source": "Ricordi, reprinted by Kalmus",
+    "rights": "Public domain (IMSLP listing)",
+    "fileUrl": "https://imslp.org/images/a/ab/PMLP7234-05._Oboe_2%2C_EH.pdf"
+   },
+   {
+    "kind": "score",
+    "label": "Full score of the overture",
+    "url": "https://imslp.org/wiki/Guillaume_Tell_(Rossini,_Gioacchino)",
+    "imslp": "33461",
+    "source": "Breitkopf & Härtel, 1899",
+    "rights": "Public domain (IMSLP listing)",
+    "fileUrl": "https://imslp.org/images/6/6d/PMLP07234-Rossini_-_Guillaume_Tell_Overture_%28full_score%29.pdf"
+   }
+  ],
+  "pitfalls": [],
+  "sources": [
+   {
+    "title": "Colorado Springs Philharmonic, associate principal / English horn, 2024",
+    "url": "https://csphilharmonic.org/wp-content/uploads/2024/03/Associate-Principal-Oboe-II-English-Horn-Audition-Repertoire-2024.pdf"
+   },
+   {
+    "title": "HKSL oboe / English horn list, 2025",
+    "url": "https://hksl.org/wp-content/uploads/2025/12/2025_Oboe-English-Horn_list.pdf"
+   },
+   {
+    "title": "Irish National Opera Orchestra, 2026",
+    "url": "https://www.irishnationalopera.ie/content/files/INO-Orchestra-Auditions-2026.pdf"
+   }
+  ],
+  "unverified": [],
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "ravel-piano-concerto-adagio",
+  "composer": "Maurice Ravel",
+  "work": "Piano Concerto in G major, M. 83",
+  "year": 1931,
+  "instrument": "english horn",
+  "movement": "II. Adagio assai",
+  "part": "English horn",
+  "location": "Rehearsal 6 to 9",
+  "tempo": "Adagio assai",
+  "key": "E major",
+  "meter": "3/4",
+  "skills": [
+   "long phrases",
+   "soft dynamics",
+   "endurance",
+   "intonation"
+  ],
+  "context": "The piano's long opening melody comes back in the English horn, while the piano weaves fine figures around it.",
+  "focus": [
+   "The line is long: plan air for the whole page",
+   "Play as the soloist, with the piano as accompanist",
+   "Keep the slow three-beat pulse"
+  ],
+  "recordings": [
+   {
+    "performers": "Cleveland Orchestra / Boulez, with Krystian Zimerman",
+    "url": "https://www.youtube.com/watch?v=W1hyEjZros8",
+    "year": 1998,
+    "spotifyUrl": "https://open.spotify.com/track/4ju98rvX917EwXLKLnRbQ2"
+   },
+   {
+    "performers": "Berlin Philharmonic / Abbado, with Martha Argerich",
+    "url": "https://www.youtube.com/watch?v=A0fFZndqh20",
+    "year": 1967,
+    "spotifyUrl": "https://open.spotify.com/track/6IHuNNkCtCYn9ny4FmSMob"
+   }
+  ],
+  "frequency": "common",
+  "listCount": 2,
+  "music": [
+   {
+    "kind": "part",
+    "label": "English horn part",
+    "url": "https://imslp.org/wiki/Piano_Concerto_in_G_major,_M.83_(Ravel,_Maurice)",
+    "imslp": "31154",
+    "source": "Typeset by Doug Addy from the 1932 Durand edition",
+    "rights": "Typesetting CC BY-SA 3.0. Still under copyright in the US until January 1, 2028; public domain in Canada and the EU (IMSLP listing). Link only."
+   },
+   {
+    "kind": "score",
+    "label": "Full score",
+    "url": "https://imslp.org/wiki/Piano_Concerto_in_G_major,_M.83_(Ravel,_Maurice)",
+    "imslp": "01579",
+    "source": "Durand, 1932",
+    "rights": "Still under copyright in the US until January 1, 2028; public domain in Canada and the EU (IMSLP listing). Link only."
+   },
+   {
+    "kind": "reduction",
+    "label": "Two-piano reduction (Garban)",
+    "url": "https://imslp.org/wiki/Piano_Concerto_in_G_major,_M.83_(Ravel,_Maurice)",
+    "imslp": "36787",
+    "source": "Durand, 1932",
+    "rights": "Still under copyright in the US and EU (IMSLP listing). Link only."
+   }
+  ],
+  "pitfalls": [],
+  "sources": [
+   {
+    "title": "HKSL oboe / English horn list, 2025",
+    "url": "https://hksl.org/wp-content/uploads/2025/12/2025_Oboe-English-Horn_list.pdf"
+   },
+   {
+    "title": "Boston University, oboe",
+    "url": "https://www.bu.edu/cfa/files/2024/07/02-Oboe.pdf"
+   }
+  ],
+  "checked": "2026-12-27",
+  "unverified": []
+ },
+ {
+  "id": "berlioz-symphonie-fantastique-scene-aux-champs",
+  "composer": "Hector Berlioz",
+  "work": "Symphonie fantastique, Op. 14",
+  "year": 1830,
+  "instrument": "english horn",
+  "movement": "III. Scène aux champs",
+  "name": "Shepherds' duet",
+  "part": "English horn, with offstage oboe",
+  "location": "mm. 1-20",
+  "tempo": "Adagio",
+  "key": "F major",
+  "meter": "6/8",
+  "skills": [
+   "colour",
+   "intonation",
+   "rhythm"
+  ],
+  "context": "Two shepherds call to each other across the fields: the English horn on stage and an oboe behind the scenes. At the end of the movement the English horn calls again and nobody answers.",
+  "focus": [
+   "Match pitch with a player you cannot see",
+   "Leave the silences their full length",
+   "Treat each answer as a real reply"
+  ],
+  "recordings": [
+   {
+    "performers": "Vienna Philharmonic / Colin Davis",
+    "url": "https://www.youtube.com/watch?v=rzqQlg1dfEU",
+    "year": 1991
+   }
+  ],
+  "frequency": "common",
+  "listCount": 0,
+  "music": [
+   {
+    "kind": "part",
+    "label": "Oboe 2 and English horn part",
+    "url": "https://imslp.org/wiki/Symphonie_fantastique,_H_48_(Berlioz,_Hector)",
+    "imslp": "965884",
+    "source": "Breitkopf & Härtel, 1900, reprinted by Kalmus",
+    "rights": "Public domain (IMSLP listing)",
+    "fileUrl": "https://imslp.org/images/7/77/PMLP3653-Berlioz-SymFantastique.Ob2.pdf"
+   },
+   {
+    "kind": "part",
+    "label": "Oboe 1 part (the offstage answers)",
+    "url": "https://imslp.org/wiki/Symphonie_fantastique,_H_48_(Berlioz,_Hector)",
+    "imslp": "965883",
+    "source": "Breitkopf & Härtel, 1900, reprinted by Kalmus",
+    "rights": "Public domain (IMSLP listing)",
+    "fileUrl": "https://imslp.org/images/6/62/PMLP3653-Berlioz-SymFantastique.Ob1.pdf"
+   },
+   {
+    "kind": "score",
+    "label": "Full score",
+    "url": "https://imslp.org/wiki/Symphonie_fantastique,_H_48_(Berlioz,_Hector)",
+    "imslp": "24830",
+    "source": "Breitkopf & Härtel, 1900",
+    "rights": "Public domain (IMSLP listing)",
+    "fileUrl": "https://imslp.org/images/e/e8/PMLP03653-berlioz_symphonie_fantastique.pdf"
+   }
+  ],
+  "pitfalls": [],
+  "sources": [
+   {
+    "title": "orchestraexcerpts.com oboe list",
+    "url": "http://orchestraexcerpts.com/oboe/"
+   }
+  ],
+  "checked": "2026-12-27",
+  "unverified": []
+ },
+ {
+  "id": "sibelius-swan-of-tuonela",
+  "composer": "Jean Sibelius",
+  "work": "The Swan of Tuonela, Op. 22 No. 2",
+  "year": 1895,
+  "instrument": "english horn",
+  "part": "English horn",
+  "location": "mm. 5-32",
+  "tempo": "Andante molto sostenuto",
+  "key": "A minor",
+  "meter": "9/4",
+  "skills": [
+   "long phrases",
+   "endurance",
+   "colour",
+   "soft dynamics"
+  ],
+  "context": "The English horn is the swan gliding on the river of the dead. The piece is close to a concerto for the instrument.",
+  "focus": [
+   "Keep slow time inside long bars by feeling three groups of three",
+   "Let phrases rise and fall without breaks",
+   "Save endurance for the whole work"
+  ],
+  "recordings": [
+   {
+    "performers": "Berlin Philharmonic / Karajan",
+    "url": "https://www.youtube.com/watch?v=_t_5uC_Li8M",
+    "oboist": "Gerhard Stempnik",
+    "year": 1965,
+    "note": "The soloist is credited by name",
+    "spotifyUrl": "https://open.spotify.com/track/11aTC5F1IMLOeZWHwJPTFt"
+   }
+  ],
+  "frequency": "occasional",
+  "listCount": 1,
+  "music": [
+   {
+    "kind": "part",
+    "label": "English horn part",
+    "url": "https://imslp.org/wiki/The_Swan_of_Tuonela,_Op.22_No.2_(Sibelius,_Jean)",
+    "imslp": "31216",
+    "source": "Breitkopf & Härtel, 1901",
+    "rights": "Public domain in the US and Canada; still under copyright in the EU and other life+70 countries (IMSLP listing)",
+    "fileUrl": "https://imslp.org/wiki/File:PMLP38343-Sibelius_-_Swan_of_Tuonela_(english_horn_part).pdf"
+   },
+   {
+    "kind": "score",
+    "label": "Full score",
+    "url": "https://imslp.org/wiki/The_Swan_of_Tuonela,_Op.22_No.2_(Sibelius,_Jean)",
+    "imslp": "255071",
+    "source": "Breitkopf & Härtel, 1901",
+    "rights": "Public domain in the US and Canada; still under copyright in the EU and other life+70 countries (IMSLP listing)"
+   },
+   {
+    "kind": "reduction",
+    "label": "Piano reduction (Taubmann)",
+    "url": "https://imslp.org/wiki/The_Swan_of_Tuonela,_Op.22_No.2_(Sibelius,_Jean)",
+    "imslp": "15962",
+    "source": "Breitkopf & Härtel, 1907",
+    "rights": "Public domain in the US and Canada; still under copyright in the EU and other life+70 countries (IMSLP listing)"
+   }
+  ],
+  "pitfalls": [],
+  "sources": [
+   {
+    "title": "University of Melbourne, oboe / cor anglais, 2024",
+    "url": "https://finearts-music.unimelb.edu.au/__data/assets/pdf_file/0018/411147/2024Oboe-and-CA_FINAL.pdf"
+   }
+  ],
+  "checked": "2026-12-27",
+  "unverified": []
+ },
+ {
+  "id": "wagner-tristan-shepherd",
+  "composer": "Richard Wagner",
+  "work": "Tristan und Isolde",
+  "year": 1859,
+  "instrument": "english horn",
+  "movement": "Act III, Scene 1",
+  "name": "Shepherd's tune",
+  "part": "English horn",
+  "location": "Act III, Scene 1, unaccompanied solo",
+  "skills": [
+   "long phrases",
+   "colour",
+   "endurance",
+   "intonation"
+  ],
+  "context": "A shepherd plays a mournful tune while Tristan lies wounded. The English horn is completely alone for several minutes.",
+  "focus": [
+   "Hold the listener without any accompaniment",
+   "Plan tempo changes and pauses as one long arc",
+   "Check pitch at the start and the end"
+  ],
+  "recordings": [
+   {
+    "performers": "Staatskapelle Dresden / Carlos Kleiber",
+    "url": "https://www.youtube.com/watch?v=LFtVgPdkJyY",
+    "year": 1982,
+    "note": "From a famous complete recording of the opera",
+    "spotifyUrl": "https://open.spotify.com/track/60CkgfOAYc0bYCqZfZ1j6K",
+    "spotifyStart": 0
+   }
+  ],
+  "frequency": "occasional",
+  "listCount": 1,
+  "music": [
+   {
+    "kind": "part",
+    "label": "English horn part",
+    "url": "https://imslp.org/wiki/Tristan_und_Isolde,_WWV_90_(Wagner,_Richard)",
+    "imslp": "965961",
+    "source": "IMSLP scan, edition not stated",
+    "rights": "Not confirmed: IMSLP hosts it, but its rights line could not be read",
+    "fileUrl": "https://imslp.org/images/b/b6/PMLP3546-Wagner-WWV090.englishhorn.pdf"
+   },
+   {
+    "kind": "score",
+    "label": "Full score",
+    "url": "https://imslp.org/wiki/Tristan_und_Isolde,_WWV_90_(Wagner,_Richard)",
+    "imslp": "66167",
+    "source": "Breitkopf & Härtel, 1860, reprinted by Kalmus",
+    "rights": "Public domain (IMSLP listing)",
+    "fileUrl": "https://imslp.org/images/7/77/PMLP03546-Wagner-WWV090.pdf"
+   }
+  ],
+  "pitfalls": [],
+  "sources": [
+   {
+    "title": "Irish National Opera Orchestra, 2026",
+    "url": "https://www.irishnationalopera.ie/content/files/INO-Orchestra-Auditions-2026.pdf"
+   }
+  ],
+  "unverified": [
+   "rights status of the English horn part"
+  ],
+  "checked": "2026-12-27"
+ }
+]
