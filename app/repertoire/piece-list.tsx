@@ -24,7 +24,7 @@ export function PieceList({ pieces }: { pieces: Piece[] }) {
     >
       {(found) => (
         <>
-          <ComposerIndex items={found}>
+          <ComposerIndex heading="h2" items={found}>
             {(byComposer) => byComposer
               .toSorted((a, b) => a.title.localeCompare(b.title, "en", { numeric: true }))
               .map((p) => <PieceEntry key={p.id} piece={p} />)}

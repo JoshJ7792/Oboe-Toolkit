@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import { Page } from "@/components/page";
 import { PageHead } from "@/components/page-head";
 import { excerptSummaries } from "@/lib/data";
-import { LISTS_SURVEYED } from "@/lib/format";
 import { ExcerptList } from "./excerpt-list";
+import { SavedExcerpts } from "./saved-excerpts";
 
 export const ensureStatic = "navigation";
 
@@ -16,10 +16,12 @@ export default function ExcerptsPage() {
   return (
     <Page>
       <PageHead title="Orchestral excerpts">
-        Listed by composer. Each page has the music, recordings worth studying and what to listen for. The counts show
-        how many of {LISTS_SURVEYED} surveyed audition lists ask for that excerpt.
+        Choose one for its music, recordings worth studying and what to listen for.
       </PageHead>
-      <ExcerptList excerpts={excerptSummaries} />
+      <div className="band parts">
+        <SavedExcerpts excerpts={excerptSummaries} />
+        <ExcerptList excerpts={excerptSummaries} />
+      </div>
     </Page>
   );
 }

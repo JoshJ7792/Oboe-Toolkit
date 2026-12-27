@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { ExcerptRow } from "@/components/excerpt-row";
 import { HomeSearch } from "@/components/home-search";
-import { OboeDrawing } from "@/components/oboe-drawing";
+import { OboePhoto } from "@/components/oboe-photo";
 import { Page } from "@/components/page";
 import { UpcomingDeadlines } from "@/components/upcoming-deadlines";
 import { auditions, excerptSummaries, pieces } from "@/lib/data";
@@ -20,7 +20,7 @@ export default function Home() {
           works: (repertoire ?? []).map((r) => `${r.composer ?? ""} ${r.work}`),
         }))}
       >
-        <OboeDrawing />
+        <OboePhoto />
       </HomeSearch>
       <section className="band cols">
         <div>

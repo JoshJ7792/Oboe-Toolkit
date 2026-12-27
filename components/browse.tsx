@@ -18,8 +18,6 @@ type Props<T> = {
   filters: Filter<T>[];
   search: (item: T, query: string) => boolean;
   children: (items: T[]) => ReactNode;
-  /** An on/off filter with its own message for when it finds nothing. */
-  toggle?: { name: string; label: string; test: (item: T) => boolean; empty: string };
 };
 
 /** A search box and filters above a list. The choices live in the address, so a filtered list can be shared. */
@@ -42,16 +40,14 @@ function setParams(params: URLSearchParams) {
   window.history.replaceState(null, "", window.location.pathname + (query ? `?${query}` : ""));
 }
 
-function BrowseList<T>({ items, filters, search, children, toggle, params }: Props<T> & { params: URLSearchParams }) {
+function BrowseList<T>({ items, filters, search, children, params }: Props<T> & { params: URLSearchParams }) {
   const form = useRef<HTMLFormElement>(null);
   const query = params.get("q") ?? "";
-  const toggled = !!toggle && params.has(toggle.name);
-  const active = toggled || !!query || filters.some((f) => params.get(f.name));
+  const active = !!query || filters.some((f) => params.get(f.name));
   const found = items.filter(
     (item) =>
       (!query || search(item, query)) &&
-      filters.every((f) => !params.get(f.name) || f.test(item, params.get(f.name)!)) &&
-      (!toggled || toggle.test(item)),
+      filters.every((f) => !params.get(f.name) || f.test(item, params.get(f.name)!)),
   );
 
   // Following a link here can change the filters. The field being typed in is always ahead of the address.
@@ -65,13 +61,6 @@ function BrowseList<T>({ items, filters, search, children, toggle, params }: Pro
   const update = () => {
     const next = new URLSearchParams();
     for (const [name, value] of new FormData(form.current!)) if (String(value).trim()) next.set(name, String(value).trim());
-    if (toggled) next.set(toggle.name, "1");
-    setParams(next);
-  };
-  const flip = () => {
-    const next = new URLSearchParams(params);
-    if (toggled) next.delete(toggle!.name);
-    else next.set(toggle!.name, "1");
     setParams(next);
   };
 
@@ -105,10 +94,9 @@ function BrowseList<T>({ items, filters, search, children, toggle, params }: Pro
       </form>
       <div className="count">
         <span role="status">{found.length} of {items.length}</span>
-        {toggle && <button type="button" aria-pressed={toggled} onClick={flip}>{toggle.label}</button>}
         {active && <button type="button" onClick={() => setParams(new URLSearchParams())}>Clear filters</button>}
       </div>
-      {found.length ? children(found) : <p className="empty">{toggled ? toggle.empty : "Nothing matches these filters."}</p>}
+      {found.length ? children(found) : <p className="empty">Nothing matches these filters.</p>}
     </>
   );
 }
