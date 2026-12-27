@@ -35,6 +35,7 @@ Every URL should be one you opened. Links go to the page that hosts the file (fo
 - note: one or two sentences, why it matters or what it asks of the player
 - unverified: array of short strings naming details not yet confirmed ("composer dates")
 - scoreUrl, scoreSource ("IMSLP"), recordings (same shape as above), sources
+    in repertoire.json, `url` may also be a Spotify album (when no single track link was found), and `unconfirmed`: true means the performers or the piece need checking
 
 ## audition-packets.json  (one record per audition or festival per year)
 - id*, organization*, kind*: "orchestra" | "festival" | "youth orchestra" | "school"

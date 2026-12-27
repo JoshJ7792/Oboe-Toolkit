@@ -21,6 +21,14 @@
     "title": "Western University oboe jury requirements",
     "url": "https://music.uwo.ca/departments/music-performance/juryRequirements/OBOE%20jury%20requirements.pdf"
    }
+  ],
+  "recordings": [
+   {
+    "performers": "Heinz Holliger, Hans Elhorst, Camerata Bern / van Wijnkoop",
+    "oboist": "Heinz Holliger",
+    "spotifyUrl": "https://open.spotify.com/track/4runPvr45dsBOoHPMDYhQa",
+    "note": "First movement."
+   }
   ]
  },
  {
@@ -40,6 +48,14 @@
    {
     "title": "IMSLP",
     "url": "https://imslp.org/wiki/12_Concerti_a_cinque,_Op.9_(Albinoni,_Tomaso)"
+   }
+  ],
+  "recordings": [
+   {
+    "performers": "Heinz Holliger, I Musici",
+    "oboist": "Heinz Holliger",
+    "spotifyUrl": "https://open.spotify.com/track/5tCfJsYwGKtZJ7tDnh5KJ4",
+    "note": "First movement."
    }
   ]
  },
@@ -73,6 +89,14 @@
   "unverified": [
    "birth year: sources give both 1669 and 1673",
    "composer dates"
+  ],
+  "recordings": [
+   {
+    "performers": "Heinz Holliger, I Musici",
+    "oboist": "Heinz Holliger",
+    "spotifyUrl": "https://open.spotify.com/track/5vx5gr0lw1tZ4YXUrbVnbo",
+    "note": "First movement."
+   }
   ]
  },
  {
@@ -95,6 +119,14 @@
   ],
   "unverified": [
    "year: none given by the source"
+  ],
+  "recordings": [
+   {
+    "performers": "Marcel Ponseele, Amsterdam Baroque Orchestra / Koopman",
+    "oboist": "Marcel Ponseele",
+    "spotifyUrl": "https://open.spotify.com/track/2QFN7nM7SE23XZWnAa905m",
+    "note": "First movement, on period instruments."
+   }
   ]
  },
  {
@@ -120,6 +152,14 @@
     "title": "IMSLP",
     "url": "https://imslp.org/wiki/Oboe_Concerto_in_C_major,_RV_447_(Vivaldi,_Antonio)"
    }
+  ],
+  "recordings": [
+   {
+    "performers": "Albrecht Mayer, New Seasons Ensemble",
+    "oboist": "Albrecht Mayer",
+    "spotifyUrl": "https://open.spotify.com/track/0WvHmMOOEeCX0i8Qf4aw7Q",
+    "note": "First movement."
+   }
   ]
  },
  {
@@ -144,6 +184,14 @@
    {
     "title": "Wikipedia",
     "url": "https://en.wikipedia.org/wiki/Oboe_Concerto_No._3_(Handel)"
+   }
+  ],
+  "recordings": [
+   {
+    "performers": "Xenia Löffler, Batzdorfer Hofkapelle",
+    "oboist": "Xenia Löffler",
+    "spotifyUrl": "https://open.spotify.com/track/0cdcoJvD3BnT6se3NcLoUA",
+    "note": "First movement, on period instruments."
    }
   ]
  },
@@ -172,6 +220,14 @@
   ],
   "unverified": [
    "year of the lost original"
+  ],
+  "recordings": [
+   {
+    "performers": "Itzhak Perlman, Ray Still, Israel Philharmonic",
+    "oboist": "Ray Still",
+    "spotifyUrl": "https://open.spotify.com/track/5yRFJhJEo7nLKhaakdAhbz",
+    "note": "First movement."
+   }
   ]
  },
  {
@@ -188,6 +244,14 @@
    {
     "title": "Wikipedia: Bach reconstructions",
     "url": "https://en.wikipedia.org/wiki/Reconstruction_of_music_by_Johann_Sebastian_Bach"
+   }
+  ],
+  "recordings": [
+   {
+    "performers": "Ingo Goritzki, Bach-Collegium Stuttgart / Rilling",
+    "oboist": "Ingo Goritzki",
+    "spotifyUrl": "https://open.spotify.com/track/6fPd9G2WKOXBzw1vUdvT87",
+    "note": "First movement, on oboe d'amore."
    }
   ]
  },
@@ -210,6 +274,15 @@
    "year",
    "scoring",
    "composer dates"
+  ],
+  "recordings": [
+   {
+    "performers": "Alfredo Bernardini, Zefiro",
+    "oboist": "Alfredo Bernardini",
+    "spotifyUrl": "https://open.spotify.com/track/71W3oFwI6KSOLKvirmzgdz",
+    "spotifyUnconfirmed": true,
+    "note": "First movement. Sammartini wrote more than one concerto, so check that this is the D major concerto you are studying."
+   }
   ]
  },
  {
@@ -238,6 +311,14 @@
   ],
   "unverified": [
    "composer dates"
+  ],
+  "recordings": [
+   {
+    "performers": "József Kiss, Budapest Ferenc Erkel Chamber Orchestra",
+    "oboist": "József Kiss",
+    "spotifyUrl": "https://open.spotify.com/track/62QNXiT7OuSkFQmPvjRT9O",
+    "note": "First movement."
+   }
   ]
  },
  {
@@ -265,6 +346,14 @@
    {
     "title": "Western University oboe jury requirements",
     "url": "https://music.uwo.ca/departments/music-performance/juryRequirements/OBOE%20jury%20requirements.pdf"
+   }
+  ],
+  "recordings": [
+   {
+    "performers": "Albrecht Mayer, Mahler Chamber Orchestra / Abbado",
+    "oboist": "Albrecht Mayer",
+    "spotifyUrl": "https://open.spotify.com/track/1KYo79vzNCV1ekFXBzSczi",
+    "note": "First movement."
    }
   ]
  },
@@ -296,6 +385,14 @@
   "unverified": [
    "composer: attribution is disputed",
    "year"
+  ],
+  "recordings": [
+   {
+    "performers": "Evelyn Rothwell, Hallé / Barbirolli",
+    "oboist": "Evelyn Rothwell",
+    "spotifyUrl": "https://open.spotify.com/track/0Gbv9RZNvSiXIK7H6dMoDL",
+    "note": "First movement, with Rothwell's own cadenza."
+   }
   ]
  },
  {
@@ -315,6 +412,14 @@
    {
     "title": "IMSLP",
     "url": "https://imslp.org/wiki/6_Oboe_Concertos_(Lebrun,_Ludwig_August)"
+   }
+  ],
+  "recordings": [
+   {
+    "performers": "Bart Schneemann, Radio Chamber Orchestra / de Vriend",
+    "oboist": "Bart Schneemann",
+    "spotifyUrl": "https://open.spotify.com/track/5bAPgTJs9JUQ2Ovs5RkJKb",
+    "note": "First movement."
    }
   ]
  },
@@ -339,6 +444,14 @@
   ],
   "unverified": [
    "composer dates"
+  ],
+  "recordings": [
+   {
+    "performers": "Heinz Holliger, English Chamber Orchestra",
+    "oboist": "Heinz Holliger",
+    "spotifyUrl": "https://open.spotify.com/track/7e8Dk7eHPjJ3czL9KkqtY3",
+    "note": "Finale."
+   }
   ]
  },
  {
@@ -364,6 +477,14 @@
     "title": "IMSLP",
     "url": "https://imslp.org/wiki/Oboe_Concerto_in_E-flat_major_(Bellini,_Vincenzo)"
    }
+  ],
+  "recordings": [
+   {
+    "performers": "Hansjörg Schellenberger, Berlin Philharmonic / Levine",
+    "oboist": "Hansjörg Schellenberger",
+    "spotifyUrl": "https://open.spotify.com/track/0yIGy9VBPx7SacJeztYNSj",
+    "note": "The whole concerto."
+   }
   ]
  },
  {
@@ -387,6 +508,14 @@
   ],
   "unverified": [
    "composer dates"
+  ],
+  "recordings": [
+   {
+    "performers": "Lajos Lencsés, Stuttgart Radio Symphony / Marriner",
+    "oboist": "Lajos Lencsés",
+    "spotifyUrl": "https://open.spotify.com/track/44JcOhZvxYnhoePg0P51jx",
+    "note": "The whole piece."
+   }
   ]
  },
  {
@@ -415,6 +544,14 @@
   ],
   "unverified": [
    "composer dates"
+  ],
+  "recordings": [
+   {
+    "performers": "Burkhard Glaetzner, Deutsches Symphonie-Orchester Berlin / Flor",
+    "oboist": "Burkhard Glaetzner",
+    "spotifyUrl": "https://open.spotify.com/track/1YkicVrRHIgZUZ2vJ6jMyp",
+    "note": "First movement."
+   }
   ]
  },
  {
@@ -438,6 +575,14 @@
   ],
   "unverified": [
    "composer dates"
+  ],
+  "recordings": [
+   {
+    "performers": "François Leleux, Munich Chamber Orchestra",
+    "oboist": "François Leleux",
+    "spotifyUrl": "https://open.spotify.com/track/1DrC2CWs5mK5kgbHZ6iePA",
+    "note": "Opening section, in a version with orchestra."
+   }
   ]
  },
  {
@@ -458,6 +603,14 @@
   ],
   "unverified": [
    "composer dates"
+  ],
+  "recordings": [
+   {
+    "performers": "Léon Goossens, Philharmonia / Susskind",
+    "oboist": "Léon Goossens",
+    "spotifyUrl": "https://open.spotify.com/track/7E2Kxqzg4BFEzrWL5SWr2U",
+    "note": "The whole concerto, played by the oboist it was written for."
+   }
   ]
  },
  {
@@ -483,6 +636,14 @@
   ],
   "unverified": [
    "1942 is the publication year"
+  ],
+  "recordings": [
+   {
+    "performers": "Heinz Holliger, Bamberg Symphony / Maag",
+    "oboist": "Heinz Holliger",
+    "spotifyUrl": "https://open.spotify.com/track/1CyIV0zhVoMRkSyAc3bBgl",
+    "note": "First movement."
+   }
   ]
  },
  {
@@ -513,6 +674,14 @@
   ],
   "unverified": [
    "composer dates"
+  ],
+  "recordings": [
+   {
+    "performers": "Juliana Koch, BBC Philharmonic / Gamba",
+    "oboist": "Juliana Koch",
+    "spotifyUrl": "https://open.spotify.com/track/6JwvZpaZpF8ZGCc067RPPO",
+    "note": "First movement."
+   }
   ]
  },
  {
@@ -534,6 +703,14 @@
    {
     "title": "2027 Gillet-Fox competition poster",
     "url": "https://www.idrs.org/wp-content/uploads/2026/07/2027-IDRS-Competition-Posters-GFIC-1.pdf"
+   }
+  ],
+  "recordings": [
+   {
+    "performers": "Evelyn Rothwell, London Symphony / Barbirolli",
+    "oboist": "Evelyn Rothwell",
+    "spotifyUrl": "https://open.spotify.com/track/5frK18BtdonptrsyoyDrCm",
+    "note": "First movement."
    }
   ]
  },
@@ -563,6 +740,14 @@
     "title": "Western University oboe jury requirements",
     "url": "https://music.uwo.ca/departments/music-performance/juryRequirements/OBOE%20jury%20requirements.pdf"
    }
+  ],
+  "recordings": [
+   {
+    "performers": "Lothar Koch, Berlin Philharmonic / Karajan",
+    "oboist": "Lothar Koch",
+    "spotifyUrl": "https://open.spotify.com/track/75c213iF6Wqm1cCaWN5kBg",
+    "note": "First movement."
+   }
   ]
  },
  {
@@ -589,6 +774,14 @@
   ],
   "unverified": [
    "composer dates"
+  ],
+  "recordings": [
+   {
+    "performers": "John de Lancie, London Symphony / Previn",
+    "oboist": "John de Lancie",
+    "spotifyUrl": "https://open.spotify.com/track/6nM4EnT20UM8pbptjZA2W6",
+    "note": "First movement."
+   }
   ]
  },
  {
@@ -610,6 +803,14 @@
   ],
   "unverified": [
    "composer dates"
+  ],
+  "recordings": [
+   {
+    "performers": "Gordon Hunt, Bournemouth Sinfonietta / Del Mar",
+    "oboist": "Gordon Hunt",
+    "spotifyUrl": "https://open.spotify.com/track/35z1dOgkDqOvIvT5h7Fpt5",
+    "note": "First movement."
+   }
   ]
  },
  {
@@ -632,6 +833,14 @@
    {
     "title": "Wikipedia",
     "url": "https://en.wikipedia.org/wiki/Oboe_Concerto_(Martin%C5%AF)"
+   }
+  ],
+  "recordings": [
+   {
+    "performers": "Alex Klein, Czech National Symphony / Freeman",
+    "oboist": "Alex Klein",
+    "spotifyUrl": "https://open.spotify.com/track/5MMyVia7yYVggjw9ww47Lr",
+    "note": "First movement."
    }
   ]
  },
@@ -662,6 +871,14 @@
   ],
   "unverified": [
    "composer dates"
+  ],
+  "recordings": [
+   {
+    "performers": "John de Lancie, London Symphony / Previn",
+    "oboist": "John de Lancie",
+    "spotifyUrl": "https://open.spotify.com/track/583vNlmOdjjZUlSt2wjxWV",
+    "note": "The whole piece, played by the oboist who commissioned it."
+   }
   ]
  },
  {
@@ -708,6 +925,14 @@
   ],
   "unverified": [
    "composer dates"
+  ],
+  "recordings": [
+   {
+    "performers": "Bert Lucarelli / Akiyama",
+    "oboist": "Bert Lucarelli",
+    "spotifyUrl": "https://open.spotify.com/track/4wwWl9wfW0GynJzOWGgm9H",
+    "note": "First movement, played by the soloist of the premiere."
+   }
   ]
  },
  {
@@ -734,6 +959,14 @@
   ],
   "unverified": [
    "association with the Holligers"
+  ],
+  "recordings": [
+   {
+    "performers": "Nicholas Daniel, Lucy Wakeford (harp), NFM Wrocław Philharmonic",
+    "oboist": "Nicholas Daniel",
+    "spotifyUrl": "https://open.spotify.com/track/6WhDjIJKFOn80PUg42hiqC",
+    "note": "First movement."
+   }
   ]
  },
  {
@@ -750,6 +983,14 @@
    {
     "title": "Yinchi Chang, University of Oregon DMA document (2016)",
     "url": "https://core.ac.uk/download/80855721.pdf"
+   }
+  ],
+  "recordings": [
+   {
+    "performers": "Heinz Holliger",
+    "oboist": "Heinz Holliger",
+    "url": "https://www.youtube.com/watch?v=qdXDc_Y9CGg",
+    "unconfirmed": true
    }
   ]
  },
@@ -777,6 +1018,14 @@
   ],
   "unverified": [
    "composer dates"
+  ],
+  "recordings": [
+   {
+    "performers": "William Bennett, San Francisco Symphony / Blomstedt",
+    "oboist": "William Bennett",
+    "url": "https://open.spotify.com/album/2plA1fCFjuHCB94kKeTlXQ",
+    "note": "Album: the concerto is tracks 1 to 3, played by the oboist who commissioned it."
+   }
   ]
  },
  {
@@ -797,6 +1046,14 @@
   ],
   "unverified": [
    "composer dates"
+  ],
+  "recordings": [
+   {
+    "performers": "Katherine Needleman, Albany Symphony / Miller",
+    "oboist": "Katherine Needleman",
+    "url": "https://open.spotify.com/album/6O6mm7o93tgZIjKINSWjPR",
+    "note": "Album: the concerto is tracks 5 to 7."
+   }
   ]
  },
  {
@@ -822,6 +1079,14 @@
    {
     "title": "IMSLP",
     "url": "https://imslp.org/wiki/Oboe_Sonata_in_C_minor%2C_HWV_366_(Handel%2C_George_Frideric)"
+   }
+  ],
+  "recordings": [
+   {
+    "performers": "Marcel Ponseele, Ewald Demeyere, Richte van der Meer",
+    "oboist": "Marcel Ponseele",
+    "spotifyUrl": "https://open.spotify.com/track/7GNKKdhmREgkRLnPU1gYgg",
+    "note": "First movement, on period instruments."
    }
   ]
  },
@@ -851,6 +1116,14 @@
   ],
   "unverified": [
    "that this is the A minor sonata meant on the Western University list"
+  ],
+  "recordings": [
+   {
+    "performers": "Paul Goodwin, John Toll, Susan Sheppard",
+    "oboist": "Paul Goodwin",
+    "spotifyUrl": "https://open.spotify.com/track/3B9Gc7iw3KGUZppGngrP29",
+    "note": "First movement, on period instruments."
+   }
   ]
  },
  {
@@ -868,6 +1141,14 @@
    {
     "title": "IMSLP",
     "url": "https://cn.imslp.org/wiki/Oboe_Sonata,_TWV_41:g6_(Telemann,_Georg_Philipp)"
+   }
+  ],
+  "recordings": [
+   {
+    "performers": "Paul Dombrecht, Robert Kohnen, Wieland Kuijken",
+    "oboist": "Paul Dombrecht",
+    "spotifyUrl": "https://open.spotify.com/track/0JWhbxrW0RDWZbCJdQHgEj",
+    "note": "First movement, on period instruments."
    }
   ]
  },
@@ -902,6 +1183,14 @@
   ],
   "unverified": [
    "year: marked uncertain by the source"
+  ],
+  "recordings": [
+   {
+    "performers": "Gail Hennessy, Nicholas Parle",
+    "oboist": "Gail Hennessy",
+    "spotifyUrl": "https://open.spotify.com/track/5J0Cvof5AZZxZGIRBOwAVC",
+    "note": "First movement."
+   }
   ]
  },
  {
@@ -930,6 +1219,14 @@
   ],
   "unverified": [
    "composer dates"
+  ],
+  "recordings": [
+   {
+    "performers": "Heinz Holliger, Ursula Holliger (harp), Rama Jucker (cello)",
+    "oboist": "Heinz Holliger",
+    "spotifyUrl": "https://open.spotify.com/track/5zzRsKd8FVAjcNXhLMc1cI",
+    "note": "First movement."
+   }
   ]
  },
  {
@@ -960,6 +1257,14 @@
     "title": "Western University oboe jury requirements",
     "url": "https://music.uwo.ca/departments/music-performance/juryRequirements/OBOE%20jury%20requirements.pdf"
    }
+  ],
+  "recordings": [
+   {
+    "performers": "Han de Vries, Rudolf Jansen",
+    "oboist": "Han de Vries",
+    "spotifyUrl": "https://open.spotify.com/track/7ivKrnPu5As4gC5rM24T9R",
+    "note": "First movement."
+   }
   ]
  },
  {
@@ -980,6 +1285,14 @@
   ],
   "unverified": [
    "composer dates"
+  ],
+  "recordings": [
+   {
+    "performers": "Alex Klein, Phillip Bush",
+    "oboist": "Alex Klein",
+    "spotifyUrl": "https://open.spotify.com/track/63r19OWkyb1mOnehtIThs1",
+    "note": "Second movement."
+   }
   ]
  },
  {
@@ -999,6 +1312,13 @@
   ],
   "unverified": [
    "year: commonly given as 1937"
+  ],
+  "recordings": [
+   {
+    "performers": "Performers not confirmed",
+    "url": "https://www.youtube.com/watch?v=wmXWdO8QNrw",
+    "unconfirmed": true
+   }
   ]
  },
  {
@@ -1025,6 +1345,14 @@
     "title": "Western University oboe jury requirements",
     "url": "https://music.uwo.ca/departments/music-performance/juryRequirements/OBOE%20jury%20requirements.pdf"
    }
+  ],
+  "recordings": [
+   {
+    "performers": "Thomas Indermühle, Kalle Randalu",
+    "oboist": "Thomas Indermühle",
+    "spotifyUrl": "https://open.spotify.com/track/4epuXLHpxrVpsk9rQdIUDC",
+    "note": "First movement."
+   }
   ]
  },
  {
@@ -1050,6 +1378,14 @@
    {
     "title": "Wikipedia",
     "url": "https://en.wikipedia.org/wiki/List_of_compositions_by_Henri_Dutilleux"
+   }
+  ],
+  "recordings": [
+   {
+    "performers": "François Leleux, Emmanuel Strosser",
+    "oboist": "François Leleux",
+    "spotifyUrl": "https://open.spotify.com/track/4JrK97vDwdqwk0iCiiKX84",
+    "note": "First movement."
    }
   ]
  },
@@ -1079,6 +1415,14 @@
     "title": "Western University oboe jury requirements",
     "url": "https://music.uwo.ca/departments/music-performance/juryRequirements/OBOE%20jury%20requirements.pdf"
    }
+  ],
+  "recordings": [
+   {
+    "performers": "Nicholas Daniel, Julius Drake",
+    "oboist": "Nicholas Daniel",
+    "spotifyUrl": "https://open.spotify.com/track/2QZhusPoFdl9PuEN4mzCq3",
+    "note": "First movement."
+   }
   ]
  },
  {
@@ -1105,6 +1449,14 @@
   ],
   "unverified": [
    "composer dates"
+  ],
+  "recordings": [
+   {
+    "performers": "Robin Canter, Anthony Pleeth, Melvyn Tan",
+    "oboist": "Robin Canter",
+    "spotifyUrl": "https://open.spotify.com/track/2oMoF75c2intJoWWqdMT1G",
+    "note": "The variations on Baroque oboe, with continuo."
+   }
   ]
  },
  {
@@ -1125,6 +1477,14 @@
    {
     "title": "Western University oboe jury requirements",
     "url": "https://music.uwo.ca/departments/music-performance/juryRequirements/OBOE%20jury%20requirements.pdf"
+   }
+  ],
+  "recordings": [
+   {
+    "performers": "Heinz Holliger",
+    "oboist": "Heinz Holliger",
+    "spotifyUrl": "https://open.spotify.com/track/7sRaO6cP3Hezh5CdGoEdnZ",
+    "note": "The third track of the set."
    }
   ]
  },
@@ -1172,6 +1532,14 @@
   "unverified": [
    "that Gipps played the oboe",
    "composer dates"
+  ],
+  "recordings": [
+   {
+    "performers": "Juliana Koch",
+    "oboist": "Juliana Koch",
+    "url": "https://open.spotify.com/album/07NggK3e9YG4vSGI6SPX8C",
+    "note": "Album: this piece is track 14."
+   }
   ]
  },
  {
@@ -1203,6 +1571,14 @@
     "title": "Western University oboe jury requirements",
     "url": "https://music.uwo.ca/departments/music-performance/juryRequirements/OBOE%20jury%20requirements.pdf"
    }
+  ],
+  "recordings": [
+   {
+    "performers": "Gordon Hunt",
+    "oboist": "Gordon Hunt",
+    "spotifyUrl": "https://open.spotify.com/track/3ZCUc77PknXb3aTxIQ56EX",
+    "note": "I. Pan."
+   }
   ]
  },
  {
@@ -1226,6 +1602,14 @@
     "title": "Yinchi Chang, University of Oregon DMA document (2016)",
     "url": "https://core.ac.uk/download/80855721.pdf"
    }
+  ],
+  "recordings": [
+   {
+    "performers": "Enrico Calcagni",
+    "oboist": "Enrico Calcagni",
+    "spotifyUrl": "https://open.spotify.com/track/3fIlV0AO0XQmRENwypNKF3",
+    "note": "First movement."
+   }
   ]
  },
  {
@@ -1244,6 +1628,14 @@
     "title": "Wikipedia",
     "url": "https://en.wikipedia.org/wiki/Sequenza_VII"
    }
+  ],
+  "recordings": [
+   {
+    "performers": "László Hadady",
+    "oboist": "László Hadady",
+    "spotifyUrl": "https://open.spotify.com/track/6n6lfflWuWKCH9ep3DdIDx",
+    "note": "The whole piece."
+   }
   ]
  },
  {
@@ -1261,6 +1653,14 @@
    {
     "title": "Boosey & Hawkes",
     "url": "https://www.boosey.com/cr/music/Isang-Yun-Piri/3516"
+   }
+  ],
+  "recordings": [
+   {
+    "performers": "Heinz Holliger",
+    "oboist": "Heinz Holliger",
+    "spotifyUrl": "https://open.spotify.com/track/0OdF0H5uL2cU8hLKBJXRfD",
+    "note": "The whole piece."
    }
   ]
  },
@@ -1282,6 +1682,13 @@
   "unverified": [
    "year",
    "composer dates"
+  ],
+  "recordings": [
+   {
+    "performers": "Performers not confirmed",
+    "url": "https://www.youtube.com/watch?v=-a49FCpxrHA",
+    "unconfirmed": true
+   }
   ]
  },
  {
@@ -1302,6 +1709,14 @@
   "unverified": [
    "year",
    "composer dates"
+  ],
+  "recordings": [
+   {
+    "performers": "Diana Doherty",
+    "oboist": "Diana Doherty",
+    "spotifyUrl": "https://open.spotify.com/track/26w6G638zYmt3ryLls7mTs",
+    "note": "I. La cigale et la fourmi."
+   }
   ]
  },
  {
@@ -1330,6 +1745,14 @@
    {
     "title": "Wikipedia",
     "url": "https://en.wikipedia.org/wiki/Gilles_Silvestrini"
+   }
+  ],
+  "recordings": [
+   {
+    "performers": "Thomas Indermühle",
+    "oboist": "Thomas Indermühle",
+    "spotifyUrl": "https://open.spotify.com/track/0GNEkTJt0yOeaGKdW3fQuY",
+    "note": "V. Scène de plage."
    }
   ]
  },
@@ -1360,6 +1783,14 @@
     "title": "Western University oboe jury requirements",
     "url": "https://music.uwo.ca/departments/music-performance/juryRequirements/OBOE%20jury%20requirements.pdf"
    }
+  ],
+  "recordings": [
+   {
+    "performers": "François Leleux, Eric Le Sage",
+    "oboist": "François Leleux",
+    "spotifyUrl": "https://open.spotify.com/track/0OWsdGO5tye9JM9MwffJfr",
+    "note": "No. 1."
+   }
   ]
  },
  {
@@ -1383,6 +1814,14 @@
   ],
   "unverified": [
    "composer dates"
+  ],
+  "recordings": [
+   {
+    "performers": "Eugene Izotov, Christopher Brown",
+    "oboist": "Eugene Izotov",
+    "spotifyUrl": "https://open.spotify.com/track/2vDAjE3woaIHlyiOx64Mzs",
+    "note": "The whole piece."
+   }
   ]
  },
  {
@@ -1409,6 +1848,14 @@
     "title": "Western University oboe jury requirements",
     "url": "https://music.uwo.ca/departments/music-performance/juryRequirements/OBOE%20jury%20requirements.pdf"
    }
+  ],
+  "recordings": [
+   {
+    "performers": "Albrecht Mayer, Markus Becker",
+    "oboist": "Albrecht Mayer",
+    "spotifyUrl": "https://open.spotify.com/track/4sZBLkCBMLaOswveAqHKHk",
+    "note": "I. Romance."
+   }
   ]
  },
  {
@@ -1427,6 +1874,14 @@
     "title": "IRCAM",
     "url": "https://brahms.ircam.fr/en/works/work/22988"
    }
+  ],
+  "recordings": [
+   {
+    "performers": "Heinz Holliger, András Schiff",
+    "oboist": "Heinz Holliger",
+    "spotifyUrl": "https://open.spotify.com/track/0KvVqYop9RgZym8v72ZNX9",
+    "note": "The whole piece."
+   }
   ]
  },
  {
@@ -1443,6 +1898,14 @@
    {
     "title": "Aylesbury Lunchtime Music",
     "url": "https://aylesburylunchtimemusic.co.uk/?p=3666"
+   }
+  ],
+  "recordings": [
+   {
+    "performers": "Hansjörg Schellenberger, Rolf Koenen",
+    "oboist": "Hansjörg Schellenberger",
+    "spotifyUrl": "https://open.spotify.com/track/4G9dX45AvoQS0FAxVlifmT",
+    "note": "The whole piece."
    }
   ]
  },
@@ -1463,6 +1926,14 @@
   ],
   "unverified": [
    "year"
+  ],
+  "recordings": [
+   {
+    "performers": "Joseph Robinson, Pedja Muzijevic",
+    "oboist": "Joseph Robinson",
+    "spotifyUrl": "https://open.spotify.com/track/2eHrgAlAJGgddF1Zrox46f",
+    "note": "The whole piece."
+   }
   ]
  },
  {
@@ -1487,6 +1958,14 @@
   ],
   "unverified": [
    "year"
+  ],
+  "recordings": [
+   {
+    "performers": "Michele Fiala, Donald Speer",
+    "oboist": "Michele Fiala",
+    "spotifyUrl": "https://open.spotify.com/track/2A1iICOhTeB793X0urBO0e",
+    "note": "I. Yellow."
+   }
   ]
  },
  {
@@ -1509,6 +1988,14 @@
    {
     "title": "Wikipedia",
     "url": "https://en.wikipedia.org/wiki/Oboe_Quartet_(Mozart)"
+   }
+  ],
+  "recordings": [
+   {
+    "performers": "Marcel Tabuteau, Aurea Pernel, Karen Tuttle, Paul Tortelier",
+    "oboist": "Marcel Tabuteau",
+    "spotifyUrl": "https://open.spotify.com/track/4y8b0Wc2msobfl5pZcrHCt",
+    "note": "First movement, a historic recording by a founder of the American school of oboe playing."
    }
   ]
  },
@@ -1539,6 +2026,14 @@
   ],
   "unverified": [
    "composer dates"
+  ],
+  "recordings": [
+   {
+    "performers": "Luc Van Marcke, Fabrice Mélinon, Luc Devos",
+    "oboist": "Fabrice Mélinon",
+    "spotifyUrl": "https://open.spotify.com/track/7EuDqu8DFQONgGZNGQ2qKi",
+    "note": "First movement."
+   }
   ]
  },
  {
@@ -1565,6 +2060,13 @@
   ],
   "unverified": [
    "composer dates"
+  ],
+  "recordings": [
+   {
+    "performers": "Magdalena Swatowska, Jadwiga Stanek, Marek Swatowski, Zenon Kitowski",
+    "spotifyUrl": "https://open.spotify.com/track/2rsEtgywf44y0fohqixDBR",
+    "note": "Second rhapsody, La cornemuse."
+   }
   ]
  },
  {
@@ -1586,6 +2088,14 @@
   ],
   "unverified": [
    "composer dates"
+  ],
+  "recordings": [
+   {
+    "performers": "Nicholas Daniel, Doric String Quartet",
+    "oboist": "Nicholas Daniel",
+    "spotifyUrl": "https://open.spotify.com/track/5DttqVfcRTF85ZtbA1YupF",
+    "note": "First movement."
+   }
   ]
  },
  {
@@ -1609,6 +2119,14 @@
     "title": "Wikipedia",
     "url": "https://en.wikipedia.org/wiki/Trio_for_oboe,_bassoon_and_piano"
    }
+  ],
+  "recordings": [
+   {
+    "performers": "Olivier Doise, Laurent Lefèvre, Alexandre Tharaud",
+    "oboist": "Olivier Doise",
+    "spotifyUrl": "https://open.spotify.com/track/4PgBCkMIvZom7hheKSgvNd",
+    "note": "First movement."
+   }
   ]
  },
  {
@@ -1630,6 +2148,14 @@
   ],
   "unverified": [
    "composer dates"
+  ],
+  "recordings": [
+   {
+    "performers": "Gordon Hunt, Tale Quartet",
+    "oboist": "Gordon Hunt",
+    "spotifyUrl": "https://open.spotify.com/track/4JfBikUdVHpqKu6NmuAoQb",
+    "note": "First movement."
+   }
   ]
  },
  {
@@ -1646,6 +2172,14 @@
    {
     "title": "Wikipedia",
     "url": "https://en.wikipedia.org/wiki/Phantasy_Quartet"
+   }
+  ],
+  "recordings": [
+   {
+    "performers": "Gregor Zubicky, Terje Tønnesen, Lars Anders Tomter, Truls Mørk",
+    "oboist": "Gregor Zubicky",
+    "spotifyUrl": "https://open.spotify.com/track/2NnXTW602mFCMGiomVY9hW",
+    "note": "The whole piece."
    }
   ]
  },
@@ -1668,6 +2202,14 @@
   ],
   "unverified": [
    "composer dates"
+  ],
+  "recordings": [
+   {
+    "performers": "Ruth Bolister, Finzi Quartet",
+    "oboist": "Ruth Bolister",
+    "spotifyUrl": "https://open.spotify.com/track/4L463aJ81QcSRHjy3TylqV",
+    "note": "The whole piece."
+   }
   ]
  },
  {
@@ -1688,6 +2230,14 @@
   ],
   "unverified": [
    "composer dates"
+  ],
+  "recordings": [
+   {
+    "performers": "Jacqueline Leclair, Steven Schick",
+    "oboist": "Jacqueline Leclair",
+    "spotifyUrl": "https://open.spotify.com/track/7ziQOIKdKrCLbyZpcfKUjD",
+    "note": "The whole piece."
+   }
   ]
  },
  {
@@ -1708,6 +2258,13 @@
   ],
   "unverified": [
    "composer dates"
+  ],
+  "recordings": [
+   {
+    "performers": "I Fiamminghi / Werthen",
+    "spotifyUrl": "https://open.spotify.com/track/6XDF1ZZfW1bW9h5gOVEBQS",
+    "note": "The whole piece. Spotify does not name the oboist."
+   }
   ]
  },
  {
@@ -1731,6 +2288,14 @@
   ],
   "unverified": [
    "composer dates"
+  ],
+  "recordings": [
+   {
+    "performers": "André Lardrot, I Solisti di Zagreb / Janigro",
+    "oboist": "André Lardrot",
+    "spotifyUrl": "https://open.spotify.com/track/0kX39I07tjvxqxfS5SgDiQ",
+    "note": "Opening Andante."
+   }
   ]
  },
  {
@@ -1756,6 +2321,14 @@
     "title": "IMSLP",
     "url": "https://imslp.org/wiki/English_Horn_Sonata_(Hindemith,_Paul)"
    }
+  ],
+  "recordings": [
+   {
+    "performers": "Thomas Indermühle, Kalle Randalu",
+    "oboist": "Thomas Indermühle",
+    "spotifyUrl": "https://open.spotify.com/track/1mcjonbugVqkLy40z3LDKu",
+    "note": "First section."
+   }
   ]
  },
  {
@@ -1777,6 +2350,14 @@
   ],
   "unverified": [
    "composer dates"
+  ],
+  "recordings": [
+   {
+    "performers": "Diego Dini Ciacci, Orchestra di Padova e del Veneto / Hamar",
+    "oboist": "Diego Dini Ciacci",
+    "spotifyUrl": "https://open.spotify.com/track/6i9Q1PcveVHtWqJklXrUam",
+    "note": "First movement."
+   }
   ]
  },
  {
@@ -1797,6 +2378,14 @@
   ],
   "unverified": [
    "composer dates"
+  ],
+  "recordings": [
+   {
+    "performers": "Performers not confirmed",
+    "url": "https://www.youtube.com/watch?v=M-yl03ds1VI",
+    "unconfirmed": true,
+    "note": "First movement."
+   }
   ]
  },
  {
@@ -1817,6 +2406,14 @@
   ],
   "unverified": [
    "composer dates"
+  ],
+  "recordings": [
+   {
+    "performers": "Thomas Stacy, Rochester Philharmonic / Palmer",
+    "oboist": "Thomas Stacy",
+    "spotifyUrl": "https://open.spotify.com/track/719IgPhZaCAGlOHveCNtQt",
+    "note": "First movement."
+   }
   ]
  }
 ]

@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
-import { playerFor } from "@/lib/listen";
+import { oboistLine, playerFor } from "@/lib/listen";
 import type { Recording } from "@/lib/types";
 import { ListenLinks } from "./listen-links";
 
@@ -49,8 +49,9 @@ export function RandomPlayer({ noun, choices, onOpen }: Props) {
               <h2>{now.choice.title}</h2>
               {now.choice.detail && <p>{now.choice.detail}</p>}
               <p className="soft">
-                {[now.recording.performers, now.recording.oboist && `Oboe: ${now.recording.oboist}`, now.recording.year].filter(Boolean).join(", ")}
+                {[now.recording.performers, oboistLine(now.recording), now.recording.year].filter(Boolean).join(", ")}
               </p>
+              {now.recording.note && <p>{now.recording.note}</p>}
               {onOpen
                 ? <button type="button" className="text more" onClick={() => onOpen(now.choice.id)}>About this {noun}</button>
                 : <Link className="more" href={now.choice.href}>About this {noun}</Link>}

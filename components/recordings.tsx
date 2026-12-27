@@ -1,3 +1,4 @@
+import { oboistLine } from "@/lib/listen";
 import { ListenLinks } from "./listen-links";
 import type { Recording } from "@/lib/types";
 
@@ -13,13 +14,12 @@ export function Recordings({ recordings }: { recordings: Recording[] }) {
         <li key={i} className="row">
           <div>
             <h3>{r.performers}</h3>
-            <div className="soft">{[r.oboist && `Oboe: ${r.oboist}`, r.year].filter(Boolean).join(", ")}</div>
+            <div className="soft">{[oboistLine(r), r.year].filter(Boolean).join(", ")}</div>
             {r.note && <p>{r.note}</p>}
           </div>
           <div className="side">
             <ListenLinks recording={r} />
             {r.spotifyUrl && r.spotifyStart !== undefined && <div>{soloStart(r.spotifyStart)}</div>}
-            {r.spotifyUrl && r.spotifyUnconfirmed && <div>Spotify track may be a different edition</div>}
           </div>
         </li>
       ))}

@@ -2,7 +2,14 @@ import type { Recording } from "./types";
 
 const YOUTUBE = /^https?:\/\/((www|m|music)\.)?(youtube\.com|youtu\.be)\//;
 
-export const isYouTube = (url = "") => YOUTUBE.test(url);
+const SPOTIFY = /^https:\/\/open\.spotify\.com\/(?:intl-\w+\/)?((?:track|album)\/\w+)/;
+
+export const siteOf = (url = "") => (YOUTUBE.test(url) ? "YouTube" : SPOTIFY.test(url) ? "Spotify" : "");
+
+const isYouTube = (url = "") => YOUTUBE.test(url);
+
+/** Names the oboist when the performers don't already include them. */
+export const oboistLine = (r: Recording) => (r.oboist && !r.performers.includes(r.oboist) ? `Oboe: ${r.oboist}` : "");
 
 /** "1:02:03" or "9:14" as seconds. */
 function seconds(start = "") {
@@ -24,6 +31,6 @@ export function playerFor(r: Recording): { kind: "youtube" | "spotify"; src: str
     const at = seconds(r.start) ?? /[?&]t=(\d+)s?(?:&|$)/.exec(r.url!)?.[1];
     return { kind: "youtube", src: `https://www.youtube-nocookie.com/embed/${video}?autoplay=1${at ? `&start=${at}` : ""}` };
   }
-  const track = /^https:\/\/open\.spotify\.com\/(?:intl-\w+\/)?((?:track|album)\/\w+)/.exec(r.spotifyUrl ?? "")?.[1];
+  const track = (SPOTIFY.exec(r.spotifyUrl ?? "") ?? SPOTIFY.exec(r.url ?? ""))?.[1];
   return track ? { kind: "spotify", src: `https://open.spotify.com/embed/${track}` } : null;
 }

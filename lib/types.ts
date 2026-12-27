@@ -11,6 +11,8 @@ export type Recording = {
   spotifyUrl?: string;
   spotifyStart?: number;
   spotifyUnconfirmed?: boolean;
+  /** True when the piece or players could not be checked. */
+  unconfirmed?: boolean;
 };
 
 export type Music = {
