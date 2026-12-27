@@ -109,6 +109,13 @@ dialog img{min-width:min(1100px,200vw);width:100%;margin-top:12px}
 .choices input:checked+span{background:var(--ink);border-color:var(--ink);color:var(--bg)}.choices input:focus-visible+span{outline:3px solid var(--thread);outline-offset:2px}
 @media(max-width:760px){.choices{grid-column:1/-1}.composer{grid-template-columns:minmax(0,1fr)}}@media(max-width:600px){.work-entry li{padding-bottom:8px}.work-entry li a{min-height:32px}}
 
+/* Random recordings */
+.play{background:var(--ink);color:var(--bg);border-color:var(--ink);padding-inline:22px}
+.random-band{padding-bottom:0}.random-band:empty{display:none}
+.playing{display:grid;grid-template-columns:minmax(0,1.200fr) minmax(0,1fr);gap:24px clamp(24px,4vw,56px);align-items:center;margin-top:24px;animation:rise .45s var(--ease)}.playing h2{font-size:27px}.playing p{margin-top:8px}
+.player{background:var(--stage);border-radius:6px;overflow:hidden}.player.youtube{aspect-ratio:16/9}.player.spotify{height:152px}.player iframe{display:block;width:100%;height:100%;border:0}
+@media(max-width:760px){.playing{grid-template-columns:minmax(0,1fr)}}
+
 /* The music on an excerpt page */
 .head .by{font:400 25px var(--display);color:var(--cane)}.music{padding-bottom:0}.music>h2{margin-bottom:18px}
 .editions{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px}

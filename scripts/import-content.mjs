@@ -13,7 +13,12 @@ if (existsSync(join(from, 'excerpts.json'))) {
   rmSync(images, { recursive: true, force: true });
   for (const { image } of rows.flatMap(e => e.music)) if (image) cpSync(join(from, image), join(images, basename(image)));
 }
-if (existsSync(join(from, 'repertoire.json'))) save('repertoire.json', read(join(from, 'repertoire.json')));
+if (existsSync(join(from, 'repertoire.json'))) {
+  // Pieces added here with add-repertoire.mjs may not be in the content folder, so they stay.
+  const rows = read(join(from, 'repertoire.json')), ids = new Set(rows.map(p => p.id)), kept = read(join(to, 'repertoire.json')).filter(p => !ids.has(p.id));
+  if (kept.length) console.log(`Kept ${kept.length} pieces that are only in this repository: ${kept.map(p => p.id).join(', ')}`);
+  save('repertoire.json', [...rows, ...kept]);
+}
 if (existsSync(join(from, 'SCHEMA.md'))) cpSync(join(from, 'SCHEMA.md'), join(to, 'SCHEMA.md'));
 if (existsSync(join(from, 'audition-packets.json'))) {
   const norm = s => String(s || '').normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();

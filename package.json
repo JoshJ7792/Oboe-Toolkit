@@ -8,6 +8,8 @@
     "start": "next start",
     "lint": "eslint",
     "typecheck": "next typegen && tsc --noEmit",
+    "test": "node --test scripts/repertoire-list.test.mjs",
+    "add-repertoire": "node scripts/add-repertoire.mjs",
     "check-data": "node scripts/check-data.mjs"
   },
   "dependencies": {
