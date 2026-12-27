@@ -51,7 +51,7 @@ Two columns pasted from a spreadsheet, composer then title, work too.
 
 `npm run confirm-starts` opens a page on your own computer, at http://localhost:4321. It isn't part of the site.
 
-1. It plays each recording from the best guess so far. Press **The oboe enters** (or the letter O) when the solo starts. It saves 2 seconds before that and goes on to the next one.
+1. It plays each recording from the best guess so far, least certain first. Press **The oboe enters** (or the letter O) when the solo starts. It saves 2 seconds before that and goes on to the next one.
 2. Sign in to Spotify in the same browser first, or Spotify only plays short clips.
 3. Stop whenever you like. The browser remembers your answers. **Copy my times** gives one block of text with a line for each: the piece, `youtube` or `spotify`, the recording's id and the seconds.
 
