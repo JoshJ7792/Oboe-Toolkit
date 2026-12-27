@@ -3,11 +3,14 @@
 import { useState } from "react";
 import { ExternalLink } from "@/components/external-link";
 import { PageHead } from "@/components/page-head";
-import { scrollToScrew } from "@/lib/scroll";
+import { scrollToElement, scrollToScrew } from "@/lib/scroll";
 import { LowerJoint, UpperJoint } from "./joints";
+import { Oboe3D } from "./oboe-3d";
 import { GUIDE, IDEAS, SCREWS, TEST_ORDER, VIDEO, type Test } from "./screws";
+import { SPOTS } from "./spots";
 
 const FIRST = 5;
+const MODEL = "https://sketchfab.com/3d-models/oboe-howarth-conservatoire-s20c-instrument-bfa1bb7fd7ef4f7c9d3c843f481a38c8";
 const clock = (seconds: number) => `${Math.floor(seconds / 60)}:${String(seconds % 60).padStart(2, "0")}`;
 const lowerFirst = (s: string) => s[0].toLowerCase() + s.slice(1);
 const inBrief = (t: Test) =>
@@ -19,29 +22,46 @@ function WatchLink({ at }: { at: number }) {
 
 export function ScrewMap() {
   const [chosen, setChosen] = useState(FIRST);
-  const showOnDrawing = (n: number) => {
+  const [picks, setPicks] = useState(0);
+  const [flat, setFlat] = useState(false);
+  const [failed, setFailed] = useState(false);
+  const choose = (n: number) => {
     setChosen(n);
-    scrollToScrew(document.getElementById(`screw-${n}`));
+    setPicks(picks + 1);
+  };
+  const showOnDrawing = (n: number) => {
+    choose(n);
+    if (flat) scrollToScrew(document.getElementById(`screw-${n}`));
+    else scrollToElement(document.getElementById("oboe-3d"));
   };
   const untested = Object.keys(SCREWS).map(Number).filter((n) => !SCREWS[n].test);
   return (
     <div className="repair">
       <PageHead title="What each oboe screw does">
-        Tap a number. The keys it links light up, with the playing test for it and the moment to watch.
+        Drag to spin the oboe. Tap a number to turn to that screw, see the keys it links and get its playing test.
       </PageHead>
       <section className="map band">
-        <div className="work">
-          <div>
-            <div className="joints">
-              <figure><figcaption>Upper joint</figcaption><UpperJoint chosen={chosen} onChoose={setChosen} /></figure>
-              <figure><figcaption>Lower joint</figcaption><LowerJoint chosen={chosen} onChoose={setChosen} /></figure>
+        <div className="kind" role="group" aria-label="Picture">
+          <button type="button" aria-pressed={!flat} onClick={() => { setFlat(false); setFailed(false); }}>3D oboe</button>
+          <button type="button" aria-pressed={flat} onClick={() => setFlat(true)}>Flat drawing with all 20 screws</button>
+        </div>
+        {failed && <p role="status">The 3D oboe could not load in this browser, so here is the flat drawing.</p>}
+        <div className={flat ? "work flat" : "work"}>
+          {flat ? (
+            <div>
+              <div className="joints">
+                <figure><figcaption>Upper joint</figcaption><UpperJoint chosen={chosen} onChoose={choose} /></figure>
+                <figure><figcaption>Lower joint</figcaption><LowerJoint chosen={chosen} onChoose={choose} /></figure>
+              </div>
+              <div className="key">
+                <span className="k0"><i />Has a test in the video</span>
+                <span className="k2"><i />Not in the video</span>
+              </div>
             </div>
-            <div className="key">
-              <span className="k0"><i />Has a test in the video</span>
-              <span className="k2"><i />Not in the video</span>
-            </div>
-          </div>
-          <ScrewPanel n={chosen} onChoose={setChosen} />
+          ) : (
+            <Oboe3D chosen={chosen} picks={picks} onChoose={choose} onFail={() => { setFailed(true); setFlat(true); }} />
+          )}
+          <ScrewPanel n={chosen} note={flat ? undefined : SPOTS[chosen].note} onChoose={choose} />
         </div>
       </section>
       <section className="band">
@@ -56,7 +76,7 @@ export function ScrewMap() {
       </section>
       <section className="band">
         <h2>The tests, in the video’s order</h2>
-        <p className="soft">Choose one to see it on the drawing.</p>
+        <p className="soft">Choose one to see it on the oboe.</p>
         <ScrewList numbers={TEST_ORDER} onChoose={showOnDrawing} />
       </section>
       <section className="band">
@@ -72,7 +92,14 @@ export function ScrewMap() {
           <ExternalLink href={VIDEO}>Oboe Adjustment Using Only Playing Tests</ExternalLink>. Both are reworded here.
         </p>
         <p>
-          The drawing is simplified and not to scale. Some keywork is left out, and layouts differ between oboes. Coelho
+          3D model: <ExternalLink href={MODEL}>Oboe - Howarth Conservatoire S20C (Instrument)</ExternalLink> by{" "}
+          <ExternalLink href="https://sketchfab.com/WarderiiK">WarderiiK</ExternalLink>, used under{" "}
+          <ExternalLink href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</ExternalLink>. Changed here: one of its two
+          oboes is shown, its files are compressed, and numbers and highlights are added. Coelho’s and Pandit’s oboes are
+          not this Howarth, so some screws sit differently or are missing.
+        </p>
+        <p>
+          The flat drawing is simplified and not to scale. Some keywork is left out, and layouts differ between oboes. Coelho
           also describes an unnumbered bell screw, which not every oboe has.
         </p>
       </section>
@@ -80,7 +107,7 @@ export function ScrewMap() {
   );
 }
 
-function ScrewPanel({ n, onChoose }: { n: number; onChoose: (n: number) => void }) {
+function ScrewPanel({ n, note, onChoose }: { n: number; note?: string; onChoose: (n: number) => void }) {
   const { name, what, test } = SCREWS[n];
   const at = TEST_ORDER.indexOf(n);
   const step = (by: number) => onChoose(TEST_ORDER[at < 0 ? 0 : (at + by + TEST_ORDER.length) % TEST_ORDER.length]);
@@ -101,6 +128,7 @@ function ScrewPanel({ n, onChoose }: { n: number; onChoose: (n: number) => void 
           </>
         )}
       </dl>
+      {note && <p className="soft no-test">{note}</p>}
       {test ? <div className="go"><WatchLink at={test.at} /></div> : <p className="soft no-test">The video has no test for this screw.</p>}
       {test?.videoNumber && <p className="soft">Anish Pandit calls it screw {test.videoNumber}.</p>}
       <div className="steps">
