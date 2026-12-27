@@ -2,11 +2,14 @@ import excerptData from "@/data/excerpts.json";
 import repertoireData from "@/data/repertoire.json";
 import auditionData from "@/data/audition-packets.json";
 import { indexName } from "./format";
-import type { Audition, AuditionPiece, AuditionView, Excerpt, ExcerptSummary, Piece } from "./types";
+import type { Audition, AuditionPiece, AuditionView, Excerpt, ExcerptSummary, Piece, Recording } from "./types";
 
 const alphabetical = (a: string, b: string) => a.localeCompare(b, "en", { numeric: true });
 
 const NUMERALS = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X"];
+
+const publicRecordings = <T extends { recordings?: Recording[] }>(rows: T[]) =>
+  rows.map((row) => ({ ...row, recordings: row.recordings?.map(({ youtubeStartFrom, spotifyStartFrom, ...r }) => r) }));
 
 /** Orders excerpts by movement, then by the first bar or rehearsal mark. */
 function placeInWork(e: Excerpt) {
@@ -17,11 +20,11 @@ function placeInWork(e: Excerpt) {
 
 // scripts/check-data.mjs checks these files before every build.
 /** In the order of the excerpts page: composer, work, then place in the work. */
-export const excerpts = (excerptData as unknown as Excerpt[]).toSorted(
+export const excerpts = publicRecordings(excerptData as unknown as Excerpt[]).toSorted(
   (a, b) =>
     alphabetical(indexName(a.composer), indexName(b.composer)) || alphabetical(a.work, b.work) || placeInWork(a) - placeInWork(b),
 );
-export const pieces = repertoireData as unknown as Piece[];
+export const pieces = publicRecordings(repertoireData as unknown as Piece[]);
 export const auditions = auditionData as unknown as Audition[];
 
 export const excerptSummaries: ExcerptSummary[] = excerpts.map(

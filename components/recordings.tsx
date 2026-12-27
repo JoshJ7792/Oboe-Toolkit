@@ -1,13 +1,10 @@
 import { oboistLine } from "@/lib/listen";
+import type { Track } from "@/lib/now-playing";
 import { ListenLinks } from "./listen-links";
+import { PlayButton } from "./play-button";
 import type { Recording } from "@/lib/types";
 
-function soloStart(seconds: number) {
-  if (seconds === 0) return "Solo opens the track";
-  return `Solo at ${Math.floor(seconds / 60)}:${String(seconds % 60).padStart(2, "0")}`;
-}
-
-export function Recordings({ recordings }: { recordings: Recording[] }) {
+export function Recordings({ recordings, of }: { recordings: Recording[]; of: Omit<Track, "recording"> }) {
   return (
     <ul className="rows">
       {recordings.map((r, i) => (
@@ -18,8 +15,8 @@ export function Recordings({ recordings }: { recordings: Recording[] }) {
             {r.note && <p>{r.note}</p>}
           </div>
           <div className="side">
+            <PlayButton track={{ ...of, recording: r }} />
             <ListenLinks recording={r} />
-            {r.spotifyUrl && r.spotifyStart !== undefined && <div>{soloStart(r.spotifyStart)}</div>}
           </div>
         </li>
       ))}

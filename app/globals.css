@@ -75,6 +75,8 @@ summary::after{content:"+";grid-column:3;grid-row:1;width:14px;text-align:center
 .links{display:flex;flex-wrap:wrap;gap:4px 22px}.links a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
 footer{background:var(--stage);color:var(--stage-soft);font-size:15px;border-top:1px solid var(--stage-line)}footer b{color:var(--on-stage);font:400 23px var(--display)}
 dialog{width:96vw;max-width:none;max-height:94vh;border:0;border-radius:8px;background:#fff;color:#1f1315;padding:14px}dialog::backdrop{background:#1a1012d9}
+/* While something plays, the enlarged page leaves the player uncovered. */
+dialog.beside-player{position:fixed;inset:0;z-index:6;width:100%;height:100%;max-height:none;border-radius:0;overflow:auto;padding-bottom:330px}html:has(dialog[open]){overflow:hidden}
 dialog img{min-width:min(1100px,200vw);width:100%;height:auto;margin-top:12px}
 .cal{display:grid;grid-template-columns:minmax(0,1.250fr) minmax(0,1fr);gap:40px clamp(28px,4vw,60px);align-items:start}@media(max-width:940px){.cal{grid-template-columns:minmax(0,1fr)}}@media(min-width:941px) and (min-height:760px){.cal-left{position:sticky;top:80px}}
 .cal h2{margin-bottom:14px}.cal h3 a{color:inherit;text-decoration:none}.cal h3 a:hover{color:var(--thread);text-decoration:underline}
@@ -112,9 +114,17 @@ dialog img{min-width:min(1100px,200vw);width:100%;height:auto;margin-top:12px}
 /* Random recordings */
 .play{background:var(--ink);color:var(--bg);border-color:var(--ink);padding-inline:22px}
 .random-band{padding-bottom:0}.random-band:empty{display:none}
-.playing{display:grid;grid-template-columns:minmax(0,1.200fr) minmax(0,1fr);gap:24px clamp(24px,4vw,56px);align-items:center;margin-top:24px;animation:rise .45s var(--ease)}.playing h2{font-size:27px}.playing p{margin-top:8px}
-.player{background:var(--stage);border-radius:6px;overflow:hidden}.player.youtube{aspect-ratio:16/9}.player.spotify{height:152px}.player iframe{display:block;width:100%;height:100%;border:0}
-@media(max-width:760px){.playing{grid-template-columns:minmax(0,1fr)}}
+.playing{margin-top:24px;animation:rise .45s var(--ease)}.playing h2{font-size:27px}.playing p{margin-top:8px}
+.row .side .play{padding-inline:18px;margin-bottom:4px}.hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+/* The player in the corner. YouTube asks for at least 200 by 200 pixels, with nothing on top. */
+.dock{position:fixed;z-index:7;right:16px;bottom:16px;width:356px;background:var(--stage);color:var(--on-stage);border:1px solid var(--stage-line);border-radius:8px;overflow:hidden;box-shadow:0 8px 36px #0006;view-transition-name:player}
+.dock-head{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:start;padding:10px 12px;font-size:14px;line-height:1.4}.dock-head a{color:inherit;font-weight:600;font-size:15px}.dock-head a,.dock-head p{display:block;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}.dock-head p,.dock-note{color:var(--stage-soft)}.dock-head button{padding:4px 14px}.dock-note{padding:8px 12px 10px;font-size:14px;line-height:1.4}
+.dock :focus-visible{outline-color:var(--cane)}
+.player{display:block;width:100%;border:0}.player.youtube{height:200px}.player.spotify{height:152px}.player iframe{display:block;width:100%;height:152px;border:0}
+body:has(.dock) footer{padding-bottom:330px}
+@media(max-height:560px){.dock-head .who{display:none}}
+@media(max-width:600px){.dock-head .who{display:none}.dock{left:0;right:0;bottom:0;width:auto;border-width:1px 0 0;border-radius:0}.player.youtube{height:max(200px,56.25vw)}}
 
 /* The music on an excerpt page */
 .pages{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:20px;align-items:start}.pages li>button{display:block;width:100%;padding:12px;margin:6px 0 0;background:#fff;border:1px solid var(--line);cursor:zoom-in}
