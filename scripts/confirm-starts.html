@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Confirm where the solos start</title>
+<style>
+  :root { color-scheme: light dark }
+  body { font: 17px/1.5 system-ui, sans-serif; max-width: 760px; margin: 0 auto; padding: 24px 16px 60px }
+  h1 { font-size: 22px } h2 { font-size: 26px; margin: 20px 0 4px } p { margin: 4px 0 }
+  .soft { opacity: .72 } .row { display: flex; flex-wrap: wrap; gap: 10px; margin: 14px 0; align-items: center }
+  button, select { font: inherit; padding: 10px 16px; min-height: 46px }
+  #enter { font-size: 21px; font-weight: 700; padding: 16px 28px }
+  #player { min-height: 200px; margin: 14px 0 } #player iframe { display: block; width: 100%; border: 0 }
+  .youtube iframe { height: 400px } #message:not(:empty) { border-left: 4px solid; padding-left: 12px; margin: 12px 0 }
+  textarea { width: 100%; height: 180px; font: 14px/1.5 ui-monospace, monospace; box-sizing: border-box }
+</style>
+<h1>Confirm where the solos start</h1>
+<div class="row">
+  <label>Show <select id="show">
+    <option value="youtube">Excerpts and concertos on YouTube</option>
+    <option value="spotify">Concertos on Spotify (sign in to Spotify first)</option>
+  </select></label>
+  <span id="count" role="status"></span>
+</div>
+<main id="work">
+  <h2 id="title"></h2>
+  <p id="detail"></p>
+  <p id="performers" class="soft"></p>
+  <p id="guess" class="soft"></p>
+  <p id="message" role="alert"></p>
+  <div id="player"></div>
+  <div class="row"><button id="enter">The oboe enters (O)</button></div>
+  <div class="row">
+    <button data-by="-10">Back 10 seconds (←)</button>
+    <button data-by="10">Forward 10 seconds (→)</button>
+    <button data-by="30">Forward 30 seconds</button>
+  </div>
+  <div class="row"><button id="skip">Skip this one (S)</button><button id="undo">Go back and redo the last one (U)</button></div>
+</main>
+<p id="finished" hidden>That’s all of them. Copy your times below.</p>
+<h2>Your times</h2>
+<p class="soft">Paste this into the project chat. Each time is 2 seconds before you pressed.</p>
+<textarea id="times" readonly aria-label="Your times"></textarea>
+<div class="row"><button id="copy">Copy my times</button><span id="copied" role="status"></span></div>
+<script type="module">
+// People press a moment late, and a little of what comes before helps.
+const LEAD = 2;
+const LIST = /* LIST */[], KEY = 'oboe-start-times';
+const $ = id => document.getElementById(id), clock = s => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`;
+// answers: what was pressed, in order. A skipped recording has no time and comes back next visit.
+let answers = [], now, player, turn = 0;
+try { answers = JSON.parse(localStorage.getItem(KEY)) || [] } catch {}
+const skipped = new Set();
+
+const script = src => new Promise((resolve, reject) => document.head.append(Object.assign(document.createElement('script'), { src, onload: resolve, onerror: reject })));
+let youtube, spotify;
+const loadYouTube = () => youtube ??= new Promise((resolve, reject) => { window.onYouTubeIframeAPIReady = () => resolve(window.YT); script('https://www.youtube.com/iframe_api').catch(reject) });
+const loadSpotify = () => spotify ??= new Promise((resolve, reject) => { window.onSpotifyIframeApiReady = resolve; script('https://open.spotify.com/embed/iframe-api/v1').catch(reject) });
+
+const YOUTUBE_ERRORS = { 100: 'This video is gone or private.', 101: 'The owner doesn’t let this video play on other sites.', 150: 'The owner doesn’t let this video play on other sites.', 153: 'YouTube could not tell which page is asking. Try another browser.' };
+const say = text => { $('message').textContent = text };
+
+// Both return { time, seek, close }. "time" is undefined until something plays.
+async function playYouTube(row, place, current) {
+  const YT = await loadYouTube();
+  if (!current()) return;
+  let ready = false;
+  const p = new YT.Player(place, {
+    videoId: row.id, width: '100%', height: 400, playerVars: { autoplay: 1, playsinline: 1, start: row.guess || 0 },
+    events: {
+      onReady: () => { ready = true; p.playVideo() },
+      onAutoplayBlocked: () => current() && say('Press play in the video to start.'),
+      onStateChange: e => e.data === 1 && current() && say(''),
+      onError: e => current() && say(`${YOUTUBE_ERRORS[e.data] || `YouTube reported error ${e.data}.`} Skip it.`),
+    },
+  });
+  return { time: () => ready && [1, 2, 3].includes(p.getPlayerState()) ? p.getCurrentTime() : undefined, seek: s => ready && p.seekTo(s, true), close: () => p.destroy() };
+}
+
+async function playSpotify(row, place, current) {
+  const api = await loadSpotify();
+  if (!current()) return;
+  const c = await new Promise(resolve => api.createController(place, { uri: `spotify:track:${row.id}`, width: '100%', height: 200, startAt: row.guess || 0 }, resolve));
+  let last, placed = false;
+  c.addListener('ready', () => c.play());
+  c.addListener('playback_update', ({ data }) => {
+    if (!data.duration || !current()) return;
+    const clip = data.duration < 35000;
+    say(clip ? 'Spotify is only playing a short clip, so its times would be wrong. Sign in at open.spotify.com in this browser, then reload.' : '');
+    if (!clip && !placed && !data.isPaused) { placed = true; if (data.position < ((row.guess || 0) - 3) * 1000) return c.seek(row.guess) }
+    // Updates come now and then, so add the time since the last one.
+    last = clip ? undefined : { at: data.position / 1000, when: performance.now(), moving: !data.isPaused && !data.isBuffering };
+  });
+  setTimeout(() => current() && !last && !$('message').textContent && say('If nothing is playing, press play in the Spotify player.'), 4000);
+  return { time: () => last && last.at + (last.moving ? (performance.now() - last.when) / 1000 : 0), seek: s => { c.seek(Math.floor(s)); if (last) last = { ...last, at: s, when: performance.now() } }, close: () => c.destroy() };
+}
+
+const rows = () => LIST.filter(r => r.site === $('show').value);
+const answered = key => answers.some(a => a.key === key);
+
+async function next() {
+  const mine = ++turn, current = () => mine === turn;
+  player?.close(); player = undefined;
+  const all = rows();
+  now = all.find(r => !answered(r.key) && !skipped.has(r.key));
+  $('count').textContent = `${all.filter(r => answered(r.key)).length} of ${all.length} done`;
+  $('times').value = answers.map(a => `${a.key} ${a.seconds}`).join('\n');
+  $('work').hidden = !now; $('finished').hidden = !!now; $('undo').disabled = !answers.length; say('');
+  if (!now) return;
+  $('title').textContent = now.title; $('detail').textContent = now.detail; $('performers').textContent = now.performers;
+  $('guess').textContent = now.guess === undefined ? 'No time yet, so it plays from the beginning.' : `Plays from ${clock(now.guess)}. ${now.from || ''}`;
+  $('player').className = now.site;
+  const place = document.createElement('div'); $('player').replaceChildren(place);
+  try {
+    const made = await (now.site === 'youtube' ? playYouTube : playSpotify)(now, place, current);
+    if (current()) player = made; else made?.close();
+  } catch { if (current()) say('The player could not load. Check your connection, or turn off a blocker for this page.') }
+}
+
+function save() { try { localStorage.setItem(KEY, JSON.stringify(answers)) } catch {} }
+const actions = {
+  enter() {
+    const time = player?.time();
+    if (time === undefined) return say($('message').textContent || 'Nothing is playing yet.');
+    answers.push({ key: now.key, seconds: Math.max(0, Math.round(time - LEAD)) }); save(); next();
+  },
+  skip() { skipped.add(now.key); next() },
+  undo() { const last = answers.pop(); if (!last) return; save(); skipped.delete(last.key); $('show').value = last.key.split(' ')[1]; next() },
+  move(by) { const time = player?.time(); if (time !== undefined) player.seek(Math.max(0, time + by)) },
+};
+$('enter').onclick = actions.enter; $('skip').onclick = actions.skip; $('undo').onclick = actions.undo;
+for (const b of document.querySelectorAll('[data-by]')) b.onclick = () => actions.move(Number(b.dataset.by));
+$('show').onchange = next;
+$('copy').onclick = async () => {
+  try { await navigator.clipboard.writeText($('times').value); $('copied').textContent = 'Copied.' } catch { $('times').select(); $('copied').textContent = 'Press Ctrl+C or Cmd+C to copy.' }
+};
+document.addEventListener('keydown', e => {
+  if (e.repeat || e.ctrlKey || e.metaKey || e.altKey || e.target.closest('select, textarea') || !now) return;
+  const act = { o: actions.enter, s: actions.skip, u: actions.undo, arrowleft: () => actions.move(-10), arrowright: () => actions.move(10) }[e.key.toLowerCase()];
+  if (act) { e.preventDefault(); act() }
+});
+next();
+</script>
+</html>

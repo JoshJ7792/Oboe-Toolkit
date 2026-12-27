@@ -19,7 +19,10 @@ Every URL should be one you opened. Links go to the page that hosts the file (fo
     image = path of a PNG/JPEG/WebP under content/, e.g. "sheet/brahms-violin-concerto.png". Public domain scans only; say so in `rights`.
     imageCleared = true only once the edition is identified and its rights are confirmed. The public site leaves out every other image.
 - recordings: array of {performers* ("Berlin Philharmonic / Karajan"), oboist, year, url, start ("9:14"), note (why it is worth hearing),
-    spotifyUrl (open.spotify.com track), spotifyStart (whole seconds where the solo starts; 0 is valid; leave out if unknown), spotifyUnconfirmed (true if it may be another edition)}
+    spotifyUrl (open.spotify.com track), spotifyUnconfirmed (true if it may be another edition)}
+    youtubeStart, spotifyStart: whole seconds where the solo starts, or the first passage if there are several. 0 is valid. Leave out if unknown.
+    youtubeStartStatus, spotifyStartStatus: "confirmed" (someone heard it), "published" (a source states it) or "estimated" (the site says so)
+    youtubeStartFrom, spotifyStartFrom: a short sentence on where the time came from, shown only in the confirming tool. `start` is the older form of youtubeStart.
 - pitfalls: array of {point*, who, sourceTitle, url, time}   <- masterclass findings; may be empty for now
 - listCount: number of the 16 surveyed audition lists that ask for it
 - unverified: array of short notes on details not confirmed; checked: date

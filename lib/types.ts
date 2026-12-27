@@ -1,6 +1,9 @@
 // The content fields are described in data/SCHEMA.md.
 export type Source = { title: string; url: string };
 
+/** Whether someone heard the solo start there, a source says so, or it was worked out. */
+export type StartStatus = "confirmed" | "published" | "estimated";
+
 export type Recording = {
   performers: string;
   oboist?: string;
@@ -9,7 +12,14 @@ export type Recording = {
   start?: string;
   note?: string;
   spotifyUrl?: string;
+  /** Seconds to where the solo starts. Missing means nobody has found it yet. */
+  youtubeStart?: number;
+  youtubeStartStatus?: StartStatus;
+  /** Where the time came from. For the confirming tool only, so data.ts leaves it out of the pages. */
+  youtubeStartFrom?: string;
   spotifyStart?: number;
+  spotifyStartStatus?: StartStatus;
+  spotifyStartFrom?: string;
   spotifyUnconfirmed?: boolean;
   /** True when the piece or players could not be checked. */
   unconfirmed?: boolean;

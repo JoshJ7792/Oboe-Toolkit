@@ -74,7 +74,7 @@ export default async function ExcerptPage({ params }: PageProps<"/excerpts/[id]"
           <div className="stackv">
             <div className="block">
               <h2>Recordings to learn from</h2>
-              {e.recordings?.length ? <Recordings recordings={e.recordings} /> : <p className="empty">No recordings chosen yet.</p>}
+              {e.recordings?.length ? <Recordings recordings={e.recordings} of={{ title: `${e.composer}, ${e.work}`, detail: placeOf(e), href: `/excerpts/${id}` }} /> : <p className="empty">No recordings chosen yet.</p>}
             </div>
             {!!e.pitfalls?.length && (
               <div className="block">

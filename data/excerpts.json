@@ -32,13 +32,21 @@
     "oboist": "Marcel Tabuteau",
     "year": 1945,
     "note": "The solo played by a founder of the American school of oboe playing",
-    "spotifyUrl": "https://open.spotify.com/track/6GNVgwpB7CFRQq0cTDOeMd"
+    "spotifyUrl": "https://open.spotify.com/track/6GNVgwpB7CFRQq0cTDOeMd",
+    "youtubeStart": 0,
+    "youtubeStartFrom": "The excerpt opens the track, or starts within its first few seconds.",
+    "spotifyStart": 0,
+    "spotifyStartFrom": "The excerpt opens the track, or starts within its first few seconds."
    },
    {
     "performers": "Berlin Philharmonic / Karajan, with Anne-Sophie Mutter",
     "url": "https://www.youtube.com/watch?v=IDA0joXEvI0",
     "year": 1982,
-    "spotifyUrl": "https://open.spotify.com/track/2fZaxFbDuluFruE5ZxT6de"
+    "spotifyUrl": "https://open.spotify.com/track/2fZaxFbDuluFruE5ZxT6de",
+    "youtubeStart": 0,
+    "youtubeStartFrom": "The excerpt opens the track, or starts within its first few seconds. orchestraexcerpts.com also starts this recording at 0.",
+    "spotifyStart": 0,
+    "spotifyStartFrom": "The excerpt opens the track, or starts within its first few seconds. orchestraexcerpts.com also starts this recording at 0."
    }
   ],
   "frequency": "core",
@@ -246,7 +254,10 @@
     "url": "https://www.youtube.com/watch?v=lmFm88v2WHw",
     "year": 2002,
     "spotifyUrl": "https://open.spotify.com/track/1CkNCnOkc1fq2Bth93puU0",
-    "spotifyStart": 0
+    "spotifyStart": 0,
+    "youtubeStart": 0,
+    "youtubeStartFrom": "The excerpt opens the track, or starts within its first few seconds.",
+    "spotifyStartFrom": "The excerpt opens the track, or starts within its first few seconds."
    },
    {
     "performers": "Orchestre national de France / Măcelaru",
@@ -450,7 +461,9 @@
    {
     "performers": "Montreal Symphony / Dutoit",
     "url": "https://www.youtube.com/watch?v=o3So1Au8iWo",
-    "year": 1984
+    "year": 1984,
+    "youtubeStart": 0,
+    "youtubeStartFrom": "The excerpt opens the track, or starts within its first few seconds."
    }
   ],
   "frequency": "common",
@@ -566,7 +579,13 @@
     "performers": "Chamber Orchestra of Europe / Abbado",
     "url": "https://www.youtube.com/watch?v=xvaT9vCWz8Q",
     "year": 1991,
-    "spotifyUrl": "https://open.spotify.com/track/00o1fK4GY8FPslNqGnp9wt"
+    "spotifyUrl": "https://open.spotify.com/track/00o1fK4GY8FPslNqGnp9wt",
+    "youtubeStart": 9,
+    "youtubeStartFrom": "Estimated from the start times orchestraexcerpts.com gives for other recordings (11 s in 355 to 358 s), scaled to this one's length and set a few seconds early.",
+    "youtubeStartStatus": "estimated",
+    "spotifyStart": 9,
+    "spotifyStartFrom": "Estimated from the start times orchestraexcerpts.com gives for other recordings (11 s in 355 to 358 s), scaled to this one's length and set a few seconds early.",
+    "spotifyStartStatus": "estimated"
    }
   ],
   "frequency": "core",
@@ -694,7 +713,13 @@
     "performers": "Chamber Orchestra of Europe / Abbado",
     "url": "https://www.youtube.com/watch?v=xvaT9vCWz8Q",
     "year": 1991,
-    "spotifyUrl": "https://open.spotify.com/track/00o1fK4GY8FPslNqGnp9wt"
+    "spotifyUrl": "https://open.spotify.com/track/00o1fK4GY8FPslNqGnp9wt",
+    "youtubeStart": 92,
+    "youtubeStartFrom": "Estimated by timing the same bar in score videos of other recordings on YouTube (ZsIEKCMm48A, ndVQkY-dcHs): about 27% of the way through, set several seconds early.",
+    "youtubeStartStatus": "estimated",
+    "spotifyStart": 92,
+    "spotifyStartFrom": "Estimated by timing the same bar in score videos of other recordings on YouTube (ZsIEKCMm48A, ndVQkY-dcHs): about 27% of the way through, set several seconds early.",
+    "spotifyStartStatus": "estimated"
    }
   ],
   "frequency": "core",
@@ -823,19 +848,34 @@
     "performers": "Eugene Izotov, talking through the excerpts",
     "url": "https://www.youtube.com/watch?v=7n6GC7rAl8Q",
     "oboist": "Eugene Izotov",
-    "note": "The San Francisco Symphony principal explains the second and third movement solos"
+    "note": "The San Francisco Symphony principal explains the second and third movement solos",
+    "youtubeStart": 92,
+    "youtubeStartFrom": "The video's captions stop for playing at 1:34, after the introduction to the opening solo.",
+    "youtubeStartStatus": "published"
    },
    {
     "performers": "Cleveland Orchestra / Szell",
     "url": "https://www.youtube.com/watch?v=5TaiFswHARM",
     "year": 1957,
-    "spotifyUrl": "https://open.spotify.com/track/69kv9HE2vRzZKwGdgCO6zm"
+    "spotifyUrl": "https://open.spotify.com/track/69kv9HE2vRzZKwGdgCO6zm",
+    "youtubeStart": 29,
+    "youtubeStartFrom": "Estimated from the start times orchestraexcerpts.com gives for other recordings (31 to 33 s), scaled to this one's length and set a few seconds early.",
+    "youtubeStartStatus": "estimated",
+    "spotifyStart": 29,
+    "spotifyStartFrom": "Estimated from the start times orchestraexcerpts.com gives for other recordings (31 to 33 s), scaled to this one's length and set a few seconds early.",
+    "spotifyStartStatus": "estimated"
    },
    {
     "performers": "Berlin Philharmonic / Karajan",
     "url": "https://www.youtube.com/watch?v=MwmupVj_qxg",
     "year": 1986,
-    "spotifyUrl": "https://open.spotify.com/track/4BZ4K2RAh9t9Aebq7T4QPd"
+    "spotifyUrl": "https://open.spotify.com/track/4BZ4K2RAh9t9Aebq7T4QPd",
+    "youtubeStart": 29,
+    "youtubeStartFrom": "Estimated from the start times orchestraexcerpts.com gives for other recordings (31 to 33 s), scaled to this one's length and set a few seconds early.",
+    "youtubeStartStatus": "estimated",
+    "spotifyStart": 29,
+    "spotifyStartFrom": "Estimated from the start times orchestraexcerpts.com gives for other recordings (31 to 33 s), scaled to this one's length and set a few seconds early.",
+    "spotifyStartStatus": "estimated"
    }
   ],
   "frequency": "core",
@@ -1008,13 +1048,20 @@
     "performers": "Eugene Izotov, talking through the excerpts",
     "url": "https://www.youtube.com/watch?v=7n6GC7rAl8Q",
     "oboist": "Eugene Izotov",
-    "note": "The San Francisco Symphony principal explains the second and third movement solos"
+    "note": "The San Francisco Symphony principal explains the second and third movement solos",
+    "youtubeStart": 357,
+    "youtubeStartFrom": "The video's captions turn to the third movement at 5:58.",
+    "youtubeStartStatus": "published"
    },
    {
     "performers": "Berlin Philharmonic / Karajan",
     "url": "https://www.youtube.com/watch?v=-KKGEk-gp-I",
     "year": 1986,
-    "spotifyUrl": "https://open.spotify.com/track/0pIgjlmH1CiYVXB4Jdo7rO"
+    "spotifyUrl": "https://open.spotify.com/track/0pIgjlmH1CiYVXB4Jdo7rO",
+    "youtubeStart": 0,
+    "youtubeStartFrom": "The excerpt opens the track, or starts within its first few seconds.",
+    "spotifyStart": 0,
+    "spotifyStartFrom": "The excerpt opens the track, or starts within its first few seconds."
    }
   ],
   "frequency": "common",
@@ -1104,7 +1151,13 @@
     "performers": "Berlin Philharmonic / Karajan",
     "url": "https://www.youtube.com/watch?v=A8F3VYZWGCo",
     "year": 1963,
-    "spotifyUrl": "https://open.spotify.com/track/03FlEDhByPrXzLJLexJWhc"
+    "spotifyUrl": "https://open.spotify.com/track/03FlEDhByPrXzLJLexJWhc",
+    "youtubeStart": 380,
+    "youtubeStartFrom": "Estimated from the start times orchestraexcerpts.com gives for other recordings (52 to 57% of the way through), scaled to this one's length and set a few seconds early.",
+    "youtubeStartStatus": "estimated",
+    "spotifyStart": 380,
+    "spotifyStartFrom": "Estimated from the start times orchestraexcerpts.com gives for other recordings (52 to 57% of the way through), scaled to this one's length and set a few seconds early.",
+    "spotifyStartStatus": "estimated"
    }
   ],
   "frequency": "occasional",
@@ -1193,7 +1246,13 @@
     "performers": "Cleveland Orchestra / Dohnányi",
     "url": "https://www.youtube.com/watch?v=mBNyyR8WU4c",
     "year": 1987,
-    "spotifyUrl": "https://open.spotify.com/track/5HH8fU6xvJbqpzIFByCLk6"
+    "spotifyUrl": "https://open.spotify.com/track/5HH8fU6xvJbqpzIFByCLk6",
+    "youtubeStart": 48,
+    "youtubeStartFrom": "Estimated by timing the same bar in score videos of other recordings on YouTube (uOtpSOSVTi0): about 18% of the way through, set several seconds early.",
+    "youtubeStartStatus": "estimated",
+    "spotifyStart": 48,
+    "spotifyStartFrom": "Estimated by timing the same bar in score videos of other recordings on YouTube (uOtpSOSVTi0): about 18% of the way through, set several seconds early.",
+    "spotifyStartStatus": "estimated"
    }
   ],
   "frequency": "common",
@@ -1277,7 +1336,9 @@
     "performers": "Vienna Philharmonic / Abbado",
     "url": "https://www.youtube.com/watch?v=ZJmy7aGIkWU",
     "year": 1988,
-    "note": "The opening solo is easy to hear at the start of the track"
+    "note": "The opening solo is easy to hear at the start of the track",
+    "youtubeStart": 0,
+    "youtubeStartFrom": "The excerpt opens the track, or starts within its first few seconds."
    }
   ],
   "frequency": "occasional",
@@ -1380,14 +1441,20 @@
     "url": "https://www.youtube.com/watch?v=TfVc2-w_nF4",
     "year": 1961,
     "spotifyUrl": "https://open.spotify.com/track/5uHDCr7d2FUwZ5prD2tI8J",
-    "spotifyStart": 0
+    "spotifyStart": 0,
+    "youtubeStart": 0,
+    "youtubeStartFrom": "The excerpt opens the track, or starts within its first few seconds.",
+    "spotifyStartFrom": "The excerpt opens the track, or starts within its first few seconds."
    },
    {
     "performers": "Berlin Philharmonic / Karajan",
     "url": "https://www.youtube.com/watch?v=9EOSfnKUSQo",
     "year": 1960,
     "spotifyUrl": "https://open.spotify.com/track/3uEk4EDQ8nH9FFuYw67E6A",
-    "spotifyStart": 0
+    "spotifyStart": 0,
+    "youtubeStart": 0,
+    "youtubeStartFrom": "The excerpt opens the track, or starts within its first few seconds.",
+    "spotifyStartFrom": "The excerpt opens the track, or starts within its first few seconds."
    }
   ],
   "frequency": "core",
@@ -1482,7 +1549,13 @@
     "performers": "Leningrad Philharmonic / Mravinsky",
     "url": "https://www.youtube.com/watch?v=M6Np2IghN4Q",
     "year": 1961,
-    "spotifyUrl": "https://open.spotify.com/track/2ExqxsGeCyYnU5UpzIGpIN"
+    "spotifyUrl": "https://open.spotify.com/track/2ExqxsGeCyYnU5UpzIGpIN",
+    "youtubeStart": 90,
+    "youtubeStartFrom": "Estimated by timing the same bar in score videos of other recordings on YouTube (jG9QuigGWqQ): about 29% of the way through, set several seconds early.",
+    "youtubeStartStatus": "estimated",
+    "spotifyStart": 90,
+    "spotifyStartFrom": "Estimated by timing the same bar in score videos of other recordings on YouTube (jG9QuigGWqQ): about 29% of the way through, set several seconds early.",
+    "spotifyStartStatus": "estimated"
    }
   ],
   "frequency": "common",
@@ -1554,7 +1627,10 @@
     "url": "https://www.youtube.com/watch?v=DB5okmwApE8",
     "year": 2009,
     "spotifyUrl": "https://open.spotify.com/track/12USzyF2uFAPtcdrxZXwhR",
-    "spotifyStart": 0
+    "spotifyStart": 0,
+    "youtubeStart": 0,
+    "youtubeStartFrom": "The excerpt opens the track, or starts within its first few seconds.",
+    "spotifyStartFrom": "The excerpt opens the track, or starts within its first few seconds."
    },
    {
     "performers": "Suisse Romande Orchestra / Ansermet",
@@ -1562,7 +1638,10 @@
     "year": 1956,
     "note": "Ansermet conducted the ballet's premiere in 1920",
     "spotifyUrl": "https://open.spotify.com/track/0SkHLbto3THllFXaYi7jha",
-    "spotifyStart": 0
+    "spotifyStart": 0,
+    "youtubeStart": 0,
+    "youtubeStartFrom": "The excerpt opens the track, or starts within its first few seconds.",
+    "spotifyStartFrom": "The excerpt opens the track, or starts within its first few seconds."
    }
   ],
   "frequency": "core",
@@ -1654,7 +1733,13 @@
     "performers": "Academy of St Martin in the Fields / Marriner",
     "url": "https://www.youtube.com/watch?v=AXU98WKbYG4",
     "year": 1968,
-    "spotifyUrl": "https://open.spotify.com/track/2TkY7ZYo3i2yATm39m9th1"
+    "spotifyUrl": "https://open.spotify.com/track/2TkY7ZYo3i2yATm39m9th1",
+    "youtubeStart": 80,
+    "youtubeStartFrom": "Estimated from albums that put the gavotte and its variations on separate tracks (gavotte 1:30 in Boulez's, 1:52 in the New York Philharmonic's), scaled to this length and set a few seconds early.",
+    "youtubeStartStatus": "estimated",
+    "spotifyStart": 80,
+    "spotifyStartFrom": "Estimated from albums that put the gavotte and its variations on separate tracks (gavotte 1:30 in Boulez's, 1:52 in the New York Philharmonic's), scaled to this length and set a few seconds early.",
+    "spotifyStartStatus": "estimated"
    }
   ],
   "frequency": "core",
@@ -1750,14 +1835,26 @@
     "performers": "London Symphony / Abbado",
     "url": "https://www.youtube.com/watch?v=733aWbsPbMM",
     "year": 1985,
-    "spotifyUrl": "https://open.spotify.com/track/3GAp42Lguu4bIbBWyeZONc"
+    "spotifyUrl": "https://open.spotify.com/track/3GAp42Lguu4bIbBWyeZONc",
+    "youtubeStart": 28,
+    "youtubeStartFrom": "orchestraexcerpts.com gives this time for a recording by the same performers with the same length.",
+    "youtubeStartStatus": "published",
+    "spotifyStart": 28,
+    "spotifyStartFrom": "orchestraexcerpts.com gives this time for a recording by the same performers with the same length.",
+    "spotifyStartStatus": "published"
    },
    {
     "performers": "London Symphony / Abbado, earlier recording",
     "url": "https://www.youtube.com/watch?v=Hnl0wrFSIow",
     "year": 1968,
     "note": "The same orchestra and conductor 17 years before",
-    "spotifyUrl": "https://open.spotify.com/track/4TdZCkJmqr0FeW8k6iA0yE"
+    "spotifyUrl": "https://open.spotify.com/track/4TdZCkJmqr0FeW8k6iA0yE",
+    "youtubeStart": 27,
+    "youtubeStartFrom": "Estimated from the start times orchestraexcerpts.com gives for other recordings (26 to 32 s), scaled to this one's length and set a few seconds early.",
+    "youtubeStartStatus": "estimated",
+    "spotifyStart": 27,
+    "spotifyStartFrom": "Estimated from the start times orchestraexcerpts.com gives for other recordings (26 to 32 s), scaled to this one's length and set a few seconds early.",
+    "spotifyStartStatus": "estimated"
    }
   ],
   "frequency": "common",
@@ -1960,14 +2057,20 @@
     "url": "https://www.youtube.com/watch?v=53J_U5R9AXA",
     "year": 1973,
     "spotifyUrl": "https://open.spotify.com/track/6FkwqlFVPSlQhkXYEzW5Ab",
-    "spotifyStart": 0
+    "spotifyStart": 0,
+    "youtubeStart": 0,
+    "youtubeStartFrom": "The excerpt opens the track, or starts within its first few seconds.",
+    "spotifyStartFrom": "The excerpt opens the track, or starts within its first few seconds."
    },
    {
     "performers": "Chicago Symphony / Solti",
     "url": "https://www.youtube.com/watch?v=nClt5kOkbQE",
     "year": 1975,
     "spotifyUrl": "https://open.spotify.com/track/26RqueOVk0nGMQLUHiMn4S",
-    "spotifyStart": 0
+    "spotifyStart": 0,
+    "youtubeStart": 0,
+    "youtubeStartFrom": "The excerpt opens the track, or starts within its first few seconds.",
+    "spotifyStartFrom": "The excerpt opens the track, or starts within its first few seconds."
    }
   ],
   "frequency": "common",
@@ -2178,13 +2281,25 @@
     "performers": "Berlin Philharmonic / Karajan",
     "url": "https://www.youtube.com/watch?v=53J_U5R9AXA",
     "year": 1973,
-    "spotifyUrl": "https://open.spotify.com/track/6FkwqlFVPSlQhkXYEzW5Ab"
+    "spotifyUrl": "https://open.spotify.com/track/6FkwqlFVPSlQhkXYEzW5Ab",
+    "youtubeStart": 403,
+    "youtubeStartFrom": "Estimated from the start times orchestraexcerpts.com gives for other recordings (37 to 39% of the way through), scaled to this one's length and set a few seconds early.",
+    "youtubeStartStatus": "estimated",
+    "spotifyStart": 403,
+    "spotifyStartFrom": "Estimated from the start times orchestraexcerpts.com gives for other recordings (37 to 39% of the way through), scaled to this one's length and set a few seconds early.",
+    "spotifyStartStatus": "estimated"
    },
    {
     "performers": "Chicago Symphony / Solti",
     "url": "https://www.youtube.com/watch?v=nClt5kOkbQE",
     "year": 1975,
-    "spotifyUrl": "https://open.spotify.com/track/26RqueOVk0nGMQLUHiMn4S"
+    "spotifyUrl": "https://open.spotify.com/track/26RqueOVk0nGMQLUHiMn4S",
+    "youtubeStart": 403,
+    "youtubeStartFrom": "orchestraexcerpts.com starts its third excerpt at 6:45 in a recording of the same length by the same performers; I took that to be this solo.",
+    "youtubeStartStatus": "estimated",
+    "spotifyStart": 403,
+    "spotifyStartFrom": "orchestraexcerpts.com starts its third excerpt at 6:45 in a recording of the same length by the same performers; I took that to be this solo.",
+    "spotifyStartStatus": "estimated"
    }
   ],
   "frequency": "common",
@@ -2321,13 +2436,22 @@
     "performers": "Cleveland Orchestra / Boulez",
     "url": "https://www.youtube.com/watch?v=Z4gWQ1j8Bwo",
     "year": 1995,
-    "spotifyUrl": "https://open.spotify.com/track/2VLpQsC2LYnAcrCvqW4DSP"
+    "spotifyUrl": "https://open.spotify.com/track/2VLpQsC2LYnAcrCvqW4DSP",
+    "youtubeStart": 19,
+    "youtubeStartFrom": "Estimated from the start times orchestraexcerpts.com gives for other recordings (20 to 22 s), scaled to this one's length and set a few seconds early.",
+    "youtubeStartStatus": "estimated",
+    "spotifyStart": 19,
+    "spotifyStartFrom": "Estimated from the start times orchestraexcerpts.com gives for other recordings (20 to 22 s), scaled to this one's length and set a few seconds early.",
+    "spotifyStartStatus": "estimated"
    },
    {
     "performers": "Lucerne Festival Orchestra / Abbado",
     "url": "https://www.youtube.com/watch?v=SgSNgzA37To",
     "year": 2003,
-    "note": "Concert video, so you can watch the players hand over"
+    "note": "Concert video, so you can watch the players hand over",
+    "youtubeStart": 528,
+    "youtubeStartFrom": "The video's chapter list starts this movement at 8:31; the solo is estimated about 20 s later from orchestraexcerpts.com.",
+    "youtubeStartStatus": "estimated"
    }
   ],
   "frequency": "common",
@@ -2412,7 +2536,13 @@
     "performers": "Chicago Symphony / Reiner",
     "url": "https://www.youtube.com/watch?v=Yx3keUuPGJ8",
     "year": 1960,
-    "spotifyUrl": "https://open.spotify.com/track/0bzh23v301YXCRuQbbGLBZ"
+    "spotifyUrl": "https://open.spotify.com/track/0bzh23v301YXCRuQbbGLBZ",
+    "youtubeStart": 70,
+    "youtubeStartFrom": "Estimated from the start times orchestraexcerpts.com gives for other recordings (74 to 79 s), scaled to this one's length and set a few seconds early.",
+    "youtubeStartStatus": "estimated",
+    "spotifyStart": 70,
+    "spotifyStartFrom": "Estimated from the start times orchestraexcerpts.com gives for other recordings (74 to 79 s), scaled to this one's length and set a few seconds early.",
+    "spotifyStartStatus": "estimated"
    }
   ],
   "frequency": "common",
@@ -2523,7 +2653,10 @@
     "year": 1979,
     "note": "The cadenza is the very first thing you hear",
     "spotifyUrl": "https://open.spotify.com/track/44zALmeZ6oVB4rSxedNW3i",
-    "spotifyStart": 0
+    "spotifyStart": 0,
+    "youtubeStart": 0,
+    "youtubeStartFrom": "The excerpt opens the track, or starts within its first few seconds.",
+    "spotifyStartFrom": "The excerpt opens the track, or starts within its first few seconds."
    }
   ],
   "frequency": "occasional",
@@ -2603,7 +2736,9 @@
     "performers": "Netherlands Bach Society / Mortensen",
     "url": "https://www.youtube.com/watch?v=Q_5DG9BD-SU",
     "year": 2014,
-    "note": "Period instruments, with video from the society's own channel"
+    "note": "Period instruments, with video from the society's own channel",
+    "youtubeStart": 0,
+    "youtubeStartFrom": "The excerpt opens the track, or starts within its first few seconds."
    },
    {
     "performers": "Berlin Baroque Soloists / Kussmaul, with Thomas Quasthoff",
@@ -2611,7 +2746,10 @@
     "year": 2004,
     "note": "Modern instruments, for comparison",
     "spotifyUrl": "https://open.spotify.com/track/4ifKCZ40mL9Ovd4HpU6rCt",
-    "spotifyStart": 0
+    "spotifyStart": 0,
+    "youtubeStart": 0,
+    "youtubeStartFrom": "The excerpt opens the track, or starts within its first few seconds.",
+    "spotifyStartFrom": "The excerpt opens the track, or starts within its first few seconds."
    }
   ],
   "frequency": "common",
@@ -2715,13 +2853,25 @@
     "performers": "Berlin Philharmonic / Karajan",
     "url": "https://www.youtube.com/watch?v=Zp4MQy9qgik",
     "year": 1987,
-    "spotifyUrl": "https://open.spotify.com/track/1euu42SHq9HC6ubA9VUJZQ"
+    "spotifyUrl": "https://open.spotify.com/track/1euu42SHq9HC6ubA9VUJZQ",
+    "youtubeStart": 60,
+    "youtubeStartFrom": "Estimated from the start times orchestraexcerpts.com gives for other recordings (63 to 74 s), scaled to this one's length and set a few seconds early.",
+    "youtubeStartStatus": "estimated",
+    "spotifyStart": 60,
+    "spotifyStartFrom": "Estimated from the start times orchestraexcerpts.com gives for other recordings (63 to 74 s), scaled to this one's length and set a few seconds early.",
+    "spotifyStartStatus": "estimated"
    },
    {
     "performers": "Berlin Philharmonic / Abbado",
     "url": "https://www.youtube.com/watch?v=Dlp1W4jNGzc",
     "year": 1991,
-    "spotifyUrl": "https://open.spotify.com/track/13pqlrcWBJsiN4cEnPcK94"
+    "spotifyUrl": "https://open.spotify.com/track/13pqlrcWBJsiN4cEnPcK94",
+    "youtubeStart": 70,
+    "youtubeStartFrom": "Estimated from the start times orchestraexcerpts.com gives for other recordings (63 to 74 s), scaled to this one's length and set a few seconds early.",
+    "youtubeStartStatus": "estimated",
+    "spotifyStart": 70,
+    "spotifyStartFrom": "Estimated from the start times orchestraexcerpts.com gives for other recordings (63 to 74 s), scaled to this one's length and set a few seconds early.",
+    "spotifyStartStatus": "estimated"
    }
   ],
   "frequency": "common",
@@ -2836,13 +2986,25 @@
     "performers": "Berlin Philharmonic / Karajan",
     "url": "https://www.youtube.com/watch?v=MIvEyGm7AKc",
     "year": 1987,
-    "spotifyUrl": "https://open.spotify.com/track/1R3qEUwwggtivCYBD5uNkD"
+    "spotifyUrl": "https://open.spotify.com/track/1R3qEUwwggtivCYBD5uNkD",
+    "youtubeStart": 109,
+    "youtubeStartFrom": "Estimated from the start times orchestraexcerpts.com gives for other recordings (111 to 116 s), scaled to this one's length and set a few seconds early.",
+    "youtubeStartStatus": "estimated",
+    "spotifyStart": 109,
+    "spotifyStartFrom": "Estimated from the start times orchestraexcerpts.com gives for other recordings (111 to 116 s), scaled to this one's length and set a few seconds early.",
+    "spotifyStartStatus": "estimated"
    },
    {
     "performers": "Berlin Philharmonic / Abbado",
     "url": "https://www.youtube.com/watch?v=SHK95KzvtFE",
     "year": 1991,
-    "spotifyUrl": "https://open.spotify.com/track/6NHod6mY3Z1uwlPKF0uLRH"
+    "spotifyUrl": "https://open.spotify.com/track/6NHod6mY3Z1uwlPKF0uLRH",
+    "youtubeStart": 109,
+    "youtubeStartFrom": "Estimated from the start times orchestraexcerpts.com gives for other recordings (111 to 116 s), scaled to this one's length and set a few seconds early.",
+    "youtubeStartStatus": "estimated",
+    "spotifyStart": 109,
+    "spotifyStartFrom": "Estimated from the start times orchestraexcerpts.com gives for other recordings (111 to 116 s), scaled to this one's length and set a few seconds early.",
+    "spotifyStartStatus": "estimated"
    }
   ],
   "frequency": "common",
@@ -2938,12 +3100,17 @@
     "url": "https://www.youtube.com/watch?v=JKLT-mIpGvQ",
     "year": 1992,
     "spotifyUrl": "https://open.spotify.com/track/2j8RufGkldA78pStHp2vHR",
-    "spotifyStart": 0
+    "spotifyStart": 0,
+    "youtubeStart": 0,
+    "youtubeStartFrom": "The excerpt opens the track, or starts within its first few seconds.",
+    "spotifyStartFrom": "The excerpt opens the track, or starts within its first few seconds."
    },
    {
     "performers": "Vienna Philharmonic / Kertész",
     "url": "https://www.youtube.com/watch?v=1TNdlFNhItg",
-    "year": 1965
+    "year": 1965,
+    "youtubeStart": 0,
+    "youtubeStartFrom": "The excerpt opens the track, or starts within its first few seconds."
    }
   ],
   "frequency": "common",
@@ -3060,13 +3227,18 @@
     "year": 1964,
     "note": "The theme on its own track",
     "spotifyUrl": "https://open.spotify.com/track/5ZJU3JMOc1ehFeyEzEwMiz",
-    "spotifyStart": 0
+    "spotifyStart": 0,
+    "youtubeStart": 0,
+    "youtubeStartFrom": "The excerpt opens the track, or starts within its first few seconds.",
+    "spotifyStartFrom": "The excerpt opens the track, or starts within its first few seconds."
    },
    {
     "performers": "Staatskapelle Dresden / Abbado",
     "url": "https://www.youtube.com/watch?v=AJoDVQq5KA8",
     "year": 1974,
-    "note": "The theme on its own track, for comparison"
+    "note": "The theme on its own track, for comparison",
+    "youtubeStart": 0,
+    "youtubeStartFrom": "The excerpt opens the track, or starts within its first few seconds."
    }
   ],
   "frequency": "common",
@@ -3143,13 +3315,25 @@
     "performers": "Berlin Philharmonic / Karajan",
     "url": "https://www.youtube.com/watch?v=E6-2qlYGB-c",
     "year": 1982,
-    "spotifyUrl": "https://open.spotify.com/track/72o4slTfHjFUAS3xZye4FK"
+    "spotifyUrl": "https://open.spotify.com/track/72o4slTfHjFUAS3xZye4FK",
+    "youtubeStart": 154,
+    "youtubeStartFrom": "Estimated by timing the same bar in score videos of other recordings on YouTube (a-9Uija5Jew): about 46% of the way through, set several seconds early. Assumes the same repeats.",
+    "youtubeStartStatus": "estimated",
+    "spotifyStart": 154,
+    "spotifyStartFrom": "Estimated by timing the same bar in score videos of other recordings on YouTube (a-9Uija5Jew): about 46% of the way through, set several seconds early. Assumes the same repeats.",
+    "spotifyStartStatus": "estimated"
    },
    {
     "performers": "Royal Philharmonic / Beecham",
     "url": "https://www.youtube.com/watch?v=LUQxszTDe1Y",
     "spotifyUrl": "https://open.spotify.com/track/4ZD4w1TL9W42BYRUbPwbNK",
-    "spotifyUnconfirmed": true
+    "spotifyUnconfirmed": true,
+    "youtubeStart": 135,
+    "youtubeStartFrom": "Estimated by timing the same bar in score videos of other recordings on YouTube (a-9Uija5Jew): about 46% of the way through, set several seconds early. Assumes the same repeats.",
+    "youtubeStartStatus": "estimated",
+    "spotifyStart": 135,
+    "spotifyStartFrom": "Estimated by timing the same bar in score videos of other recordings on YouTube (a-9Uija5Jew): about 46% of the way through, set several seconds early. Assumes the same repeats.",
+    "spotifyStartStatus": "estimated"
    }
   ],
   "frequency": "occasional",
@@ -3209,13 +3393,21 @@
     "performers": "Berlin Philharmonic / Karajan",
     "url": "https://www.youtube.com/watch?v=AVndcOyh5Ic",
     "year": 1978,
-    "spotifyUrl": "https://open.spotify.com/track/3MZHYUyWrUjeuqREQYdVEi"
+    "spotifyUrl": "https://open.spotify.com/track/3MZHYUyWrUjeuqREQYdVEi",
+    "youtubeStart": 0,
+    "youtubeStartFrom": "The excerpt opens the track, or starts within its first few seconds.",
+    "spotifyStart": 0,
+    "spotifyStartFrom": "The excerpt opens the track, or starts within its first few seconds."
    },
    {
     "performers": "Concertgebouw Orchestra / Krips",
     "url": "https://www.youtube.com/watch?v=tsWw__IZJ98",
     "year": 1972,
-    "spotifyUrl": "https://open.spotify.com/track/1BsrY6IsrKSfNDvFCraT16"
+    "spotifyUrl": "https://open.spotify.com/track/1BsrY6IsrKSfNDvFCraT16",
+    "youtubeStart": 0,
+    "youtubeStartFrom": "The excerpt opens the track, or starts within its first few seconds.",
+    "spotifyStart": 0,
+    "spotifyStartFrom": "The excerpt opens the track, or starts within its first few seconds."
    }
   ],
   "frequency": "common",
@@ -3303,12 +3495,24 @@
     "performers": "Vienna Philharmonic / Carlos Kleiber",
     "url": "https://www.youtube.com/watch?v=G1eJxal5pZw",
     "year": 1979,
-    "spotifyUrl": "https://open.spotify.com/track/6FzntMpL6K5MzGG3wgOF6y"
+    "spotifyUrl": "https://open.spotify.com/track/6FzntMpL6K5MzGG3wgOF6y",
+    "youtubeStart": 163,
+    "youtubeStartFrom": "Estimated by timing the same bar in score videos of other recordings on YouTube (mkUPxOH-lEM): about 28% of the way through, set several seconds early.",
+    "youtubeStartStatus": "estimated",
+    "spotifyStart": 163,
+    "spotifyStartFrom": "Estimated by timing the same bar in score videos of other recordings on YouTube (mkUPxOH-lEM): about 28% of the way through, set several seconds early.",
+    "spotifyStartStatus": "estimated"
    },
    {
     "performers": "Vienna Philharmonic / Abbado",
     "url": "https://www.youtube.com/watch?v=XQMnVCHEoNY",
-    "spotifyUrl": "https://open.spotify.com/track/7GNeyHGHTyyLfXw2gI4kYm"
+    "spotifyUrl": "https://open.spotify.com/track/7GNeyHGHTyyLfXw2gI4kYm",
+    "youtubeStart": 196,
+    "youtubeStartFrom": "Estimated by timing the same bar in score videos of other recordings on YouTube (mkUPxOH-lEM): about 28% of the way through, set several seconds early.",
+    "youtubeStartStatus": "estimated",
+    "spotifyStart": 196,
+    "spotifyStartFrom": "Estimated by timing the same bar in score videos of other recordings on YouTube (mkUPxOH-lEM): about 28% of the way through, set several seconds early.",
+    "spotifyStartStatus": "estimated"
    }
   ],
   "frequency": "occasional",
@@ -3394,12 +3598,18 @@
    {
     "performers": "Cleveland Orchestra / Szell",
     "url": "https://www.youtube.com/watch?v=s2vvn24wt-o",
-    "year": 1971
+    "year": 1971,
+    "youtubeStart": 11,
+    "youtubeStartFrom": "Estimated from the start times orchestraexcerpts.com gives for other recordings (12 to 16 s), scaled to this one's length and set a few seconds early.",
+    "youtubeStartStatus": "estimated"
    },
    {
     "performers": "Vienna Philharmonic / Kertész",
     "url": "https://www.youtube.com/watch?v=X_F_Y4xSYVM",
-    "year": 1964
+    "year": 1964,
+    "youtubeStart": 10,
+    "youtubeStartFrom": "Estimated from the start times orchestraexcerpts.com gives for other recordings (12 to 16 s), scaled to this one's length and set a few seconds early.",
+    "youtubeStartStatus": "estimated"
    }
   ],
   "frequency": "common",
@@ -3495,12 +3705,21 @@
     "performers": "Vienna Philharmonic / Bernstein, live",
     "url": "https://www.youtube.com/watch?v=K2k4zJKs45E",
     "year": 1986,
-    "spotifyUrl": "https://open.spotify.com/track/6o2Bg69QaMiWB9HMFNU6x4"
+    "spotifyUrl": "https://open.spotify.com/track/6o2Bg69QaMiWB9HMFNU6x4",
+    "youtubeStart": 38,
+    "youtubeStartFrom": "Estimated from the start times orchestraexcerpts.com gives for other recordings (30 to 43 s), scaled to this one's length and set a few seconds early.",
+    "youtubeStartStatus": "estimated",
+    "spotifyStart": 38,
+    "spotifyStartFrom": "Estimated from the start times orchestraexcerpts.com gives for other recordings (30 to 43 s), scaled to this one's length and set a few seconds early.",
+    "spotifyStartStatus": "estimated"
    },
    {
     "performers": "Cleveland Orchestra / Szell",
     "url": "https://www.youtube.com/watch?v=xm8HAJ1Uvr8",
-    "year": 1960
+    "year": 1960,
+    "youtubeStart": 30,
+    "youtubeStartFrom": "Estimated from the start times orchestraexcerpts.com gives for other recordings (30 to 43 s), scaled to this one's length and set a few seconds early.",
+    "youtubeStartStatus": "estimated"
    }
   ],
   "frequency": "common",
@@ -3588,13 +3807,19 @@
     "performers": "Philharmonia Orchestra / Klemperer, with Christa Ludwig",
     "url": "https://www.youtube.com/watch?v=js-QuSX9yC4",
     "year": 1967,
-    "spotifyUrl": "https://open.spotify.com/track/7p7LTwG0CvTYBuWYp7gzzN"
+    "spotifyUrl": "https://open.spotify.com/track/7p7LTwG0CvTYBuWYp7gzzN",
+    "youtubeStart": 0,
+    "youtubeStartFrom": "The excerpt opens the track, or starts within its first few seconds.",
+    "spotifyStart": 0,
+    "spotifyStartFrom": "The excerpt opens the track, or starts within its first few seconds."
    },
    {
     "performers": "Israel Philharmonic / Bernstein, with Christa Ludwig",
     "url": "https://www.youtube.com/watch?v=bk8LKvIFoKM",
     "year": 1974,
-    "note": "The same singer with another conductor"
+    "note": "The same singer with another conductor",
+    "youtubeStart": 0,
+    "youtubeStartFrom": "The excerpt opens the track, or starts within its first few seconds."
    }
   ],
   "frequency": "common",
@@ -3687,7 +3912,11 @@
     "url": "https://www.youtube.com/watch?v=hyAMvctMEbI",
     "year": 1969,
     "note": "The wind opening is the first thing on the track",
-    "spotifyUrl": "https://open.spotify.com/track/3UIRoNPJdpPtWzYASEaPhs"
+    "spotifyUrl": "https://open.spotify.com/track/3UIRoNPJdpPtWzYASEaPhs",
+    "youtubeStart": 0,
+    "youtubeStartFrom": "The excerpt opens the track, or starts within its first few seconds.",
+    "spotifyStart": 0,
+    "spotifyStartFrom": "The excerpt opens the track, or starts within its first few seconds."
    }
   ],
   "frequency": "common",
@@ -3768,13 +3997,25 @@
     "url": "https://www.youtube.com/watch?v=XWMnhFqZbmY",
     "year": 1966,
     "spotifyUrl": "https://open.spotify.com/track/4UzYXluP417qODFzeQNGNH",
-    "spotifyUnconfirmed": true
+    "spotifyUnconfirmed": true,
+    "youtubeStart": 20,
+    "youtubeStartFrom": "Estimated from the start times orchestraexcerpts.com gives for other recordings (22 to 26 s in most), scaled to this one's length and set a few seconds early.",
+    "youtubeStartStatus": "estimated",
+    "spotifyStart": 20,
+    "spotifyStartFrom": "Estimated from the start times orchestraexcerpts.com gives for other recordings (22 to 26 s in most), scaled to this one's length and set a few seconds early.",
+    "spotifyStartStatus": "estimated"
    },
    {
     "performers": "Staatskapelle Dresden / Colin Davis",
     "url": "https://www.youtube.com/watch?v=b4LOsojjUT0",
     "year": 1998,
-    "spotifyUrl": "https://open.spotify.com/track/2Ejxhg58lmlrBRqmXrKg6t"
+    "spotifyUrl": "https://open.spotify.com/track/2Ejxhg58lmlrBRqmXrKg6t",
+    "youtubeStart": 20,
+    "youtubeStartFrom": "Estimated from the start times orchestraexcerpts.com gives for other recordings (22 to 26 s in most), scaled to this one's length and set a few seconds early.",
+    "youtubeStartStatus": "estimated",
+    "spotifyStart": 20,
+    "spotifyStartFrom": "Estimated from the start times orchestraexcerpts.com gives for other recordings (22 to 26 s in most), scaled to this one's length and set a few seconds early.",
+    "spotifyStartStatus": "estimated"
    }
   ],
   "frequency": "core",
@@ -3891,7 +4132,13 @@
     "performers": "Berlin Philharmonic / Abbado",
     "url": "https://www.youtube.com/watch?v=acurczH-Yt8",
     "year": 1998,
-    "spotifyUrl": "https://open.spotify.com/track/60rloMvY0lmWqhuT4wPpg0"
+    "spotifyUrl": "https://open.spotify.com/track/60rloMvY0lmWqhuT4wPpg0",
+    "youtubeStart": 36,
+    "youtubeStartFrom": "Estimated from the start times orchestraexcerpts.com gives for other recordings (35 to 44 s in shorter recordings), scaled to this one's length and set a few seconds early.",
+    "youtubeStartStatus": "estimated",
+    "spotifyStart": 36,
+    "spotifyStartFrom": "Estimated from the start times orchestraexcerpts.com gives for other recordings (35 to 44 s in shorter recordings), scaled to this one's length and set a few seconds early.",
+    "spotifyStartStatus": "estimated"
    }
   ],
   "frequency": "core",
@@ -3991,13 +4238,25 @@
     "performers": "Chamber Orchestra of Europe / Abbado",
     "url": "https://www.youtube.com/watch?v=MbRuck5kTCM",
     "year": 1991,
-    "spotifyUrl": "https://open.spotify.com/track/0NTSHo2YsLKtT1vZgNjIJl"
+    "spotifyUrl": "https://open.spotify.com/track/0NTSHo2YsLKtT1vZgNjIJl",
+    "youtubeStart": 320,
+    "youtubeStartFrom": "Estimated by timing the same bar in score videos of other recordings on YouTube (y9DqAfK3lfI, upMaZxuHwGY): about 50% of the way through, set several seconds early.",
+    "youtubeStartStatus": "estimated",
+    "spotifyStart": 320,
+    "spotifyStartFrom": "Estimated by timing the same bar in score videos of other recordings on YouTube (y9DqAfK3lfI, upMaZxuHwGY): about 50% of the way through, set several seconds early.",
+    "spotifyStartStatus": "estimated"
    },
    {
     "performers": "Chicago Symphony / Reiner",
     "url": "https://www.youtube.com/watch?v=Kt3Wn94Z0yk",
     "year": 1959,
-    "spotifyUrl": "https://open.spotify.com/track/085QLVzFJjX6ypE2mXWBWf"
+    "spotifyUrl": "https://open.spotify.com/track/085QLVzFJjX6ypE2mXWBWf",
+    "youtubeStart": 350,
+    "youtubeStartFrom": "Estimated by timing the same bar in score videos of other recordings on YouTube (y9DqAfK3lfI, upMaZxuHwGY): about 50% of the way through, set several seconds early.",
+    "youtubeStartStatus": "estimated",
+    "spotifyStart": 350,
+    "spotifyStartFrom": "Estimated by timing the same bar in score videos of other recordings on YouTube (y9DqAfK3lfI, upMaZxuHwGY): about 50% of the way through, set several seconds early.",
+    "spotifyStartStatus": "estimated"
    }
   ],
   "frequency": "core",
@@ -4105,13 +4364,25 @@
     "performers": "Cleveland Orchestra / Boulez, with Krystian Zimerman",
     "url": "https://www.youtube.com/watch?v=W1hyEjZros8",
     "year": 1998,
-    "spotifyUrl": "https://open.spotify.com/track/4ju98rvX917EwXLKLnRbQ2"
+    "spotifyUrl": "https://open.spotify.com/track/4ju98rvX917EwXLKLnRbQ2",
+    "youtubeStart": 363,
+    "youtubeStartFrom": "Estimated by timing the same bar in score videos of other recordings on YouTube (OaiUtwYU9S8): about 66% of the way through, set several seconds early.",
+    "youtubeStartStatus": "estimated",
+    "spotifyStart": 363,
+    "spotifyStartFrom": "Estimated by timing the same bar in score videos of other recordings on YouTube (OaiUtwYU9S8): about 66% of the way through, set several seconds early.",
+    "spotifyStartStatus": "estimated"
    },
    {
     "performers": "Berlin Philharmonic / Abbado, with Martha Argerich",
     "url": "https://www.youtube.com/watch?v=A0fFZndqh20",
     "year": 1967,
-    "spotifyUrl": "https://open.spotify.com/track/6IHuNNkCtCYn9ny4FmSMob"
+    "spotifyUrl": "https://open.spotify.com/track/6IHuNNkCtCYn9ny4FmSMob",
+    "youtubeStart": 355,
+    "youtubeStartFrom": "Estimated from a score video that appears to use this same recording (OaiUtwYU9S8), where rehearsal 6 falls at about 6:02; set several seconds early.",
+    "youtubeStartStatus": "estimated",
+    "spotifyStart": 355,
+    "spotifyStartFrom": "Estimated from a score video that appears to use this same recording (OaiUtwYU9S8), where rehearsal 6 falls at about 6:02; set several seconds early.",
+    "spotifyStartStatus": "estimated"
    }
   ],
   "frequency": "common",
@@ -4184,7 +4455,9 @@
    {
     "performers": "Vienna Philharmonic / Colin Davis",
     "url": "https://www.youtube.com/watch?v=rzqQlg1dfEU",
-    "year": 1991
+    "year": 1991,
+    "youtubeStart": 0,
+    "youtubeStartFrom": "The excerpt opens the track, or starts within its first few seconds."
    }
   ],
   "frequency": "common",
@@ -4270,7 +4543,13 @@
     "oboist": "Gerhard Stempnik",
     "year": 1965,
     "note": "The soloist is credited by name",
-    "spotifyUrl": "https://open.spotify.com/track/11aTC5F1IMLOeZWHwJPTFt"
+    "spotifyUrl": "https://open.spotify.com/track/11aTC5F1IMLOeZWHwJPTFt",
+    "youtubeStart": 10,
+    "youtubeStartFrom": "Estimated by timing the same bar in score videos of other recordings on YouTube (-24DZf_Kjd0): about 3% of the way through, set several seconds early.",
+    "youtubeStartStatus": "estimated",
+    "spotifyStart": 10,
+    "spotifyStartFrom": "Estimated by timing the same bar in score videos of other recordings on YouTube (-24DZf_Kjd0): about 3% of the way through, set several seconds early.",
+    "spotifyStartStatus": "estimated"
    }
   ],
   "frequency": "occasional",
@@ -4341,7 +4620,10 @@
     "year": 1982,
     "note": "From a famous complete recording of the opera",
     "spotifyUrl": "https://open.spotify.com/track/60CkgfOAYc0bYCqZfZ1j6K",
-    "spotifyStart": 0
+    "spotifyStart": 0,
+    "youtubeStart": 0,
+    "youtubeStartFrom": "The excerpt opens the track, or starts within its first few seconds.",
+    "spotifyStartFrom": "The excerpt opens the track, or starts within its first few seconds."
    }
   ],
   "frequency": "occasional",

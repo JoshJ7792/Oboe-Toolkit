@@ -17,20 +17,40 @@ function seconds(start = "") {
   return t ? Number(t[1] ?? 0) * 3600 + Number(t[2]) * 60 + Number(t[3]) : undefined;
 }
 
-/** Adds the start time to a YouTube link that doesn't have one. */
-export function startingAt(url: string | undefined, start?: string) {
-  const at = seconds(start);
-  if (!url || at === undefined || !/^https?:\/\/(www\.)?(youtube\.com\/watch|youtu\.be\/)/.test(url) || /[?&]t=/.test(url)) return url;
+/** 554 as "9:14". */
+export function minutes(at: number) {
+  const [h, m, s] = [Math.floor(at / 3600), Math.floor(at / 60) % 60, String(at % 60).padStart(2, "0")];
+  return h ? `${h}:${String(m).padStart(2, "0")}:${s}` : `${m}:${s}`;
+}
+
+/** Where the solo starts, in seconds. Without `at`, nobody has found it yet. */
+export type Start = { at?: number; estimated: boolean };
+
+export function youtubeStart(r: Recording): Start {
+  const inLink = /[?&]t=(\d+)s?(?:&|$)/.exec(r.url ?? "")?.[1];
+  return { at: r.youtubeStart ?? seconds(r.start) ?? (inLink ? Number(inLink) : undefined), estimated: r.youtubeStartStatus === "estimated" };
+}
+
+export const spotifyStart = (r: Recording): Start => ({ at: r.spotifyStart, estimated: r.spotifyStartStatus === "estimated" });
+
+/** Adds a start time to a YouTube link that doesn't have one. */
+export function startingAt(url: string, at?: number) {
+  if (!at || !/^https?:\/\/(www\.)?(youtube\.com\/watch|youtu\.be\/)/.test(url) || /[?&]t=/.test(url)) return url;
   return `${url}${url.includes("?") ? "&" : "?"}t=${at}s`;
 }
 
-/** The address of a player that can sit in our own page, for YouTube videos and Spotify tracks. */
-export function playerFor(r: Recording): { kind: "youtube" | "spotify"; src: string } | null {
+/** What it takes to play a recording on our own page: a YouTube video's id, or "track/…" for Spotify. */
+export type Playable = { kind: "youtube" | "spotify"; id: string; start: Start };
+
+export function playerFor(r: Recording): Playable | null {
   const video = isYouTube(r.url) && /(?:[?&]v=|youtu\.be\/)([\w-]{11})(?![\w-])/.exec(r.url!)?.[1];
-  if (video) {
-    const at = seconds(r.start) ?? /[?&]t=(\d+)s?(?:&|$)/.exec(r.url!)?.[1];
-    return { kind: "youtube", src: `https://www.youtube-nocookie.com/embed/${video}?autoplay=1${at ? `&start=${at}` : ""}` };
-  }
+  if (video) return { kind: "youtube", id: video, start: youtubeStart(r) };
   const track = (SPOTIFY.exec(r.spotifyUrl ?? "") ?? SPOTIFY.exec(r.url ?? ""))?.[1];
-  return track ? { kind: "spotify", src: `https://open.spotify.com/embed/${track}` } : null;
+  return track ? { kind: "spotify", id: track, start: spotifyStart(r) } : null;
+}
+
+export function startLine({ at, estimated }: Start) {
+  if (at === undefined) return "From the beginning, solo not timed yet";
+  if (estimated) return `From about ${minutes(at)} (estimate)`;
+  return at === 0 ? "The solo opens this recording" : `From the solo at ${minutes(at)}`;
 }
