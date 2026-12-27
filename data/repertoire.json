@@ -55,7 +55,10 @@
     "performers": "Heinz Holliger, I Musici",
     "oboist": "Heinz Holliger",
     "spotifyUrl": "https://open.spotify.com/track/5tCfJsYwGKtZJ7tDnh5KJ4",
-    "note": "First movement."
+    "note": "First movement.",
+    "spotifyStart": 24,
+    "spotifyStartFrom": "Estimated from where the oboe enters in a score video of another recording (YouTube 7ZYqDAEddng): about 29 s; the two recordings of the concerto are close in length. Set a few seconds early.",
+    "spotifyStartStatus": "estimated"
    }
   ]
  },
@@ -95,7 +98,10 @@
     "performers": "Heinz Holliger, I Musici",
     "oboist": "Heinz Holliger",
     "spotifyUrl": "https://open.spotify.com/track/5vx5gr0lw1tZ4YXUrbVnbo",
-    "note": "First movement."
+    "note": "First movement.",
+    "spotifyStart": 8,
+    "spotifyStartFrom": "Estimated from where the oboe enters in a score video of another recording (YouTube 8zKwiwhEWYU): bar 4, about 9 s, scaled to this slower recording. Set a few seconds early.",
+    "spotifyStartStatus": "estimated"
    }
   ]
  },
@@ -361,7 +367,10 @@
     "performers": "Albrecht Mayer, Mahler Chamber Orchestra / Abbado",
     "oboist": "Albrecht Mayer",
     "spotifyUrl": "https://open.spotify.com/track/1KYo79vzNCV1ekFXBzSczi",
-    "note": "First movement."
+    "note": "First movement.",
+    "spotifyStart": 55,
+    "spotifyStartFrom": "Estimated from where the oboe enters in a score video of another recording (YouTube rmCXZ8ECRdE): bar 32, about 1:00. Set a few seconds early.",
+    "spotifyStartStatus": "estimated"
    }
   ]
  },
@@ -395,7 +404,10 @@
     "performers": "Evelyn Rothwell, Hallé / Barbirolli",
     "oboist": "Evelyn Rothwell",
     "spotifyUrl": "https://open.spotify.com/track/0Gbv9RZNvSiXIK7H6dMoDL",
-    "note": "First movement, with Rothwell's own cadenza."
+    "note": "First movement, with Rothwell's own cadenza.",
+    "spotifyStart": 105,
+    "spotifyStartFrom": "Estimated from where the oboe enters in a score video of another recording (YouTube wfVtmrVIvz0): about 1:50. Set a few seconds early.",
+    "spotifyStartStatus": "estimated"
    }
   ],
   "yearText": "c. 1790"
