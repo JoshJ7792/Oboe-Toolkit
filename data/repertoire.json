@@ -27,7 +27,10 @@
     "performers": "Heinz Holliger, Hans Elhorst, Camerata Bern / van Wijnkoop",
     "oboist": "Heinz Holliger",
     "spotifyUrl": "https://open.spotify.com/track/4runPvr45dsBOoHPMDYhQa",
-    "note": "First movement."
+    "note": "First movement.",
+    "spotifyStart": 16,
+    "spotifyStartFrom": "Estimated by watching when the soloist starts to play in a concert video (YouTube nLHTj2e1NOY): about 25 s after the music begins, in a slower performance. Less exact than the times read from a score.",
+    "spotifyStartStatus": "estimated"
    }
   ]
  },
@@ -131,7 +134,10 @@
     "performers": "Marcel Ponseele, Amsterdam Baroque Orchestra / Koopman",
     "oboist": "Marcel Ponseele",
     "spotifyUrl": "https://open.spotify.com/track/2QFN7nM7SE23XZWnAa905m",
-    "note": "First movement, on period instruments."
+    "note": "First movement, on period instruments.",
+    "spotifyStart": 35,
+    "spotifyStartFrom": "Estimated from where the oboe enters in a score video of another recording (YouTube Ow9oxCVTnBs): after 12 bars, about 34 s into the music, scaled to this length. Set a few seconds early.",
+    "spotifyStartStatus": "estimated"
    }
   ]
  },
@@ -164,7 +170,10 @@
     "performers": "Albrecht Mayer, New Seasons Ensemble",
     "oboist": "Albrecht Mayer",
     "spotifyUrl": "https://open.spotify.com/track/0WvHmMOOEeCX0i8Qf4aw7Q",
-    "note": "First movement."
+    "note": "First movement.",
+    "spotifyStart": 41,
+    "spotifyStartFrom": "Estimated from where the oboe enters in a score video of another recording (YouTube lDoKmEWf8Wo): the first solo, bar 18, about 45 s; before that the oboe doubles the violins. Set a few seconds early.",
+    "spotifyStartStatus": "estimated"
    }
   ]
  },
@@ -197,7 +206,10 @@
     "performers": "Xenia Löffler, Batzdorfer Hofkapelle",
     "oboist": "Xenia Löffler",
     "spotifyUrl": "https://open.spotify.com/track/0cdcoJvD3BnT6se3NcLoUA",
-    "note": "First movement, on period instruments."
+    "note": "First movement, on period instruments.",
+    "spotifyStart": 28,
+    "spotifyStartFrom": "Estimated from where the oboe enters in a score video of another recording (YouTube Va7bMkNJpzk): bar 6 of 29, scaled to this length. Set a few seconds early.",
+    "spotifyStartStatus": "estimated"
    }
   ]
  },
@@ -232,7 +244,9 @@
     "performers": "Itzhak Perlman, Ray Still, Israel Philharmonic",
     "oboist": "Ray Still",
     "spotifyUrl": "https://open.spotify.com/track/5yRFJhJEo7nLKhaakdAhbz",
-    "note": "First movement."
+    "note": "First movement.",
+    "spotifyStart": 0,
+    "spotifyStartFrom": "The oboe plays with the violins from the first bar (read from a score video, YouTube 9T5szj41Sd4). Its first solo comes in bar 8."
    }
   ]
  },
@@ -257,7 +271,10 @@
     "performers": "Ingo Goritzki, Bach-Collegium Stuttgart / Rilling",
     "oboist": "Ingo Goritzki",
     "spotifyUrl": "https://open.spotify.com/track/6fPd9G2WKOXBzw1vUdvT87",
-    "note": "First movement, on oboe d'amore."
+    "note": "First movement, on oboe d'amore.",
+    "spotifyStart": 37,
+    "spotifyStartFrom": "Estimated from where the oboe enters in a score video of another recording (YouTube NDcAT7jb4Hw): bar 17, about 45 s, scaled to this faster recording. Set a few seconds early.",
+    "spotifyStartStatus": "estimated"
    }
   ]
  },
@@ -293,7 +310,10 @@
     "oboist": "Alfredo Bernardini",
     "spotifyUrl": "https://open.spotify.com/track/71W3oFwI6KSOLKvirmzgdz",
     "spotifyUnconfirmed": true,
-    "note": "First movement. Sammartini wrote more than one concerto, so check that this is the D major concerto you are studying."
+    "note": "First movement. Sammartini wrote more than one concerto, so check that this is the D major concerto you are studying.",
+    "spotifyStart": 43,
+    "spotifyStartFrom": "Estimated from a video of what appears to be this same recording (YouTube vAyWnnIVqZA), where the opening for strings ends at about 47 s. Set a few seconds early.",
+    "spotifyStartStatus": "estimated"
    }
   ],
   "forces": "oboe, strings and continuo"
@@ -331,7 +351,10 @@
     "performers": "József Kiss, Budapest Ferenc Erkel Chamber Orchestra",
     "oboist": "József Kiss",
     "spotifyUrl": "https://open.spotify.com/track/62QNXiT7OuSkFQmPvjRT9O",
-    "note": "First movement."
+    "note": "First movement.",
+    "spotifyStart": 58,
+    "spotifyStartFrom": "Estimated by watching when the soloist starts to play in a concert video (YouTube Ff6KpXzr5Jc): about 73 s after the music begins, scaled to this faster recording. Less exact than the times read from a score.",
+    "spotifyStartStatus": "estimated"
    }
   ]
  },
@@ -405,8 +428,8 @@
     "oboist": "Evelyn Rothwell",
     "spotifyUrl": "https://open.spotify.com/track/0Gbv9RZNvSiXIK7H6dMoDL",
     "note": "First movement, with Rothwell's own cadenza.",
-    "spotifyStart": 105,
-    "spotifyStartFrom": "Estimated from where the oboe enters in a score video of another recording (YouTube wfVtmrVIvz0): about 1:50. Set a few seconds early.",
+    "spotifyStart": 112,
+    "spotifyStartFrom": "Estimated from where the oboe enters in a score video of another recording (YouTube wfVtmrVIvz0): about 1:50, scaled to this slower recording. Set a few seconds early.",
     "spotifyStartStatus": "estimated"
    }
   ],
@@ -436,7 +459,10 @@
     "performers": "Bart Schneemann, Radio Chamber Orchestra / de Vriend",
     "oboist": "Bart Schneemann",
     "spotifyUrl": "https://open.spotify.com/track/5bAPgTJs9JUQ2Ovs5RkJKb",
-    "note": "First movement."
+    "note": "First movement.",
+    "spotifyStart": 85,
+    "spotifyStartFrom": "Estimated from where the oboe enters in a score video of another recording (YouTube SikbVBibdLw): after 47 bars, about 1:30. Set a few seconds early.",
+    "spotifyStartStatus": "estimated"
    }
   ]
  },
@@ -468,7 +494,9 @@
     "performers": "Heinz Holliger, English Chamber Orchestra",
     "oboist": "Heinz Holliger",
     "spotifyUrl": "https://open.spotify.com/track/7e8Dk7eHPjJ3czL9KkqtY3",
-    "note": "Finale."
+    "note": "Finale.",
+    "spotifyStart": 0,
+    "spotifyStartFrom": "The oboe or English horn opens the track, or enters within its first few seconds (read from a score video, YouTube Hl85ikqv6vE)."
    }
   ]
  },
@@ -501,7 +529,10 @@
     "performers": "Hansjörg Schellenberger, Berlin Philharmonic / Levine",
     "oboist": "Hansjörg Schellenberger",
     "spotifyUrl": "https://open.spotify.com/track/0yIGy9VBPx7SacJeztYNSj",
-    "note": "The whole concerto."
+    "note": "The whole concerto.",
+    "spotifyStart": 18,
+    "spotifyStartFrom": "Estimated from where the oboe enters in a score video of another recording (YouTube JAOr9QNht10): the second bar of the Larghetto, about 28 s, scaled to this faster recording. Set a few seconds early.",
+    "spotifyStartStatus": "estimated"
    }
   ]
  },
@@ -533,7 +564,10 @@
     "performers": "Lajos Lencsés, Stuttgart Radio Symphony / Marriner",
     "oboist": "Lajos Lencsés",
     "spotifyUrl": "https://open.spotify.com/track/44JcOhZvxYnhoePg0P51jx",
-    "note": "The whole piece."
+    "note": "The whole piece.",
+    "spotifyStart": 18,
+    "spotifyStartFrom": "Estimated from where the oboe enters in a score video of another recording (YouTube a106Z9SZQ_s): bar 5, about 22 s. Set a few seconds early.",
+    "spotifyStartStatus": "estimated"
    }
   ]
  },
@@ -570,7 +604,10 @@
     "performers": "Burkhard Glaetzner, Deutsches Symphonie-Orchester Berlin / Flor",
     "oboist": "Burkhard Glaetzner",
     "spotifyUrl": "https://open.spotify.com/track/1YkicVrRHIgZUZ2vJ6jMyp",
-    "note": "First movement."
+    "note": "First movement.",
+    "spotifyStart": 77,
+    "spotifyStartFrom": "Estimated from where the oboe enters in a score video of another recording (YouTube o33erosAK7I): bar 45, about 1:22. Set a few seconds early.",
+    "spotifyStartStatus": "estimated"
    }
   ]
  },
@@ -602,7 +639,10 @@
     "performers": "François Leleux, Munich Chamber Orchestra",
     "oboist": "François Leleux",
     "spotifyUrl": "https://open.spotify.com/track/1DrC2CWs5mK5kgbHZ6iePA",
-    "note": "Opening section, in a version with orchestra."
+    "note": "Opening section, in a version with orchestra.",
+    "spotifyStart": 22,
+    "spotifyStartFrom": "Estimated by watching when the soloist starts to play in a concert video (YouTube Mm-u0Yjw0zQ): after 11 bars, about 27 s after the music begins. Less exact than the times read from a score.",
+    "spotifyStartStatus": "estimated"
    }
   ]
  },
@@ -631,7 +671,10 @@
     "performers": "Léon Goossens, Philharmonia / Susskind",
     "oboist": "Léon Goossens",
     "spotifyUrl": "https://open.spotify.com/track/7E2Kxqzg4BFEzrWL5SWr2U",
-    "note": "The whole concerto, played by the oboist it was written for."
+    "note": "The whole concerto, played by the oboist it was written for.",
+    "spotifyStart": 17,
+    "spotifyStartFrom": "Estimated from where the oboe enters in a score video of another recording (YouTube TouUDmyex7U): rehearsal 1, about 21 s. Set a few seconds early.",
+    "spotifyStartStatus": "estimated"
    }
   ]
  },
@@ -661,7 +704,9 @@
     "performers": "Heinz Holliger, Bamberg Symphony / Maag",
     "oboist": "Heinz Holliger",
     "spotifyUrl": "https://open.spotify.com/track/1CyIV0zhVoMRkSyAc3bBgl",
-    "note": "First movement."
+    "note": "First movement.",
+    "spotifyStart": 0,
+    "spotifyStartFrom": "The oboe or English horn opens the track, or enters within its first few seconds (read from a score video, YouTube BYeo3lF-JM0)."
    }
   ]
  },
@@ -700,7 +745,10 @@
     "performers": "Juliana Koch, BBC Philharmonic / Gamba",
     "oboist": "Juliana Koch",
     "spotifyUrl": "https://open.spotify.com/track/6JwvZpaZpF8ZGCc067RPPO",
-    "note": "First movement."
+    "note": "First movement.",
+    "spotifyStart": 55,
+    "spotifyStartFrom": "Estimated by watching when the soloist starts to play in a concert video (YouTube kbvlz6CIiJc): about 66 s after the music begins, scaled to this faster recording. Less exact than the times read from a score.",
+    "spotifyStartStatus": "estimated"
    }
   ]
  },
@@ -730,7 +778,9 @@
     "performers": "Evelyn Rothwell, London Symphony / Barbirolli",
     "oboist": "Evelyn Rothwell",
     "spotifyUrl": "https://open.spotify.com/track/5frK18BtdonptrsyoyDrCm",
-    "note": "First movement."
+    "note": "First movement.",
+    "spotifyStart": 0,
+    "spotifyStartFrom": "The oboe or English horn opens the track, or enters within its first few seconds (read from a score video, YouTube jLnQJqktpqY)."
    }
   ]
  },
@@ -766,7 +816,9 @@
     "performers": "Lothar Koch, Berlin Philharmonic / Karajan",
     "oboist": "Lothar Koch",
     "spotifyUrl": "https://open.spotify.com/track/75c213iF6Wqm1cCaWN5kBg",
-    "note": "First movement."
+    "note": "First movement.",
+    "spotifyStart": 0,
+    "spotifyStartFrom": "The oboe or English horn opens the track, or enters within its first few seconds (read from a score video, YouTube 138--FcpV60)."
    }
   ]
  },
@@ -801,7 +853,10 @@
     "performers": "John de Lancie, London Symphony / Previn",
     "oboist": "John de Lancie",
     "spotifyUrl": "https://open.spotify.com/track/6nM4EnT20UM8pbptjZA2W6",
-    "note": "First movement."
+    "note": "First movement.",
+    "spotifyStart": 42,
+    "spotifyStartFrom": "Estimated from a score video that appears to use this same recording (YouTube jadJT5aMCoY), where the solo at rehearsal 3 falls at about 46 s. Set a few seconds early.",
+    "spotifyStartStatus": "estimated"
    }
   ]
  },
@@ -831,7 +886,10 @@
     "performers": "Gordon Hunt, Bournemouth Sinfonietta / Del Mar",
     "oboist": "Gordon Hunt",
     "spotifyUrl": "https://open.spotify.com/track/35z1dOgkDqOvIvT5h7Fpt5",
-    "note": "First movement."
+    "note": "First movement.",
+    "spotifyStart": 0,
+    "spotifyStartFrom": "Estimated by watching when the soloist starts to play in a concert video (YouTube D9E1oTa5kF4): the soloist plays almost from the start. Less exact than the times read from a score.",
+    "spotifyStartStatus": "estimated"
    }
   ]
  },
@@ -862,7 +920,10 @@
     "performers": "Alex Klein, Czech National Symphony / Freeman",
     "oboist": "Alex Klein",
     "spotifyUrl": "https://open.spotify.com/track/5MMyVia7yYVggjw9ww47Lr",
-    "note": "First movement."
+    "note": "First movement.",
+    "spotifyStart": 51,
+    "spotifyStartFrom": "Estimated from where the oboe enters in a score video of another recording (YouTube 12EjXLQVpXE): about 59 s into the music, scaled to this faster recording. Set a few seconds early.",
+    "spotifyStartStatus": "estimated"
    }
   ]
  },
@@ -900,7 +961,10 @@
     "performers": "John de Lancie, London Symphony / Previn",
     "oboist": "John de Lancie",
     "spotifyUrl": "https://open.spotify.com/track/583vNlmOdjjZUlSt2wjxWV",
-    "note": "The whole piece, played by the oboist who commissioned it."
+    "note": "The whole piece, played by the oboist who commissioned it.",
+    "spotifyStart": 28,
+    "spotifyStartFrom": "Estimated from the solo part shown in a video that appears to use this same recording (YouTube 97ENww2uDJU): 8 bars of rest at the printed tempo, about 32 s. Set a few seconds early.",
+    "spotifyStartStatus": "estimated"
    }
   ]
  },
@@ -956,7 +1020,9 @@
     "performers": "Bert Lucarelli / Akiyama",
     "oboist": "Bert Lucarelli",
     "spotifyUrl": "https://open.spotify.com/track/4wwWl9wfW0GynJzOWGgm9H",
-    "note": "First movement, played by the soloist of the premiere."
+    "note": "First movement, played by the soloist of the premiere.",
+    "spotifyStart": 0,
+    "spotifyStartFrom": "The movement is a game in which the oboist tunes the orchestra, according to the composer's program note (johncorigliano.com), so it starts at the beginning."
    }
   ]
  },
@@ -987,7 +1053,10 @@
     "performers": "Nicholas Daniel, Lucy Wakeford (harp), NFM Wrocław Philharmonic",
     "oboist": "Nicholas Daniel",
     "spotifyUrl": "https://open.spotify.com/track/6WhDjIJKFOn80PUg42hiqC",
-    "note": "First movement."
+    "note": "First movement.",
+    "spotifyStart": 50,
+    "spotifyStartFrom": "Estimated from where the oboe enters in a score video of another recording (YouTube V91Ap8-pjNI): about 49 s, scaled to this slower recording. Set a few seconds early.",
+    "spotifyStartStatus": "estimated"
    }
   ]
  },
@@ -1012,7 +1081,9 @@
     "performers": "Heinz Holliger",
     "oboist": "Heinz Holliger",
     "url": "https://www.youtube.com/watch?v=qdXDc_Y9CGg",
-    "unconfirmed": true
+    "unconfirmed": true,
+    "youtubeStart": 0,
+    "youtubeStartFrom": "The oboe or English horn opens the track, or enters within its first few seconds (read from a score video, YouTube aBGqb3B5rZ0)."
    }
   ]
  },
@@ -2350,7 +2421,10 @@
     "performers": "André Lardrot, I Solisti di Zagreb / Janigro",
     "oboist": "André Lardrot",
     "spotifyUrl": "https://open.spotify.com/track/0kX39I07tjvxqxfS5SgDiQ",
-    "note": "Opening Andante."
+    "note": "Opening Andante.",
+    "spotifyStart": 48,
+    "spotifyStartFrom": "Estimated from where the oboe enters in a score video of another recording (YouTube 2Mcil2cV-_Y): about 48 s into the music, scaled to this slower recording. Set a few seconds early.",
+    "spotifyStartStatus": "estimated"
    }
   ]
  },
@@ -2413,7 +2487,9 @@
     "performers": "Diego Dini Ciacci, Orchestra di Padova e del Veneto / Hamar",
     "oboist": "Diego Dini Ciacci",
     "spotifyUrl": "https://open.spotify.com/track/6i9Q1PcveVHtWqJklXrUam",
-    "note": "First movement."
+    "note": "First movement.",
+    "spotifyStart": 0,
+    "spotifyStartFrom": "The oboe or English horn opens the track, or enters within its first few seconds (read from a score video, YouTube IjyjPRaweMI)."
    }
   ]
  },
@@ -2442,7 +2518,10 @@
     "performers": "Performers not confirmed",
     "url": "https://www.youtube.com/watch?v=M-yl03ds1VI",
     "unconfirmed": true,
-    "note": "First movement."
+    "note": "First movement.",
+    "youtubeStart": 56,
+    "youtubeStartFrom": "Estimated by watching when the soloist starts to play in a concert video (YouTube d-_UBgRaqgA): about 62 s after the music begins. Less exact than the times read from a score.",
+    "youtubeStartStatus": "estimated"
    }
   ]
  },
