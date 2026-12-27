@@ -8,7 +8,7 @@ const SECTIONS = [
   ["/repertoire", "Repertoire"],
   ["/auditions", "Auditions"],
   ["/calendar", "Calendar"],
-  ["/repair", "Repair"],
+  ["/repair", "The Oboe"],
 ];
 
 export function SiteNav() {
