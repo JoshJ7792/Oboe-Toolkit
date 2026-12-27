@@ -10,7 +10,9 @@ export function NotePicker({ chosen, onChoose }: PickerProps) {
   useEffect(() => {
     const row = strip.current;
     const note = row?.querySelector<HTMLElement>("[aria-pressed=true]");
-    if (row && note) row.scrollLeft = note.offsetLeft - (row.clientWidth - note.offsetWidth) / 2;
+    if (!row || !note) return;
+    row.scrollLeft = note.offsetLeft - (row.clientWidth - note.offsetWidth) / 2;
+    if (row.contains(document.activeElement)) note.focus({ preventScroll: true });
   }, [chosen]);
   return (
     <div className="notes" ref={strip}>
@@ -71,6 +73,7 @@ export function FingeringPanel({ note: n, way, onNote, onWay }: PanelProps) {
         <button type="button" disabled={n === 0} onClick={() => onNote(n - 1)}>Lower note</button>
         <button type="button" disabled={n === NOTES.length - 1} onClick={() => onNote(n + 1)}>Higher note</button>
       </div>
+      <p className="soft arrows">The ← and → keys do the same.</p>
     </aside>
   );
 }

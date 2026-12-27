@@ -69,7 +69,7 @@ export function Oboe3D({ pressed, chosen, picks, onChoose, onFail }: Props) {
     <div>
       <div
         ref={stage} id="oboe-3d" className="stage" tabIndex={0} role="group"
-        aria-label="3D oboe. Left and right arrows spin it, up and down arrows move along it, plus and minus zoom."
+        aria-label="3D oboe. Shift with the left and right arrows spins it, up and down arrows move along it, plus and minus zoom."
       >
         <svg aria-hidden="true">
           {Object.keys(SPOTS).map((n) => (

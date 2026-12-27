@@ -1,8 +1,10 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useEffectEvent, useRef, useState } from "react";
+import { flushSync } from "react-dom";
 import { ExternalLink } from "@/components/external-link";
 import { PageHead } from "@/components/page-head";
+import { stop } from "@/lib/now-playing";
 import { scrollToElement, scrollToScrew } from "@/lib/scroll";
 import { LowerJoint, UpperJoint } from "./joints";
 import { FingeringPanel, NotePicker } from "./fingering";
@@ -10,18 +12,18 @@ import { CHART, NOTES } from "./fingerings";
 import { Oboe3D } from "./oboe-3d";
 import { GUIDE, IDEAS, SCREWS, TEST_ORDER, VIDEO, type Test } from "./screws";
 import { SPOTS } from "./spots";
+import { clock, TestVideo, type Clip } from "./test-video";
 
 const FIRST = 5;
 const FIRST_NOTE = NOTES.findIndex((n) => n.id === "d5");
 type Mode = "fingerings" | "screws" | "flat";
 const MODEL = "https://sketchfab.com/3d-models/oboe-howarth-conservatoire-s20c-instrument-bfa1bb7fd7ef4f7c9d3c843f481a38c8";
-const clock = (seconds: number) => `${Math.floor(seconds / 60)}:${String(seconds % 60).padStart(2, "0")}`;
 const lowerFirst = (s: string) => s[0].toLowerCase() + s.slice(1);
 const inBrief = (t: Test) =>
   t.summary ?? `Play ${t.play.replace(/^(Low|High|Forked)/, lowerFirst)}. Tap ${lowerFirst(t.tap)}.`;
 
-function WatchLink({ at }: { at: number }) {
-  return <ExternalLink href={`https://youtu.be/k7OSiHLRedc?t=${at}`}>Watch at {clock(at)}</ExternalLink>;
+function WatchButton({ at, onWatch }: { at: number; onWatch: (at: number) => void }) {
+  return <button type="button" className="watch" onClick={() => onWatch(at)}>Watch at {clock(at)}</button>;
 }
 
 export function ScrewMap() {
@@ -31,20 +33,33 @@ export function ScrewMap() {
   const [note, setNote] = useState(FIRST_NOTE);
   const [way, setWay] = useState(0);
   const [failed, setFailed] = useState(false);
+  const [clip, setClip] = useState<Clip | null>(null);
+  const following = useRef<ReturnType<typeof setTimeout>>(undefined);
   const flat = mode === "flat";
   const fingering = NOTES[note].fingerings[way];
   const show = (next: Mode) => {
     setMode(next);
     setFailed(false);
     setPicks(0);
+    clearTimeout(following.current);
+    if (next === "fingerings") setClip(null);
   };
   const chooseNote = (n: number) => {
     setNote(n);
     setWay(0);
   };
+  const playVideo = (at: number) => {
+    clearTimeout(following.current);
+    stop(); // the recording in the corner player, if one is on
+    setClip((before) => ({ at, turn: (before?.turn ?? 0) + 1 }));
+  };
   const choose = (n: number) => {
     setChosen(n);
     setPicks(picks + 1);
+    // A video that is on moves to the new screw's test. It waits, so that stepping quickly doesn't load it each time.
+    clearTimeout(following.current);
+    const at = SCREWS[n].test?.at;
+    if (clip && at !== undefined && at !== clip.at) following.current = setTimeout(playVideo, 500, at);
   };
   const showOnDrawing = (n: number) => {
     choose(n);
@@ -52,6 +67,37 @@ export function ScrewMap() {
     if (flat) scrollToScrew(document.getElementById(`screw-${n}`));
     else scrollToElement(document.getElementById("oboe-3d"));
   };
+  const watch = (at: number) => {
+    // The video sits beside the screws, so it has to be on the page before it can be scrolled to.
+    flushSync(() => {
+      if (mode === "fingerings") show("screws");
+      playVideo(at);
+    });
+    scrollToElement(document.getElementById("test-video"), "nearest");
+  };
+  // Left and right step through the notes, or the screws by number, wherever the visitor is on the page.
+  const onArrow = useEffectEvent((e: KeyboardEvent) => {
+    const by = { ArrowLeft: -1, ArrowRight: 1 }[e.key];
+    if (!by || e.defaultPrevented || e.ctrlKey || e.metaKey || e.altKey || e.shiftKey) return;
+    if ((e.target as Element).closest?.("input, textarea, select, audio, video, [contenteditable]")) return;
+    e.preventDefault();
+    if (mode === "fingerings") {
+      if (NOTES[note + by]) chooseNote(note + by);
+      return;
+    }
+    const next = chosen + by;
+    if (!SCREWS[next]) return;
+    choose(next);
+    const onScrew = document.activeElement?.closest(".pin, .s");
+    if (flat) scrollToElement(document.getElementById(`screw-${next}`), "nearest");
+    // Keeps the focus outline from staying on the screw before.
+    if (onScrew) document.getElementById(flat ? `screw-${next}` : "oboe-3d")?.focus({ preventScroll: true });
+  });
+  useEffect(() => {
+    const listen = (e: KeyboardEvent) => onArrow(e);
+    window.addEventListener("keydown", listen);
+    return () => window.removeEventListener("keydown", listen);
+  }, []);
   const untested = Object.keys(SCREWS).map(Number).filter((n) => !SCREWS[n].test);
   return (
     <div className="repair">
@@ -86,7 +132,12 @@ export function ScrewMap() {
               onFail={() => { setFailed(true); if (mode === "screws") setMode("flat"); }}
             />
           )}
-          {mode === "fingerings" ? <FingeringPanel note={note} way={way} onNote={chooseNote} onWay={setWay} /> : <ScrewPanel n={chosen} note={flat ? undefined : SPOTS[chosen].note} onChoose={choose} />}
+          {mode === "fingerings" ? <FingeringPanel note={note} way={way} onNote={chooseNote} onWay={setWay} /> : (
+            <div className="side">
+              <ScrewPanel n={chosen} note={flat ? undefined : SPOTS[chosen].note} onChoose={choose} onWatch={watch} />
+              <TestVideo clip={clip} test={SCREWS[chosen].test?.at} onPlay={playVideo} />
+            </div>
+          )}
         </div>
       </section>
       <section className="band">
@@ -96,7 +147,7 @@ export function ScrewMap() {
           longer disturbs the sound.
         </p>
         <ul className="points">
-          {IDEAS.map((idea) => <li key={idea.at}><b>{idea.title}</b> {idea.text} <WatchLink at={idea.at} /></li>)}
+          {IDEAS.map((idea) => <li key={idea.at}><b>{idea.title}</b> {idea.text} <WatchButton at={idea.at} onWatch={watch} /></li>)}
         </ul>
       </section>
       <section className="band">
@@ -136,7 +187,9 @@ export function ScrewMap() {
   );
 }
 
-function ScrewPanel({ n, note, onChoose }: { n: number; note?: string; onChoose: (n: number) => void }) {
+type ScrewPanelProps = { n: number; note?: string; onChoose: (n: number) => void; onWatch: (at: number) => void };
+
+function ScrewPanel({ n, note, onChoose, onWatch }: ScrewPanelProps) {
   const { name, what, test } = SCREWS[n];
   const at = TEST_ORDER.indexOf(n);
   const step = (by: number) => onChoose(TEST_ORDER[at < 0 ? 0 : (at + by + TEST_ORDER.length) % TEST_ORDER.length]);
@@ -158,12 +211,13 @@ function ScrewPanel({ n, note, onChoose }: { n: number; note?: string; onChoose:
         )}
       </dl>
       {note && <p className="soft no-test">{note}</p>}
-      {test ? <div className="go"><WatchLink at={test.at} /></div> : <p className="soft no-test">The video has no test for this screw.</p>}
+      {test ? <WatchButton at={test.at} onWatch={onWatch} /> : <p className="soft no-test">The video has no test for this screw.</p>}
       {test?.videoNumber && <p className="soft">Anish Pandit calls it screw {test.videoNumber}.</p>}
       <div className="steps">
         <button type="button" onClick={() => step(-1)}>Previous test</button>
         <button type="button" onClick={() => step(1)}>Next test</button>
       </div>
+      <p className="soft arrows">The ← and → keys step through the screws by number.</p>
     </aside>
   );
 }
