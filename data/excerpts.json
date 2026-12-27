@@ -46,12 +46,17 @@
   "music": [
    {
     "kind": "part",
-    "label": "Oboe 1 and 2 part",
+    "label": "Oboe 1 part (mm. 1-45, with the solo in mm. 3-32)",
+    "image": "sheet/brahms-violin-concerto-adagio-oboe-part-1.png",
+    "imageAlt": "Oboe 1 part: Johannes Brahms, Violin Concerto in D major, Op. 77, II. Adagio, mm. 1-45, with the solo in mm. 3-32",
+    "imageCleared": true,
+    "source": "Breitkopf & Härtel, Leipzig, about 1927 (Kalmus reprint)",
+    "rights": "Public domain in the United States. Published about 1927; Brahms died in 1897. IMSLP lists this part as public domain.",
     "url": "https://imslp.org/wiki/Violin_Concerto,_Op.77_(Brahms,_Johannes)",
     "imslp": "43064",
-    "source": "Breitkopf & Härtel, ca. 1927, reprinted by Kalmus",
-    "rights": "Public domain (IMSLP listing)",
-    "fileUrl": "https://imslp.org/images/a/a0/PMLP06518-Brahms-Op077.Oboe.pdf"
+    "fileUrl": "https://imslp.org/images/a/a0/PMLP06518-Brahms-Op077.Oboe.pdf",
+    "imageWidth": 1900,
+    "imageHeight": 988
    },
    {
     "kind": "score",
@@ -207,8 +212,8 @@
     "url": "http://orchestraexcerpts.com/oboe/"
    }
   ],
-  "unverified": [],
-  "checked": "2026-12-27"
+  "checked": "2026-12-27",
+  "unverified": []
  },
  {
   "id": "ravel-tombeau-prelude",
@@ -254,12 +259,31 @@
   "music": [
    {
     "kind": "part",
-    "label": "Oboe 1 and 2 part (also English horn)",
+    "label": "Oboe and English horn part (beginning to rehearsal 3)",
+    "image": "sheet/ravel-tombeau-prelude-oboe-part-1.png",
+    "imageAlt": "Oboe and English horn part: Maurice Ravel, Le tombeau de Couperin, M. 68a, I. Prélude, beginning to rehearsal 3",
+    "imageCleared": true,
+    "source": "Durand, Paris, 1919 (Kalmus reprint)",
+    "rights": "Public domain in the United States. Published 1919; Ravel died in 1937, so also public domain where copyright lasts 70 years after death.",
     "url": "https://imslp.org/wiki/Le_tombeau_de_Couperin,_M.68a_(Ravel,_Maurice)",
     "imslp": "48031",
-    "source": "Durand, 1919, reprinted by Kalmus",
-    "rights": "Public domain (IMSLP listing)",
-    "fileUrl": "https://imslp.org/images/8/88/PMLP80671-Ravel-Tombeau.Oboe.pdf"
+    "fileUrl": "https://imslp.org/images/8/88/PMLP80671-Ravel-Tombeau.Oboe.pdf",
+    "imageWidth": 1900,
+    "imageHeight": 1665
+   },
+   {
+    "kind": "part",
+    "label": "Oboe and English horn part (rehearsal 8 to rehearsal 9)",
+    "image": "sheet/ravel-tombeau-prelude-oboe-part-2.png",
+    "imageAlt": "Oboe and English horn part: Maurice Ravel, Le tombeau de Couperin, M. 68a, I. Prélude, rehearsal 8 to rehearsal 9",
+    "imageCleared": true,
+    "source": "Durand, Paris, 1919 (Kalmus reprint)",
+    "rights": "Public domain in the United States. Published 1919; Ravel died in 1937, so also public domain where copyright lasts 70 years after death.",
+    "url": "https://imslp.org/wiki/Le_tombeau_de_Couperin,_M.68a_(Ravel,_Maurice)",
+    "imslp": "48031",
+    "fileUrl": "https://imslp.org/images/8/88/PMLP80671-Ravel-Tombeau.Oboe.pdf",
+    "imageWidth": 1900,
+    "imageHeight": 801
    },
    {
     "kind": "score",
@@ -390,8 +414,8 @@
     "url": "http://orchestraexcerpts.com/oboe/"
    }
   ],
-  "unverified": [],
-  "checked": "2026-12-27"
+  "checked": "2026-12-27",
+  "unverified": []
  },
  {
   "id": "ravel-tombeau-menuet",
@@ -434,12 +458,17 @@
   "music": [
    {
     "kind": "part",
-    "label": "Oboe 1 and 2 part (also English horn)",
+    "label": "Oboe and English horn part (beginning to rehearsal 4)",
+    "image": "sheet/ravel-tombeau-menuet-oboe-part-1.png",
+    "imageAlt": "Oboe and English horn part: Maurice Ravel, Le tombeau de Couperin, M. 68a, III. Menuet, beginning to rehearsal 4",
+    "imageCleared": true,
+    "source": "Durand, Paris, 1919 (Kalmus reprint)",
+    "rights": "Public domain in the United States. Published 1919; Ravel died in 1937, so also public domain where copyright lasts 70 years after death.",
     "url": "https://imslp.org/wiki/Le_tombeau_de_Couperin,_M.68a_(Ravel,_Maurice)",
     "imslp": "48031",
-    "source": "Durand, 1919, reprinted by Kalmus",
-    "rights": "Public domain (IMSLP listing)",
-    "fileUrl": "https://imslp.org/images/8/88/PMLP80671-Ravel-Tombeau.Oboe.pdf"
+    "fileUrl": "https://imslp.org/images/8/88/PMLP80671-Ravel-Tombeau.Oboe.pdf",
+    "imageWidth": 1900,
+    "imageHeight": 1886
    },
    {
     "kind": "score",
