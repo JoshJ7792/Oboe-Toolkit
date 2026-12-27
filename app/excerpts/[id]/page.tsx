@@ -13,6 +13,10 @@ import type { Music } from "@/lib/types";
 
 export const ensureStatic = "navigation";
 
+// Everything on this page depends on which excerpt it is, so there is no shared part to show first.
+// Waiting for the finished page, which is made at build time, looks better than flashing an empty one.
+export const instant = false;
+
 export const generateStaticParams = () => excerpts.map(({ id }) => ({ id }));
 
 export async function generateMetadata({ params }: PageProps<"/excerpts/[id]">): Promise<Metadata> {
