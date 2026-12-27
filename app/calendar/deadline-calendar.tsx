@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { Fragment, useRef, useState } from "react";
+import { useRef, useState } from "react";
 import { ExternalLink } from "@/components/external-link";
 import {
   calendarFile, eventName, eventsFrom, eventWhen, eventWhenHere, googleCalendarLink, isDue, isOpen, isOver, localDay,
@@ -40,11 +40,15 @@ function Calendar({ auditions, now }: { auditions: Audition[]; now: Date }) {
   const wanted = (e: CalendarEvent) =>
     (!kind || e.audition.kind === kind) && (show === "all" || isDue(e) === (show === "due"));
   const next = coming.filter(wanted);
+  // Only the current month starts open, or the first one with dates when this month has none left.
+  const months = unique(next.map((e) => e.day.slice(0, 7)));
   const firstDeadline = coming.find(isDue);
   const month = chosenMonth ?? (firstDeadline?.day ?? today).slice(0, 7);
 
   const goToDay = (day: string) => {
     const row = list.current?.querySelector(`[data-day="${day}"]`);
+    const monthOfRow = row?.closest("details");
+    if (monthOfRow) monthOfRow.open = true;
     row?.scrollIntoView({ block: "start" });
     row?.querySelector("a")?.focus({ preventScroll: true });
   };
@@ -93,19 +97,25 @@ function Calendar({ auditions, now }: { auditions: Audition[]; now: Date }) {
           <h2>Coming up</h2>
           <div>
             {!next.length && <p className="empty">No dates coming up for this choice.</p>}
-            {unique(next.map((e) => e.day.slice(0, 7))).map((m) => (
-              <Fragment key={m}>
-                <h3 className="mo">{monthName(m)}</h3>
-                <ul className="rows">
-                  {next.filter((e) => e.day.startsWith(m)).map((e) => <DateRow key={e.uid} event={e} now={now} />)}
-                </ul>
-              </Fragment>
-            ))}
+            {months.map((m) => {
+              const dates = next.filter((e) => e.day.startsWith(m));
+              return (
+                <details key={m} open={m === months[0] || m <= today.slice(0, 7)}>
+                  <summary><h3>{monthName(m)}</h3><div className="side">{countOf(dates.length, show)}</div></summary>
+                  <ul className="rows">{dates.map((e) => <DateRow key={e.uid} event={e} now={now} />)}</ul>
+                </details>
+              );
+            })}
           </div>
         </div>
       </div>
     </>
   );
+}
+
+function countOf(n: number, show: Show) {
+  const noun = { due: "deadline", live: "audition day", all: "date" }[show];
+  return `${n} ${noun}${n === 1 ? "" : "s"}`;
 }
 
 function howSoon(day: string, now: Date) {

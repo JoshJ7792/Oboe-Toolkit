@@ -80,7 +80,7 @@ dialog img{min-width:min(1100px,200vw);width:100%;margin-top:12px}
 .cal td a{hyphens:auto;overflow-wrap:anywhere}.cal{margin-top:28px}
 .cal td a.live,.key .live{background:var(--thread);color:var(--bg)}.moreday{border:0;padding:2px 4px;min-height:28px;font-size:13px;color:var(--thread);text-decoration:underline}
 .key{display:flex;gap:10px;margin-top:10px;font-size:14px}.key span{padding:2px 10px;border-radius:4px;font-weight:600}.key .due{background:var(--cane);color:var(--on-cane)}
-.cal .mo{margin:28px 0 10px;font-weight:700}.cal .mo:first-child{margin-top:0}.credit{margin-top:36px}
+.cal summary h3{font-weight:700}.cal details .rows{padding-bottom:20px}.credit{margin-top:36px}
 @media(max-width:600px){.moreday{padding:0;min-width:100%}.moreday span{display:none}.add{flex-wrap:wrap;display:flex}
 .cal td{height:58px;padding:3px}.cal td a{height:22px;padding:0;margin-top:3px}.cal td a span{display:none}.cal th{padding:4px 2px}.add{justify-items:start;grid-auto-flow:column;justify-content:start;gap:0 20px}.top nav{gap:14px}}
 @media(max-width:480px){.row,summary{grid-template-columns:minmax(0,1fr)}.row .side,summary .side{text-align:start}}
