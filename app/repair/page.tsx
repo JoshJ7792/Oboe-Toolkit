@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Page } from "@/components/page";
 import { ScrewMap } from "./screw-map";
 import "./repair.css";
 
@@ -10,5 +11,5 @@ export const metadata: Metadata = {
 };
 
 export default function RepairPage() {
-  return <ScrewMap />;
+  return <Page><ScrewMap /></Page>;
 }

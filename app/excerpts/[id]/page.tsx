@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ExternalLink } from "@/components/external-link";
 import { Facts } from "@/components/facts";
+import { Page } from "@/components/page";
 import { PracticeButton } from "@/components/practice-button";
 import { Recordings } from "@/components/recordings";
 import { SheetImage } from "@/components/sheet-image";
@@ -35,7 +36,7 @@ export default async function ExcerptPage({ params }: PageProps<"/excerpts/[id]"
   const askedBy = auditionsAskingFor(id);
 
   return (
-    <>
+    <Page>
       <section className="head band">
         <Link className="back" href="/excerpts">All excerpts</Link>
         <h1>{e.work}</h1>
@@ -140,6 +141,6 @@ export default async function ExcerptPage({ params }: PageProps<"/excerpts/[id]"
           {next && <Link href={`/excerpts/${next.id}`}>Next: {lastName(next.composer)}, {next.work}</Link>}
         </nav>
       </section>
-    </>
+    </Page>
   );
 }

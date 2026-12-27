@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ExternalLink } from "@/components/external-link";
+import { Page } from "@/components/page";
 import { PageHead } from "@/components/page-head";
 import { auditions } from "@/lib/data";
 import { DeadlineCalendar } from "./deadline-calendar";
@@ -15,7 +16,7 @@ export const metadata: Metadata = {
 
 export default function CalendarPage() {
   return (
-    <>
+    <Page>
       <PageHead title="Deadline calendar">
         Application deadlines and audition dates for orchestras and festivals. Always confirm a date with the
         organization before you rely on it.
@@ -44,6 +45,6 @@ export default function CalendarPage() {
           organization’s own page.
         </p>
       </section>
-    </>
+    </Page>
   );
 }

@@ -8,6 +8,7 @@ import {
   type CalendarEvent,
 } from "@/lib/calendar";
 import { capitalize, monthName, unique } from "@/lib/format";
+import { scrollToElement } from "@/lib/scroll";
 import { useNow } from "@/lib/use-now";
 import type { Audition } from "@/lib/types";
 import { MonthGrid } from "./month-grid";
@@ -49,7 +50,7 @@ function Calendar({ auditions, now }: { auditions: Audition[]; now: Date }) {
     const row = list.current?.querySelector(`[data-day="${day}"]`);
     const monthOfRow = row?.closest("details");
     if (monthOfRow) monthOfRow.open = true;
-    row?.scrollIntoView({ block: "start" });
+    scrollToElement(row);
     row?.querySelector("a")?.focus({ preventScroll: true });
   };
 

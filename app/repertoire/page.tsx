@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Page } from "@/components/page";
 import { PageHead } from "@/components/page-head";
 import { pieces } from "@/lib/data";
 import { PieceList } from "./piece-list";
@@ -12,9 +13,9 @@ export const metadata: Metadata = {
 
 export default function RepertoirePage() {
   return (
-    <>
+    <Page>
       <PageHead title="Solo repertoire">Concertos, sonatas, unaccompanied works and more, listed by composer. Open a piece for its details.</PageHead>
       <PieceList pieces={pieces} />
-    </>
+    </Page>
   );
 }

@@ -2,6 +2,8 @@
 
 import { useState } from "react";
 import { ExternalLink } from "@/components/external-link";
+import { PageHead } from "@/components/page-head";
+import { scrollToElement } from "@/lib/scroll";
 import { LowerJoint, UpperJoint } from "./joints";
 import { GUIDE, IDEAS, SCREWS, TEST_ORDER, VIDEO, type Test } from "./screws";
 
@@ -19,14 +21,15 @@ export function ScrewMap() {
   const [chosen, setChosen] = useState(FIRST);
   const showOnDrawing = (n: number) => {
     setChosen(n);
-    document.getElementById(`screw-${n}`)?.scrollIntoView({ block: "center" });
+    scrollToElement(document.getElementById(`screw-${n}`), "center");
   };
   const untested = Object.keys(SCREWS).map(Number).filter((n) => !SCREWS[n].test);
   return (
     <div className="repair">
-      <section className="head band">
-        <h1>What each oboe screw does</h1>
-        <p>Tap a number. The keys it links light up, with the playing test for it and the moment to watch.</p>
+      <PageHead title="What each oboe screw does">
+        Tap a number. The keys it links light up, with the playing test for it and the moment to watch.
+      </PageHead>
+      <section className="map band">
         <div className="work">
           <div>
             <div className="joints">

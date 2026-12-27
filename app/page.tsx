@@ -2,6 +2,7 @@ import Link from "next/link";
 import { ExcerptRow } from "@/components/excerpt-row";
 import { HomeSearch } from "@/components/home-search";
 import { OboeDrawing } from "@/components/oboe-drawing";
+import { Page } from "@/components/page";
 import { UpcomingDeadlines } from "@/components/upcoming-deadlines";
 import { auditions, excerptSummaries, pieces } from "@/lib/data";
 import { byImportance, CATEGORIES } from "@/lib/format";
@@ -10,7 +11,7 @@ export const ensureStatic = "navigation";
 
 export default function Home() {
   return (
-    <>
+    <Page>
       <HomeSearch
         excerpts={excerptSummaries}
         pieces={pieces.map(({ id, composer, title, category }) => ({ id, composer, title, category }))}
@@ -48,6 +49,6 @@ export default function Home() {
           ))}
         </div>
       </section>
-    </>
+    </Page>
   );
 }

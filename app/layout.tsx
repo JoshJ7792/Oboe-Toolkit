@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
-import { Besley, Figtree } from "next/font/google";
+import { Figtree, Newsreader } from "next/font/google";
 import { OldLinks } from "@/components/old-links";
 import { SiteNav } from "@/components/site-nav";
 import "./globals.css";
 
-const besley = Besley({ subsets: ["latin", "latin-ext"], variable: "--font-besley" });
+const newsreader = Newsreader({ subsets: ["latin", "latin-ext"], axes: ["opsz"], variable: "--font-display" });
 const figtree = Figtree({ subsets: ["latin", "latin-ext"], variable: "--font-figtree" });
 
 export const metadata: Metadata = {
@@ -14,9 +14,8 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en" className={`${besley.variable} ${figtree.variable}`}>
+    <html lang="en" className={`${newsreader.variable} ${figtree.variable}`}>
       <body>
-        <a className="skip" href="#main">Skip to content</a>
         <SiteNav />
         <main id="main" tabIndex={-1}>{children}</main>
         <footer className="band">

@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useRef, useState, type ReactNode } from "react";
 import { CATEGORIES, matches } from "@/lib/format";
+import { scrollToElement } from "@/lib/scroll";
 import type { Audition, ExcerptSummary, Piece } from "@/lib/types";
 import { ExcerptRow } from "./excerpt-row";
 
@@ -36,7 +37,7 @@ export function HomeSearch({ excerpts, pieces, auditions, children }: Props) {
           role="search"
           onSubmit={(e) => {
             e.preventDefault();
-            results.current?.scrollIntoView();
+            scrollToElement(results.current);
           }}
         >
           <label>
