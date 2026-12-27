@@ -2,22 +2,31 @@
 
 import { useSyncExternalStore } from "react";
 
+const MINUTE = 60 * 1000;
+
 let now: Date | null = null;
+let timer: ReturnType<typeof setInterval> | undefined;
 const listeners = new Set<() => void>();
 
-// Coming back to a tab left open overnight should show the right day.
+// A page left open should notice when a deadline passes or the day changes.
 function refresh() {
-  if (document.visibilityState !== "visible") return;
+  if (document.visibilityState !== "visible" || (now && Date.now() - now.getTime() < MINUTE)) return;
   now = new Date();
   listeners.forEach((listener) => listener());
 }
 
 function subscribe(listener: () => void) {
-  if (!listeners.size) document.addEventListener("visibilitychange", refresh);
+  if (!listeners.size) {
+    document.addEventListener("visibilitychange", refresh);
+    timer = setInterval(refresh, MINUTE);
+    refresh();
+  }
   listeners.add(listener);
   return () => {
     listeners.delete(listener);
-    if (!listeners.size) document.removeEventListener("visibilitychange", refresh);
+    if (listeners.size) return;
+    document.removeEventListener("visibilitychange", refresh);
+    clearInterval(timer);
   };
 }
 

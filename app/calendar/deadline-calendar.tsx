@@ -119,7 +119,9 @@ function countOf(n: number, show: Show) {
   return `${n} ${noun}${n === 1 ? "" : "s"}`;
 }
 
-function howSoon(day: string, now: Date) {
+function howSoon(e: CalendarEvent, now: Date) {
+  // A stated time can fall on another day where the visitor is.
+  const day = e.at ? localDay(e.at) : e.day;
   const days = Math.round((Date.parse(day) - Date.parse(localDay(now))) / (24 * 60 * 60 * 1000));
   if (days < 0) return "under way";
   if (days === 0) return "today";
@@ -134,7 +136,7 @@ function DateRow({ event: e, now }: { event: CalendarEvent; now: Date }) {
       <div>
         <h3><Link href={`/auditions#p-${a.id}`}>{a.organization}</Link></h3>
         <div className="soft">{a.position}</div>
-        <div>{eventName(e)}: <b>{eventWhen(e)}</b>, {howSoon(e.day, now)}</div>
+        <div>{eventName(e)}: <b>{eventWhen(e)}</b>, {howSoon(e, now)}</div>
         {here && <div>That’s {here} where you are.</div>}
         {!isDue(e) && a.deadline && !isOpen(a, now) && <div className="soft">Applications have closed.</div>}
       </div>

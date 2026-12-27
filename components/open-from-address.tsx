@@ -6,7 +6,8 @@ import { useEffect } from "react";
 export function OpenFromAddress() {
   useEffect(() => {
     const open = () => {
-      const id = decodeURIComponent(window.location.hash.slice(1));
+      // Every id is plain letters, digits and hyphens, so the address never needs decoding.
+      const id = window.location.hash.slice(1);
       const entry = id && document.getElementById(id);
       if (!(entry instanceof HTMLDetailsElement)) return;
       entry.open = true;
