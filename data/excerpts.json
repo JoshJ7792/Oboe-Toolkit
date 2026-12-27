@@ -55,6 +55,78 @@
    },
    {
     "kind": "score",
+    "label": "Full score (mm. 1-6)",
+    "image": "sheet/brahms-violin-concerto-adagio-score-1.png",
+    "imageAlt": "Full score: Johannes Brahms, Violin Concerto in D major, Op. 77, II. Adagio, mm. 1-6",
+    "imageCleared": true,
+    "source": "N. Simrock, Berlin, 1879 (first edition, plate 8133)",
+    "rights": "Public domain in the United States. Published 1879; composer died 1897.",
+    "url": "https://archive.org/details/concertfrvioline00brah",
+    "imageWidth": 1900,
+    "imageHeight": 2573
+   },
+   {
+    "kind": "score",
+    "label": "Full score",
+    "image": "sheet/brahms-violin-concerto-adagio-score-2.png",
+    "imageAlt": "Full score: Johannes Brahms, Violin Concerto in D major, Op. 77, II. Adagio",
+    "imageCleared": true,
+    "source": "N. Simrock, Berlin, 1879 (first edition, plate 8133)",
+    "rights": "Public domain in the United States. Published 1879; composer died 1897.",
+    "url": "https://archive.org/details/concertfrvioline00brah",
+    "imageWidth": 1900,
+    "imageHeight": 2502
+   },
+   {
+    "kind": "score",
+    "label": "Full score",
+    "image": "sheet/brahms-violin-concerto-adagio-score-3.png",
+    "imageAlt": "Full score: Johannes Brahms, Violin Concerto in D major, Op. 77, II. Adagio",
+    "imageCleared": true,
+    "source": "N. Simrock, Berlin, 1879 (first edition, plate 8133)",
+    "rights": "Public domain in the United States. Published 1879; composer died 1897.",
+    "url": "https://archive.org/details/concertfrvioline00brah",
+    "imageWidth": 1900,
+    "imageHeight": 2564
+   },
+   {
+    "kind": "score",
+    "label": "Full score",
+    "image": "sheet/brahms-violin-concerto-adagio-score-4.png",
+    "imageAlt": "Full score: Johannes Brahms, Violin Concerto in D major, Op. 77, II. Adagio",
+    "imageCleared": true,
+    "source": "N. Simrock, Berlin, 1879 (first edition, plate 8133)",
+    "rights": "Public domain in the United States. Published 1879; composer died 1897.",
+    "url": "https://archive.org/details/concertfrvioline00brah",
+    "imageWidth": 1900,
+    "imageHeight": 2446
+   },
+   {
+    "kind": "score",
+    "label": "Full score",
+    "image": "sheet/brahms-violin-concerto-adagio-score-5.png",
+    "imageAlt": "Full score: Johannes Brahms, Violin Concerto in D major, Op. 77, II. Adagio",
+    "imageCleared": true,
+    "source": "N. Simrock, Berlin, 1879 (first edition, plate 8133)",
+    "rights": "Public domain in the United States. Published 1879; composer died 1897.",
+    "url": "https://archive.org/details/concertfrvioline00brah",
+    "imageWidth": 1900,
+    "imageHeight": 2587
+   },
+   {
+    "kind": "score",
+    "label": "Full score",
+    "image": "sheet/brahms-violin-concerto-adagio-score-6.png",
+    "imageAlt": "Full score: Johannes Brahms, Violin Concerto in D major, Op. 77, II. Adagio",
+    "imageCleared": true,
+    "source": "N. Simrock, Berlin, 1879 (first edition, plate 8133)",
+    "rights": "Public domain in the United States. Published 1879; composer died 1897.",
+    "url": "https://archive.org/details/concertfrvioline00brah",
+    "imageWidth": 1900,
+    "imageHeight": 2491
+   },
+   {
+    "kind": "score",
     "label": "Full score",
     "url": "https://imslp.org/wiki/Violin_Concerto,_Op.77_(Brahms,_Johannes)",
     "imslp": "23107",
@@ -191,6 +263,66 @@
    },
    {
     "kind": "score",
+    "label": "Full score (beginning)",
+    "image": "sheet/ravel-tombeau-prelude-score-1.png",
+    "imageAlt": "Full score: Maurice Ravel, Le tombeau de Couperin, M. 68a, I. Prélude, beginning",
+    "imageCleared": true,
+    "source": "Durand, Paris, 1919",
+    "rights": "Public domain in the United States. Published 1919, so public domain in the United States; Ravel died in 1937, so also public domain where copyright lasts 70 years after death.",
+    "url": "https://archive.org/details/letombeaudecoupe00rave_0",
+    "imageWidth": 1900,
+    "imageHeight": 2141
+   },
+   {
+    "kind": "score",
+    "label": "Full score (rehearsal 1)",
+    "image": "sheet/ravel-tombeau-prelude-score-2.png",
+    "imageAlt": "Full score: Maurice Ravel, Le tombeau de Couperin, M. 68a, I. Prélude, rehearsal 1",
+    "imageCleared": true,
+    "source": "Durand, Paris, 1919",
+    "rights": "Public domain in the United States. Published 1919, so public domain in the United States; Ravel died in 1937, so also public domain where copyright lasts 70 years after death.",
+    "url": "https://archive.org/details/letombeaudecoupe00rave_0",
+    "imageWidth": 1900,
+    "imageHeight": 2402
+   },
+   {
+    "kind": "score",
+    "label": "Full score (to rehearsal 2)",
+    "image": "sheet/ravel-tombeau-prelude-score-3.png",
+    "imageAlt": "Full score: Maurice Ravel, Le tombeau de Couperin, M. 68a, I. Prélude, to rehearsal 2",
+    "imageCleared": true,
+    "source": "Durand, Paris, 1919",
+    "rights": "Public domain in the United States. Published 1919, so public domain in the United States; Ravel died in 1937, so also public domain where copyright lasts 70 years after death.",
+    "url": "https://archive.org/details/letombeaudecoupe00rave_0",
+    "imageWidth": 1900,
+    "imageHeight": 1160
+   },
+   {
+    "kind": "score",
+    "label": "Full score (5 to 8 bars after rehearsal 8)",
+    "image": "sheet/ravel-tombeau-prelude-score-4.png",
+    "imageAlt": "Full score: Maurice Ravel, Le tombeau de Couperin, M. 68a, I. Prélude, 5 to 8 bars after rehearsal 8",
+    "imageCleared": true,
+    "source": "Durand, Paris, 1919",
+    "rights": "Public domain in the United States. Published 1919, so public domain in the United States; Ravel died in 1937, so also public domain where copyright lasts 70 years after death.",
+    "url": "https://archive.org/details/letombeaudecoupe00rave_0",
+    "imageWidth": 1900,
+    "imageHeight": 2351
+   },
+   {
+    "kind": "score",
+    "label": "Full score (to rehearsal 9)",
+    "image": "sheet/ravel-tombeau-prelude-score-5.png",
+    "imageAlt": "Full score: Maurice Ravel, Le tombeau de Couperin, M. 68a, I. Prélude, to rehearsal 9",
+    "imageCleared": true,
+    "source": "Durand, Paris, 1919",
+    "rights": "Public domain in the United States. Published 1919, so public domain in the United States; Ravel died in 1937, so also public domain where copyright lasts 70 years after death.",
+    "url": "https://archive.org/details/letombeaudecoupe00rave_0",
+    "imageWidth": 1900,
+    "imageHeight": 2379
+   },
+   {
+    "kind": "score",
     "label": "Full score",
     "url": "https://imslp.org/wiki/Le_tombeau_de_Couperin,_M.68a_(Ravel,_Maurice)",
     "imslp": "231725",
@@ -311,6 +443,42 @@
    },
    {
     "kind": "score",
+    "label": "Full score (beginning)",
+    "image": "sheet/ravel-tombeau-menuet-score-1.png",
+    "imageAlt": "Full score: Maurice Ravel, Le tombeau de Couperin, M. 68a, III. Menuet, beginning",
+    "imageCleared": true,
+    "source": "Durand, Paris, 1919",
+    "rights": "Public domain in the United States. Published 1919, so public domain in the United States; Ravel died in 1937, so also public domain where copyright lasts 70 years after death.",
+    "url": "https://archive.org/details/letombeaudecoupe00rave_0",
+    "imageWidth": 1900,
+    "imageHeight": 2229
+   },
+   {
+    "kind": "score",
+    "label": "Full score (rehearsals 1 and 2)",
+    "image": "sheet/ravel-tombeau-menuet-score-2.png",
+    "imageAlt": "Full score: Maurice Ravel, Le tombeau de Couperin, M. 68a, III. Menuet, rehearsals 1 and 2",
+    "imageCleared": true,
+    "source": "Durand, Paris, 1919",
+    "rights": "Public domain in the United States. Published 1919, so public domain in the United States; Ravel died in 1937, so also public domain where copyright lasts 70 years after death.",
+    "url": "https://archive.org/details/letombeaudecoupe00rave_0",
+    "imageWidth": 1900,
+    "imageHeight": 2796
+   },
+   {
+    "kind": "score",
+    "label": "Full score (rehearsal 3 to rehearsal 4)",
+    "image": "sheet/ravel-tombeau-menuet-score-3.png",
+    "imageAlt": "Full score: Maurice Ravel, Le tombeau de Couperin, M. 68a, III. Menuet, rehearsal 3 to rehearsal 4",
+    "imageCleared": true,
+    "source": "Durand, Paris, 1919",
+    "rights": "Public domain in the United States. Published 1919, so public domain in the United States; Ravel died in 1937, so also public domain where copyright lasts 70 years after death.",
+    "url": "https://archive.org/details/letombeaudecoupe00rave_0",
+    "imageWidth": 1900,
+    "imageHeight": 2803
+   },
+   {
+    "kind": "score",
     "label": "Full score",
     "url": "https://imslp.org/wiki/Le_tombeau_de_Couperin,_M.68a_(Ravel,_Maurice)",
     "imslp": "231725",
@@ -392,6 +560,18 @@
     "source": "Dover reprint of an earlier edition, probably Ricordi",
     "rights": "Public domain (IMSLP listing)",
     "fileUrl": "https://imslp.org/images/9/9c/PMLP48518-Gioacchino_Rossini%2C_La_scala_di_seta_%281812%29.pdf"
+   },
+   {
+    "kind": "reduction",
+    "label": "Piano reduction (mm. 1-21)",
+    "image": "sheet/rossini-scala-di-seta-andantino-reduction-1.png",
+    "imageAlt": "Piano reduction: Gioachino Rossini, Overture to La scala di seta, Overture, mm. 1-21",
+    "imageCleared": true,
+    "source": "Sauer & Leidesdorf, Vienna, early 1800s (plate 641), arranged by M. J. Leidesdorf",
+    "rights": "Public domain in the United States. Published in the early 1800s by a firm that closed in the 1830s; composer died 1868, arranger 1840.",
+    "url": "https://archive.org/details/imslp-scala-di-seta-rossini-gioacchino",
+    "imageWidth": 1900,
+    "imageHeight": 1113
    },
    {
     "kind": "reduction",
@@ -511,6 +691,30 @@
    },
    {
     "kind": "reduction",
+    "label": "Piano reduction (from the start of the Allegro)",
+    "image": "sheet/rossini-scala-di-seta-allegro-reduction-1.png",
+    "imageAlt": "Piano reduction: Gioachino Rossini, Overture to La scala di seta, Overture, from the start of the Allegro",
+    "imageCleared": true,
+    "source": "Sauer & Leidesdorf, Vienna, early 1800s (plate 641), arranged by M. J. Leidesdorf",
+    "rights": "Public domain in the United States. Published in the early 1800s by a firm that closed in the 1830s; composer died 1868, arranger 1840.",
+    "url": "https://archive.org/details/imslp-scala-di-seta-rossini-gioacchino",
+    "imageWidth": 1900,
+    "imageHeight": 772
+   },
+   {
+    "kind": "reduction",
+    "label": "Piano reduction (continued)",
+    "image": "sheet/rossini-scala-di-seta-allegro-reduction-2.png",
+    "imageAlt": "Piano reduction: Gioachino Rossini, Overture to La scala di seta, Overture, continued",
+    "imageCleared": true,
+    "source": "Sauer & Leidesdorf, Vienna, early 1800s (plate 641), arranged by M. J. Leidesdorf",
+    "rights": "Public domain in the United States. Published in the early 1800s by a firm that closed in the 1830s; composer died 1868, arranger 1840.",
+    "url": "https://archive.org/details/imslp-scala-di-seta-rossini-gioacchino",
+    "imageWidth": 1900,
+    "imageHeight": 698
+   },
+   {
+    "kind": "reduction",
     "label": "Piano reduction of the overture",
     "url": "https://imslp.org/wiki/La_scala_di_seta_(Rossini,_Gioacchino)",
     "imslp": "439182",
@@ -622,6 +826,102 @@
   "music": [
    {
     "kind": "score",
+    "label": "Full score (from m. 6)",
+    "image": "sheet/beethoven-3-funeral-march-score-1.png",
+    "imageAlt": "Full score: Ludwig van Beethoven, Symphony No. 3 in E-flat major, Op. 55 (Eroica), II. Marcia funebre, from m. 6",
+    "imageCleared": true,
+    "source": "Breitkopf & Härtel, Leipzig, about 1900 (plate B. 3)",
+    "rights": "Public domain in the United States. Published about 1900; composer died 1827.",
+    "url": "https://archive.org/details/drittesymphoniee00beet",
+    "imageWidth": 1900,
+    "imageHeight": 1247
+   },
+   {
+    "kind": "score",
+    "label": "Full score (to rehearsal A)",
+    "image": "sheet/beethoven-3-funeral-march-score-2.png",
+    "imageAlt": "Full score: Ludwig van Beethoven, Symphony No. 3 in E-flat major, Op. 55 (Eroica), II. Marcia funebre, to rehearsal A",
+    "imageCleared": true,
+    "source": "Breitkopf & Härtel, Leipzig, about 1900 (plate B. 3)",
+    "rights": "Public domain in the United States. Published about 1900; composer died 1827.",
+    "url": "https://archive.org/details/drittesymphoniee00beet",
+    "imageWidth": 1900,
+    "imageHeight": 1234
+   },
+   {
+    "kind": "score",
+    "label": "Full score (mm. 31-46)",
+    "image": "sheet/beethoven-3-funeral-march-score-3.png",
+    "imageAlt": "Full score: Ludwig van Beethoven, Symphony No. 3 in E-flat major, Op. 55 (Eroica), II. Marcia funebre, mm. 31-46",
+    "imageCleared": true,
+    "source": "Breitkopf & Härtel, Leipzig, about 1900 (plate B. 3)",
+    "rights": "Public domain in the United States. Published about 1900; composer died 1827.",
+    "url": "https://archive.org/details/drittesymphoniee00beet",
+    "imageWidth": 1900,
+    "imageHeight": 2491
+   },
+   {
+    "kind": "score",
+    "label": "Full score (from m. 47)",
+    "image": "sheet/beethoven-3-funeral-march-score-4.png",
+    "imageAlt": "Full score: Ludwig van Beethoven, Symphony No. 3 in E-flat major, Op. 55 (Eroica), II. Marcia funebre, from m. 47",
+    "imageCleared": true,
+    "source": "Breitkopf & Härtel, Leipzig, about 1900 (plate B. 3)",
+    "rights": "Public domain in the United States. Published about 1900; composer died 1827.",
+    "url": "https://archive.org/details/drittesymphoniee00beet",
+    "imageWidth": 1900,
+    "imageHeight": 1240
+   },
+   {
+    "kind": "score",
+    "label": "Full score (Maggiore, from m. 69)",
+    "image": "sheet/beethoven-3-funeral-march-score-5.png",
+    "imageAlt": "Full score: Ludwig van Beethoven, Symphony No. 3 in E-flat major, Op. 55 (Eroica), II. Marcia funebre, Maggiore, from m. 69",
+    "imageCleared": true,
+    "source": "Breitkopf & Härtel, Leipzig, about 1900 (plate B. 3)",
+    "rights": "Public domain in the United States. Published about 1900; composer died 1827.",
+    "url": "https://archive.org/details/drittesymphoniee00beet",
+    "imageWidth": 1900,
+    "imageHeight": 2491
+   },
+   {
+    "kind": "score",
+    "label": "Full score (rehearsal C)",
+    "image": "sheet/beethoven-3-funeral-march-score-6.png",
+    "imageAlt": "Full score: Ludwig van Beethoven, Symphony No. 3 in E-flat major, Op. 55 (Eroica), II. Marcia funebre, rehearsal C",
+    "imageCleared": true,
+    "source": "Breitkopf & Härtel, Leipzig, about 1900 (plate B. 3)",
+    "rights": "Public domain in the United States. Published about 1900; composer died 1827.",
+    "url": "https://archive.org/details/drittesymphoniee00beet",
+    "imageWidth": 1900,
+    "imageHeight": 2504
+   },
+   {
+    "kind": "score",
+    "label": "Full score",
+    "image": "sheet/beethoven-3-funeral-march-score-7.png",
+    "imageAlt": "Full score: Ludwig van Beethoven, Symphony No. 3 in E-flat major, Op. 55 (Eroica), II. Marcia funebre",
+    "imageCleared": true,
+    "source": "Breitkopf & Härtel, Leipzig, about 1900 (plate B. 3)",
+    "rights": "Public domain in the United States. Published about 1900; composer died 1827.",
+    "url": "https://archive.org/details/drittesymphoniee00beet",
+    "imageWidth": 1900,
+    "imageHeight": 2527
+   },
+   {
+    "kind": "score",
+    "label": "Full score (to the end of the Maggiore)",
+    "image": "sheet/beethoven-3-funeral-march-score-8.png",
+    "imageAlt": "Full score: Ludwig van Beethoven, Symphony No. 3 in E-flat major, Op. 55 (Eroica), II. Marcia funebre, to the end of the Maggiore",
+    "imageCleared": true,
+    "source": "Breitkopf & Härtel, Leipzig, about 1900 (plate B. 3)",
+    "rights": "Public domain in the United States. Published about 1900; composer died 1827.",
+    "url": "https://archive.org/details/drittesymphoniee00beet",
+    "imageWidth": 1900,
+    "imageHeight": 1250
+   },
+   {
+    "kind": "score",
     "label": "Scores and parts on IMSLP",
     "url": "https://imslp.org/wiki/Symphony_No.3,_Op.55_(Beethoven,_Ludwig_van)",
     "source": "IMSLP work page"
@@ -705,6 +1005,30 @@
   "music": [
    {
     "kind": "score",
+    "label": "Full score (beginning)",
+    "image": "sheet/beethoven-3-scherzo-score-1.png",
+    "imageAlt": "Full score: Ludwig van Beethoven, Symphony No. 3 in E-flat major, Op. 55 (Eroica), III. Scherzo, beginning",
+    "imageCleared": true,
+    "source": "Breitkopf & Härtel, Leipzig, about 1900 (plate B. 3)",
+    "rights": "Public domain in the United States. Published about 1900; composer died 1827.",
+    "url": "https://archive.org/details/drittesymphoniee00beet",
+    "imageWidth": 1900,
+    "imageHeight": 2530
+   },
+   {
+    "kind": "score",
+    "label": "Full score",
+    "image": "sheet/beethoven-3-scherzo-score-2.png",
+    "imageAlt": "Full score: Ludwig van Beethoven, Symphony No. 3 in E-flat major, Op. 55 (Eroica), III. Scherzo",
+    "imageCleared": true,
+    "source": "Breitkopf & Härtel, Leipzig, about 1900 (plate B. 3)",
+    "rights": "Public domain in the United States. Published about 1900; composer died 1827.",
+    "url": "https://archive.org/details/drittesymphoniee00beet",
+    "imageWidth": 1900,
+    "imageHeight": 1274
+   },
+   {
+    "kind": "score",
     "label": "Scores and parts on IMSLP",
     "url": "https://imslp.org/wiki/Symphony_No.3,_Op.55_(Beethoven,_Ludwig_van)",
     "source": "IMSLP work page"
@@ -771,6 +1095,42 @@
   "music": [
    {
     "kind": "score",
+    "label": "Full score (Poco Andante)",
+    "image": "sheet/beethoven-3-finale-score-1.png",
+    "imageAlt": "Full score: Ludwig van Beethoven, Symphony No. 3 in E-flat major, Op. 55 (Eroica), IV. Finale, Poco Andante",
+    "imageCleared": true,
+    "source": "Breitkopf & Härtel, Leipzig, about 1900 (plate B. 3)",
+    "rights": "Public domain in the United States. Published about 1900; composer died 1827.",
+    "url": "https://archive.org/details/drittesymphoniee00beet",
+    "imageWidth": 1900,
+    "imageHeight": 1221
+   },
+   {
+    "kind": "score",
+    "label": "Full score",
+    "image": "sheet/beethoven-3-finale-score-2.png",
+    "imageAlt": "Full score: Ludwig van Beethoven, Symphony No. 3 in E-flat major, Op. 55 (Eroica), IV. Finale",
+    "imageCleared": true,
+    "source": "Breitkopf & Härtel, Leipzig, about 1900 (plate B. 3)",
+    "rights": "Public domain in the United States. Published about 1900; composer died 1827.",
+    "url": "https://archive.org/details/drittesymphoniee00beet",
+    "imageWidth": 1900,
+    "imageHeight": 2512
+   },
+   {
+    "kind": "score",
+    "label": "Full score",
+    "image": "sheet/beethoven-3-finale-score-3.png",
+    "imageAlt": "Full score: Ludwig van Beethoven, Symphony No. 3 in E-flat major, Op. 55 (Eroica), IV. Finale",
+    "imageCleared": true,
+    "source": "Breitkopf & Härtel, Leipzig, about 1900 (plate B. 3)",
+    "rights": "Public domain in the United States. Published about 1900; composer died 1827.",
+    "url": "https://archive.org/details/drittesymphoniee00beet",
+    "imageWidth": 1900,
+    "imageHeight": 2553
+   },
+   {
+    "kind": "score",
     "label": "Scores and parts on IMSLP",
     "url": "https://imslp.org/wiki/Symphony_No.3,_Op.55_(Beethoven,_Ludwig_van)",
     "source": "IMSLP work page"
@@ -827,6 +1187,30 @@
     "label": "Scores and parts on IMSLP",
     "url": "https://imslp.org/wiki/Symphony_No.6,_Op.68_(Beethoven,_Ludwig_van)",
     "source": "IMSLP work page"
+   },
+   {
+    "kind": "reduction",
+    "label": "Piano four hands, upper player (the oboe solo)",
+    "image": "sheet/beethoven-6-scherzo-reduction-1.png",
+    "imageAlt": "Piano four hands, upper player: Ludwig van Beethoven, Symphony No. 6 in F major, Op. 68 (Pastoral), III. Merry gathering of country folk, the oboe solo",
+    "imageCleared": true,
+    "source": "Breitkopf & Härtel, Leipzig, 1876 (plate V.A. 42), arranged by Selmar Bagge",
+    "rights": "Public domain in the United States. Published 1876; arranger died 1896.",
+    "url": "https://archive.org/details/imslp-no6-op68-beethoven-ludwig-van",
+    "imageWidth": 1900,
+    "imageHeight": 1442
+   },
+   {
+    "kind": "reduction",
+    "label": "Piano four hands, lower player (the oboe solo)",
+    "image": "sheet/beethoven-6-scherzo-reduction-2.png",
+    "imageAlt": "Piano four hands, lower player: Ludwig van Beethoven, Symphony No. 6 in F major, Op. 68 (Pastoral), III. Merry gathering of country folk, the oboe solo",
+    "imageCleared": true,
+    "source": "Breitkopf & Härtel, Leipzig, 1876 (plate V.A. 42), arranged by Selmar Bagge",
+    "rights": "Public domain in the United States. Published 1876; arranger died 1896.",
+    "url": "https://archive.org/details/imslp-no6-op68-beethoven-ludwig-van",
+    "imageWidth": 1900,
+    "imageHeight": 1408
    }
   ],
   "pitfalls": [],
@@ -887,6 +1271,54 @@
     "label": "Scores and parts on IMSLP",
     "url": "https://imslp.org/wiki/Symphony_No.7,_Op.92_(Beethoven,_Ludwig_van)",
     "source": "IMSLP work page"
+   },
+   {
+    "kind": "reduction",
+    "label": "Piano four hands, upper player (opening)",
+    "image": "sheet/beethoven-7-first-movement-reduction-1.png",
+    "imageAlt": "Piano four hands, upper player: Ludwig van Beethoven, Symphony No. 7 in A major, Op. 92, I. Poco sostenuto - Vivace, opening",
+    "imageCleared": true,
+    "source": "Breitkopf & Härtel, Leipzig, 1889 (plate V.A. 42), arranged by Julius Schäffer",
+    "rights": "Public domain in the United States. Published 1889; arranger died 1902.",
+    "url": "https://archive.org/details/imslp-no7-op92-beethoven-ludwig-van",
+    "imageWidth": 1900,
+    "imageHeight": 979
+   },
+   {
+    "kind": "reduction",
+    "label": "Piano four hands, lower player (opening)",
+    "image": "sheet/beethoven-7-first-movement-reduction-2.png",
+    "imageAlt": "Piano four hands, lower player: Ludwig van Beethoven, Symphony No. 7 in A major, Op. 92, I. Poco sostenuto - Vivace, opening",
+    "imageCleared": true,
+    "source": "Breitkopf & Härtel, Leipzig, 1889 (plate V.A. 42), arranged by Julius Schäffer",
+    "rights": "Public domain in the United States. Published 1889; arranger died 1902.",
+    "url": "https://archive.org/details/imslp-no7-op92-beethoven-ludwig-van",
+    "imageWidth": 1900,
+    "imageHeight": 981
+   },
+   {
+    "kind": "reduction",
+    "label": "Piano four hands, upper player (the solo before m. 310)",
+    "image": "sheet/beethoven-7-first-movement-reduction-3.png",
+    "imageAlt": "Piano four hands, upper player: Ludwig van Beethoven, Symphony No. 7 in A major, Op. 92, I. Poco sostenuto - Vivace, the solo before m. 310",
+    "imageCleared": true,
+    "source": "Breitkopf & Härtel, Leipzig, 1889 (plate V.A. 42), arranged by Julius Schäffer",
+    "rights": "Public domain in the United States. Published 1889; arranger died 1902.",
+    "url": "https://archive.org/details/imslp-no7-op92-beethoven-ludwig-van",
+    "imageWidth": 1900,
+    "imageHeight": 1112
+   },
+   {
+    "kind": "reduction",
+    "label": "Piano four hands, lower player (the solo before m. 310)",
+    "image": "sheet/beethoven-7-first-movement-reduction-4.png",
+    "imageAlt": "Piano four hands, lower player: Ludwig van Beethoven, Symphony No. 7 in A major, Op. 92, I. Poco sostenuto - Vivace, the solo before m. 310",
+    "imageCleared": true,
+    "source": "Breitkopf & Härtel, Leipzig, 1889 (plate V.A. 42), arranged by Julius Schäffer",
+    "rights": "Public domain in the United States. Published 1889; arranger died 1902.",
+    "url": "https://archive.org/details/imslp-no7-op92-beethoven-ludwig-van",
+    "imageWidth": 1900,
+    "imageHeight": 1102
    }
   ],
   "pitfalls": [],
@@ -1325,6 +1757,126 @@
    },
    {
     "kind": "score",
+    "label": "Full score (mm. 31-37, rehearsal A)",
+    "image": "sheet/mendelssohn-3-scherzo-score-1.png",
+    "imageAlt": "Full score: Felix Mendelssohn, Symphony No. 3 in A minor, Op. 56 (Scottish), II. Vivace non troppo, mm. 31-37, rehearsal A",
+    "imageCleared": true,
+    "source": "Breitkopf & Härtel, Leipzig, first edition (plate 6823)",
+    "rights": "Public domain in the United States. First edition, 1840s; composer died 1847.",
+    "url": "https://archive.org/details/agn5574.0001.001.umich.edu",
+    "imageWidth": 1900,
+    "imageHeight": 2899
+   },
+   {
+    "kind": "score",
+    "label": "Full score (mm. 38-44)",
+    "image": "sheet/mendelssohn-3-scherzo-score-2.png",
+    "imageAlt": "Full score: Felix Mendelssohn, Symphony No. 3 in A minor, Op. 56 (Scottish), II. Vivace non troppo, mm. 38-44",
+    "imageCleared": true,
+    "source": "Breitkopf & Härtel, Leipzig, first edition (plate 6823)",
+    "rights": "Public domain in the United States. First edition, 1840s; composer died 1847.",
+    "url": "https://archive.org/details/agn5574.0001.001.umich.edu",
+    "imageWidth": 1900,
+    "imageHeight": 2889
+   },
+   {
+    "kind": "score",
+    "label": "Full score (mm. 45-51)",
+    "image": "sheet/mendelssohn-3-scherzo-score-3.png",
+    "imageAlt": "Full score: Felix Mendelssohn, Symphony No. 3 in A minor, Op. 56 (Scottish), II. Vivace non troppo, mm. 45-51",
+    "imageCleared": true,
+    "source": "Breitkopf & Härtel, Leipzig, first edition (plate 6823)",
+    "rights": "Public domain in the United States. First edition, 1840s; composer died 1847.",
+    "url": "https://archive.org/details/agn5574.0001.001.umich.edu",
+    "imageWidth": 1900,
+    "imageHeight": 2872
+   },
+   {
+    "kind": "score",
+    "label": "Full score (mm. 52-57)",
+    "image": "sheet/mendelssohn-3-scherzo-score-4.png",
+    "imageAlt": "Full score: Felix Mendelssohn, Symphony No. 3 in A minor, Op. 56 (Scottish), II. Vivace non troppo, mm. 52-57",
+    "imageCleared": true,
+    "source": "Breitkopf & Härtel, Leipzig, first edition (plate 6823)",
+    "rights": "Public domain in the United States. First edition, 1840s; composer died 1847.",
+    "url": "https://archive.org/details/agn5574.0001.001.umich.edu",
+    "imageWidth": 1900,
+    "imageHeight": 2928
+   },
+   {
+    "kind": "score",
+    "label": "Full score (mm. 58-63)",
+    "image": "sheet/mendelssohn-3-scherzo-score-5.png",
+    "imageAlt": "Full score: Felix Mendelssohn, Symphony No. 3 in A minor, Op. 56 (Scottish), II. Vivace non troppo, mm. 58-63",
+    "imageCleared": true,
+    "source": "Breitkopf & Härtel, Leipzig, first edition (plate 6823)",
+    "rights": "Public domain in the United States. First edition, 1840s; composer died 1847.",
+    "url": "https://archive.org/details/agn5574.0001.001.umich.edu",
+    "imageWidth": 1900,
+    "imageHeight": 2928
+   },
+   {
+    "kind": "score",
+    "label": "Full score (mm. 64-69, rehearsal B)",
+    "image": "sheet/mendelssohn-3-scherzo-score-6.png",
+    "imageAlt": "Full score: Felix Mendelssohn, Symphony No. 3 in A minor, Op. 56 (Scottish), II. Vivace non troppo, mm. 64-69, rehearsal B",
+    "imageCleared": true,
+    "source": "Breitkopf & Härtel, Leipzig, first edition (plate 6823)",
+    "rights": "Public domain in the United States. First edition, 1840s; composer died 1847.",
+    "url": "https://archive.org/details/agn5574.0001.001.umich.edu",
+    "imageWidth": 1900,
+    "imageHeight": 2916
+   },
+   {
+    "kind": "score",
+    "label": "Full score (mm. 82-86)",
+    "image": "sheet/mendelssohn-3-scherzo-score-7.png",
+    "imageAlt": "Full score: Felix Mendelssohn, Symphony No. 3 in A minor, Op. 56 (Scottish), II. Vivace non troppo, mm. 82-86",
+    "imageCleared": true,
+    "source": "Breitkopf & Härtel, Leipzig, first edition (plate 6823)",
+    "rights": "Public domain in the United States. First edition, 1840s; composer died 1847.",
+    "url": "https://archive.org/details/agn5574.0001.001.umich.edu",
+    "imageWidth": 1900,
+    "imageHeight": 2832
+   },
+   {
+    "kind": "score",
+    "label": "Full score (mm. 87-91, rehearsal C)",
+    "image": "sheet/mendelssohn-3-scherzo-score-8.png",
+    "imageAlt": "Full score: Felix Mendelssohn, Symphony No. 3 in A minor, Op. 56 (Scottish), II. Vivace non troppo, mm. 87-91, rehearsal C",
+    "imageCleared": true,
+    "source": "Breitkopf & Härtel, Leipzig, first edition (plate 6823)",
+    "rights": "Public domain in the United States. First edition, 1840s; composer died 1847.",
+    "url": "https://archive.org/details/agn5574.0001.001.umich.edu",
+    "imageWidth": 1900,
+    "imageHeight": 2910
+   },
+   {
+    "kind": "score",
+    "label": "Full score",
+    "image": "sheet/mendelssohn-3-scherzo-score-9.png",
+    "imageAlt": "Full score: Felix Mendelssohn, Symphony No. 3 in A minor, Op. 56 (Scottish), II. Vivace non troppo",
+    "imageCleared": true,
+    "source": "Breitkopf & Härtel, Leipzig, first edition (plate 6823)",
+    "rights": "Public domain in the United States. First edition, 1840s; composer died 1847.",
+    "url": "https://archive.org/details/agn5574.0001.001.umich.edu",
+    "imageWidth": 1900,
+    "imageHeight": 2934
+   },
+   {
+    "kind": "score",
+    "label": "Full score",
+    "image": "sheet/mendelssohn-3-scherzo-score-10.png",
+    "imageAlt": "Full score: Felix Mendelssohn, Symphony No. 3 in A minor, Op. 56 (Scottish), II. Vivace non troppo",
+    "imageCleared": true,
+    "source": "Breitkopf & Härtel, Leipzig, first edition (plate 6823)",
+    "rights": "Public domain in the United States. First edition, 1840s; composer died 1847.",
+    "url": "https://archive.org/details/agn5574.0001.001.umich.edu",
+    "imageWidth": 1900,
+    "imageHeight": 2895
+   },
+   {
+    "kind": "score",
     "label": "Full score",
     "url": "https://imslp.org/wiki/Symphony_No.3,_Op.56_(Mendelssohn,_Felix)",
     "imslp": "514187",
@@ -1412,6 +1964,126 @@
     "source": "IMSLP Orchestra Parts Project",
     "rights": "Public domain (IMSLP listing)",
     "fileUrl": "https://imslp.org/images/0/02/PMLP12183-ilovepdf_merged-16-20.pdf"
+   },
+   {
+    "kind": "score",
+    "label": "Full score (beginning)",
+    "image": "sheet/strauss-don-juan-opening-score-1.png",
+    "imageAlt": "Full score: Richard Strauss, Don Juan, Op. 20, beginning",
+    "imageCleared": true,
+    "source": "Eulenburg miniature score from the Aibl plates, copyright 1904 (plate U.E. 1061)",
+    "rights": "Public domain in the United States. Copyright 1904, expired in the United States; Strauss died in 1949, so also public domain where copyright lasts 70 years after death.",
+    "url": "https://archive.org/details/eulenburgskleine0000unse",
+    "imageWidth": 1660,
+    "imageHeight": 2148
+   },
+   {
+    "kind": "score",
+    "label": "Full score",
+    "image": "sheet/strauss-don-juan-opening-score-2.png",
+    "imageAlt": "Full score: Richard Strauss, Don Juan, Op. 20",
+    "imageCleared": true,
+    "source": "Eulenburg miniature score from the Aibl plates, copyright 1904 (plate U.E. 1061)",
+    "rights": "Public domain in the United States. Copyright 1904, expired in the United States; Strauss died in 1949, so also public domain where copyright lasts 70 years after death.",
+    "url": "https://archive.org/details/eulenburgskleine0000unse",
+    "imageWidth": 1728,
+    "imageHeight": 2362
+   },
+   {
+    "kind": "score",
+    "label": "Full score",
+    "image": "sheet/strauss-don-juan-opening-score-3.png",
+    "imageAlt": "Full score: Richard Strauss, Don Juan, Op. 20",
+    "imageCleared": true,
+    "source": "Eulenburg miniature score from the Aibl plates, copyright 1904 (plate U.E. 1061)",
+    "rights": "Public domain in the United States. Copyright 1904, expired in the United States; Strauss died in 1949, so also public domain where copyright lasts 70 years after death.",
+    "url": "https://archive.org/details/eulenburgskleine0000unse",
+    "imageWidth": 1676,
+    "imageHeight": 2337
+   },
+   {
+    "kind": "score",
+    "label": "Full score",
+    "image": "sheet/strauss-don-juan-opening-score-4.png",
+    "imageAlt": "Full score: Richard Strauss, Don Juan, Op. 20",
+    "imageCleared": true,
+    "source": "Eulenburg miniature score from the Aibl plates, copyright 1904 (plate U.E. 1061)",
+    "rights": "Public domain in the United States. Copyright 1904, expired in the United States; Strauss died in 1949, so also public domain where copyright lasts 70 years after death.",
+    "url": "https://archive.org/details/eulenburgskleine0000unse",
+    "imageWidth": 1744,
+    "imageHeight": 2362
+   },
+   {
+    "kind": "score",
+    "label": "Full score",
+    "image": "sheet/strauss-don-juan-opening-score-5.png",
+    "imageAlt": "Full score: Richard Strauss, Don Juan, Op. 20",
+    "imageCleared": true,
+    "source": "Eulenburg miniature score from the Aibl plates, copyright 1904 (plate U.E. 1061)",
+    "rights": "Public domain in the United States. Copyright 1904, expired in the United States; Strauss died in 1949, so also public domain where copyright lasts 70 years after death.",
+    "url": "https://archive.org/details/eulenburgskleine0000unse",
+    "imageWidth": 1712,
+    "imageHeight": 2329
+   },
+   {
+    "kind": "score",
+    "label": "Full score (rehearsal A)",
+    "image": "sheet/strauss-don-juan-opening-score-6.png",
+    "imageAlt": "Full score: Richard Strauss, Don Juan, Op. 20, rehearsal A",
+    "imageCleared": true,
+    "source": "Eulenburg miniature score from the Aibl plates, copyright 1904 (plate U.E. 1061)",
+    "rights": "Public domain in the United States. Copyright 1904, expired in the United States; Strauss died in 1949, so also public domain where copyright lasts 70 years after death.",
+    "url": "https://archive.org/details/eulenburgskleine0000unse",
+    "imageWidth": 1900,
+    "imageHeight": 2629
+   },
+   {
+    "kind": "score",
+    "label": "Full score",
+    "image": "sheet/strauss-don-juan-opening-score-7.png",
+    "imageAlt": "Full score: Richard Strauss, Don Juan, Op. 20",
+    "imageCleared": true,
+    "source": "Eulenburg miniature score from the Aibl plates, copyright 1904 (plate U.E. 1061)",
+    "rights": "Public domain in the United States. Copyright 1904, expired in the United States; Strauss died in 1949, so also public domain where copyright lasts 70 years after death.",
+    "url": "https://archive.org/details/eulenburgskleine0000unse",
+    "imageWidth": 1728,
+    "imageHeight": 2341
+   },
+   {
+    "kind": "score",
+    "label": "Full score",
+    "image": "sheet/strauss-don-juan-opening-score-8.png",
+    "imageAlt": "Full score: Richard Strauss, Don Juan, Op. 20",
+    "imageCleared": true,
+    "source": "Eulenburg miniature score from the Aibl plates, copyright 1904 (plate U.E. 1061)",
+    "rights": "Public domain in the United States. Copyright 1904, expired in the United States; Strauss died in 1949, so also public domain where copyright lasts 70 years after death.",
+    "url": "https://archive.org/details/eulenburgskleine0000unse",
+    "imageWidth": 1700,
+    "imageHeight": 2349
+   },
+   {
+    "kind": "score",
+    "label": "Full score",
+    "image": "sheet/strauss-don-juan-opening-score-9.png",
+    "imageAlt": "Full score: Richard Strauss, Don Juan, Op. 20",
+    "imageCleared": true,
+    "source": "Eulenburg miniature score from the Aibl plates, copyright 1904 (plate U.E. 1061)",
+    "rights": "Public domain in the United States. Copyright 1904, expired in the United States; Strauss died in 1949, so also public domain where copyright lasts 70 years after death.",
+    "url": "https://archive.org/details/eulenburgskleine0000unse",
+    "imageWidth": 1728,
+    "imageHeight": 2362
+   },
+   {
+    "kind": "score",
+    "label": "Full score (rehearsal B)",
+    "image": "sheet/strauss-don-juan-opening-score-10.png",
+    "imageAlt": "Full score: Richard Strauss, Don Juan, Op. 20, rehearsal B",
+    "imageCleared": true,
+    "source": "Eulenburg miniature score from the Aibl plates, copyright 1904 (plate U.E. 1061)",
+    "rights": "Public domain in the United States. Copyright 1904, expired in the United States; Strauss died in 1949, so also public domain where copyright lasts 70 years after death.",
+    "url": "https://archive.org/details/eulenburgskleine0000unse",
+    "imageWidth": 1696,
+    "imageHeight": 2379
    },
    {
     "kind": "score",
@@ -1509,6 +2181,66 @@
     "source": "IMSLP Orchestra Parts Project",
     "rights": "Public domain (IMSLP listing)",
     "fileUrl": "https://imslp.org/images/0/02/PMLP12183-ilovepdf_merged-16-20.pdf"
+   },
+   {
+    "kind": "score",
+    "label": "Full score (rehearsal L)",
+    "image": "sheet/strauss-don-juan-solo-score-1.png",
+    "imageAlt": "Full score: Richard Strauss, Don Juan, Op. 20, rehearsal L",
+    "imageCleared": true,
+    "source": "Eulenburg miniature score from the Aibl plates, copyright 1904 (plate U.E. 1061)",
+    "rights": "Public domain in the United States. Copyright 1904, expired in the United States; Strauss died in 1949, so also public domain where copyright lasts 70 years after death.",
+    "url": "https://archive.org/details/eulenburgskleine0000unse",
+    "imageWidth": 1692,
+    "imageHeight": 2344
+   },
+   {
+    "kind": "score",
+    "label": "Full score",
+    "image": "sheet/strauss-don-juan-solo-score-2.png",
+    "imageAlt": "Full score: Richard Strauss, Don Juan, Op. 20",
+    "imageCleared": true,
+    "source": "Eulenburg miniature score from the Aibl plates, copyright 1904 (plate U.E. 1061)",
+    "rights": "Public domain in the United States. Copyright 1904, expired in the United States; Strauss died in 1949, so also public domain where copyright lasts 70 years after death.",
+    "url": "https://archive.org/details/eulenburgskleine0000unse",
+    "imageWidth": 1744,
+    "imageHeight": 2395
+   },
+   {
+    "kind": "score",
+    "label": "Full score (rehearsal M)",
+    "image": "sheet/strauss-don-juan-solo-score-3.png",
+    "imageAlt": "Full score: Richard Strauss, Don Juan, Op. 20, rehearsal M",
+    "imageCleared": true,
+    "source": "Eulenburg miniature score from the Aibl plates, copyright 1904 (plate U.E. 1061)",
+    "rights": "Public domain in the United States. Copyright 1904, expired in the United States; Strauss died in 1949, so also public domain where copyright lasts 70 years after death.",
+    "url": "https://archive.org/details/eulenburgskleine0000unse",
+    "imageWidth": 1688,
+    "imageHeight": 2336
+   },
+   {
+    "kind": "score",
+    "label": "Full score",
+    "image": "sheet/strauss-don-juan-solo-score-4.png",
+    "imageAlt": "Full score: Richard Strauss, Don Juan, Op. 20",
+    "imageCleared": true,
+    "source": "Eulenburg miniature score from the Aibl plates, copyright 1904 (plate U.E. 1061)",
+    "rights": "Public domain in the United States. Copyright 1904, expired in the United States; Strauss died in 1949, so also public domain where copyright lasts 70 years after death.",
+    "url": "https://archive.org/details/eulenburgskleine0000unse",
+    "imageWidth": 1744,
+    "imageHeight": 2374
+   },
+   {
+    "kind": "score",
+    "label": "Full score",
+    "image": "sheet/strauss-don-juan-solo-score-5.png",
+    "imageAlt": "Full score: Richard Strauss, Don Juan, Op. 20",
+    "imageCleared": true,
+    "source": "Eulenburg miniature score from the Aibl plates, copyright 1904 (plate U.E. 1061)",
+    "rights": "Public domain in the United States. Copyright 1904, expired in the United States; Strauss died in 1949, so also public domain where copyright lasts 70 years after death.",
+    "url": "https://archive.org/details/eulenburgskleine0000unse",
+    "imageWidth": 1732,
+    "imageHeight": 1662
    },
    {
     "kind": "score",
@@ -1671,12 +2403,48 @@
   "music": [
    {
     "kind": "part",
+    "label": "Oboe 1 part (the whole passage)",
+    "image": "sheet/rimsky-korsakov-scheherazade-kalendar-prince-oboe-part-1.png",
+    "imageAlt": "Oboe 1 part: Nikolai Rimsky-Korsakov, Scheherazade, Op. 35, II. The Story of the Kalendar Prince, the whole passage",
+    "imageCleared": true,
+    "source": "M. P. Belaieff, Leipzig, 1889 (plate 179, Kalmus reprint)",
+    "rights": "Public domain in the United States. Published 1889; composer died 1908. IMSLP lists this part as public domain.",
+    "url": "https://archive.org/details/imslp-op35-rimsky-korsakov-nikolay",
+    "imageWidth": 1900,
+    "imageHeight": 721
+   },
+   {
+    "kind": "part",
     "label": "Oboe 1 and 2 part (also English horn)",
     "url": "https://imslp.org/wiki/Scheherazade,_Op.35_(Rimsky-Korsakov,_Nikolay)",
     "imslp": "40969",
     "source": "Belaieff, 1889",
     "rights": "Public domain (IMSLP listing)",
     "fileUrl": "https://imslp.org/images/f/fd/PMLP04406-Rimsky-Op35.Oboe.pdf"
+   },
+   {
+    "kind": "score",
+    "label": "Full score (rehearsal A)",
+    "image": "sheet/rimsky-korsakov-scheherazade-kalendar-prince-score-1.png",
+    "imageAlt": "Full score: Nikolai Rimsky-Korsakov, Scheherazade, Op. 35, II. The Story of the Kalendar Prince, rehearsal A",
+    "imageCleared": true,
+    "source": "Ernst Eulenburg, Leipzig, about 1920 or earlier (plate 2957)",
+    "rights": "Public domain in the United States. IMSLP dates this Eulenburg edition to about 1920 and lists it as public domain; composer died 1908.",
+    "url": "https://archive.org/details/scheherazadenach0035unse",
+    "imageWidth": 1700,
+    "imageHeight": 2295
+   },
+   {
+    "kind": "score",
+    "label": "Full score (to rehearsal B)",
+    "image": "sheet/rimsky-korsakov-scheherazade-kalendar-prince-score-2.png",
+    "imageAlt": "Full score: Nikolai Rimsky-Korsakov, Scheherazade, Op. 35, II. The Story of the Kalendar Prince, to rehearsal B",
+    "imageCleared": true,
+    "source": "Ernst Eulenburg, Leipzig, about 1920 or earlier (plate 2957)",
+    "rights": "Public domain in the United States. IMSLP dates this Eulenburg edition to about 1920 and lists it as public domain; composer died 1908.",
+    "url": "https://archive.org/details/scheherazadenach0035unse",
+    "imageWidth": 1700,
+    "imageHeight": 2218
    },
    {
     "kind": "score",
@@ -1761,6 +2529,18 @@
     "source": "Durand, reprinted by Kalmus",
     "rights": "Public domain (IMSLP listing)",
     "fileUrl": "https://imslp.org/images/4/4d/PMLP48364-SaintSaens-Samson%26DalilaFSa1_%28etc%29.pdf"
+   },
+   {
+    "kind": "reduction",
+    "label": "Piano reduction (opening cadenza)",
+    "image": "sheet/saint-saens-bacchanale-score-1.png",
+    "imageAlt": "Piano reduction: Camille Saint-Saëns, Bacchanale from Samson et Dalila, Op. 47, Act III, Bacchanale, opening cadenza",
+    "imageCleared": true,
+    "source": "A. Durand & Fils, Paris, 1892, vocal score",
+    "rights": "Public domain in the United States. Published 1892; composer died 1921.",
+    "url": "https://archive.org/details/samsonetdalilaop00sain",
+    "imageWidth": 1860,
+    "imageHeight": 995
    }
   ],
   "pitfalls": [],
@@ -1828,6 +2608,30 @@
     "source": "Bach-Gesellschaft edition, 1872",
     "rights": "Public domain (IMSLP listing)",
     "fileUrl": "https://imslp.org/images/1/1b/PMLP149584-Bach_Ich_habe_genug%2C_BWV_82_-_Oboe.pdf"
+   },
+   {
+    "kind": "score",
+    "label": "Full score (beginning)",
+    "image": "sheet/bach-ich-habe-genug-score-1.png",
+    "imageAlt": "Full score: Johann Sebastian Bach, Cantata No. 82, Ich habe genug, BWV 82, I. Aria: Ich habe genug, beginning",
+    "imageCleared": true,
+    "source": "Bach-Gesellschaft edition, volume 20, 1872",
+    "rights": "Public domain in the United States. Published 1872.",
+    "url": "https://archive.org/details/bach-gesellschaft-ausgabe",
+    "imageWidth": 1900,
+    "imageHeight": 2362
+   },
+   {
+    "kind": "score",
+    "label": "Full score",
+    "image": "sheet/bach-ich-habe-genug-score-2.png",
+    "imageAlt": "Full score: Johann Sebastian Bach, Cantata No. 82, Ich habe genug, BWV 82, I. Aria: Ich habe genug",
+    "imageCleared": true,
+    "source": "Bach-Gesellschaft edition, volume 20, 1872",
+    "rights": "Public domain in the United States. Published 1872.",
+    "url": "https://archive.org/details/bach-gesellschaft-ausgabe",
+    "imageWidth": 1900,
+    "imageHeight": 2596
    },
    {
     "kind": "score",
@@ -1923,6 +2727,54 @@
     "source": "IMSLP scan of an early edition",
     "rights": "Public domain (IMSLP listing)",
     "fileUrl": "https://imslp.org/images/6/69/PMLP01662-BraWV%2C_S._292.pdf"
+   },
+   {
+    "kind": "reduction",
+    "label": "Piano four hands, upper player (mm. 1-38)",
+    "image": "sheet/brahms-1-andante-reduction-1.png",
+    "imageAlt": "Piano four hands, upper player: Johannes Brahms, Symphony No. 1 in C minor, Op. 68, II. Andante sostenuto, mm. 1-38",
+    "imageCleared": true,
+    "source": "C. F. Peters, Leipzig, about 1900 (plate 8900), arranged by Brahms",
+    "rights": "Public domain in the United States. Published about 1900; composer and arranger died 1897.",
+    "url": "https://archive.org/details/imslp-no1-op68-brahms-johannes",
+    "imageWidth": 1884,
+    "imageHeight": 1352
+   },
+   {
+    "kind": "reduction",
+    "label": "Piano four hands, upper player (from m. 39)",
+    "image": "sheet/brahms-1-andante-reduction-2.png",
+    "imageAlt": "Piano four hands, upper player: Johannes Brahms, Symphony No. 1 in C minor, Op. 68, II. Andante sostenuto, from m. 39",
+    "imageCleared": true,
+    "source": "C. F. Peters, Leipzig, about 1900 (plate 8900), arranged by Brahms",
+    "rights": "Public domain in the United States. Published about 1900; composer and arranger died 1897.",
+    "url": "https://archive.org/details/imslp-no1-op68-brahms-johannes",
+    "imageWidth": 1880,
+    "imageHeight": 515
+   },
+   {
+    "kind": "reduction",
+    "label": "Piano four hands, lower player (mm. 1-38)",
+    "image": "sheet/brahms-1-andante-reduction-3.png",
+    "imageAlt": "Piano four hands, lower player: Johannes Brahms, Symphony No. 1 in C minor, Op. 68, II. Andante sostenuto, mm. 1-38",
+    "imageCleared": true,
+    "source": "C. F. Peters, Leipzig, about 1900 (plate 8900), arranged by Brahms",
+    "rights": "Public domain in the United States. Published about 1900; composer and arranger died 1897.",
+    "url": "https://archive.org/details/imslp-no1-op68-brahms-johannes",
+    "imageWidth": 1884,
+    "imageHeight": 1360
+   },
+   {
+    "kind": "reduction",
+    "label": "Piano four hands, lower player (from m. 39)",
+    "image": "sheet/brahms-1-andante-reduction-4.png",
+    "imageAlt": "Piano four hands, lower player: Johannes Brahms, Symphony No. 1 in C minor, Op. 68, II. Andante sostenuto, from m. 39",
+    "imageCleared": true,
+    "source": "C. F. Peters, Leipzig, about 1900 (plate 8900), arranged by Brahms",
+    "rights": "Public domain in the United States. Published about 1900; composer and arranger died 1897.",
+    "url": "https://archive.org/details/imslp-no1-op68-brahms-johannes",
+    "imageWidth": 1892,
+    "imageHeight": 520
    }
   ],
   "pitfalls": [],
@@ -1996,6 +2848,30 @@
     "source": "IMSLP scan of an early edition",
     "rights": "Public domain (IMSLP listing)",
     "fileUrl": "https://imslp.org/images/6/69/PMLP01662-BraWV%2C_S._292.pdf"
+   },
+   {
+    "kind": "reduction",
+    "label": "Piano four hands, upper player (from m. 22)",
+    "image": "sheet/brahms-1-introduction-reduction-1.png",
+    "imageAlt": "Piano four hands, upper player: Johannes Brahms, Symphony No. 1 in C minor, Op. 68, I. Un poco sostenuto, from m. 22",
+    "imageCleared": true,
+    "source": "C. F. Peters, Leipzig, about 1900 (plate 8900), arranged by Brahms",
+    "rights": "Public domain in the United States. Published about 1900; composer and arranger died 1897.",
+    "url": "https://archive.org/details/imslp-no1-op68-brahms-johannes",
+    "imageWidth": 1888,
+    "imageHeight": 644
+   },
+   {
+    "kind": "reduction",
+    "label": "Piano four hands, lower player (from m. 22)",
+    "image": "sheet/brahms-1-introduction-reduction-2.png",
+    "imageAlt": "Piano four hands, lower player: Johannes Brahms, Symphony No. 1 in C minor, Op. 68, I. Un poco sostenuto, from m. 22",
+    "imageCleared": true,
+    "source": "C. F. Peters, Leipzig, about 1900 (plate 8900), arranged by Brahms",
+    "rights": "Public domain in the United States. Published about 1900; composer and arranger died 1897.",
+    "url": "https://archive.org/details/imslp-no1-op68-brahms-johannes",
+    "imageWidth": 1868,
+    "imageHeight": 624
    }
   ],
   "pitfalls": [],
@@ -2073,6 +2949,54 @@
     "source": "First edition, Simrock, 1878",
     "rights": "Public domain (IMSLP listing)",
     "fileUrl": "https://imslp.org/images/3/3c/PMLP01697-BraWV%2C_S._311.pdf"
+   },
+   {
+    "kind": "reduction",
+    "label": "Piano four hands, upper player (mm. 1-22)",
+    "image": "sheet/brahms-2-allegretto-reduction-1.png",
+    "imageAlt": "Piano four hands, upper player: Johannes Brahms, Symphony No. 2 in D major, Op. 73, III. Allegretto grazioso, mm. 1-22",
+    "imageCleared": true,
+    "source": "C. F. Peters, Leipzig, 1903 (plate 8900), arranged by Brahms",
+    "rights": "Public domain in the United States. Published 1903; composer and arranger died 1897.",
+    "url": "https://archive.org/details/imslp-no2-op73-brahms-johannes",
+    "imageWidth": 1896,
+    "imageHeight": 804
+   },
+   {
+    "kind": "reduction",
+    "label": "Piano four hands, upper player (from m. 23)",
+    "image": "sheet/brahms-2-allegretto-reduction-2.png",
+    "imageAlt": "Piano four hands, upper player: Johannes Brahms, Symphony No. 2 in D major, Op. 73, III. Allegretto grazioso, from m. 23",
+    "imageCleared": true,
+    "source": "C. F. Peters, Leipzig, 1903 (plate 8900), arranged by Brahms",
+    "rights": "Public domain in the United States. Published 1903; composer and arranger died 1897.",
+    "url": "https://archive.org/details/imslp-no2-op73-brahms-johannes",
+    "imageWidth": 1888,
+    "imageHeight": 292
+   },
+   {
+    "kind": "reduction",
+    "label": "Piano four hands, lower player (mm. 1-22)",
+    "image": "sheet/brahms-2-allegretto-reduction-3.png",
+    "imageAlt": "Piano four hands, lower player: Johannes Brahms, Symphony No. 2 in D major, Op. 73, III. Allegretto grazioso, mm. 1-22",
+    "imageCleared": true,
+    "source": "C. F. Peters, Leipzig, 1903 (plate 8900), arranged by Brahms",
+    "rights": "Public domain in the United States. Published 1903; composer and arranger died 1897.",
+    "url": "https://archive.org/details/imslp-no2-op73-brahms-johannes",
+    "imageWidth": 1888,
+    "imageHeight": 544
+   },
+   {
+    "kind": "reduction",
+    "label": "Piano four hands, lower player (from m. 23)",
+    "image": "sheet/brahms-2-allegretto-reduction-4.png",
+    "imageAlt": "Piano four hands, lower player: Johannes Brahms, Symphony No. 2 in D major, Op. 73, III. Allegretto grazioso, from m. 23",
+    "imageCleared": true,
+    "source": "C. F. Peters, Leipzig, 1903 (plate 8900), arranged by Brahms",
+    "rights": "Public domain in the United States. Published 1903; composer and arranger died 1897.",
+    "url": "https://archive.org/details/imslp-no2-op73-brahms-johannes",
+    "imageWidth": 1884,
+    "imageHeight": 317
    }
   ],
   "pitfalls": [],
@@ -2294,6 +3218,30 @@
     "label": "Full scores on IMSLP",
     "url": "https://imslp.org/wiki/Symphony_No.41_in_C_major,_K.551_(Mozart,_Wolfgang_Amadeus)",
     "source": "IMSLP work page"
+   },
+   {
+    "kind": "reduction",
+    "label": "Two pianos (from the beginning)",
+    "image": "sheet/mozart-41-finale-reduction-1.png",
+    "imageAlt": "Two pianos: Wolfgang Amadeus Mozart, Symphony No. 41 in C major, K. 551 (Jupiter), IV. Molto allegro, from the beginning",
+    "imageCleared": true,
+    "source": "C. F. Peters, Leipzig, 1920 (plate 10028), arranged by Otto Singer",
+    "rights": "Public domain in the United States. Published 1920; arranger died 1931.",
+    "url": "https://archive.org/details/imslp-no41-in-c-major-k551-mozart-wolfgang-amadeus",
+    "imageWidth": 1888,
+    "imageHeight": 2615
+   },
+   {
+    "kind": "reduction",
+    "label": "Two pianos (continued)",
+    "image": "sheet/mozart-41-finale-reduction-2.png",
+    "imageAlt": "Two pianos: Wolfgang Amadeus Mozart, Symphony No. 41 in C major, K. 551 (Jupiter), IV. Molto allegro, continued",
+    "imageCleared": true,
+    "source": "C. F. Peters, Leipzig, 1920 (plate 10028), arranged by Otto Singer",
+    "rights": "Public domain in the United States. Published 1920; arranger died 1931.",
+    "url": "https://archive.org/details/imslp-no41-in-c-major-k551-mozart-wolfgang-amadeus",
+    "imageWidth": 1888,
+    "imageHeight": 1279
    }
   ],
   "pitfalls": [],
@@ -2357,6 +3305,30 @@
     "source": "Breitkopf & Härtel, ca. 1890, reprinted by Kalmus",
     "rights": "Public domain (IMSLP listing)",
     "fileUrl": "https://imslp.org/images/2/2b/PMLP05477-Schubert-Sym8.Oboe.pdf"
+   },
+   {
+    "kind": "score",
+    "label": "Full score (mm. 83-103)",
+    "image": "sheet/schubert-8-andante-score-1.png",
+    "imageAlt": "Full score: Franz Schubert, Symphony No. 8 in B minor, D. 759 (Unfinished), II. Andante con moto, mm. 83-103",
+    "imageCleared": true,
+    "source": "Breitkopf & Härtel complete edition, 1885, edited by Brahms (Dover reprint)",
+    "rights": "Public domain in the United States. The plates were published in 1885; only the music is shown, not the reprint's added text.",
+    "url": "https://archive.org/details/foursymphoniesin0000fran",
+    "imageWidth": 1900,
+    "imageHeight": 2508
+   },
+   {
+    "kind": "score",
+    "label": "Full score",
+    "image": "sheet/schubert-8-andante-score-2.png",
+    "imageAlt": "Full score: Franz Schubert, Symphony No. 8 in B minor, D. 759 (Unfinished), II. Andante con moto",
+    "imageCleared": true,
+    "source": "Breitkopf & Härtel complete edition, 1885, edited by Brahms (Dover reprint)",
+    "rights": "Public domain in the United States. The plates were published in 1885; only the music is shown, not the reprint's added text.",
+    "url": "https://archive.org/details/foursymphoniesin0000fran",
+    "imageWidth": 1900,
+    "imageHeight": 1243
    },
    {
     "kind": "score",
@@ -2424,6 +3396,30 @@
     "source": "Breitkopf & Härtel, ca. 1890",
     "rights": "Public domain (IMSLP listing)",
     "fileUrl": "https://imslp.org/images/9/95/PMLP25384-Schubert-Sym9.Oboe.pdf"
+   },
+   {
+    "kind": "score",
+    "label": "Full score (beginning)",
+    "image": "sheet/schubert-9-andante-score-1.png",
+    "imageAlt": "Full score: Franz Schubert, Symphony No. 9 in C major, D. 944 (Great), II. Andante con moto, beginning",
+    "imageCleared": true,
+    "source": "Breitkopf & Härtel complete edition, 1885, edited by Brahms (Dover reprint)",
+    "rights": "Public domain in the United States. The plates were published in 1885; only the music is shown, not the reprint's added text.",
+    "url": "https://archive.org/details/foursymphoniesin0000fran",
+    "imageWidth": 1900,
+    "imageHeight": 1211
+   },
+   {
+    "kind": "score",
+    "label": "Full score (to rehearsal A)",
+    "image": "sheet/schubert-9-andante-score-2.png",
+    "imageAlt": "Full score: Franz Schubert, Symphony No. 9 in C major, D. 944 (Great), II. Andante con moto, to rehearsal A",
+    "imageCleared": true,
+    "source": "Breitkopf & Härtel complete edition, 1885, edited by Brahms (Dover reprint)",
+    "rights": "Public domain in the United States. The plates were published in 1885; only the music is shown, not the reprint's added text.",
+    "url": "https://archive.org/details/foursymphoniesin0000fran",
+    "imageWidth": 1900,
+    "imageHeight": 2528
    },
    {
     "kind": "score",
@@ -2504,6 +3500,30 @@
    },
    {
     "kind": "score",
+    "label": "Full score (mm. 1-17)",
+    "image": "sheet/schumann-2-adagio-score-1.png",
+    "imageAlt": "Full score: Robert Schumann, Symphony No. 2 in C major, Op. 61, III. Adagio espressivo, mm. 1-17",
+    "imageCleared": true,
+    "source": "C. F. Peters, Leipzig, edited by Dörffel (plate 7085)",
+    "rights": "Public domain in the United States. Published in the 1800s; composer died 1856.",
+    "url": "https://archive.org/details/agn7849.0001.001.umich.edu",
+    "imageWidth": 1900,
+    "imageHeight": 2630
+   },
+   {
+    "kind": "score",
+    "label": "Full score",
+    "image": "sheet/schumann-2-adagio-score-2.png",
+    "imageAlt": "Full score: Robert Schumann, Symphony No. 2 in C major, Op. 61, III. Adagio espressivo",
+    "imageCleared": true,
+    "source": "C. F. Peters, Leipzig, edited by Dörffel (plate 7085)",
+    "rights": "Public domain in the United States. Published in the 1800s; composer died 1856.",
+    "url": "https://archive.org/details/agn7849.0001.001.umich.edu",
+    "imageWidth": 1900,
+    "imageHeight": 1317
+   },
+   {
+    "kind": "score",
     "label": "Full scores on IMSLP",
     "url": "https://imslp.org/wiki/Symphony_No.2,_Op.61_(Schumann,_Robert)",
     "source": "IMSLP work page"
@@ -2563,6 +3583,18 @@
   "frequency": "common",
   "listCount": 2,
   "music": [
+   {
+    "kind": "part",
+    "label": "Oboe 1 part (the whole passage)",
+    "image": "sheet/mahler-das-lied-der-einsame-oboe-part-1.png",
+    "imageAlt": "Oboe 1 part: Gustav Mahler, Das Lied von der Erde, II. Der Einsame im Herbst, the whole passage",
+    "imageCleared": true,
+    "source": "Universal Edition, Vienna, 1912 (Kalmus reprint)",
+    "rights": "Public domain in the United States. Published 1912; composer died 1911. IMSLP lists this part as public domain.",
+    "url": "https://archive.org/details/imslp-lied-von-der-erde-mahler-gustav",
+    "imageWidth": 1900,
+    "imageHeight": 931
+   },
    {
     "kind": "part",
     "label": "Oboe 1 part",
@@ -2655,6 +3687,18 @@
    },
    {
     "kind": "score",
+    "label": "Full score (beginning)",
+    "image": "sheet/dvorak-cello-concerto-adagio-score-1.png",
+    "imageAlt": "Full score: Antonín Dvořák, Cello Concerto in B minor, Op. 104, II. Adagio ma non troppo, beginning",
+    "imageCleared": true,
+    "source": "N. Simrock, Berlin, 1896 (Dover reprint)",
+    "rights": "Public domain in the United States. The plates were published in 1896; IMSLP no. 08476 lists it as public domain.",
+    "url": "https://archive.org/details/imslp-concerto-op104-dvok-antonn",
+    "imageWidth": 1900,
+    "imageHeight": 2330
+   },
+   {
+    "kind": "score",
     "label": "Full scores on IMSLP",
     "url": "https://imslp.org/wiki/Cello_Concerto,_Op.104_(Dvořák,_Antonín)",
     "source": "IMSLP work page"
@@ -2727,6 +3771,42 @@
     "source": "Breitkopf & Härtel, ca. 1910, reprinted by Kalmus",
     "rights": "Public domain (IMSLP listing)",
     "fileUrl": "https://imslp.org/images/9/9e/PMLP27827-Berlioz-RomanCarnivalOv.Oboe.pdf"
+   },
+   {
+    "kind": "score",
+    "label": "Full score (Andante sostenuto)",
+    "image": "sheet/berlioz-roman-carnival-score-1.png",
+    "imageAlt": "Full score: Hector Berlioz, Roman Carnival Overture, Op. 9, Andante sostenuto",
+    "imageCleared": true,
+    "source": "Ernst Eulenburg, Leipzig, 1929 (plate E.E. 3720)",
+    "rights": "Public domain in the United States. Printed with a foreword dated 1929, so public domain in the United States; only the music is shown, not the foreword.",
+    "url": "https://archive.org/details/lacarnavalromainop09unse",
+    "imageWidth": 1695,
+    "imageHeight": 773
+   },
+   {
+    "kind": "score",
+    "label": "Full score",
+    "image": "sheet/berlioz-roman-carnival-score-2.png",
+    "imageAlt": "Full score: Hector Berlioz, Roman Carnival Overture, Op. 9",
+    "imageCleared": true,
+    "source": "Ernst Eulenburg, Leipzig, 1929 (plate E.E. 3720)",
+    "rights": "Public domain in the United States. Printed with a foreword dated 1929, so public domain in the United States; only the music is shown, not the foreword.",
+    "url": "https://archive.org/details/lacarnavalromainop09unse",
+    "imageWidth": 1692,
+    "imageHeight": 2226
+   },
+   {
+    "kind": "score",
+    "label": "Full score",
+    "image": "sheet/berlioz-roman-carnival-score-3.png",
+    "imageAlt": "Full score: Hector Berlioz, Roman Carnival Overture, Op. 9",
+    "imageCleared": true,
+    "source": "Ernst Eulenburg, Leipzig, 1929 (plate E.E. 3720)",
+    "rights": "Public domain in the United States. Printed with a foreword dated 1929, so public domain in the United States; only the music is shown, not the foreword.",
+    "url": "https://archive.org/details/lacarnavalromainop09unse",
+    "imageWidth": 1712,
+    "imageHeight": 2253
    },
    {
     "kind": "score",
@@ -2808,6 +3888,30 @@
     "source": "IMSLP scan",
     "rights": "Public domain (IMSLP listing)",
     "fileUrl": "https://imslp.org/images/5/5e/PMLP08710-Dvorak_-_Symphony_No._9_%28oboe_2_and_eh%29.pdf"
+   },
+   {
+    "kind": "score",
+    "label": "Full score (mm. 1-7)",
+    "image": "sheet/dvorak-9-largo-score-1.png",
+    "imageAlt": "Full score: Antonín Dvořák, Symphony No. 9 in E minor, Op. 95 (From the New World), II. Largo, mm. 1-7",
+    "imageCleared": true,
+    "source": "Ernst Eulenburg, Leipzig, 1903 (plate 11892)",
+    "rights": "Public domain in the United States. Published 1903; composer died 1904.",
+    "url": "https://archive.org/details/ausderneuenwelts00dvok",
+    "imageWidth": 1900,
+    "imageHeight": 2540
+   },
+   {
+    "kind": "score",
+    "label": "Full score (from m. 8)",
+    "image": "sheet/dvorak-9-largo-score-2.png",
+    "imageAlt": "Full score: Antonín Dvořák, Symphony No. 9 in E minor, Op. 95 (From the New World), II. Largo, from m. 8",
+    "imageCleared": true,
+    "source": "Ernst Eulenburg, Leipzig, 1903 (plate 11892)",
+    "rights": "Public domain in the United States. Published 1903; composer died 1904.",
+    "url": "https://archive.org/details/ausderneuenwelts00dvok",
+    "imageWidth": 1900,
+    "imageHeight": 2614
    },
    {
     "kind": "score",
@@ -2899,6 +4003,42 @@
     "source": "Breitkopf & Härtel, 1899",
     "rights": "Public domain (IMSLP listing)",
     "fileUrl": "https://imslp.org/images/6/6d/PMLP07234-Rossini_-_Guillaume_Tell_Overture_%28full_score%29.pdf"
+   },
+   {
+    "kind": "reduction",
+    "label": "Piano reduction (Andante)",
+    "image": "sheet/rossini-william-tell-score-1.png",
+    "imageAlt": "Piano reduction: Gioachino Rossini, Overture to William Tell, Overture, Andante",
+    "imageCleared": true,
+    "source": "Boosey, London, about 1870, vocal score edited by Sullivan and Pittman",
+    "rights": "Public domain in the United States. Published about 1870; Rossini died 1868, Sullivan 1900, Pittman 1886.",
+    "url": "https://archive.org/details/guglielmotellwil00ross_0",
+    "imageWidth": 1900,
+    "imageHeight": 2419
+   },
+   {
+    "kind": "reduction",
+    "label": "Piano reduction",
+    "image": "sheet/rossini-william-tell-score-2.png",
+    "imageAlt": "Piano reduction: Gioachino Rossini, Overture to William Tell, Overture",
+    "imageCleared": true,
+    "source": "Boosey, London, about 1870, vocal score edited by Sullivan and Pittman",
+    "rights": "Public domain in the United States. Published about 1870; Rossini died 1868, Sullivan 1900, Pittman 1886.",
+    "url": "https://archive.org/details/guglielmotellwil00ross_0",
+    "imageWidth": 1900,
+    "imageHeight": 2887
+   },
+   {
+    "kind": "reduction",
+    "label": "Piano reduction (to the change of key)",
+    "image": "sheet/rossini-william-tell-score-3.png",
+    "imageAlt": "Piano reduction: Gioachino Rossini, Overture to William Tell, Overture, to the change of key",
+    "imageCleared": true,
+    "source": "Boosey, London, about 1870, vocal score edited by Sullivan and Pittman",
+    "rights": "Public domain in the United States. Published about 1870; Rossini died 1868, Sullivan 1900, Pittman 1886.",
+    "url": "https://archive.org/details/guglielmotellwil00ross_0",
+    "imageWidth": 1900,
+    "imageHeight": 1192
    }
   ],
   "pitfalls": [],
@@ -3059,6 +4199,18 @@
     "source": "Breitkopf & Härtel, 1900",
     "rights": "Public domain (IMSLP listing)",
     "fileUrl": "https://imslp.org/images/e/e8/PMLP03653-berlioz_symphonie_fantastique.pdf"
+   },
+   {
+    "kind": "reduction",
+    "label": "Piano reduction (beginning)",
+    "image": "sheet/berlioz-symphonie-fantastique-scene-aux-champs-reduction-1.png",
+    "imageAlt": "Piano reduction: Hector Berlioz, Symphonie fantastique, Op. 14, III. Scène aux champs, beginning",
+    "imageCleared": true,
+    "source": "F. E. C. Leuckart, Leipzig, second edition (plate F.E.C.L. 2893), arranged by Franz Liszt",
+    "rights": "Public domain in the United States. Published in the 1800s; Berlioz died 1869, Liszt 1886.",
+    "url": "https://archive.org/details/imslp-fantastique-h-48-berlioz-hector",
+    "imageWidth": 1900,
+    "imageHeight": 1622
    }
   ],
   "pitfalls": [],
@@ -3186,6 +4338,18 @@
     "source": "IMSLP scan, edition not stated",
     "rights": "Not confirmed: IMSLP hosts it, but its rights line could not be read",
     "fileUrl": "https://imslp.org/images/b/b6/PMLP3546-Wagner-WWV090.englishhorn.pdf"
+   },
+   {
+    "kind": "score",
+    "label": "Full score (the solo)",
+    "image": "sheet/wagner-tristan-shepherd-score-1.png",
+    "imageAlt": "Full score: Richard Wagner, Tristan und Isolde, Act III, Scene 1, the solo",
+    "imageCleared": true,
+    "source": "C. F. Peters, Leipzig, about 1910 (plate 9904)",
+    "rights": "Public domain in the United States. Published about 1910; composer died 1883.",
+    "url": "https://archive.org/details/tristanundisolde00wagn_1",
+    "imageWidth": 1900,
+    "imageHeight": 1232
    },
    {
     "kind": "score",

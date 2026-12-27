@@ -50,4 +50,4 @@ Two columns pasted from a spreadsheet, composer then title, work too.
 
 The repository is public, so audition packet PDFs stay out, and `.gitignore` blocks them. Pages link to the sites that host them.
 
-A sheet music image can go in `public/sheet/` only once its edition is identified and its rights are confirmed. Its entry in `excerpts.json` then has `"imageCleared": true`. The import script skips every other image, and the build fails if one gets in.
+A sheet music image can go in `public/sheet/` only once its edition is identified and its rights are confirmed. Its entry in `excerpts.json` then has `"imageCleared": true`. The import script skips every other image, and the build fails if one gets in. An excerpt can have several images: those from the same edition show together, in the order they are listed.

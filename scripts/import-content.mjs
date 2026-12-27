@@ -9,6 +9,11 @@ const read = p => JSON.parse(readFileSync(p, 'utf8')), save = (f, d) => writeFil
 const publicOnly = e => ({ ...e, music: (e.music || []).filter(m => !m.image || m.imageCleared === true), unverified: (e.unverified || []).filter(u => !/cropped image/.test(u)) });
 if (existsSync(join(from, 'excerpts.json'))) {
   const rows = read(join(from, 'excerpts.json')).map(publicOnly), images = join(to, '../public/sheet');
+  // A PNG's size lets the page keep room for it before it loads.
+  for (const m of rows.flatMap(e => e.music)) if (/\.png$/.test(m.image || '')) {
+    const png = readFileSync(join(from, m.image));
+    Object.assign(m, { imageWidth: png.readUInt32BE(16), imageHeight: png.readUInt32BE(20) });
+  }
   save('excerpts.json', rows);
   rmSync(images, { recursive: true, force: true });
   for (const { image } of rows.flatMap(e => e.music)) if (image) cpSync(join(from, image), join(images, basename(image)));

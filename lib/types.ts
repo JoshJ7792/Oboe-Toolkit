@@ -24,6 +24,8 @@ export type Music = {
   /** True once the edition is identified and its rights are confirmed. */
   imageCleared?: boolean;
   imageAlt?: string;
+  imageWidth?: number;
+  imageHeight?: number;
   source?: string;
   rights?: string;
 };

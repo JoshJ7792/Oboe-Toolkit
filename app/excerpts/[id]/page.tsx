@@ -5,10 +5,11 @@ import { ExternalLink } from "@/components/external-link";
 import { Facts } from "@/components/facts";
 import { Page } from "@/components/page";
 import { PracticeButton } from "@/components/practice-button";
+import { PrintedMusic } from "@/components/printed-music";
 import { Recordings } from "@/components/recordings";
-import { SheetImage } from "@/components/sheet-image";
 import { auditionsAskingFor, excerpts } from "@/lib/data";
 import { capitalize, howOften, lastName, placeOf, unique } from "@/lib/format";
+import type { Music } from "@/lib/types";
 
 export const ensureStatic = "navigation";
 
@@ -30,7 +31,10 @@ export default async function ExcerptPage({ params }: PageProps<"/excerpts/[id]"
   const e = excerpts[index];
   const [previous, next] = [excerpts[index - 1], excerpts[index + 1]];
   const music = (e.music ?? []).toSorted((a, b) => ORDER.indexOf(a.kind) - ORDER.indexOf(b.kind));
-  const images = music.filter((m) => m.image);
+  // The player's own part comes first, then what the rest of the orchestra has.
+  const images = [...music.filter((m) => m.kind === "part"), ...music.filter((m) => m.kind !== "part")].filter((m) => m.image);
+  const editionOf = (m: Music) => [m.kind, m.source, m.url].join(" ");
+  const editions = unique(images.map(editionOf)).map((edition) => images.filter((m) => editionOf(m) === edition));
   const links = music.filter((m) => !m.image);
   const KINDS = { part: `${capitalize(e.instrument)} part`, score: "Full score", reduction: "Reduced score" };
   const askedBy = auditionsAskingFor(id);
@@ -46,15 +50,8 @@ export default async function ExcerptPage({ params }: PageProps<"/excerpts/[id]"
       </section>
       <section className="band music">
         <h2>Score and part</h2>
-        {images.map((m) => (
-          <figure key={m.image}>
-            <figcaption><h3>{KINDS[m.kind]}</h3></figcaption>
-            <SheetImage src={`/${m.image}`} alt={m.imageAlt || m.label} />
-            <p className="soft">
-              {[m.label, m.source].filter(Boolean).join(". ")}. {m.rights} <ExternalLink href={m.url}>Where it came from</ExternalLink>
-            </p>
-          </figure>
-        ))}
+        {editions.map((pages) => <PrintedMusic key={pages[0].image} title={KINDS[pages[0].kind]} pages={pages} />)}
+        {editions.length > 0 && links.length > 0 && <h2>Complete scores and parts</h2>}
         {links.length > 0 && (
           <ul className="editions">
             {links.map((m, i) => (

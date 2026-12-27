@@ -62,8 +62,7 @@ a.row{transition:padding-left .4s var(--ease),background .4s}a.row:hover{padding
 @media(max-width:860px){.detail{grid-template-columns:minmax(0,1fr)}}
 .stackv{display:grid;gap:44px}
 dl{margin:0;display:grid;grid-template-columns:fit-content(50%) minmax(0,1fr);gap:8px 18px}dt{color:var(--soft)}dd{margin:0;font-weight:500}
-figure{margin:0 0 32px}figure>button{display:block;width:100%;padding:12px;margin:8px 0;background:#fff;border:1px solid var(--line);cursor:zoom-in}
-figure img{display:block;width:100%;height:auto}
+figure{margin:0 0 32px}figure img{display:block;width:100%;height:auto}
 .points li{padding:10px 0 10px 26px;position:relative;max-width:68ch}.points li::before{content:"";position:absolute;left:2px;top:19px;width:11px;height:7px;border-radius:50%;background:var(--thread);transform:rotate(-20deg)}
 .empty{background:var(--tint);padding:18px 20px;border-radius:6px}
 .pager{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 32px;border-top:1px solid var(--line);padding-top:20px;margin-top:48px}
@@ -75,7 +74,7 @@ summary .side::after{content:"+";font-size:22px;line-height:1;margin-left:12px;c
 .links{display:flex;flex-wrap:wrap;gap:4px 22px}.links a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
 footer{background:var(--stage);color:var(--stage-soft);font-size:15px;border-top:1px solid var(--stage-line)}footer b{color:var(--on-stage);font:400 23px var(--display)}
 dialog{width:96vw;max-width:none;max-height:94vh;border:0;border-radius:8px;background:#fff;color:#1f1315;padding:14px}dialog::backdrop{background:#1a1012d9}
-dialog img{min-width:min(1100px,200vw);width:100%;margin-top:12px}
+dialog img{min-width:min(1100px,200vw);width:100%;height:auto;margin-top:12px}
 .cal{display:grid;grid-template-columns:minmax(0,1.250fr) minmax(0,1fr);gap:40px clamp(28px,4vw,60px);align-items:start}@media(max-width:940px){.cal{grid-template-columns:minmax(0,1fr)}}@media(min-width:941px) and (min-height:760px){.cal-left{position:sticky;top:80px}}
 .cal h2{margin-bottom:14px}.cal h3 a{color:inherit;text-decoration:none}.cal h3 a:hover{color:var(--thread);text-decoration:underline}
 .feed{background:var(--tint);border-radius:6px;padding:18px 20px;margin-top:22px}.feed code{overflow-wrap:anywhere}
@@ -117,7 +116,10 @@ dialog img{min-width:min(1100px,200vw);width:100%;margin-top:12px}
 @media(max-width:760px){.playing{grid-template-columns:minmax(0,1fr)}}
 
 /* The music on an excerpt page */
-.head .by{font:400 25px var(--display);color:var(--cane)}.music{padding-bottom:0}.music>h2{margin-bottom:18px}
+.pages{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:20px;align-items:start}.pages li>button{display:block;width:100%;padding:12px;margin:6px 0 0;background:#fff;border:1px solid var(--line);cursor:zoom-in}
+.pages li:only-child{max-width:900px}figcaption p{margin:4px 0 16px;max-width:75ch}
+.more-pages{margin-top:20px}.more-pages h4{margin:0;font-size:inherit;font-weight:600}.more-pages .pages{padding:4px 0 24px}
+.head .by{font:400 25px var(--display);color:var(--cane)}.music{padding-bottom:0}.music>h2{margin-bottom:18px}.music>figure+h2{margin-top:44px}
 .editions{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px}
 .editions li{background:var(--tint);border-radius:6px;padding:18px 20px;display:flex;flex-direction:column;gap:4px}.editions .links{margin-top:auto}
 
