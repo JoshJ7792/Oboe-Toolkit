@@ -1,0 +1,20 @@
+import type { Metadata } from "next";
+import { PageHead } from "@/components/page-head";
+import { pieces } from "@/lib/data";
+import { PieceList } from "./piece-list";
+
+export const ensureStatic = "navigation";
+
+export const metadata: Metadata = {
+  title: "Solo repertoire",
+  description: "Concertos, sonatas, unaccompanied works and chamber music for oboe and English horn.",
+};
+
+export default function RepertoirePage() {
+  return (
+    <>
+      <PageHead title="Solo repertoire">Concertos, sonatas, unaccompanied works and more. Open a piece for its details.</PageHead>
+      <PieceList pieces={pieces} />
+    </>
+  );
+}

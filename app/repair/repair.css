@@ -1,17 +1,18 @@
-/* Repair page (js/repair.js). Everything is nested under .repair so it can't affect other pages. */
+/* Repair page. Everything is nested under .repair so it can't affect other pages. */
 .repair{
 .head{background:var(--cane);color:#1f1315;padding-bottom:clamp(24px,4vw,52px)}.head h1{max-width:none}.head :focus-visible{outline-color:#1f3fd6}.head>p{margin-top:10px}
 .band:not(.head)+.band{padding-top:0}.nb{white-space:nowrap}
 .work{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(300px,1fr);gap:24px clamp(20px,3vw,48px);margin-top:20px;align-items:start}
-.joints{display:grid;grid-template-columns:1fr 1fr;gap:12px}figure{margin:0}figcaption{font:700 19px Besley,Georgia,serif;color:inherit;margin:0;text-align:center}
-svg{display:block;width:100%;height:auto;font:600 17px Figtree,system-ui,sans-serif}
+.joints{display:grid;grid-template-columns:1fr 1fr;gap:12px}figure{margin:0}figcaption{font:700 19px var(--font-besley),Georgia,serif;color:inherit;margin:0;text-align:center}
+svg{display:block;width:100%;height:auto;font:600 17px var(--font-figtree),system-ui,sans-serif}
 .key{display:flex;flex-wrap:wrap;gap:6px 20px;margin-top:12px;font-size:15px}.key i{display:inline-block;width:16px;height:16px;border-radius:50%;vertical-align:-2px;margin-right:7px;border:2.5px solid #1f3fd6}
 .k0 i{background:#1f3fd6}.k2 i{border-color:#1f1315;background:#fff}
 .panel a{color:var(--thread)}.panel button{color:inherit}
 .panel{background:var(--bg);color:var(--ink);border-radius:8px;padding:20px 22px;position:sticky;top:16px}
-.panel .t{display:flex;gap:14px;align-items:center}.panel .t b{flex:none;font:700 46px/1 Besley,Georgia,serif;color:var(--thread)}.panel h2{font-size:22px}
+.panel .t{display:flex;gap:14px;align-items:center}.panel .t b{flex:none;font:700 46px/1 var(--font-besley),Georgia,serif;color:var(--thread)}.panel h2{font-size:22px}
 dl{margin:16px 0 0;display:grid;grid-template-columns:minmax(0,1fr);gap:12px}dt{color:var(--soft);font-size:14px}dd{margin:0;font-weight:400}
 .go{display:inline-flex;align-items:center;min-height:44px;font-weight:700}
+.no-test{margin-top:12px}
 .steps{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
 button{padding:8px 12px}
 .s{cursor:pointer}.s:focus{outline:0}.s .bub{fill:#fff;stroke:#1f1315;stroke-width:2.5}.s text{fill:#1f1315;text-anchor:middle;font-weight:700}
@@ -20,7 +21,7 @@ button{padding:8px 12px}
 .name{fill:#1f1315;font-weight:500;font-size:16px}.cup.on{stroke:#e4404c;stroke-width:6}
 .tests{margin-top:18px;border-top:1px solid var(--line)}
 .tests button{width:100%;border:0;border-bottom:1px solid var(--line);border-radius:0;text-align:start;display:grid;grid-template-columns:44px minmax(0,1fr) minmax(0,1.6fr) auto;gap:4px 16px;padding:13px 0;font-weight:400;align-items:baseline}
-.tests b{font:700 22px Besley,Georgia,serif;color:var(--thread)}.tests strong{font-weight:600}.tests span:last-child{color:var(--soft);font-size:15px}
+.tests b{font:700 22px var(--font-besley),Georgia,serif;color:var(--thread)}.tests strong{font-weight:600}.tests span:last-child{color:var(--soft);font-size:15px}
 .tests button:hover strong{text-decoration:underline}
 h2+p{margin-top:8px}.soft{color:var(--soft)}p+p{margin-top:10px}.points{margin-top:10px}
 @media(max-width:860px){.work{grid-template-columns:minmax(0,1fr)}.panel{position:sticky;top:auto;bottom:8px;box-shadow:0 4px 24px #1f131559;padding:14px 16px;max-height:52vh;overflow:auto}.panel .t b{font-size:34px}.panel h2{font-size:19px}dl{margin-top:8px;gap:5px}dl div{display:grid;grid-template-columns:108px minmax(0,1fr);font-size:15px;line-height:1.35}.steps{margin-top:6px}.panel .soft{font-size:14px;line-height:1.35}}

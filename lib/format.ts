@@ -1,0 +1,60 @@
+import type { Excerpt, ExcerptSummary } from "./types";
+
+/** Lower case without accents, for searching. */
+export const plain = (s: unknown) =>
+  String(s ?? "").normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
+
+export const capitalize = (s = "") => (s ? s[0].toUpperCase() + s.slice(1) : "");
+
+export const unique = <T>(items: T[]) => [...new Set(items)];
+
+export function lastName(name = "") {
+  const s = name.replace(/\(.*?\)|, arr.*/g, "").trim();
+  return s.endsWith("Vaughan Williams") ? "Vaughan Williams" : (s.split(" ").pop() ?? "");
+}
+
+export const byLastName = (a: string, b: string) => lastName(a).localeCompare(lastName(b), "en");
+
+/** True when every word typed appears somewhere in the given fields. */
+export function matches(query: string, fields: unknown[]) {
+  const text = plain(fields.flat().filter(Boolean).join(" "));
+  return plain(query).split(/\s+/).every((word) => text.includes(word));
+}
+
+// Dates are written the same way on the server and in the browser, so pages don't change as they load.
+export function longDate(day: string) {
+  return new Date(`${day}T12:00:00Z`).toLocaleDateString("en-US", { dateStyle: "long", timeZone: "UTC" });
+}
+
+export function monthName(month: string) {
+  return new Date(`${month}-01T12:00:00Z`).toLocaleDateString("en-US", { month: "long", year: "numeric", timeZone: "UTC" });
+}
+
+export function clock(time: string) {
+  return new Date(`2000-01-01T${time}:00Z`).toLocaleTimeString("en-US", { timeStyle: "short", timeZone: "UTC" });
+}
+
+export const LISTS_SURVEYED = 16;
+
+const FREQUENCY = { core: "Core", common: "Common", occasional: "Occasional" };
+const RANK = { core: 0, common: 1, occasional: 2 };
+const rank = (e: { frequency?: Excerpt["frequency"] }) => (e.frequency ? RANK[e.frequency] : 3);
+
+export function howOften(e: Pick<Excerpt, "listCount" | "frequency">) {
+  if (e.listCount) return `On ${e.listCount} of ${LISTS_SURVEYED} lists`;
+  return e.frequency ? FREQUENCY[e.frequency] : "";
+}
+
+export const byImportance = (a: ExcerptSummary, b: ExcerptSummary) =>
+  rank(a) - rank(b) || (b.listCount ?? 0) - (a.listCount ?? 0) || byLastName(a.composer, b.composer);
+
+export const CATEGORIES: Record<string, string> = {
+  concerto: "Concertos",
+  sonata: "Sonatas",
+  solo: "Solo oboe",
+  "with piano": "With piano",
+  chamber: "Chamber music",
+  "english horn": "English horn",
+};
+
+export const PERIODS = ["baroque", "classical", "romantic", "20th century", "contemporary"];

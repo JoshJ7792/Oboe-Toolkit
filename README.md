@@ -1,18 +1,29 @@
 # Oboe toolkit
 
-A reference site for oboists: orchestral excerpts, solo repertoire and audition packets.
+A reference site for oboists: orchestral excerpts, solo repertoire, audition lists, a deadline calendar and an oboe repair page. Built with [Next.js](https://nextjs.org) and TypeScript.
 
-It is plain HTML, CSS and JavaScript with no build step, so any static host can serve it, including GitHub Pages.
+## Run it
 
-- `data/` holds the content: `excerpts.json`, `repertoire.json`, `audition-packets.json`
-- `js/repair.js` and `css/repair.css` are the oboe repair page
-- `js/site.js` draws the pages, `css/site.css` styles them
-- `data/SCHEMA.md` lists every content field
+You need Node.js 20.9 or later.
 
-Run it locally with `python3 -m http.server` and open http://localhost:8000.
-`deadlines.ics` is a calendar people can subscribe to. Rebuild it after changing auditions with `node scripts/build-calendar.mjs`.
-Check the content after editing it with `node scripts/check-data.mjs`.
+```bash
+npm install
+npm run dev
+```
+
+Then open http://localhost:3000. Before you push, run `npm run lint`, `npm run typecheck` and `npm run build`.
+
+## Where things are
+
+- `app/` has one folder per section. `app/deadlines.ics/` is the calendar feed people subscribe to, made from the audition data at build time.
+- `components/` has the pieces that several pages share.
+- `lib/` loads the data (`data.ts`), handles dates and calendar files (`calendar.ts`) and keeps the practice list (`practice-list.ts`).
+- `data/` holds the content: `excerpts.json`, `repertoire.json` and `audition-packets.json`. `data/SCHEMA.md` lists every field.
+
+Every page is made at build time, so new content appears after the next deploy. `npm run build` checks the data first and stops if something is wrong.
+
+`node scripts/import-content.mjs <folder>` copies newly gathered content into `data/`.
 
 ## What stays out of this repository
 
-The repository is public, so it holds no sheet music images and no audition packet PDFs. Pages link to the sites that host them. Images can go in `data/sheet/` once the edition and rights of each one are confirmed. `.gitignore` keeps that folder and all PDFs out until then.
+The repository is public, so it holds no sheet music images and no audition packet PDFs. Pages link to the sites that host them. Images can go in `public/sheet/` once the edition and rights of each one are confirmed. `.gitignore` keeps that folder and all PDFs out until then.

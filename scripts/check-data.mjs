@@ -1,4 +1,4 @@
-// Checks data/*.json before publishing: node scripts/check-data.mjs
+// Checks data/*.json. Runs before every build, or on its own with: npm run check-data
 import { readFileSync, existsSync } from 'node:fs';
 const root = new URL('../data/', import.meta.url), bad = [];
 const read = f => JSON.parse(readFileSync(new URL(f, root), 'utf8'));
@@ -14,6 +14,6 @@ for (const [f, keys] of Object.entries(need)) {
   console.log(f, rows.length, 'records');
 }
 const x = new Set(all['excerpts.json'].map(e => e.id));
-for (const e of all['excerpts.json']) for (const m of e.music || []) if (m.image && !existsSync(new URL(m.image, root))) bad.push(`${e.id}: image not found ${m.image}`);
+for (const e of all['excerpts.json']) for (const m of e.music || []) if (m.image && !existsSync(new URL('../public/' + m.image, root))) bad.push(`${e.id}: image not found ${m.image}`);
 for (const p of all['audition-packets.json']) for (const r of p.repertoire || []) for (const id of [...(r.excerptIds || []), ...(r.relatedIds || [])]) if (!x.has(id)) bad.push(`${p.id}: unknown excerpt ${id}`);
 if (bad.length) { console.error(bad.join('\n')); process.exit(1); }
