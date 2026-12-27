@@ -311,7 +311,8 @@ export async function createOboe(stage: HTMLElement, signal: AbortSignal): Promi
   });
   on("keydown", (e) => {
     const action = {
-      ArrowLeft: () => (goal.angle -= 0.25), ArrowRight: () => (goal.angle += 0.25),
+      // Without Shift, left and right go to the next note or screw.
+      ...(e.shiftKey && { ArrowLeft: () => (goal.angle -= 0.25), ArrowRight: () => (goal.angle += 0.25) }),
       ArrowUp: () => (goal.height += goal.span * 0.12), ArrowDown: () => (goal.height -= goal.span * 0.12),
       "+": () => (goal.span /= 1.25), "=": () => (goal.span /= 1.25), "-": () => (goal.span *= 1.25),
     }[e.key];

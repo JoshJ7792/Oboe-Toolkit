@@ -16,6 +16,7 @@
 .ways{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}.ways button{min-width:44px}.panel .ways button[aria-pressed=true]{color:var(--bg)}
 dd li+li{margin-top:3px}dd b{font-weight:600}
 .notes+.work .stage{height:min(68vh,760px)}
+.arrows{font-size:14px;margin-top:10px}@media(hover:none){.arrows{display:none}}
 .wait{position:absolute;inset:0;display:grid;place-content:center;font-weight:600}
 .views{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.views button{min-width:44px}.views button:disabled,.steps button:disabled{opacity:.5}
 .joints{display:grid;grid-template-columns:1fr 1fr;gap:12px}figure{margin:0}figcaption{font:700 19px var(--font-display),Georgia,serif;color:inherit;margin:0;text-align:center}
@@ -26,7 +27,9 @@ svg{display:block;width:100%;height:auto;font:600 17px var(--font-figtree),syste
 .panel{background:var(--bg);color:var(--ink);border-radius:8px;padding:20px 22px;position:sticky;top:80px}
 .panel .t{display:flex;gap:14px;align-items:center}.panel .t b{flex:none;font:700 46px/1 var(--font-display),Georgia,serif;color:var(--thread)}.panel h2{font-size:22px}
 dl{margin:16px 0 0;display:grid;grid-template-columns:minmax(0,1fr);gap:12px}dt{color:var(--soft);font-size:14px}dd{margin:0;font-weight:400}
-.go{display:inline-flex;align-items:center;min-height:44px;font-weight:700}
+.watch{border:0;padding:0;font-weight:700;color:var(--thread);text-decoration:underline;text-underline-offset:4px}.panel .watch{color:var(--thread)}.points .watch{min-height:32px}
+.side{position:sticky;top:80px;display:grid;gap:16px}.side .panel{position:static}
+.video{scroll-margin:80px 0 16px}.video iframe,.video button{display:block;width:100%;aspect-ratio:16/9;min-height:200px;border:0;border-radius:8px}.video button{display:grid;place-content:center;justify-items:center;gap:10px;background:#1f1315;color:#f5eddf}.video button:hover{background:#38262a}.video button svg{width:52px;fill:#e6bd63}.video p{font-size:14px;margin-top:8px}.map .video p{color:#5f5350}.map .video a{color:#2743b5}
 .no-test{margin-top:12px}
 .steps{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
 button{padding:8px 12px}
@@ -39,6 +42,6 @@ button{padding:8px 12px}
 .tests b{font:700 22px var(--font-display),Georgia,serif;color:var(--thread)}.tests strong{font-weight:600}.tests span:last-child{color:var(--soft);font-size:15px}
 .tests button:hover strong{text-decoration:underline}
 h2+p{margin-top:8px}.soft{color:var(--soft)}p+p{margin-top:10px}.points{margin-top:10px}
-@media(max-width:860px){.notes+.work .stage{height:48vh}.notes>div{flex:none}.notes{flex-wrap:nowrap;overflow-x:auto;margin-inline:-16px;padding:4px 16px 10px;gap:22px}.notes div div{flex-wrap:nowrap}.staff{width:72px}.work{grid-template-columns:minmax(0,1fr)}.stage{height:48vh;min-height:320px}.views{gap:5px}.views button{padding:8px 5px;font-size:14px;min-width:40px}.panel{position:static}.flat .panel{position:sticky;top:auto;bottom:8px;box-shadow:0 4px 24px #1f131559;padding:14px 16px;max-height:52vh;overflow:auto}body:has(.dock) .flat .panel{position:static;max-height:none}.panel .t b{font-size:34px}.panel h2{font-size:19px}dl{margin-top:8px;gap:5px}dl div{display:grid;grid-template-columns:108px minmax(0,1fr);font-size:15px;line-height:1.35}.steps{margin-top:6px}.panel .soft{font-size:14px;line-height:1.35}}
+@media(max-width:860px){.side{display:contents}.notes+.work .stage{height:48vh}.notes>div{flex:none}.notes{flex-wrap:nowrap;overflow-x:auto;margin-inline:-16px;padding:4px 16px 10px;gap:22px}.notes div div{flex-wrap:nowrap}.staff{width:72px}.work{grid-template-columns:minmax(0,1fr)}.stage{height:48vh;min-height:320px}.views{gap:5px}.views button{padding:8px 5px;font-size:14px;min-width:40px}.panel{position:static}.flat .panel{position:sticky;top:auto;bottom:8px;box-shadow:0 4px 24px #1f131559;padding:14px 16px;max-height:52vh;overflow:auto}body:has(.dock) .flat .panel{position:static;max-height:none}.panel .t b{font-size:34px}.panel h2{font-size:19px}dl{margin-top:8px;gap:5px}dl div{display:grid;grid-template-columns:108px minmax(0,1fr);font-size:15px;line-height:1.35}.steps{margin-top:6px}.panel .soft{font-size:14px;line-height:1.35}}
 @media(max-width:560px){.joints{grid-template-columns:minmax(0,1fr)}.joints svg{max-width:400px;margin:auto}.tests button{grid-template-columns:40px minmax(0,1fr) auto}.tests .do{grid-column:2/4;grid-row:2}}
 }
