@@ -1,0 +1,32 @@
+import type { Metadata } from "next";
+import { Figtree, Newsreader } from "next/font/google";
+import { OldLinks } from "@/components/old-links";
+import { SiteNav } from "@/components/site-nav";
+import "./globals.css";
+
+const newsreader = Newsreader({ subsets: ["latin", "latin-ext"], axes: ["opsz"], variable: "--font-display" });
+const figtree = Figtree({ subsets: ["latin", "latin-ext"], variable: "--font-figtree" });
+
+export const metadata: Metadata = {
+  title: { default: "Oboe toolkit", template: "%s | Oboe toolkit" },
+  description: "Orchestral excerpts, solo repertoire, audition lists and deadlines for oboists.",
+};
+
+export default function RootLayout({ children }: LayoutProps<"/">) {
+  return (
+    <html lang="en" className={`${newsreader.variable} ${figtree.variable}`}>
+      <body>
+        <SiteNav />
+        <main id="main" tabIndex={-1}>{children}</main>
+        <footer className="band">
+          <p><b>Oboe toolkit</b></p>
+          <p>
+            Sheet music links go to the sites that host it. Check that a score is in the public domain where you live
+            before you download it, and always confirm an audition list with the organization itself.
+          </p>
+        </footer>
+        <OldLinks />
+      </body>
+    </html>
+  );
+}

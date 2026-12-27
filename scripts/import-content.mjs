@@ -1,14 +1,29 @@
 // Copies gathered content into data/: node scripts/import-content.mjs <content folder>
 // Drops working notes about sharing, and links audition repertoire to excerpts where the match is certain.
-import { readFileSync, writeFileSync, existsSync, cpSync } from 'node:fs';
-import { join, dirname } from 'node:path';
+import { readFileSync, writeFileSync, existsSync, cpSync, rmSync } from 'node:fs';
+import { join, dirname, basename } from 'node:path';
 import { fileURLToPath } from 'node:url';
 const from = process.argv[2], to = join(dirname(fileURLToPath(import.meta.url)), '../data');
 const read = p => JSON.parse(readFileSync(p, 'utf8')), save = (f, d) => writeFileSync(join(to, f), JSON.stringify(d, null, 1) + '\n');
-// This repository is public, so sheet music images are left out until their editions and rights are confirmed.
-const withoutImages = e => ({ ...e, music: (e.music || []).filter(m => !m.image), unverified: (e.unverified || []).filter(u => !/cropped image/.test(u)) });
-if (existsSync(join(from, 'excerpts.json'))) save('excerpts.json', read(join(from, 'excerpts.json')).map(withoutImages));
-if (existsSync(join(from, 'repertoire.json'))) save('repertoire.json', read(join(from, 'repertoire.json')));
+// This repository is public, so a sheet music image comes in only once its edition and rights are confirmed.
+const publicOnly = e => ({ ...e, music: (e.music || []).filter(m => !m.image || m.imageCleared === true), unverified: (e.unverified || []).filter(u => !/cropped image/.test(u)) });
+if (existsSync(join(from, 'excerpts.json'))) {
+  const rows = read(join(from, 'excerpts.json')).map(publicOnly), images = join(to, '../public/sheet');
+  // A PNG's size lets the page keep room for it before it loads.
+  for (const m of rows.flatMap(e => e.music)) if (/\.png$/.test(m.image || '')) {
+    const png = readFileSync(join(from, m.image));
+    Object.assign(m, { imageWidth: png.readUInt32BE(16), imageHeight: png.readUInt32BE(20) });
+  }
+  save('excerpts.json', rows);
+  rmSync(images, { recursive: true, force: true });
+  for (const { image } of rows.flatMap(e => e.music)) if (image) cpSync(join(from, image), join(images, basename(image)));
+}
+if (existsSync(join(from, 'repertoire.json'))) {
+  // Pieces added here with add-repertoire.mjs may not be in the content folder, so they stay.
+  const rows = read(join(from, 'repertoire.json')), ids = new Set(rows.map(p => p.id)), kept = read(join(to, 'repertoire.json')).filter(p => !ids.has(p.id));
+  if (kept.length) console.log(`Kept ${kept.length} pieces that are only in this repository: ${kept.map(p => p.id).join(', ')}`);
+  save('repertoire.json', [...rows, ...kept]);
+}
 if (existsSync(join(from, 'SCHEMA.md'))) cpSync(join(from, 'SCHEMA.md'), join(to, 'SCHEMA.md'));
 if (existsSync(join(from, 'audition-packets.json'))) {
   const norm = s => String(s || '').normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();

@@ -1,0 +1,134 @@
+// The content fields are described in data/SCHEMA.md.
+export type Source = { title: string; url: string };
+
+export type Recording = {
+  performers: string;
+  oboist?: string;
+  year?: number;
+  url?: string;
+  start?: string;
+  note?: string;
+  spotifyUrl?: string;
+  spotifyStart?: number;
+  spotifyUnconfirmed?: boolean;
+  /** True when the piece or players could not be checked. */
+  unconfirmed?: boolean;
+};
+
+export type Music = {
+  kind: "part" | "score" | "reduction";
+  label: string;
+  url?: string;
+  fileUrl?: string;
+  image?: string;
+  /** True once the edition is identified and its rights are confirmed. */
+  imageCleared?: boolean;
+  imageAlt?: string;
+  imageWidth?: number;
+  imageHeight?: number;
+  source?: string;
+  rights?: string;
+};
+
+export type Pitfall = { point: string; who?: string; sourceTitle?: string; url?: string; time?: string };
+
+export type Excerpt = {
+  id: string;
+  composer: string;
+  work: string;
+  instrument: string;
+  movement?: string;
+  year?: number;
+  name?: string;
+  part?: string;
+  location?: string;
+  tempo?: string;
+  key?: string;
+  meter?: string;
+  frequency?: "core" | "common" | "occasional";
+  listCount?: number;
+  skills?: string[];
+  context?: string;
+  focus?: string[];
+  music?: Music[];
+  recordings?: Recording[];
+  pitfalls?: Pitfall[];
+  sources?: Source[];
+  unverified?: string[];
+};
+
+/** The part of an excerpt that lists and search need. */
+export type ExcerptSummary = Pick<
+  Excerpt,
+  "id" | "composer" | "work" | "movement" | "name" | "location" | "instrument" | "frequency" | "listCount" | "skills"
+>;
+
+export type Piece = {
+  id: string;
+  composer: string;
+  title: string;
+  category: string;
+  period: string;
+  dates?: string;
+  year?: number;
+  yearText?: string;
+  forces?: string;
+  key?: string;
+  movements?: string[];
+  minutes?: number;
+  level?: string;
+  note?: string;
+  unverified?: string[];
+  scoreUrl?: string;
+  scoreSource?: string;
+  recordings?: Recording[];
+  sources?: Source[];
+};
+
+export type AuditionDate = {
+  type: "deadline" | "recording" | "audition";
+  date: string;
+  endDate?: string;
+  label?: string;
+  time?: string;
+  zone?: string;
+};
+
+export type AuditionPiece = {
+  work: string;
+  type: "solo" | "excerpt";
+  composer?: string;
+  detail?: string;
+  excerptIds?: string[];
+  relatedIds?: string[];
+  repertoireId?: string;
+};
+
+export type Audition = {
+  id: string;
+  organization: string;
+  kind: string;
+  year: number;
+  position?: string;
+  season?: string;
+  place?: string;
+  date?: string;
+  endDate?: string;
+  deadline?: string;
+  deadlineTime?: string;
+  deadlineZone?: string;
+  moreDates?: AuditionDate[];
+  missingDates?: string[];
+  datesUrl?: string;
+  pageUrl?: string;
+  packetUrl?: string;
+  repertoireListUrl?: string;
+  repertoire?: AuditionPiece[];
+  notes?: string;
+  checked?: string;
+};
+
+/** An audition whose repertoire already points at this site's own pages. */
+export type AuditionView = Omit<Audition, "repertoire"> & {
+  repertoire: { title: string; detail?: string; type: string; links: { href: string; label: string }[] }[];
+};

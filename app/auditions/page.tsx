@@ -1,0 +1,21 @@
+import type { Metadata } from "next";
+import { Page } from "@/components/page";
+import { PageHead } from "@/components/page-head";
+import { auditionViews } from "@/lib/data";
+import { AuditionList } from "./audition-list";
+
+export const ensureStatic = "navigation";
+
+export const metadata: Metadata = {
+  title: "Audition packets",
+  description: "What orchestras and summer festivals have asked oboists to play, year by year.",
+};
+
+export default function AuditionsPage() {
+  return (
+    <Page>
+      <PageHead title="Audition packets">What orchestras and summer festivals have asked oboists to play, year by year.</PageHead>
+      <AuditionList auditions={auditionViews} />
+    </Page>
+  );
+}
