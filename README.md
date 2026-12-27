@@ -1,6 +1,6 @@
 # Oboe toolkit
 
-A reference site for oboists: orchestral excerpts, solo repertoire, audition lists, a deadline calendar and an oboe repair page. Built with [Next.js](https://nextjs.org) and TypeScript.
+A reference site for oboists: orchestral excerpts, solo repertoire, audition lists, a deadline calendar and a 3D oboe with fingerings and adjustment screws. Built with [Next.js](https://nextjs.org) and TypeScript.
 
 ## Run it
 
@@ -21,7 +21,7 @@ Then open http://localhost:3000. Before you push, run `npm run lint`, `npm run t
 - `components/player-dock.tsx` is the player in the corner. It keeps going between pages, and starts at the solo when the recording has a start time. YouTube requires it to stay visible, uncovered and at least 200 by 200 pixels.
 - The random buttons on the excerpts and repertoire pages play anything whose `recordings` include a YouTube video or a Spotify track.
 - `images/oboe.webp` is [Yamaha’s photo of its YOB-831](https://commons.wikimedia.org/wiki/File:Yamaha_Oboe_YOB-831.tif) with the background removed. Photo and cut-out are under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), so keep the credit on the home page.
-- `public/oboe/` is the 3D oboe on the repair page, a [model by WarderiiK](https://sketchfab.com/3d-models/oboe-howarth-conservatoire-s20c-instrument-bfa1bb7fd7ef4f7c9d3c843f481a38c8) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), so keep the credit on that page. `app/repair/spots.ts` says where each screw sits on it.
+- `public/oboe/` is the 3D oboe on the page called The Oboe (`/repair`), a [model by WarderiiK](https://sketchfab.com/3d-models/oboe-howarth-conservatoire-s20c-instrument-bfa1bb7fd7ef4f7c9d3c843f481a38c8) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), so keep the credit on that page. `app/repair/spots.ts` says where each screw sits on it, `app/repair/keys.ts` where each key is, and `app/repair/fingerings.ts` which keys each note uses.
 - `data/` holds the content: `excerpts.json`, `repertoire.json` and `audition-packets.json`. `data/SCHEMA.md` lists every field.
 
 Every page is made at build time, so new content appears after the next deploy. `npm run build` checks the data first and stops if something is wrong.

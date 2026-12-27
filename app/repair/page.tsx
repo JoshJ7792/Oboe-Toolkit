@@ -6,8 +6,8 @@ import "./repair.css";
 export const ensureStatic = "navigation";
 
 export const metadata: Metadata = {
-  title: "What each oboe screw does",
-  description: "An interactive map of the oboe's adjustment screws, with a playing test for each one.",
+  title: "Oboe keys and screws",
+  description: "Fingerings for every note from low B-flat to high G on a 3D oboe, and a map of its adjustment screws with playing tests.",
 };
 
 export default function RepairPage() {

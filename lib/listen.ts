@@ -46,7 +46,8 @@ export function playerFor(r: Recording): Playable | null {
   const video = isYouTube(r.url) && /(?:[?&]v=|youtu\.be\/)([\w-]{11})(?![\w-])/.exec(r.url!)?.[1];
   if (video) return { kind: "youtube", id: video, start: youtubeStart(r) };
   const track = (SPOTIFY.exec(r.spotifyUrl ?? "") ?? SPOTIFY.exec(r.url ?? ""))?.[1];
-  return track ? { kind: "spotify", id: track, start: spotifyStart(r) } : null;
+  // An album would start with some other piece, so it stays a link.
+  return track?.startsWith("track/") ? { kind: "spotify", id: track, start: spotifyStart(r) } : null;
 }
 
 export function startLine({ at, estimated }: Start) {

@@ -1,13 +1,18 @@
 "use client";
 
 import { useEffect, useEffectEvent, useRef, useState } from "react";
+import { KEY_LIST, type KeyId } from "./keys";
 import type { OboeScene } from "./oboe-scene";
 import { SCREWS } from "./screws";
 import { SPOTS } from "./spots";
 
-const VIEW_BUTTONS = [["upper", "Upper joint"], ["lower", "Lower joint"], ["whole", "Whole oboe"]] as const;
+const SCREW_VIEWS = [["upper", "Upper joint"], ["lower", "Lower joint"], ["whole", "Whole oboe"]] as const;
+const KEY_VIEWS = [["hands", "Both hands"], ["upper", "Upper joint"], ["lower", "Lower joint"], ["thumb", "Thumb side"]] as const;
+type ViewName = (typeof SCREW_VIEWS | typeof KEY_VIEWS)[number][0];
 
 type Props = {
+  /** The fingering to show. Without one, it shows the screws. */
+  pressed?: KeyId[];
   chosen: number;
   /** Goes up each time the visitor picks a screw, so picking the same one again turns back to it. */
   picks: number;
@@ -16,7 +21,7 @@ type Props = {
   onFail: () => void;
 };
 
-export function Oboe3D({ chosen, picks, onChoose, onFail }: Props) {
+export function Oboe3D({ pressed, chosen, picks, onChoose, onFail }: Props) {
   const stage = useRef<HTMLDivElement>(null);
   const [scene, setScene] = useState<OboeScene | null>(null);
   const fail = useEffectEvent(onFail);
@@ -42,15 +47,23 @@ export function Oboe3D({ chosen, picks, onChoose, onFail }: Props) {
     };
   }, []);
 
+  const fingering = !!pressed;
   useEffect(() => {
-    if (picks) scene?.show(chosen);
+    if (pressed) scene?.press(pressed);
+    else if (picks) scene?.show(chosen);
     else scene?.light(chosen);
-  }, [scene, chosen, picks]);
+  }, [scene, chosen, picks, pressed]);
 
-  const look = async (name: (typeof VIEW_BUTTONS)[number][0]) => {
+  const look = async (name: ViewName) => {
     const { VIEWS } = await import("./oboe-scene");
     scene?.look(VIEWS[name]);
   };
+  // Both hands fit in the picture for fingerings. A screw the visitor picked has already turned the oboe.
+  const face = useEffectEvent(() => {
+    if (fingering) look("hands");
+    else if (!picks) look("upper");
+  });
+  useEffect(() => { if (scene) face(); }, [scene, fingering]);
 
   return (
     <div>
@@ -64,7 +77,11 @@ export function Oboe3D({ chosen, picks, onChoose, onFail }: Props) {
               <line /><circle r={5} />
             </g>
           ))}
+          {KEY_LIST.map(([id]) => (
+            <g key={id} data-lead={id} className="on" style={{ display: "none" }}><line /><circle r={5} /></g>
+          ))}
         </svg>
+        {KEY_LIST.map(([id, { label }]) => <span key={id} hidden data-key={id} className="press" aria-hidden="true">{label}</span>)}
         {Object.entries(SPOTS).map(([n, { status }]) => (
           <button
             key={n} type="button" hidden data-screw={n} className={`pin ${status}`}
@@ -76,17 +93,19 @@ export function Oboe3D({ chosen, picks, onChoose, onFail }: Props) {
         {!scene && <p className="wait" role="status">Loading the oboe…</p>}
       </div>
       <div className="views">
-        {VIEW_BUTTONS.map(([name, label]) => (
+        {(fingering ? KEY_VIEWS : SCREW_VIEWS).map(([name, label]) => (
           <button key={name} type="button" disabled={!scene} onClick={() => look(name)}>{label}</button>
         ))}
         <button type="button" disabled={!scene} aria-label="Zoom in" onClick={() => scene?.zoom(1.35)}>+</button>
         <button type="button" disabled={!scene} aria-label="Zoom out" onClick={() => scene?.zoom(1 / 1.35)}>−</button>
       </div>
-      <div className="key">
-        <span className="k0"><i />On this oboe</span>
-        <span className="k1"><i />To confirm</span>
-        <span className="k2"><i />Not on this oboe, rough spot only</span>
-      </div>
+      {!fingering && (
+        <div className="key">
+          <span className="k0"><i />On this oboe</span>
+          <span className="k1"><i />To confirm</span>
+          <span className="k2"><i />Not on this oboe, rough spot only</span>
+        </div>
+      )}
     </div>
   );
 }

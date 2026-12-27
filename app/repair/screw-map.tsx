@@ -5,11 +5,15 @@ import { ExternalLink } from "@/components/external-link";
 import { PageHead } from "@/components/page-head";
 import { scrollToElement, scrollToScrew } from "@/lib/scroll";
 import { LowerJoint, UpperJoint } from "./joints";
+import { FingeringPanel, NotePicker } from "./fingering";
+import { CHART, NOTES } from "./fingerings";
 import { Oboe3D } from "./oboe-3d";
 import { GUIDE, IDEAS, SCREWS, TEST_ORDER, VIDEO, type Test } from "./screws";
 import { SPOTS } from "./spots";
 
 const FIRST = 5;
+const FIRST_NOTE = NOTES.findIndex((n) => n.id === "d5");
+type Mode = "fingerings" | "screws" | "flat";
 const MODEL = "https://sketchfab.com/3d-models/oboe-howarth-conservatoire-s20c-instrument-bfa1bb7fd7ef4f7c9d3c843f481a38c8";
 const clock = (seconds: number) => `${Math.floor(seconds / 60)}:${String(seconds % 60).padStart(2, "0")}`;
 const lowerFirst = (s: string) => s[0].toLowerCase() + s.slice(1);
@@ -23,29 +27,47 @@ function WatchLink({ at }: { at: number }) {
 export function ScrewMap() {
   const [chosen, setChosen] = useState(FIRST);
   const [picks, setPicks] = useState(0);
-  const [flat, setFlat] = useState(false);
+  const [mode, setMode] = useState<Mode>("fingerings");
+  const [note, setNote] = useState(FIRST_NOTE);
+  const [way, setWay] = useState(0);
   const [failed, setFailed] = useState(false);
+  const flat = mode === "flat";
+  const fingering = NOTES[note].fingerings[way];
+  const show = (next: Mode) => {
+    setMode(next);
+    setFailed(false);
+    setPicks(0);
+  };
+  const chooseNote = (n: number) => {
+    setNote(n);
+    setWay(0);
+  };
   const choose = (n: number) => {
     setChosen(n);
     setPicks(picks + 1);
   };
   const showOnDrawing = (n: number) => {
     choose(n);
+    if (!flat) setMode("screws");
     if (flat) scrollToScrew(document.getElementById(`screw-${n}`));
     else scrollToElement(document.getElementById("oboe-3d"));
   };
   const untested = Object.keys(SCREWS).map(Number).filter((n) => !SCREWS[n].test);
   return (
     <div className="repair">
-      <PageHead title="What each oboe screw does">
-        Drag to spin the oboe. Tap a number to turn to that screw, see the keys it links and get its playing test.
+      <PageHead title="Oboe keys and screws">
+        Pick a note to see which keys to press, or switch to the adjustment screws. Drag to spin the oboe.
       </PageHead>
       <section className="map band">
         <div className="kind" role="group" aria-label="Picture">
-          <button type="button" aria-pressed={!flat} onClick={() => { setFlat(false); setFailed(false); }}>3D oboe</button>
-          <button type="button" aria-pressed={flat} onClick={() => setFlat(true)}>Flat drawing with all 20 screws</button>
+          <button type="button" aria-pressed={mode === "fingerings"} onClick={() => show("fingerings")}>Fingerings</button>
+          <button type="button" aria-pressed={mode === "screws"} onClick={() => show("screws")}>Adjustment screws</button>
+          <button type="button" aria-pressed={flat} onClick={() => show("flat")}>Flat drawing with all 20 screws</button>
         </div>
-        {failed && <p role="status">The 3D oboe could not load in this browser, so here is the flat drawing.</p>}
+        {mode === "fingerings" && <NotePicker chosen={note} onChoose={chooseNote} />}
+        {failed && <p role="status">
+          The 3D oboe could not load in this browser{flat ? ", so here is the flat drawing" : ". The keys to press are still listed"}.
+        </p>}
         <div className={flat ? "work flat" : "work"}>
           {flat ? (
             <div>
@@ -58,10 +80,13 @@ export function ScrewMap() {
                 <span className="k2"><i />Not in the video</span>
               </div>
             </div>
-          ) : (
-            <Oboe3D chosen={chosen} picks={picks} onChoose={choose} onFail={() => { setFailed(true); setFlat(true); }} />
+          ) : failed ? null : (
+            <Oboe3D
+              pressed={mode === "fingerings" ? fingering.keys : undefined} chosen={chosen} picks={picks} onChoose={choose}
+              onFail={() => { setFailed(true); if (mode === "screws") setMode("flat"); }}
+            />
           )}
-          <ScrewPanel n={chosen} note={flat ? undefined : SPOTS[chosen].note} onChoose={choose} />
+          {mode === "fingerings" ? <FingeringPanel note={note} way={way} onNote={chooseNote} onWay={setWay} /> : <ScrewPanel n={chosen} note={flat ? undefined : SPOTS[chosen].note} onChoose={choose} />}
         </div>
       </section>
       <section className="band">
@@ -87,6 +112,10 @@ export function ScrewMap() {
       <section className="band">
         <h2>Sources</h2>
         <p>
+          Fingerings were checked against <ExternalLink href={CHART}>The Woodwind Fingering Guide</ExternalLink> by Timothy
+          Reichard, which also covers trills and many more alternates. Oboes differ, so your teacher’s fingering comes first.
+        </p>
+        <p>
           Screw numbers and functions follow Carlos Coelho’s <ExternalLink href={GUIDE}>Oboe Adjustment Guide</ExternalLink>.
           The method and playing tests are from Anish Pandit’s video,{" "}
           <ExternalLink href={VIDEO}>Oboe Adjustment Using Only Playing Tests</ExternalLink>. Both are reworded here.
@@ -95,7 +124,7 @@ export function ScrewMap() {
           3D model: <ExternalLink href={MODEL}>Oboe - Howarth Conservatoire S20C (Instrument)</ExternalLink> by{" "}
           <ExternalLink href="https://sketchfab.com/WarderiiK">WarderiiK</ExternalLink>, used under{" "}
           <ExternalLink href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</ExternalLink>. Changed here: one of its two
-          oboes is shown, its files are compressed, and numbers and highlights are added. Coelho’s and Pandit’s oboes are
+          oboes is shown, its files are compressed, and numbers, key labels and highlights are added. Coelho’s and Pandit’s oboes are
           not this Howarth, so some screws sit differently or are missing.
         </p>
         <p>

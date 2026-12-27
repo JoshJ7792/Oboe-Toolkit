@@ -25,7 +25,7 @@ a{color:var(--thread);text-decoration-color:color-mix(in srgb,currentColor 35%,t
 .top nav a::after{content:"";position:absolute;left:0;right:0;bottom:7px;height:2px;background:var(--cane);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
 .top nav a:hover::after,.top nav a[aria-current]::after{transform:none}
 .top :focus-visible,.hero :focus-visible,.head :focus-visible{outline-color:var(--cane)}
-@media(max-width:640px){html{background:var(--stage);scroll-padding-top:112px}.top{flex-direction:column;align-items:stretch;height:auto;padding-top:4px}.top nav{justify-content:space-between;gap:10px;font-size:15px;overflow-x:auto}.top a{min-height:40px}.top nav a::after{bottom:4px}}
+@media(max-width:640px){html{background:var(--stage);scroll-padding-top:112px}.top{flex-direction:column;align-items:stretch;height:auto;padding-top:4px}.top nav{justify-content:space-between;gap:8px;font-size:clamp(13px,3.7vw,15px);overflow-x:auto}.top nav a{flex:none;white-space:nowrap}.top a{min-height:40px}.top nav a::after{bottom:4px}}
 
 .hero,.head{background:var(--stage);color:var(--on-stage)}
 .hero{position:relative;padding-bottom:0;padding-top:clamp(36px,6vw,80px);overflow:hidden;isolation:isolate}
@@ -92,7 +92,7 @@ dialog img{min-width:min(1100px,200vw);width:100%;height:auto;margin-top:12px}
 .key{display:flex;gap:10px;margin-top:10px;font-size:14px}.key span{padding:2px 10px;border-radius:4px;font-weight:600}.key .due{background:var(--cane);color:var(--on-cane)}
 .cal details .rows{padding-bottom:20px}.cal details .rows>li:last-child{border-bottom:0}.credit{margin-top:36px}
 @media(max-width:600px){.moreday{padding:0;min-width:100%}.moreday span{display:none}.add{flex-wrap:wrap;display:flex}
-.cal td{height:58px;padding:3px}.cal td a{height:22px;padding:0;margin-top:3px}.cal td a span{display:none}.cal th{padding:4px 2px}.add{justify-items:start;grid-auto-flow:column;justify-content:start;gap:0 20px}.top nav{gap:14px}}
+.cal td{height:58px;padding:3px}.cal td a{height:22px;padding:0;margin-top:3px}.cal td a span{display:none}.cal th{padding:4px 2px}.add{justify-items:start;grid-auto-flow:column;justify-content:start;gap:0 20px}}
 @media(max-width:480px){.row{grid-template-columns:minmax(0,1fr)}summary{grid-template-columns:minmax(0,1fr) auto}summary::after{grid-column:2;grid-row:1/span 2}.row .side,summary .side{text-align:start}}
 .calendar-wait{min-height:100vh}
 
