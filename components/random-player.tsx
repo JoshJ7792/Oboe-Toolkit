@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
+import { together } from "@/lib/format";
 import { oboistLine, playerFor } from "@/lib/listen";
 import type { Recording } from "@/lib/types";
 import { ListenLinks } from "./listen-links";
@@ -46,7 +47,7 @@ export function RandomPlayer({ noun, choices, onOpen }: Props) {
           <div className="playing">
             <Player key={now.turn} recording={now.recording} title={now.choice.title} />
             <div>
-              <h2>{now.choice.title}</h2>
+              <h2>{together(now.choice.title)}</h2>
               {now.choice.detail && <p>{now.choice.detail}</p>}
               <p className="soft">
                 {[now.recording.performers, oboistLine(now.recording), now.recording.year].filter(Boolean).join(", ")}

@@ -6,6 +6,9 @@ export const plain = (s: unknown) =>
 
 export const capitalize = (s = "") => (s ? s[0].toUpperCase() + s.slice(1) : "");
 
+/** Keeps "E-flat" on one line, using a character nobody sees. */
+export const together = (title: string) => title.replace(/-(?=flat|sharp)/g, "-\u2060");
+
 export const unique = <T>(items: T[]) => [...new Set(items)];
 
 export function lastName(name = "") {

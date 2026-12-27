@@ -33,7 +33,7 @@ export function PrintedMusic({ title, pages }: { title: string; pages: Music[] }
       <ol className="pages">{pages.slice(0, first).map(page)}</ol>
       {first < pages.length && (
         <details className="more-pages">
-          <summary><h4>The other {pages.length - first} pages</h4><div className="side" /></summary>
+          <summary><h4>The other {pages.length - first} pages</h4></summary>
           <ol className="pages" start={first + 1}>{pages.slice(first).map((m, i) => page(m, i + first))}</ol>
         </details>
       )}

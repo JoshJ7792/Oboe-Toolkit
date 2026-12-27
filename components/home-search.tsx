@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useRef, useState, type ReactNode } from "react";
-import { CATEGORIES, matches } from "@/lib/format";
+import { CATEGORIES, matches, together } from "@/lib/format";
 import { scrollToElement } from "@/lib/scroll";
 import type { Audition, ExcerptSummary, Piece } from "@/lib/types";
 import { ExcerptRow } from "./excerpt-row";
@@ -64,7 +64,7 @@ export function HomeSearch({ excerpts, pieces, auditions, children }: Props) {
                   {found.pieces.slice(0, SHOWN).map((p) => (
                     <li key={p.id}>
                       <Link className="row" href={`/repertoire#r-${p.id}`}>
-                        <h3>{p.composer}, {p.title}</h3>
+                        <h3>{p.composer}, {together(p.title)}</h3>
                         <div className="side">{CATEGORIES[p.category]}</div>
                       </Link>
                     </li>

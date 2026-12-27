@@ -1,4 +1,5 @@
 import type { KeyboardEvent, ReactNode } from "react";
+import { scrollToScrew } from "@/lib/scroll";
 import { SCREWS } from "./screws";
 
 // A simplified drawing, not to scale. Positions are in the drawing's own units, 400 wide by 900 tall.
@@ -205,6 +206,8 @@ function ScrewMark({ n, x, y, labelX, labelY = y, chosen, onChoose }: MarkProps)
     <g
       id={`screw-${n}`} className={`s${screw.test ? " v" : ""}${n === chosen ? " on" : ""}`} tabIndex={0} role="button"
       aria-label={`Screw ${n}: ${screw.name}`} aria-pressed={n === chosen} onClick={() => onChoose(n)} onKeyDown={onKeyDown}
+      // On a phone the panel at the bottom could be covering this screw.
+      onFocus={(e) => e.currentTarget.matches(":focus-visible") && scrollToScrew(e.currentTarget)}
     >
       <path className="lead" d={`M${x} ${y}L${labelX} ${labelY}`} />
       <circle className="head" cx={x} cy={y} r={9} fill="#f6cf4e" stroke="#1f1315" strokeWidth={1.5} />

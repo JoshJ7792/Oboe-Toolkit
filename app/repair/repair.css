@@ -15,7 +15,7 @@ dl{margin:16px 0 0;display:grid;grid-template-columns:minmax(0,1fr);gap:12px}dt{
 .no-test{margin-top:12px}
 .steps{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
 button{padding:8px 12px}
-.s{cursor:pointer}.s:focus{outline:0}.s .bub{fill:#fff;stroke:#1f1315;stroke-width:2.5}.s text{fill:#1f1315;text-anchor:middle;font-weight:700}
+.s{cursor:pointer;scroll-margin-top:60px}.s:focus{outline:0}.s .bub{fill:#fff;stroke:#1f1315;stroke-width:2.5}.s text{fill:#1f1315;text-anchor:middle;font-weight:700}
 .s .lead{stroke:#1f1315;stroke-width:1.5}.s.v .bub{fill:#1f3fd6;stroke:#1f3fd6}.s.v text{fill:#fff}
 .s:focus-visible .bub,.s:hover .bub{stroke-width:5}.s.on .bub{fill:#b3202c;stroke:#b3202c;stroke-dasharray:none}.s.on text{fill:#fff}.s.on .lead{stroke:#b3202c;stroke-width:3}.s.on .head{fill:#e4404c}
 .name{fill:#1f1315;font-weight:500;font-size:16px}.cup.on{stroke:#e4404c;stroke-width:6}

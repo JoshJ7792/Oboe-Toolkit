@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { ExternalLink } from "@/components/external-link";
 import { PageHead } from "@/components/page-head";
-import { scrollToElement } from "@/lib/scroll";
+import { scrollToScrew } from "@/lib/scroll";
 import { LowerJoint, UpperJoint } from "./joints";
 import { GUIDE, IDEAS, SCREWS, TEST_ORDER, VIDEO, type Test } from "./screws";
 
@@ -21,7 +21,7 @@ export function ScrewMap() {
   const [chosen, setChosen] = useState(FIRST);
   const showOnDrawing = (n: number) => {
     setChosen(n);
-    scrollToElement(document.getElementById(`screw-${n}`), "center");
+    scrollToScrew(document.getElementById(`screw-${n}`));
   };
   const untested = Object.keys(SCREWS).map(Number).filter((n) => !SCREWS[n].test);
   return (

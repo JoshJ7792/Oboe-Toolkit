@@ -8,7 +8,7 @@ import { Facts } from "@/components/facts";
 import { OpenFromAddress } from "@/components/open-from-address";
 import { RandomPlayer } from "@/components/random-player";
 import { Recordings } from "@/components/recordings";
-import { capitalize, CATEGORIES, matches } from "@/lib/format";
+import { capitalize, CATEGORIES, matches, together } from "@/lib/format";
 import { scrollToElement } from "@/lib/scroll";
 import type { Piece } from "@/lib/types";
 
@@ -71,7 +71,7 @@ function PieceEntry({ piece: p, show, onShown }: { piece: Piece; show: boolean; 
   return (
     <details id={`r-${p.id}`} ref={entry}>
       <summary>
-        <h3>{p.title}</h3>
+        <h3>{together(p.title)}</h3>
         <div className="side">{[CATEGORY_OF_ONE[p.category], p.yearText || p.year].filter(Boolean).join(", ")}</div>
       </summary>
       <div className="open">

@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { ComposerIndex } from "@/components/composer-index";
-import { capitalize, placeOf, unique } from "@/lib/format";
+import { capitalize, placeOf, together, unique } from "@/lib/format";
 import type { ExcerptSummary } from "@/lib/types";
 
 /** Every excerpt on one page: oboe, then English horn, each by composer. */
@@ -13,7 +13,7 @@ export function ExcerptList({ excerpts }: { excerpts: ExcerptSummary[] }) {
         <ComposerIndex heading="h3" items={excerpts.filter((e) => e.instrument === instrument)}>
           {(byComposer) => unique(byComposer.map((e) => e.work)).map((work) => (
             <div key={work} className="work-entry">
-              <h4>{work}</h4>
+              <h4>{together(work)}</h4>
               <ul>
                 {byComposer.filter((e) => e.work === work).map((e) => (
                   <li key={e.id}><Link href={`/excerpts/${e.id}`}>{placeOf(e)}</Link></li>

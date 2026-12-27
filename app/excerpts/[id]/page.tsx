@@ -8,7 +8,7 @@ import { PracticeButton } from "@/components/practice-button";
 import { PrintedMusic } from "@/components/printed-music";
 import { Recordings } from "@/components/recordings";
 import { auditionsAskingFor, excerpts } from "@/lib/data";
-import { capitalize, howOften, lastName, placeOf, unique } from "@/lib/format";
+import { capitalize, howOften, lastName, placeOf, together, unique } from "@/lib/format";
 import type { Music } from "@/lib/types";
 
 export const ensureStatic = "navigation";
@@ -43,7 +43,7 @@ export default async function ExcerptPage({ params }: PageProps<"/excerpts/[id]"
     <Page>
       <section className="head band">
         <Link className="back" href="/excerpts">All excerpts</Link>
-        <h1>{e.work}</h1>
+        <h1>{together(e.work)}</h1>
         <p className="by">{e.composer}</p>
         <p>{placeOf(e)}</p>
         <p><PracticeButton id={id} /></p>
