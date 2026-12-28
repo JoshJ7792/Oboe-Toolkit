@@ -10,7 +10,7 @@ import { Recordings } from "@/components/recordings";
 import { auditionsAskingFor, excerpts } from "@/lib/data";
 import { capitalize, howOften, lastName, placeOf, together, unique } from "@/lib/format";
 import { lessonLink } from "@/lib/teachers";
-import type { Music } from "@/lib/types";
+import type { Audition, Music } from "@/lib/types";
 
 export const ensureStatic = "navigation";
 
@@ -28,6 +28,22 @@ export async function generateMetadata({ params }: PageProps<"/excerpts/[id]">):
 }
 
 const ORDER = ["score", "reduction", "part"];
+const ASKED_AT_FIRST = 6;
+
+function AskedBy({ auditions }: { auditions: Audition[] }) {
+  return (
+    <ul className="asked">
+      {auditions.map((a) => (
+        <li key={a.id}>
+          <Link className="row" href={`/auditions#p-${a.id}`}>
+            <div><h3>{a.organization}</h3><div className="soft">{a.position}</div></div>
+            <div className="side">{a.year}</div>
+          </Link>
+        </li>
+      ))}
+    </ul>
+  );
+}
 
 export default async function ExcerptPage({ params }: PageProps<"/excerpts/[id]">) {
   const { id } = await params;
@@ -43,7 +59,9 @@ export default async function ExcerptPage({ params }: PageProps<"/excerpts/[id]"
   const links = music.filter((m) => !m.image);
   const KINDS = { part: `${capitalize(e.instrument)} part`, score: "Full score", reduction: "Reduced score" };
   const lesson = lessonLink([`${lastName(e.composer)}, ${e.work}`, e.name || e.movement].filter(Boolean).join(": "));
-  const askedBy = auditionsAskingFor(id);
+  const askedBy = auditionsAskingFor(id).toSorted((a, b) => b.year - a.year || a.organization.localeCompare(b.organization, "en"));
+  // A few left over aren't worth hiding.
+  const first = askedBy.length > ASKED_AT_FIRST + 3 ? ASKED_AT_FIRST : askedBy.length;
 
   return (
     <Page>
@@ -57,7 +75,7 @@ export default async function ExcerptPage({ params }: PageProps<"/excerpts/[id]"
       </section>
       <section className="band music">
         <h2>Score and part</h2>
-        {editions.map((pages) => <PrintedMusic key={pages[0].image} title={KINDS[pages[0].kind]} pages={pages} />)}
+        {editions.map((pages, i) => <PrintedMusic key={pages[0].image} preload={i === 0} title={KINDS[pages[0].kind]} pages={pages} />)}
         {editions.length > 0 && links.length > 0 && <h2>Complete scores and parts</h2>}
         {links.length > 0 && (
           <ul className="editions">
@@ -115,20 +133,6 @@ export default async function ExcerptPage({ params }: PageProps<"/excerpts/[id]"
                 <ul className="points">{e.focus.map((f) => <li key={f}>{f}</li>)}</ul>
               </div>
             )}
-            {askedBy.length > 0 && (
-              <div className="block">
-                <h2>Who has asked for it</h2>
-                <ul className="rows">
-                  {askedBy.map((a) => (
-                    <li key={a.id}>
-                      <Link className="row" href={`/auditions#p-${a.id}`}>
-                        <h3>{a.organization}</h3><div className="side">{a.year}</div>
-                      </Link>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            )}
             {!!e.sources?.length && (
               <details>
                 <summary><h3>Sources</h3><div className="side">{e.sources.length}</div></summary>
@@ -140,6 +144,18 @@ export default async function ExcerptPage({ params }: PageProps<"/excerpts/[id]"
             {!!e.unverified?.length && <p className="soft">Not yet confirmed: {unique(e.unverified).join("; ")}.</p>}
           </div>
         </div>
+        {askedBy.length > 0 && (
+          <div className="block asked-by">
+            <h2>Who has asked for it</h2>
+            <AskedBy auditions={askedBy.slice(0, first)} />
+            {first < askedBy.length && (
+              <details>
+                <summary><h3>The other {askedBy.length - first} auditions</h3></summary>
+                <AskedBy auditions={askedBy.slice(first)} />
+              </details>
+            )}
+          </div>
+        )}
         <nav className="pager" aria-label="More excerpts">
           {previous ? <Link href={`/excerpts/${previous.id}`}>Previous: {lastName(previous.composer)}, {previous.work}</Link> : <span />}
           {next && <Link href={`/excerpts/${next.id}`}>Next: {lastName(next.composer)}, {next.work}</Link>}

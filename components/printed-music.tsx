@@ -6,7 +6,7 @@ import type { Music } from "@/lib/types";
 const AT_FIRST = 2;
 
 /** The pages of one edition, in reading order. Only the first two show until the visitor asks for the rest. */
-export function PrintedMusic({ title, pages }: { title: string; pages: Music[] }) {
+export function PrintedMusic({ title, pages, preload }: { title: string; pages: Music[]; preload?: boolean }) {
   const [{ source, rights, url }] = pages;
   // One leftover page isn't worth hiding.
   const first = pages.length > AT_FIRST + 1 ? AT_FIRST : pages.length;
@@ -20,6 +20,7 @@ export function PrintedMusic({ title, pages }: { title: string; pages: Music[] }
         alt={(m.imageAlt || m.label) + (pages.length > 1 ? `, page ${i + 1} of ${pages.length}` : "")}
         width={m.imageWidth}
         height={m.imageHeight}
+        preload={preload && i === 0}
       />
     </li>
   );
