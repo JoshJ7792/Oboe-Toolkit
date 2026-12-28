@@ -140,6 +140,8 @@ export type Audition = {
 
 /** An audition whose repertoire already points at this site's own pages. */
 export type AuditionView = Omit<Audition, "repertoire"> & {
+  /** True when its list is long enough for a mock audition. */
+  mock: boolean;
   repertoire: { title: string; detail?: string; type: string; links: { href: string; label: string }[] }[];
 };
 

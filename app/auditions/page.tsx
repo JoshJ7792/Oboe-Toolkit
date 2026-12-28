@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { Page } from "@/components/page";
 import { PageHead } from "@/components/page-head";
 import { auditionViews } from "@/lib/data";
@@ -14,7 +15,10 @@ export const metadata: Metadata = {
 export default function AuditionsPage() {
   return (
     <Page>
-      <PageHead title="Audition packets">What orchestras and summer festivals have asked oboists to play, year by year.</PageHead>
+      <PageHead title="Audition packets">
+        What orchestras and summer festivals have asked oboists to play, year by year. When you know a list,{" "}
+        <Link href="/auditions/mock">try a mock audition</Link>.
+      </PageHead>
       <AuditionList auditions={auditionViews} />
     </Page>
   );
