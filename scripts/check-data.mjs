@@ -22,11 +22,12 @@ for (const f of ['excerpts.json', 'repertoire.json']) for (const e of all[f]) fo
   if (at !== undefined && !(Number.isInteger(at) && at >= 0)) bad.push(`${e.id}: ${site}Start must be whole seconds: ${at}`);
   if (status !== undefined && (at === undefined || !['confirmed', 'published', 'estimated'].includes(status))) bad.push(`${e.id}: ${site}StartStatus "${status}" is unknown or has no time`);
 }
+const withMusic = [...all['excerpts.json'], ...all['repertoire.json']];
 const x = new Set(all['excerpts.json'].map(e => e.id));
-for (const e of all['excerpts.json']) for (const m of e.music || []) if (m.image && !existsSync(new URL('../public/' + m.image, root))) bad.push(`${e.id}: image not found ${m.image}`);
+for (const e of withMusic) for (const m of e.music || []) if (m.image && !existsSync(new URL('../public/' + m.image, root))) bad.push(`${e.id}: image not found ${m.image}`);
 // The repository is public: every image needs confirmed rights, and nothing else may sit in public/sheet.
 const cleared = new Set();
-for (const e of all['excerpts.json']) for (const m of e.music || []) if (m.image) {
+for (const e of withMusic) for (const m of e.music || []) if (m.image) {
   if (!/^sheet\/[\w.-]+$/.test(m.image)) bad.push(`${e.id}: image must be directly in sheet/: ${m.image}`);
   if (m.imageCleared === true && m.rights) cleared.add(m.image); else bad.push(`${e.id}: rights not confirmed for ${m.image}`);
 }

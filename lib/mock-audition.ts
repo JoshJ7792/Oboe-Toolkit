@@ -22,7 +22,8 @@ export type SheetSet = {
   kind?: Music["kind"];
   source?: string;
   rights?: string;
-  pages: { src: string; alt: string; width: number; height: number }[];
+  /** `movement` is given when the pages cover more than one passage, so a round can show the one it asks for. */
+  pages: { src: string; alt: string; width: number; height: number; movement?: string }[];
   link?: string;
 };
 /** Music by the address of the page it belongs to. */
@@ -85,7 +86,7 @@ export function longListFrom(a: Audition, excerpts: Excerpt[], pieceIds: Set<str
 }
 
 /** The edition a player would rather read from: their own part, then a full score, then a reduction. */
-export function sheetsFor(e: Excerpt): SheetSet {
+export function sheetsFor(e: Pick<Excerpt, "work" | "movement" | "name" | "music">): SheetSet {
   const all = e.music ?? [];
   const first = (["part", "score", "reduction"] as const).flatMap((kind) => all.find((m) => m.kind === kind && m.image) ?? [])[0];
   // The oboe that answers an English horn solo is a different player's page.
@@ -94,8 +95,14 @@ export function sheetsFor(e: Excerpt): SheetSet {
   const part = all.find((m) => m.kind === "part" && !m.image) ?? all.find((m) => !m.image);
   return {
     name: e.name || e.movement || e.work, kind: first?.kind, source: first?.source, rights: first?.rights, link: part?.fileUrl ?? part?.url,
-    pages: pages.map((m) => ({ src: `/${m.image}`, alt: m.imageAlt || m.label, width: m.imageWidth ?? 1900, height: m.imageHeight ?? 2400 })),
+    pages: pages.map((m) => ({ src: `/${m.image}`, alt: m.imageAlt || m.label, width: m.imageWidth ?? 1900, height: m.imageHeight ?? 2400, movement: m.movement })),
   };
+}
+
+/** The pages for what a piece asks for. "II, beginning to m. 50" needs only the second movement, and a concerto starts with its first. */
+export function pagesFor(piece: Pick<MockPiece, "detail">, set: SheetSet): SheetSet {
+  const movement = /^[IVX]+\b/.exec(piece.detail ?? "")?.[0] ?? "I";
+  return { ...set, pages: set.pages.filter((p) => !p.movement || p.movement === movement) };
 }
 
 /** One of this site's own excerpts. */

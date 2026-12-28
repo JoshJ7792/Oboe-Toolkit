@@ -16,7 +16,7 @@ export default function RepertoirePage() {
   return (
     <Page>
       <PageHead title="Solo repertoire">Concertos, sonatas, unaccompanied works and more, listed by composer or by era. Open a piece for its details.</PageHead>
-      <PieceList pieces={pieces.map((p) => ({ ...p, files: scoresFor(p.id) }))} />
+      <PieceList pieces={pieces.map((p) => ({ ...p, music: undefined, files: scoresFor(p.id) }))} />
     </Page>
   );
 }

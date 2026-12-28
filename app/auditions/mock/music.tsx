@@ -3,9 +3,9 @@ import { useRef } from "react";
 import { ExternalLink } from "@/components/external-link";
 import { licenseIn } from "@/lib/license";
 import { capitalize, together } from "@/lib/format";
-import type { MockPiece, MusicFor, SheetSet } from "@/lib/mock-audition";
+import { pagesFor, type MockPiece, type MusicFor, type SheetSet } from "@/lib/mock-audition";
 
-export const musicOf = (piece: MockPiece, music: MusicFor) => piece.study.flatMap((s) => music[s.href] ?? []);
+export const musicOf = (piece: MockPiece, music: MusicFor) => piece.study.flatMap((s) => (music[s.href] ? pagesFor(piece, music[s.href]) : []));
 export const hasPages = (piece: MockPiece, music: MusicFor) => musicOf(piece, music).some((set) => set.pages.length > 0);
 
 /** "Oboe 2: II, mm. 19-26" */

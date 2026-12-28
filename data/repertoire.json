@@ -395,7 +395,66 @@
     "spotifyStartFrom": "Estimated from where the oboe enters in a score video of another recording (YouTube rmCXZ8ECRdE): bar 32, about 1:00. Set a few seconds early.",
     "spotifyStartStatus": "estimated"
    }
-  ]
+  ],
+  "music": [
+   {
+    "kind": "part",
+    "movement": "I",
+    "label": "Oboe part, I (mm. 1-77)",
+    "image": "sheet/mozart-concerto-k314-oboe-part-1.png",
+    "imageAlt": "Oboe part: Wolfgang Amadeus Mozart, Oboe Concerto in C major, K. 314, I (mm. 1-77)",
+    "imageCleared": true,
+    "source": "Modern edition by Notenschreiber",
+    "rights": "Creative Commons Attribution-ShareAlike 3.0. Edition by Notenschreiber; margins cropped. https://creativecommons.org/licenses/by-sa/3.0/",
+    "url": "https://imslp.org/wiki/Oboe_Concerto_in_C_major,_K.314%2F271k_(Mozart,_Wolfgang_Amadeus)",
+    "imslp": "33631",
+    "imageWidth": 1666,
+    "imageHeight": 2468
+   },
+   {
+    "kind": "part",
+    "movement": "I",
+    "label": "Oboe part, I (mm. 78-121)",
+    "image": "sheet/mozart-concerto-k314-oboe-part-2.png",
+    "imageAlt": "Oboe part: Wolfgang Amadeus Mozart, Oboe Concerto in C major, K. 314, I (mm. 78-121)",
+    "imageCleared": true,
+    "source": "Modern edition by Notenschreiber",
+    "rights": "Creative Commons Attribution-ShareAlike 3.0. Edition by Notenschreiber; margins cropped. https://creativecommons.org/licenses/by-sa/3.0/",
+    "url": "https://imslp.org/wiki/Oboe_Concerto_in_C_major,_K.314%2F271k_(Mozart,_Wolfgang_Amadeus)",
+    "imslp": "33631",
+    "imageWidth": 1648,
+    "imageHeight": 2498
+   },
+   {
+    "kind": "part",
+    "movement": "I",
+    "label": "Oboe part, I (mm. 122 to the end)",
+    "image": "sheet/mozart-concerto-k314-oboe-part-3.png",
+    "imageAlt": "Oboe part: Wolfgang Amadeus Mozart, Oboe Concerto in C major, K. 314, I (mm. 122 to the end)",
+    "imageCleared": true,
+    "source": "Modern edition by Notenschreiber",
+    "rights": "Creative Commons Attribution-ShareAlike 3.0. Edition by Notenschreiber; margins cropped. https://creativecommons.org/licenses/by-sa/3.0/",
+    "url": "https://imslp.org/wiki/Oboe_Concerto_in_C_major,_K.314%2F271k_(Mozart,_Wolfgang_Amadeus)",
+    "imslp": "33631",
+    "imageWidth": 1648,
+    "imageHeight": 2530
+   },
+   {
+    "kind": "part",
+    "movement": "II",
+    "label": "Oboe part, II",
+    "image": "sheet/mozart-concerto-k314-oboe-part-4.png",
+    "imageAlt": "Oboe part: Wolfgang Amadeus Mozart, Oboe Concerto in C major, K. 314, II",
+    "imageCleared": true,
+    "source": "Modern edition by Notenschreiber",
+    "rights": "Creative Commons Attribution-ShareAlike 3.0. Edition by Notenschreiber; margins cropped. https://creativecommons.org/licenses/by-sa/3.0/",
+    "url": "https://imslp.org/wiki/Oboe_Concerto_in_C_major,_K.314%2F271k_(Mozart,_Wolfgang_Amadeus)",
+    "imslp": "33631",
+    "imageWidth": 1648,
+    "imageHeight": 2429
+   }
+  ],
+  "unverified": []
  },
  {
   "id": "haydn-attrib-concerto-c-major",

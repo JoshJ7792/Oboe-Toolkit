@@ -1,29 +1,32 @@
 // Copies gathered content into data/: node scripts/import-content.mjs <content folder>
 // Drops working notes about sharing, and links audition repertoire to excerpts where the match is certain.
-import { readFileSync, writeFileSync, existsSync, cpSync, rmSync } from 'node:fs';
+import { readFileSync, writeFileSync, existsSync, cpSync, readdirSync, rmSync } from 'node:fs';
 import { join, dirname, basename } from 'node:path';
 import { fileURLToPath } from 'node:url';
 const from = process.argv[2], to = join(dirname(fileURLToPath(import.meta.url)), '../data');
 const read = p => JSON.parse(readFileSync(p, 'utf8')), save = (f, d) => writeFileSync(join(to, f), JSON.stringify(d, null, 1) + '\n');
 // This repository is public, so a sheet music image comes in only once its edition and rights are confirmed.
 const publicOnly = e => ({ ...e, music: (e.music || []).filter(m => !m.image || m.imageCleared === true), unverified: (e.unverified || []).filter(u => !/cropped image/.test(u)) });
-if (existsSync(join(from, 'excerpts.json'))) {
-  const rows = read(join(from, 'excerpts.json')).map(publicOnly), images = join(to, '../public/sheet');
+const images = join(to, '../public/sheet');
+function measure(rows) {
   // A PNG's size lets the page keep room for it before it loads.
-  for (const m of rows.flatMap(e => e.music)) if (/\.png$/.test(m.image || '')) {
+  for (const m of rows.flatMap(e => e.music ?? [])) if (/\.png$/.test(m.image || '')) {
     const png = readFileSync(join(from, m.image));
     Object.assign(m, { imageWidth: png.readUInt32BE(16), imageHeight: png.readUInt32BE(20) });
   }
-  save('excerpts.json', rows);
-  rmSync(images, { recursive: true, force: true });
-  for (const { image } of rows.flatMap(e => e.music)) if (image) cpSync(join(from, image), join(images, basename(image)));
+  return rows;
 }
+if (existsSync(join(from, 'excerpts.json'))) save('excerpts.json', measure(read(join(from, 'excerpts.json')).map(publicOnly)));
 if (existsSync(join(from, 'repertoire.json'))) {
   // Pieces added here with add-repertoire.mjs may not be in the content folder, so they stay.
-  const rows = read(join(from, 'repertoire.json')), ids = new Set(rows.map(p => p.id)), kept = read(join(to, 'repertoire.json')).filter(p => !ids.has(p.id));
+  const rows = measure(read(join(from, 'repertoire.json')).map(p => (p.music ? publicOnly(p) : p))), ids = new Set(rows.map(p => p.id)), kept = read(join(to, 'repertoire.json')).filter(p => !ids.has(p.id));
   if (kept.length) console.log(`Kept ${kept.length} pieces that are only in this repository: ${kept.map(p => p.id).join(', ')}`);
   save('repertoire.json', [...rows, ...kept]);
 }
+// public/sheet holds exactly the images that the data uses.
+const used = new Set(['excerpts.json', 'repertoire.json'].flatMap(f => read(join(to, f))).flatMap(e => e.music ?? []).flatMap(m => m.image ?? []));
+if (existsSync(images)) for (const f of readdirSync(images)) if (!used.has(`sheet/${f}`)) rmSync(join(images, f));
+for (const image of used) if (existsSync(join(from, image))) cpSync(join(from, image), join(images, basename(image)));
 if (existsSync(join(from, 'score-library.json'))) {
   // Only files that arrived, were opened and may be hosted. The PDFs themselves never come into this repository.
   const files = read(join(from, 'score-library.json')).filter(s => s.received && ['host', 'host-with-credit'].includes(s.hosting));
