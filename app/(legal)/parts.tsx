@@ -26,7 +26,7 @@ export function Part({ title, children }: { title: string; children: ReactNode }
   return <section><h2>{title}</h2>{children}</section>;
 }
 
-const Needed = ({ children }: { children: string }) => <span className="needed">{children}</span>;
+export const Needed = ({ children }: { children: string }) => <span className="needed">{children}</span>;
 export const Owner = () => owner ?? <Needed>legal name of the person or company running the site</Needed>;
 export const State = () => state ?? <Needed>state</Needed>;
 export const Contact = () => (contact ? <a href={`mailto:${contact}`}>{contact}</a> : <Needed>contact email</Needed>);

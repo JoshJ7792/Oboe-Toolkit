@@ -76,6 +76,23 @@ Before real people sign up:
 3. In Clerk's dashboard, turn on [consent to the terms and privacy page](https://clerk.com/docs/guides/secure/legal-compliance), and keep "Allow users to delete their accounts" on.
 4. Clerk also hosts its own sign-up page, which doesn't ask for an age. Point its sign-up path to ours in the dashboard's Paths settings.
 
+## Membership
+
+`/membership` says what members get, and `/auditions/prep` holds it: a day-by-day plan, their own lists and a record of their mock rounds. Mock auditions, scores, parts and recordings stay free. YouTube and Spotify don't allow charging for recordings.
+
+- `lib/membership.ts` has the plan's key (`member`) and the price shown until it is on sale.
+- `lib/prep.ts` has every change a member can make, and `app/auditions/prep/actions.ts` checks on the server that the person is a member before saving one. `lib/prep-plan.ts` sets out the days.
+- What members save is kept in their private metadata at Clerk, which holds 8 KB for each person. That saves running a database, but old rounds are dropped when it fills up. To move to a database later, change where `actions.ts` reads and writes.
+- To give someone a free membership, set `{"member": true}` as their public metadata in Clerk's dashboard.
+
+To try paying with test cards, Clerk needs an account that owns the test app:
+
+1. Run `npx clerk@latest auth login` in the test app's folder, or open its claim link.
+2. In Clerk's dashboard, turn on [Billing](https://clerk.com/docs/nextjs/guides/billing/for-b2c), use the shared test gateway, and add a plan for users with the key `member` at $4.99 a month.
+3. Add `CLERK_BILLING=1` to `.env.local` and restart.
+
+Real payments also need a Stripe account in the owner's legal name, a refund rule in the terms, and the steps under Accounts.
+
 ## Privacy page and terms
 
 `/privacy` and `/terms` are drafts, so only `npm run dev` or a build made with `SHOW_DRAFTS=1` shows them. YouTube and Spotify both require them of a site that uses their players, so finish them before the site goes public:

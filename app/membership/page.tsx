@@ -1,0 +1,57 @@
+import { PricingTable } from "@clerk/nextjs";
+import type { Metadata } from "next";
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import { Page } from "@/components/page";
+import { PageHead } from "@/components/page-head";
+import { accountsOpen } from "@/lib/accounts";
+import { onSale, PRICE } from "@/lib/membership";
+import "./membership.css";
+
+export const ensureStatic = "navigation";
+
+export const metadata: Metadata = {
+  title: "Membership",
+  description: "A plan for every day up to your audition, your own lists, and a record of every mock round.",
+};
+
+export default function MembershipPage() {
+  if (!accountsOpen) notFound();
+  return (
+    <Page>
+      <PageHead title="Membership">For the weeks before an audition, when you need to know what to practice today.</PageHead>
+      <section className="band compare">
+        <div>
+          <h2>Members get</h2>
+          <ul className="points">
+            <li><b>A prep plan.</b> Pick a list and a date, and each day up to the audition has its excerpts, mock rounds and rest. <Link href="/auditions/prep">Try three days of it</Link></li>
+            <li><b>Your own lists.</b> Type in any audition’s list and use it for mock rounds and plans.</li>
+            <li><b>A record of your mock rounds.</b> Mark what felt shaky. Those excerpts come back more often in your next plan.</li>
+          </ul>
+        </div>
+        <div>
+          <h2>Free for everyone</h2>
+          <ul className="points">
+            <li>Mock auditions from real lists, with every round, the panel and the music</li>
+            <li>All excerpts, scores, parts and recordings</li>
+            <li>Audition lists, the deadline calendar and the 3D oboe</li>
+          </ul>
+        </div>
+      </section>
+      <section className="band price">
+        {onSale ? (
+          <>
+            <h2>Join</h2>
+            <PricingTable newSubscriptionRedirectUrl="/auditions/prep" />
+            <p className="soft">It renews by itself until you cancel. To cancel, open the account button at the top of any page, choose “Manage account”, then “Billing”. If you’re under 18, ask a parent or guardian before you pay.</p>
+          </>
+        ) : (
+          <>
+            <h2>{PRICE} a month</h2>
+            <p>Membership isn’t open yet. Everything in the free list works now.</p>
+          </>
+        )}
+      </section>
+    </Page>
+  );
+}

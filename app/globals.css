@@ -33,6 +33,7 @@ a{color:var(--thread);text-decoration-color:color-mix(in srgb,currentColor 35%,t
 .top{--beside:max(16px,4vw)}.top:has(.account){--beside:calc(max(16px,4vw) + 48px)}.top nav{margin-left:0}
 .account{position:absolute;top:2px;right:calc(max(16px,4vw) - 8px)}
 .top nav :is(.nav-scores,.nav-lessons){position:absolute;top:4px;right:var(--beside)}.top nav:has(.nav-lessons) .nav-scores{right:calc(var(--beside) + 72px)}}
+@media(max-width:345px){.top nav{font-size:12px;gap:4px}}
 
 .hero,.head{background:var(--stage);color:var(--on-stage)}
 .hero{position:relative;padding-bottom:0;padding-top:clamp(36px,6vw,80px);overflow:hidden;isolation:isolate}
