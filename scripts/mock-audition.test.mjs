@@ -71,6 +71,8 @@ test('shows the part before a score, and only pages from one edition', () => {
   assert.equal(best('reduction'), 'reduction');
   assert.equal(sheets('rossini-scala-di-seta-allegro').kind, 'part');
   assert.equal(licenseIn(sheets('rossini-scala-di-seta-allegro').rights).name, 'CC BY 3.0');
+  assert.deepEqual(sheets('berlioz-symphonie-fantastique-scene-aux-champs').pages.map(p => p.src),
+    ['/sheet/berlioz-symphonie-fantastique-scene-aux-champs-english-horn-part-1.png']);
   const none = sheets('stravinsky-pulcinella-serenata');
   assert.equal(none.pages.length, 0); assert.match(none.link, /^https:/);
   for (const e of excerpts) assert.ok(sheetsFor(e).pages.length || sheetsFor(e).link, e.id);

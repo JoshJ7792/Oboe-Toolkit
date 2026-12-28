@@ -88,7 +88,9 @@ export function longListFrom(a: Audition, excerpts: Excerpt[], pieceIds: Set<str
 export function sheetsFor(e: Excerpt): SheetSet {
   const all = e.music ?? [];
   const first = (["part", "score", "reduction"] as const).flatMap((kind) => all.find((m) => m.kind === kind && m.image) ?? [])[0];
-  const pages = first ? all.filter((m) => m.image && m.kind === first.kind && m.source === first.source) : [];
+  // The oboe that answers an English horn solo is a different player's page.
+  const horn = (m: Music) => m.label.startsWith("English horn");
+  const pages = first ? all.filter((m) => m.image && m.kind === first.kind && m.source === first.source && horn(m) === horn(first)) : [];
   const part = all.find((m) => m.kind === "part" && !m.image) ?? all.find((m) => !m.image);
   return {
     name: e.name || e.movement || e.work, kind: first?.kind, source: first?.source, rights: first?.rights, link: part?.fileUrl ?? part?.url,

@@ -4330,6 +4330,19 @@
   "music": [
    {
     "kind": "part",
+    "label": "Oboe 2 part (mm. 1-13, with the solo in mm. 1-9)",
+    "image": "sheet/dvorak-cello-concerto-adagio-oboe-part-1.png",
+    "imageAlt": "Oboe 2 part: Antonín Dvořák, Cello Concerto in B minor, Op. 104, II. Adagio ma non troppo, mm. 1-13, with the solo in mm. 1-9",
+    "imageCleared": true,
+    "source": "N. Simrock, Berlin, 1896 (later reprint)",
+    "rights": "Public domain in the United States. Published 1896; Dvořák died in 1904. IMSLP lists this part as public domain.",
+    "url": "https://imslp.org/wiki/Cello_Concerto,_Op.104_(Dvo%C5%99%C3%A1k,_Anton%C3%ADn)",
+    "imslp": "43215",
+    "imageWidth": 1735,
+    "imageHeight": 324
+   },
+   {
+    "kind": "part",
     "label": "Oboe 2 part",
     "url": "https://imslp.org/wiki/Cello_Concerto,_Op.104_(Dvořák,_Antonín)",
     "imslp": "32076",
@@ -4427,6 +4440,20 @@
   "frequency": "core",
   "listCount": 4,
   "music": [
+   {
+    "kind": "part",
+    "label": "English horn part (Andante sostenuto to rehearsal 2, with the solo)",
+    "image": "sheet/berlioz-roman-carnival-english-horn-part-1.png",
+    "imageAlt": "English horn part: Hector Berlioz, Roman Carnival Overture, Op. 9, Andante sostenuto to rehearsal 2, with the solo",
+    "imageCleared": true,
+    "source": "Breitkopf & Härtel, Leipzig, about 1910 (later reprint)",
+    "rights": "Public domain in the United States. Published about 1910; Berlioz died in 1869. IMSLP lists this part as public domain.",
+    "url": "https://imslp.org/wiki/Le_carnaval_romain,_H_95_(Berlioz,_Hector)",
+    "imslp": "47167",
+    "fileUrl": "https://imslp.org/images/9/9e/PMLP27827-Berlioz-RomanCarnivalOv.Oboe.pdf",
+    "imageWidth": 1803,
+    "imageHeight": 704
+   },
    {
     "kind": "part",
     "label": "Oboe and English horn part",
@@ -4552,6 +4579,20 @@
   "music": [
    {
     "kind": "part",
+    "label": "English horn part (mm. 1-20, with the solo in mm. 7-18)",
+    "image": "sheet/dvorak-9-largo-english-horn-part-1.png",
+    "imageAlt": "English horn part: Antonín Dvořák, Symphony No. 9 in E minor, Op. 95 (From the New World), II. Largo, mm. 1-20, with the solo in mm. 7-18",
+    "imageCleared": true,
+    "source": "N. Simrock, Berlin, 1894 (later reprint)",
+    "rights": "Public domain in the United States. Published 1894; Dvořák died in 1904. IMSLP lists this part as public domain.",
+    "url": "https://imslp.org/wiki/Symphony_No.9,_Op.95_(Dvo%C5%99%C3%A1k,_Anton%C3%ADn)",
+    "imslp": "27735",
+    "fileUrl": "https://imslp.org/images/5/5e/PMLP08710-Dvorak_-_Symphony_No._9_%28oboe_2_and_eh%29.pdf",
+    "imageWidth": 1914,
+    "imageHeight": 534
+   },
+   {
+    "kind": "part",
     "label": "Oboe 2 and English horn part",
     "url": "https://imslp.org/wiki/Symphony_No.9,_Op.95_(Dvořák,_Antonín)",
     "imslp": "27735",
@@ -4668,6 +4709,19 @@
   "frequency": "core",
   "listCount": 3,
   "music": [
+   {
+    "kind": "part",
+    "label": "English horn part (the complete Andante)",
+    "image": "sheet/rossini-william-tell-english-horn-part-1.png",
+    "imageAlt": "English horn part: Gioachino Rossini, Overture to William Tell, Overture, the complete Andante",
+    "imageCleared": true,
+    "source": "Breitkopf & Härtel, Leipzig, 1899 (later reprint)",
+    "rights": "Public domain in the United States. Published 1899; Rossini died in 1868. IMSLP lists this part as public domain.",
+    "url": "https://imslp.org/wiki/Guillaume_Tell_(Rossini,_Gioacchino)",
+    "imslp": "47455",
+    "imageWidth": 1812,
+    "imageHeight": 1501
+   },
    {
     "kind": "part",
     "label": "Oboe 2 and English horn part (whole opera)",
@@ -4871,6 +4925,34 @@
   "music": [
    {
     "kind": "part",
+    "label": "English horn part (beginning to rehearsal 37)",
+    "image": "sheet/berlioz-symphonie-fantastique-scene-aux-champs-english-horn-part-1.png",
+    "imageAlt": "English horn part: Hector Berlioz, Symphonie fantastique, Op. 14, III. Scène aux champs, beginning to rehearsal 37",
+    "imageCleared": true,
+    "source": "Breitkopf & Härtel, Leipzig, 1900 (later reprint)",
+    "rights": "Public domain in the United States. Published 1900; Berlioz died in 1869. IMSLP lists this part as public domain.",
+    "url": "https://imslp.org/wiki/Symphonie_fantastique,_H_48_(Berlioz,_Hector)",
+    "imslp": "965884",
+    "fileUrl": "https://imslp.org/images/7/77/PMLP3653-Berlioz-SymFantastique.Ob2.pdf",
+    "imageWidth": 1967,
+    "imageHeight": 867
+   },
+   {
+    "kind": "part",
+    "label": "Oboe 1 part (the offstage answers, beginning to rehearsal 38)",
+    "image": "sheet/berlioz-symphonie-fantastique-scene-aux-champs-oboe-part-1.png",
+    "imageAlt": "Oboe 1 part: Hector Berlioz, Symphonie fantastique, Op. 14, III. Scène aux champs, the offstage answers, beginning to rehearsal 38",
+    "imageCleared": true,
+    "source": "Breitkopf & Härtel, Leipzig, 1900 (later reprint)",
+    "rights": "Public domain in the United States. Published 1900; Berlioz died in 1869. IMSLP lists this part as public domain.",
+    "url": "https://imslp.org/wiki/Symphonie_fantastique,_H_48_(Berlioz,_Hector)",
+    "imslp": "965883",
+    "fileUrl": "https://imslp.org/images/6/62/PMLP3653-Berlioz-SymFantastique.Ob1.pdf",
+    "imageWidth": 2001,
+    "imageHeight": 966
+   },
+   {
+    "kind": "part",
     "label": "Oboe 2 and English horn part",
     "url": "https://imslp.org/wiki/Symphonie_fantastique,_H_48_(Berlioz,_Hector)",
     "imslp": "965884",
@@ -5035,6 +5117,20 @@
   "frequency": "occasional",
   "listCount": 1,
   "music": [
+   {
+    "kind": "part",
+    "label": "English horn part (the complete unaccompanied solo)",
+    "image": "sheet/wagner-tristan-shepherd-english-horn-part-1.png",
+    "imageAlt": "English horn part: Richard Wagner, Tristan und Isolde, Act III, Scene 1, the complete unaccompanied solo",
+    "imageCleared": true,
+    "source": "Breitkopf & Härtel, Leipzig, about 1892 (Kalmus reprint)",
+    "rights": "Public domain in the United States. Published about 1892; Wagner died in 1883. IMSLP lists this part as public domain.",
+    "url": "https://imslp.org/wiki/Tristan_und_Isolde,_WWV_90_(Wagner,_Richard)",
+    "imslp": "965961",
+    "fileUrl": "https://imslp.org/images/b/b6/PMLP3546-Wagner-WWV090.englishhorn.pdf",
+    "imageWidth": 1821,
+    "imageHeight": 1410
+   },
    {
     "kind": "part",
     "label": "English horn part",
