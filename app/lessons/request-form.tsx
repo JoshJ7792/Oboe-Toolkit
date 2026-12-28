@@ -121,6 +121,12 @@ export function RequestForm({ teacherId, teacher, ways, piece, way }: Props) {
           <p className="soft">This goes to {teacher} by email. Asking is free and doesn’t commit you to anything. <Link href="/privacy">How your details are used</Link></p>
         </div>
       </form>
+      {state.status === "limited" && (
+        <div className="answer" ref={answer} tabIndex={-1}>
+          <h3>Too many requests for now</h3>
+          <p>This request wasn’t sent. Your answers are still in the form, so please try again in an hour.</p>
+        </div>
+      )}
       {state.status === "failed" && (
         <div className="answer" ref={answer} tabIndex={-1}>
           <h3>That didn’t go through</h3>

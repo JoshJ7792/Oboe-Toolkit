@@ -24,7 +24,7 @@ export type LessonRequest = {
 };
 
 export type RequestState = {
-  status: "idle" | "invalid" | "preview" | "sent" | "failed";
+  status: "idle" | "invalid" | "preview" | "sent" | "limited" | "failed";
   errors?: Partial<Record<keyof LessonRequest, string>>;
   /** Where the teacher will reply. */
   replyTo?: string;

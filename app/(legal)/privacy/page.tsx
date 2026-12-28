@@ -31,6 +31,7 @@ export default function PrivacyPage() {
           <li><b>Our hosting company</b> carries the form from your browser to Resend.</li>
         </ul>
         <p>The website itself keeps no copy. If sending fails, it records that it failed, but not who you are or what you wrote.</p>
+        <p>To stop floods of requests, the server notes your IP address when you send one. It keeps that only in memory for a while and never saves it.</p>
         <p>
           If you start lessons, the teacher may tell us that a student came from this site, so that we can work out the
           teacher’s fee to us.
