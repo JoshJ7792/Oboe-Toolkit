@@ -8,12 +8,178 @@
   "place": "Rome, Italy",
   "pageUrl": "https://santacecilia.it/en/auditions/principal-oboe-2026/",
   "deadline": "2027-02-15",
-  "missingDates": [
-   "Audition date"
-  ],
   "checked": "2026-12-27",
-  "datesUrl": "https://santacecilia.it/en/auditions/principal-oboe-2026/",
-  "repertoire": []
+  "datesUrl": "https://santacecilia.it/wp-content/uploads/2026/09/Bando-Primo-Oboe-2026.pdf",
+  "date": "2027-03-01",
+  "packetUrl": "https://santacecilia.it/wp-content/uploads/2026/10/Concorso-1%C2%B0Oboe-2026-Passi-dorchestra.pdf",
+  "moreDates": [
+   {
+    "type": "audition",
+    "date": "2027-03-05",
+    "label": "Second round"
+   },
+   {
+    "type": "audition",
+    "date": "2027-03-06",
+    "label": "Final with orchestra"
+   }
+  ],
+  "repertoire": [
+   {
+    "work": "Oboe Concerto in C major, K. 314",
+    "type": "solo",
+    "composer": "Wolfgang Amadeus Mozart",
+    "repertoireId": "mozart-concerto-k314"
+   },
+   {
+    "work": "Oboe Concerto in D major",
+    "type": "solo",
+    "composer": "Richard Strauss",
+    "detail": "I and II"
+   },
+   {
+    "work": "Easter Oratorio, BWV 249",
+    "type": "excerpt",
+    "composer": "Johann Sebastian Bach",
+    "detail": "Adagio"
+   },
+   {
+    "work": "Symphony No. 3 in E-flat major, Op. 55",
+    "type": "excerpt",
+    "composer": "Ludwig van Beethoven",
+    "detail": "II",
+    "excerptIds": [
+     "beethoven-3-funeral-march"
+    ]
+   },
+   {
+    "work": "Symphony No. 8 in B minor, D. 759",
+    "type": "excerpt",
+    "composer": "Franz Schubert",
+    "detail": "I and II",
+    "excerptIds": [
+     "schubert-8-andante"
+    ]
+   },
+   {
+    "work": "La scala di seta: Overture",
+    "type": "excerpt",
+    "composer": "Gioachino Rossini",
+    "relatedIds": [
+     "rossini-scala-di-seta-andantino",
+     "rossini-scala-di-seta-allegro"
+    ]
+   },
+   {
+    "work": "L'italiana in Algeri: Overture",
+    "type": "excerpt",
+    "composer": "Gioachino Rossini"
+   },
+   {
+    "work": "Symphony No. 1 in C minor, Op. 68",
+    "type": "excerpt",
+    "composer": "Johannes Brahms",
+    "detail": "I and II",
+    "excerptIds": [
+     "brahms-1-andante",
+     "brahms-1-introduction"
+    ]
+   },
+   {
+    "work": "Violin Concerto in D major, Op. 77",
+    "type": "excerpt",
+    "composer": "Johannes Brahms",
+    "detail": "II",
+    "excerptIds": [
+     "brahms-violin-concerto-adagio"
+    ]
+   },
+   {
+    "work": "Scheherazade, Op. 35",
+    "type": "excerpt",
+    "composer": "Nikolai Rimsky-Korsakov",
+    "excerptIds": [
+     "rimsky-korsakov-scheherazade-kalendar-prince"
+    ]
+   },
+   {
+    "work": "Don Juan, Op. 20",
+    "type": "excerpt",
+    "composer": "Richard Strauss",
+    "relatedIds": [
+     "strauss-don-juan-opening",
+     "strauss-don-juan-solo"
+    ]
+   },
+   {
+    "work": "Le tombeau de Couperin",
+    "type": "excerpt",
+    "composer": "Maurice Ravel",
+    "relatedIds": [
+     "ravel-tombeau-prelude",
+     "ravel-tombeau-menuet"
+    ]
+   },
+   {
+    "work": "La mer",
+    "type": "excerpt",
+    "composer": "Claude Debussy",
+    "excerptIds": [
+     "debussy-la-mer-jeux-de-vagues"
+    ]
+   },
+   {
+    "work": "Pulcinella Suite",
+    "type": "excerpt",
+    "composer": "Igor Stravinsky",
+    "relatedIds": [
+     "stravinsky-pulcinella-serenata",
+     "stravinsky-pulcinella-gavotta"
+    ]
+   },
+   {
+    "work": "Symphony No. 4 in F minor, Op. 36",
+    "type": "excerpt",
+    "composer": "Pyotr Ilyich Tchaikovsky",
+    "detail": "II and III",
+    "excerptIds": [
+     "tchaikovsky-4-andantino",
+     "tchaikovsky-4-scherzo"
+    ]
+   },
+   {
+    "work": "Symphony in C major",
+    "type": "excerpt",
+    "composer": "Georges Bizet",
+    "detail": "II"
+   },
+   {
+    "work": "Fountains of Rome",
+    "type": "excerpt",
+    "composer": "Ottorino Respighi"
+   },
+   {
+    "work": "Symphony No. 3",
+    "type": "excerpt",
+    "composer": "Gustav Mahler",
+    "detail": "II"
+   },
+   {
+    "work": "Symphony No. 4",
+    "type": "excerpt",
+    "composer": "Gustav Mahler",
+    "detail": "III"
+   },
+   {
+    "work": "Das Lied von der Erde",
+    "type": "excerpt",
+    "composer": "Gustav Mahler",
+    "excerptIds": [
+     "mahler-das-lied-der-einsame"
+    ]
+   }
+  ],
+  "notes": "The panel chooses the excerpts from this list. Dates are from the Italian notice; the English translation also prints an older set from December 2025."
  },
  {
   "id": "amarillo-symphony-english-horn-2027",
@@ -171,7 +337,7 @@
   ],
   "checked": "2026-12-27",
   "datesUrl": "https://www.bamberger-symphoniker.de/footer/stellenangebote.html",
-  "notes": "Preliminary audition June 21, main audition June 22. By written invitation only.",
+  "notes": "Preliminary audition June 21, main audition June 22. By written invitation only. No repertoire list is posted, and the job is not yet on the Muvac page where applications are made.",
   "repertoire": []
  },
  {
@@ -334,7 +500,7 @@
   "packetUrl": "https://asset.cloudinary.com/dpaedgweb/ebc34439b9b4fee9206bacfb29a9c2cd",
   "checked": "2026-12-27",
   "datesUrl": "https://www.coc.ca/about/people/orchestra",
-  "notes": "The notice asks for resumes \"before January 18, 2027\", so January 17 is the last safe day. National audition, starting at 10 am.",
+  "notes": "The notice asks for resumes \"before January 18, 2027\", so January 17 is the last safe day. National audition, starting at 10 am. The notice gives no repertoire list.",
   "repertoire": []
  },
  {
@@ -418,8 +584,76 @@
   "packetUrl": "https://desmoinesmetroopera.org/documents/cms/docs/Auditions/2027/DMMO-Principal-Oboe-Audition-Book.pdf",
   "checked": "2026-12-27",
   "datesUrl": "https://desmoinesmetroopera.org/festivalorchestraauditions/",
-  "notes": "Application materials are submitted electronically. See the audition book for the repertoire.",
-  "repertoire": []
+  "repertoire": [
+   {
+    "work": "Oboe Concerto in C major, K. 314",
+    "type": "solo",
+    "composer": "Wolfgang Amadeus Mozart",
+    "detail": "I, exposition",
+    "repertoireId": "mozart-concerto-k314"
+   },
+   {
+    "work": "La scala di seta: Overture",
+    "type": "excerpt",
+    "composer": "Gioachino Rossini",
+    "detail": "mm. 4-21; pickup to reh. 2 to the downbeat of reh. 3",
+    "excerptIds": [
+     "rossini-scala-di-seta-andantino"
+    ]
+   },
+   {
+    "work": "La bohème",
+    "type": "excerpt",
+    "composer": "Giacomo Puccini",
+    "detail": "Act I, mm. 1-29 and 87-99; Act II, 6 bars after reh. 12 to 1 bar before reh. 14"
+   },
+   {
+    "work": "Rigoletto",
+    "type": "excerpt",
+    "composer": "Giuseppe Verdi",
+    "detail": "Act II, 20 bars before reh. 29 to 10 bars after reh. 30"
+   },
+   {
+    "work": "Carmen",
+    "type": "excerpt",
+    "composer": "Georges Bizet",
+    "detail": "Entr'acte to Act IV, mm. 1-9; 1 bar before reh. 2 to reh. 3; 23 bars before reh. 6 to 2 bars after reh. 6"
+   },
+   {
+    "work": "Aida",
+    "type": "excerpt",
+    "composer": "Giuseppe Verdi",
+    "detail": "Act II, No. 5 Finale, 8 bars after E to G; Act III, No. 6, C to 2 bars before E"
+   },
+   {
+    "work": "La gazza ladra: Overture",
+    "type": "excerpt",
+    "composer": "Gioachino Rossini",
+    "detail": "mm. 10-12, 111-115, 171-182, 235-269 and 345-352"
+   },
+   {
+    "work": "Le tombeau de Couperin",
+    "type": "excerpt",
+    "composer": "Maurice Ravel",
+    "detail": "Prélude, beginning to the downbeat of reh. 2",
+    "excerptIds": [
+     "ravel-tombeau-prelude"
+    ]
+   },
+   {
+    "work": "Der Rosenkavalier",
+    "type": "excerpt",
+    "composer": "Richard Strauss",
+    "detail": "Act II, pickup to 3 bars before reh. 35 to reh. 38"
+   },
+   {
+    "work": "Four Sea Interludes from Peter Grimes",
+    "type": "excerpt",
+    "composer": "Benjamin Britten",
+    "detail": "Interlude 2, reh. 58 to 59"
+   }
+  ],
+  "notes": "A recorded audition: sound only, unaccompanied, in the listed order, due with the application. Results by April 1, 2027. The Britten music is sent to confirmed candidates only."
  },
  {
   "id": "eastern-festival-of-music-2027",
@@ -499,6 +733,7 @@
   ],
   "checked": "2026-12-27",
   "datesUrl": "https://www.gewandhausorchester.de/en/orchester/vacancies/",
+  "notes": "No repertoire list is posted. The job was not among the orchestra's open applications on Muvac on December 27, so ask the orchestra whether it is still taking applications.",
   "repertoire": []
  },
  {
@@ -817,13 +1052,102 @@
   "place": "Paris region, France",
   "pageUrl": "https://www.insulaorchestra.fr/en/insula-camerata-en/",
   "deadline": "2027-01-11",
-  "missingDates": [
-   "Audition date"
-  ],
   "checked": "2026-12-27",
-  "datesUrl": "https://www.insulaorchestra.fr/en/insula-camerata-en/",
-  "notes": "For the 2027-2029 group.",
-  "repertoire": []
+  "datesUrl": "https://www.insulaorchestra.fr/en/insula-camerata-applications/",
+  "packetUrl": "https://www.insulaorchestra.fr/wp-content/uploads/2026/11/IC_Repertoire_EN.pdf",
+  "moreDates": [
+   {
+    "type": "recording",
+    "date": "2027-01-11",
+    "label": "First-round videos due"
+   },
+   {
+    "type": "audition",
+    "date": "2027-03-01",
+    "endDate": "2027-03-02",
+    "label": "Live auditions, Paris"
+   },
+   {
+    "type": "audition",
+    "date": "2027-03-03",
+    "label": "Live auditions, Geneva"
+   },
+   {
+    "type": "audition",
+    "date": "2027-03-06",
+    "endDate": "2027-03-07",
+    "label": "Live auditions, Madrid"
+   }
+  ],
+  "repertoire": [
+   {
+    "work": "A Baroque piece of your choice",
+    "type": "solo",
+    "detail": "First-round video: up to 5 minutes, at 415 Hz"
+   },
+   {
+    "work": "28 Etudes for Oboe",
+    "type": "solo",
+    "composer": "Carlo Besozzi",
+    "detail": "First-round video: one etude of your choice"
+   },
+   {
+    "work": "Oboe Concerto in C major, K. 314",
+    "type": "solo",
+    "composer": "Wolfgang Amadeus Mozart",
+    "detail": "Live round: I (or the Lebrun)",
+    "repertoireId": "mozart-concerto-k314"
+   },
+   {
+    "work": "Oboe Concerto No. 1 in D minor",
+    "type": "solo",
+    "composer": "Ludwig August Lebrun",
+    "detail": "Live round: I (or the Mozart)"
+   },
+   {
+    "work": "Symphony No. 9 in C major, D. 944",
+    "type": "excerpt",
+    "composer": "Franz Schubert",
+    "detail": "II, mm. 8-30",
+    "excerptIds": [
+     "schubert-9-andante"
+    ]
+   },
+   {
+    "work": "Symphony No. 2 in C major, Op. 61",
+    "type": "excerpt",
+    "composer": "Robert Schumann",
+    "detail": "III, mm. 8-19 and 56-62",
+    "excerptIds": [
+     "schumann-2-adagio"
+    ]
+   },
+   {
+    "work": "Symphony No. 4 in D minor, Op. 120",
+    "type": "excerpt",
+    "composer": "Robert Schumann",
+    "detail": "II, mm. 360-370 (1851 version)"
+   },
+   {
+    "work": "Symphony No. 3 in F major, Op. 90",
+    "type": "excerpt",
+    "composer": "Johannes Brahms",
+    "detail": "III, mm. 40-58"
+   },
+   {
+    "work": "Symphony No. 4 in A major, Op. 90, \"Italian\"",
+    "type": "excerpt",
+    "composer": "Felix Mendelssohn",
+    "detail": "I, mm. 50-90"
+   },
+   {
+    "work": "Symphony No. 4 in A major, Op. 90, \"Italian\"",
+    "type": "excerpt",
+    "composer": "Felix Mendelssohn",
+    "detail": "IV, mm. 85-122 and 150-162"
+   }
+  ],
+  "notes": "For the 2027-2029 group, ages 18 to 30 in January 2028. Period instruments only, at 415 or 430 Hz. US live auditions are planned for early February, date to be confirmed, and cities may change."
  },
  {
   "id": "lucerne-festival-academy-2027",
@@ -963,8 +1287,52 @@
   "pageUrl": "https://brottmusic.com/nao/",
   "checked": "2026-12-27",
   "datesUrl": "https://brottmusic.com/nao/",
-  "notes": "No 2027 oboe packet was found; see the 2026 record for last year's list. Open to Canadian citizens, permanent residents and people with a valid student or work visa.",
-  "repertoire": []
+  "packetUrl": "https://brottmusic.com/wp-content/uploads/2026/10/2027-NAO-Oboe.pdf",
+  "repertoire": [
+   {
+    "work": "Concerto of your choice",
+    "type": "solo",
+    "detail": "Exposition only, no accompaniment needed"
+   },
+   {
+    "work": "Le tombeau de Couperin",
+    "type": "excerpt",
+    "composer": "Maurice Ravel",
+    "detail": "Prélude, beginning to reh. 2; 5 bars after reh. 8 to reh. 9 (no repeats)",
+    "excerptIds": [
+     "ravel-tombeau-prelude"
+    ]
+   },
+   {
+    "work": "Le tombeau de Couperin",
+    "type": "excerpt",
+    "composer": "Maurice Ravel",
+    "detail": "Forlane, reh. 6 to 8 (no repeats)",
+    "relatedIds": [
+     "ravel-tombeau-prelude",
+     "ravel-tombeau-menuet"
+    ]
+   },
+   {
+    "work": "Symphony No. 4 in F minor, Op. 36",
+    "type": "excerpt",
+    "composer": "Pyotr Ilyich Tchaikovsky",
+    "detail": "II",
+    "excerptIds": [
+     "tchaikovsky-4-andantino"
+    ]
+   },
+   {
+    "work": "Symphony No. 3 in A minor, Op. 56",
+    "type": "excerpt",
+    "composer": "Felix Mendelssohn",
+    "detail": "II, mm. 32-67 and 83-100",
+    "excerptIds": [
+     "mendelssohn-3-scherzo"
+    ]
+   }
+  ],
+  "notes": "One continuous, unedited video, in the listed order. Open to Canadian citizens, permanent residents and people with a valid student or work visa."
  },
  {
   "id": "nac-orchestra-mentorship-2027",
@@ -1409,12 +1777,172 @@
   "place": "Oslo, Norway",
   "pageUrl": "https://ofo.no/en/stilling-ledig/alternerende-solo-obo",
   "deadline": "2027-01-03",
-  "missingDates": [
-   "Audition date"
-  ],
   "checked": "2026-12-27",
-  "datesUrl": "https://ofo.no/en/stilling-ledig/alternerende-solo-obo",
-  "repertoire": []
+  "datesUrl": "https://www.muvac.com/en/vacancy/oslo-philharmonic-5ypndv5y",
+  "date": "2027-02-21",
+  "moreDates": [
+   {
+    "type": "recording",
+    "date": "2027-01-18",
+    "label": "Video due, only if asked for one"
+   }
+  ],
+  "repertoire": [
+   {
+    "work": "Oboe Concerto in C major, K. 314",
+    "type": "solo",
+    "composer": "Wolfgang Amadeus Mozart",
+    "detail": "I and II",
+    "repertoireId": "mozart-concerto-k314"
+   },
+   {
+    "work": "Oboe Concerto in D major",
+    "type": "solo",
+    "composer": "Richard Strauss",
+    "detail": "I and II, with cadenza"
+   },
+   {
+    "work": "St. Matthew Passion, BWV 244",
+    "type": "excerpt",
+    "composer": "Johann Sebastian Bach",
+    "detail": "No. 20, \"Ich will bei meinem Jesu wachen\", mm. 1-47, choir 1, first oboe"
+   },
+   {
+    "work": "Concerto for Orchestra",
+    "type": "excerpt",
+    "composer": "Béla Bartók",
+    "detail": "II, mm. 25-44 and 180-197, second oboe"
+   },
+   {
+    "work": "Symphony No. 3 in E-flat major, Op. 55",
+    "type": "excerpt",
+    "composer": "Ludwig van Beethoven",
+    "detail": "II, beginning to m. 89",
+    "excerptIds": [
+     "beethoven-3-funeral-march"
+    ]
+   },
+   {
+    "work": "Symphony No. 3 in E-flat major, Op. 55",
+    "type": "excerpt",
+    "composer": "Ludwig van Beethoven",
+    "detail": "III, beginning to m. 29",
+    "excerptIds": [
+     "beethoven-3-scherzo"
+    ]
+   },
+   {
+    "work": "Symphony No. 3 in E-flat major, Op. 55",
+    "type": "excerpt",
+    "composer": "Ludwig van Beethoven",
+    "detail": "IV, upbeat to m. 76 to m. 100",
+    "excerptIds": [
+     "beethoven-3-finale"
+    ]
+   },
+   {
+    "work": "Symphony No. 1 in C minor, Op. 68",
+    "type": "excerpt",
+    "composer": "Johannes Brahms",
+    "detail": "I, A to the 13th bar of A",
+    "excerptIds": [
+     "brahms-1-introduction"
+    ]
+   },
+   {
+    "work": "Symphony No. 1 in C minor, Op. 68",
+    "type": "excerpt",
+    "composer": "Johannes Brahms",
+    "detail": "II, beginning to C",
+    "excerptIds": [
+     "brahms-1-andante"
+    ]
+   },
+   {
+    "work": "Violin Concerto in D major, Op. 77",
+    "type": "excerpt",
+    "composer": "Johannes Brahms",
+    "detail": "II, beginning to m. 32",
+    "excerptIds": [
+     "brahms-violin-concerto-adagio"
+    ]
+   },
+   {
+    "work": "La mer",
+    "type": "excerpt",
+    "composer": "Claude Debussy",
+    "detail": "II, reh. 17 to 26",
+    "excerptIds": [
+     "debussy-la-mer-jeux-de-vagues"
+    ]
+   },
+   {
+    "work": "Cello Concerto in B minor, Op. 104",
+    "type": "excerpt",
+    "composer": "Antonín Dvořák",
+    "detail": "II, beginning to the 5th bar of reh. 5, second oboe",
+    "excerptIds": [
+     "dvorak-cello-concerto-adagio"
+    ]
+   },
+   {
+    "work": "Le tombeau de Couperin",
+    "type": "excerpt",
+    "composer": "Maurice Ravel",
+    "detail": "Prélude, whole movement",
+    "excerptIds": [
+     "ravel-tombeau-prelude"
+    ]
+   },
+   {
+    "work": "Le tombeau de Couperin",
+    "type": "excerpt",
+    "composer": "Maurice Ravel",
+    "detail": "Menuet, whole movement",
+    "excerptIds": [
+     "ravel-tombeau-menuet"
+    ]
+   },
+   {
+    "work": "La scala di seta: Overture",
+    "type": "excerpt",
+    "composer": "Gioachino Rossini",
+    "detail": "Beginning to reh. 3",
+    "relatedIds": [
+     "rossini-scala-di-seta-andantino",
+     "rossini-scala-di-seta-allegro"
+    ]
+   },
+   {
+    "work": "Finlandia, Op. 26",
+    "type": "excerpt",
+    "composer": "Jean Sibelius",
+    "detail": "mm. 132-155, second oboe"
+   },
+   {
+    "work": "Don Juan, Op. 20",
+    "type": "excerpt",
+    "composer": "Richard Strauss",
+    "detail": "L to the 3rd bar of N",
+    "relatedIds": [
+     "strauss-don-juan-opening",
+     "strauss-don-juan-solo"
+    ]
+   },
+   {
+    "work": "Symphony No. 1 in D major, Op. 4",
+    "type": "excerpt",
+    "composer": "Johan Svendsen",
+    "detail": "III, beginning to B; E to F; G to m. 191"
+   },
+   {
+    "work": "Act",
+    "type": "excerpt",
+    "composer": "Rolf Wallin",
+    "detail": "Beginning to B; G to 3 bars before H"
+   }
+  ],
+  "notes": "By invitation; invitations and video requests go out January 8. The video is the Brahms, the Ravel Prélude and the Rossini, in one take. The full list is on the Muvac page, where applications are made."
  },
  {
   "id": "prisma-2027",
@@ -1700,12 +2228,95 @@
   "place": "Stockholm, Sweden",
   "pageUrl": "https://www.operan.se/en/careers/second-oboe-with-english-horn",
   "deadline": "2027-02-01",
-  "missingDates": [
-   "Audition date"
-  ],
   "checked": "2026-12-27",
-  "datesUrl": "https://www.operan.se/en/careers/second-oboe-with-english-horn",
-  "repertoire": []
+  "datesUrl": "https://www.muvac.com/en/vacancy/royal-swedish-opera-8ywe3kny",
+  "date": "2027-04-05",
+  "endDate": "2027-04-06",
+  "moreDates": [
+   {
+    "type": "recording",
+    "date": "2027-02-15",
+    "label": "Video due, only if asked for one"
+   }
+  ],
+  "repertoire": [
+   {
+    "work": "Oboe Concerto in C major, K. 314",
+    "type": "solo",
+    "composer": "Wolfgang Amadeus Mozart",
+    "detail": "I and II, without cadenzas",
+    "repertoireId": "mozart-concerto-k314"
+   },
+   {
+    "work": "Sonata for English Horn and Piano",
+    "type": "solo",
+    "composer": "Paul Hindemith",
+    "detail": "I, Langsam, and II, Allegro pesante",
+    "repertoireId": "hindemith-english-horn-sonata"
+   },
+   {
+    "work": "Die Meistersinger von Nürnberg",
+    "type": "excerpt",
+    "composer": "Richard Wagner",
+    "detail": "Oboe"
+   },
+   {
+    "work": "Pulcinella Suite",
+    "type": "excerpt",
+    "composer": "Igor Stravinsky",
+    "detail": "Oboe: Serenata",
+    "excerptIds": [
+     "stravinsky-pulcinella-serenata"
+    ]
+   },
+   {
+    "work": "Pulcinella Suite",
+    "type": "excerpt",
+    "composer": "Igor Stravinsky",
+    "detail": "Oboe: Toccata",
+    "relatedIds": [
+     "stravinsky-pulcinella-serenata",
+     "stravinsky-pulcinella-gavotta"
+    ]
+   },
+   {
+    "work": "Tristan und Isolde",
+    "type": "excerpt",
+    "composer": "Richard Wagner",
+    "detail": "English horn",
+    "excerptIds": [
+     "wagner-tristan-shepherd"
+    ]
+   },
+   {
+    "work": "The Rite of Spring",
+    "type": "excerpt",
+    "composer": "Igor Stravinsky",
+    "detail": "English horn: the beginning, and Lento"
+   },
+   {
+    "work": "William Tell: Overture",
+    "type": "excerpt",
+    "composer": "Gioachino Rossini",
+    "detail": "English horn",
+    "excerptIds": [
+     "rossini-william-tell"
+    ]
+   },
+   {
+    "work": "Un ballo in maschera",
+    "type": "excerpt",
+    "composer": "Giuseppe Verdi",
+    "detail": "English horn: Act II, scene 1"
+   },
+   {
+    "work": "Divertimento in B-flat major",
+    "type": "excerpt",
+    "composer": "Joseph Haydn (attributed)",
+    "detail": "Ensemble: \"Chorale St. Antoni\", and Menuetto and Trio"
+   }
+  ],
+  "notes": "By invitation. Video requests go out by February 5: the Brahms Haydn Variations (second oboe) and the Tristan solo. Tuning pitch is A=442. The excerpts are attached to the Muvac page, where applications are made."
  },
  {
   "id": "sarasota-music-festival-2027",
@@ -1895,8 +2506,29 @@
   ],
   "checked": "2026-12-27",
   "datesUrl": "https://www.sydneysymphony.com/about-us/work-with-us",
-  "notes": "Excerpts are due to be published in mid-February.",
-  "repertoire": []
+  "packetUrl": "https://files.baskercdn.com/sydneysymphony/files/01%20Audition%20Information%20-%20Associate%20Principal%20Oboe-1.pdf",
+  "repertoire": [
+   {
+    "work": "Oboe Concerto in C major, K. 314",
+    "type": "solo",
+    "composer": "Wolfgang Amadeus Mozart",
+    "detail": "I and II",
+    "repertoireId": "mozart-concerto-k314"
+   },
+   {
+    "work": "Oboe Concerto in D major",
+    "type": "solo",
+    "composer": "Richard Strauss",
+    "detail": "I"
+   },
+   {
+    "work": "Easter Oratorio, BWV 249",
+    "type": "solo",
+    "composer": "Johann Sebastian Bach",
+    "detail": "Adagio"
+   }
+  ],
+  "notes": "These are the set works. The orchestral excerpts are due to be published in mid-February."
  },
  {
   "id": "symphony-san-jose-second-oboe-2027",
@@ -2293,13 +2925,60 @@
   "pageUrl": "https://tokyosymphony.jp/aboutTSO/adoption/",
   "deadline": "2027-04-02",
   "deadlineTime": "18:00",
-  "missingDates": [
-   "Audition date"
-  ],
   "checked": "2026-12-27",
   "datesUrl": "https://tokyosymphony.jp/aboutTSO/adoption/",
-  "notes": "Applications must arrive by 6 pm.",
-  "repertoire": []
+  "date": "2027-05-17",
+  "packetUrl": "https://tokyosymphony.jp/wp-content/themes/tso/assets/img/about/pdf/audition/ApplicationOb2027-ja.pdf",
+  "moreDates": [
+   {
+    "type": "audition",
+    "date": "2027-05-19",
+    "label": "Second round"
+   }
+  ],
+  "repertoire": [
+   {
+    "work": "Oboe Concerto in C major, K. 314",
+    "type": "solo",
+    "composer": "Wolfgang Amadeus Mozart",
+    "detail": "I and II, without cadenza",
+    "repertoireId": "mozart-concerto-k314"
+   },
+   {
+    "work": "Concerto for Orchestra",
+    "type": "excerpt",
+    "composer": "Béla Bartók",
+    "detail": "II, mm. 25-44"
+   },
+   {
+    "work": "Symphony No. 3 in E-flat major, Op. 55",
+    "type": "excerpt",
+    "composer": "Ludwig van Beethoven",
+    "detail": "II, mm. 8-16",
+    "excerptIds": [
+     "beethoven-3-funeral-march"
+    ]
+   },
+   {
+    "work": "Cello Concerto in B minor, Op. 104",
+    "type": "excerpt",
+    "composer": "Antonín Dvořák",
+    "detail": "II, mm. 1-9 and 35-38",
+    "excerptIds": [
+     "dvorak-cello-concerto-adagio"
+    ]
+   },
+   {
+    "work": "Symphony No. 9 in E minor, Op. 95",
+    "type": "excerpt",
+    "composer": "Antonín Dvořák",
+    "detail": "English horn: II",
+    "excerptIds": [
+     "dvorak-9-largo"
+    ]
+   }
+  ],
+  "notes": "Applications must arrive by 6 pm, by post or in person. One of the four first-round excerpts is chosen on the day; second-round excerpts go to those who pass. All are from the Peters Orchester-Probespiel book. The notice is in Japanese."
  },
  {
   "id": "verbier-festival-junior-orchestra-2027",
@@ -2818,7 +3497,7 @@
   ],
   "checked": "2026-12-27",
   "datesUrl": "https://brottmusic.com/nao/",
-  "notes": "Last year's packet; no 2027 oboe packet was found. Applications for 2027 close February 17, 2027."
+  "notes": "Last year's packet; see the 2027 entry for the current list."
  },
  {
   "id": "victoria-symphony-principal-oboe-2023",
@@ -3466,7 +4145,7 @@
   "missingDates": [
    "Audition date"
   ],
-  "notes": "For the Viennese oboe only. Ages 18 to 27 on August 31, 2027. Auditions are recorded in the YOUNISON app. The place runs from September 2027 to June 2029.",
+  "notes": "For the Viennese oboe only. Ages 18 to 27 on August 31, 2027. Auditions are recorded in the YOUNISON app. The place runs from September 2027 to June 2029. The academy page gives no repertoire list.",
   "repertoire": []
  },
  {
