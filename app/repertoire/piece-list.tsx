@@ -13,6 +13,7 @@ import { capitalize, CATEGORIES, matches, together } from "@/lib/format";
 import { onOpenPiece } from "@/lib/open-piece";
 import { scrollToElement } from "@/lib/scroll";
 import type { Piece, ScoreFile } from "@/lib/types";
+import { EraIndex } from "./era-index";
 
 type PieceWithFiles = Piece & { files: ScoreFile[] };
 
@@ -22,10 +23,18 @@ export function PieceList({ pieces }: { pieces: PieceWithFiles[] }) {
   const [opened, setOpened] = useState("");
   useEffect(() => onOpenPiece(open), []);
   function open(id: string) {
-    // Clears any filters, which could be hiding the piece.
-    window.history.replaceState(null, "", `/repertoire#r-${id}`);
+    // Clears any filters, which could be hiding the piece, but keeps the order.
+    const sort = new URLSearchParams(window.location.search).get("sort");
+    window.history.replaceState(null, "", `/repertoire${sort ? `?${new URLSearchParams({ sort })}` : ""}#r-${id}`);
     setOpened(id);
   }
+  const byComposer = (items: PieceWithFiles[], heading: "h2" | "h3") => (
+    <ComposerIndex heading={heading} items={items}>
+      {(sameComposer) => sameComposer
+        .toSorted((a, b) => a.title.localeCompare(b.title, "en", { numeric: true }))
+        .map((p) => <PieceEntry key={p.id} piece={p} heading={heading === "h2" ? "h3" : "h4"} show={p.id === opened} onShown={() => setOpened("")} />)}
+    </ComposerIndex>
+  );
   return (
     <>
       <div className="band random-band">
@@ -39,7 +48,7 @@ export function PieceList({ pieces }: { pieces: PieceWithFiles[] }) {
       </div>
       <Browse
         items={pieces}
-        search={(p, q) => matches(q, [p.composer, p.title, p.category])}
+        search={(p, q) => matches(q, [p.composer, p.title, p.category, p.period])}
         filters={[
           {
             name: "category", label: "Type", all: "All", buttons: true,
@@ -47,14 +56,13 @@ export function PieceList({ pieces }: { pieces: PieceWithFiles[] }) {
             test: (p, v) => p.category === v,
           },
         ]}
+        sort={{ usual: "Composer", options: [{ value: "era", label: "Era" }] }}
       >
-        {(found) => (
+        {(found, sort) => (
           <>
-            <ComposerIndex heading="h2" items={found}>
-              {(byComposer) => byComposer
-                .toSorted((a, b) => a.title.localeCompare(b.title, "en", { numeric: true }))
-                .map((p) => <PieceEntry key={p.id} piece={p} show={p.id === opened} onShown={() => setOpened("")} />)}
-            </ComposerIndex>
+            {sort === "era"
+              ? <EraIndex items={found}>{(inEra) => byComposer(inEra, "h3")}</EraIndex>
+              : byComposer(found, "h2")}
             <OpenFromAddress />
           </>
         )}
@@ -67,7 +75,7 @@ const CATEGORY_OF_ONE: Record<string, string> = {
   concerto: "Concerto", sonata: "Sonata", solo: "Solo oboe", "with piano": "With piano", chamber: "Chamber music", "english horn": "English horn",
 };
 
-function PieceEntry({ piece: p, show, onShown }: { piece: PieceWithFiles; show: boolean; onShown: () => void }) {
+function PieceEntry({ piece: p, heading: Heading, show, onShown }: { piece: PieceWithFiles; heading: "h3" | "h4"; show: boolean; onShown: () => void }) {
   const entry = useRef<HTMLDetailsElement>(null);
   useEffect(() => {
     if (!show) return;
@@ -79,7 +87,7 @@ function PieceEntry({ piece: p, show, onShown }: { piece: PieceWithFiles; show: 
   return (
     <details id={`r-${p.id}`} ref={entry}>
       <summary>
-        <h3>{together(p.title)}</h3>
+        <Heading>{together(p.title)}</Heading>
         <div className="side">
           {p.files.length > 0 && <span className="tag has-score">Sheet music</span>}
           {[CATEGORY_OF_ONE[p.category], p.yearText || p.year].filter(Boolean).join(", ")}

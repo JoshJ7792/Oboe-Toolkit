@@ -8,9 +8,9 @@
 *{box-sizing:border-box;min-width:0}
 html{background:var(--stage);scroll-padding-top:80px;interpolate-size:allow-keywords}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--font-figtree),system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3,.brand{font-family:var(--display);text-wrap:balance;margin:0}
+h1,h2,h3,h4,.brand{font-family:var(--display);text-wrap:balance;margin:0}
 h1{font-size:clamp(38px,6vw,72px);font-weight:300;line-height:1.04;letter-spacing:-.02em}
-h2{font-size:clamp(27px,3.200vw,38px);font-weight:400;line-height:1.12;letter-spacing:-.01em}h3{font-size:21px;font-weight:450;line-height:1.3}
+h2{font-size:clamp(27px,3.200vw,38px);font-weight:400;line-height:1.12;letter-spacing:-.01em}h3,h4{font-size:21px;font-weight:450;line-height:1.3}
 p{margin:0;max-width:68ch}ul,ol{margin:0;padding:0;list-style:none}
 a{color:var(--thread);text-decoration-color:color-mix(in srgb,currentColor 35%,transparent);text-underline-offset:4px;transition:text-decoration-color .25s,color .25s}a:hover{text-decoration-color:currentColor}
 :focus-visible{outline:3px solid var(--thread);outline-offset:2px}main:focus{outline:0}
@@ -76,7 +76,7 @@ figure{margin:0 0 32px}figure img{display:block;width:100%;height:auto}
 .pager{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 32px;border-top:1px solid var(--line);padding-top:20px;margin-top:48px}
 details{border-top:1px solid var(--line)}details:last-of-type{border-bottom:1px solid var(--line)}
 summary{cursor:pointer;padding:14px 0;display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:2px 12px;list-style:none;align-items:center}
-summary::-webkit-details-marker{display:none}summary h3{transition:color .25s}summary:hover h3{color:var(--thread)}details::details-content{height:0;opacity:0;overflow:clip;transition:height .4s var(--ease),opacity .3s,content-visibility .4s allow-discrete}details[open]::details-content{height:auto;opacity:1}summary .side{color:var(--soft);font-size:15px;text-align:end}
+summary::-webkit-details-marker{display:none}summary :is(h3,h4){transition:color .25s}summary:hover :is(h3,h4){color:var(--thread)}details::details-content{height:0;opacity:0;overflow:clip;transition:height .4s var(--ease),opacity .3s,content-visibility .4s allow-discrete}details[open]::details-content{height:auto;opacity:1}summary .side{color:var(--soft);font-size:15px;text-align:end}
 /* The sign keeps to the right edge, also on phones where the text beside it moves under the title. */
 summary::after{content:"+";grid-column:3;grid-row:1;width:14px;text-align:center;font-size:22px;line-height:1;color:var(--thread)}details[open]>summary::after{content:"\2212"}
 .open{padding:2px 0 24px;display:grid;gap:14px}.group{margin-top:36px}.group h2{margin-bottom:12px}
@@ -105,9 +105,10 @@ dialog img{min-width:min(1100px,200vw);width:100%;height:auto;margin-top:12px}
 .calendar-wait{min-height:100vh}
 
 /* Lists by composer */
-.composer{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.200fr);gap:12px clamp(24px,4vw,56px);padding:26px 0;border-bottom:1px solid var(--line)}.composer h2{font-size:25px}
+.composer{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.200fr);gap:12px clamp(24px,4vw,56px);padding:26px 0;border-bottom:1px solid var(--line)}.composer h2,.era .composer h3{font-size:25px}
 .composer details:first-child{border-top:0}.composer details:last-of-type{border-bottom:0}.composer details{scroll-margin-top:40px}.composer summary{padding:8px 0}
 .composer>div:has(>details){margin-top:-8px}
+.eras{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.era{margin-top:56px}.era>h2{font-size:clamp(34px,4vw,46px);font-weight:300;scroll-margin-top:24px;outline-offset:6px}
 .parts{display:grid;gap:clamp(48px,6vw,80px)}.part>h2{padding-bottom:14px;border-bottom:1px solid var(--line)}.part>.rows>li:first-child{border-top:0}
 .columns{columns:2 380px;column-gap:clamp(32px,6vw,88px);padding-top:30px}.columns .composer{display:block;break-inside:avoid;border:0;padding:0 0 30px}.columns .composer h3{font-size:24px;font-weight:400;margin-bottom:6px}
 .work-entry h4{margin:0;font-size:inherit;font-weight:600}
