@@ -4,17 +4,18 @@ import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { Suspense, useEffect, useRef, useState } from "react";
 import { PracticeButton } from "@/components/practice-button";
-import { capitalize, LISTS_SURVEYED, together } from "@/lib/format";
+import { LISTS_SURVEYED, together } from "@/lib/format";
 import {
-  drawRound, forInstrument, makeLongList, type Asked, type Instrument, type LongList, type MockPiece, type Round,
+  drawRound, forInstrument, makeLongList, type Asked, type Instrument, type LongList, type MockPiece, type MusicFor, type Round,
 } from "@/lib/mock-audition";
 import { stop } from "@/lib/now-playing";
 import { usePracticeList } from "@/lib/practice-list";
 import { scrollToElement } from "@/lib/scroll";
-import { openBell } from "./bell";
+import { readyBell, ring } from "./bell";
+import { Booklet, hasPages, musicOf, PartLinks, passage } from "./music";
 import { Stage } from "./stage";
 
-type Props = { lists: LongList[]; excerpts: MockPiece[] };
+type Props = { lists: LongList[]; excerpts: MockPiece[]; music: MusicFor };
 
 const ROUNDS: { value: Round; label: string }[] = [
   { value: "first", label: "First round" },
@@ -49,10 +50,12 @@ function FromAddress(props: Props) {
 }
 
 /** Everything about the audition is in the address, so it can be reloaded or sent to a friend. */
-function Generator({ lists, excerpts, params }: Props & { params: URLSearchParams }) {
+function Generator({ lists, excerpts, music, params }: Props & { params: URLSearchParams }) {
   const saved = usePracticeList();
   const [strict, setStrict] = useState(true);
-  const [bell, setBell] = useState<ReturnType<typeof openBell> | null>(null);
+  const [playing, setPlaying] = useState(false);
+  // Which draw has its music open, so a new draw starts closed.
+  const [open, setOpen] = useState("");
   // How far the player got, and in which draw, so a new draw starts clean.
   const [played, setPlayed] = useState<{ address: string; count: number } | null>(null);
   const form = useRef<HTMLFormElement>(null);
@@ -71,8 +74,12 @@ function Generator({ lists, excerpts, params }: Props & { params: URLSearchParam
   const long = source
     ? [...(real || !from.length ? [] : [OWN_SOLO]), ...forInstrument(from, instrument)]
     : [instrument === "english horn" ? OWN_SOLO : MOZART, ...makeLongList(excerpts, instrument, Number(params.get("long")) || 1)];
-  const short = seed && long.length ? drawRound(long, round.value, seed) : null;
+  const shown = long.filter((p) => p.type === "solo" || hasPages(p, music));
+  const canLimit = shown.length < long.length && shown.filter((p) => p.type === "excerpt").length >= 3;
+  const limited = canLimit && params.get("music") === "here";
+  const short = seed && long.length ? drawRound(limited ? shown : long, round.value, seed) : null;
   const address = params.toString();
+  const missing = short?.asked.filter((p) => !hasPages(p, music)).length ?? 0;
   const heard = played?.address === address ? played.count : 0;
   const next = ROUNDS[ROUNDS.indexOf(round) + 1];
 
@@ -96,11 +103,11 @@ function Generator({ lists, excerpts, params }: Props & { params: URLSearchParam
   const start = () => {
     stop(); // a recording still playing in the corner would give the excerpt away
     setPlayed(null);
-    setBell(openBell());
+    readyBell();
+    setPlaying(true);
   };
   const leave = (count: number) => {
-    bell?.close();
-    setBell(null);
+    setPlaying(false);
     if (count) setPlayed({ address, count });
   };
 
@@ -126,6 +133,12 @@ function Generator({ lists, excerpts, params }: Props & { params: URLSearchParam
         </div>
         {mixed && <Choices legend="Instrument" options={INSTRUMENTS} value={instrument} onChoose={(v) => go({ instrument: v, draw: null })} />}
         <Choices legend="Round" options={ROUNDS} value={round.value} onChoose={(v) => go({ round: v })} />
+        {canLimit && (
+          <label className="check">
+            <input type="checkbox" checked={limited} onChange={(e) => go({ music: e.target.checked ? "here" : null })} />
+            <span>Only ask for excerpts with music on this site<span className="soft">{shown.filter((p) => p.type === "excerpt").length} of the {long.filter((p) => p.type === "excerpt").length} excerpts on this list</span></span>
+          </label>
+        )}
       </form>
 
       {!long.length && (
@@ -166,24 +179,36 @@ function Generator({ lists, excerpts, params }: Props & { params: URLSearchParam
           ) : (
             <>
               <h2 aria-live="polite">{round.label}: {short.asked.length} of {long.length}</h2>
-              <p className="soft">Take a few minutes to warm up and put your music in this order.</p>
+              <p>
+                {missing === 0 ? "The music for every piece comes up as you play." : missing === short.asked.length
+                  ? "None of this music is on the site yet, so put your own parts in this order."
+                  : `The music comes up as you play, except for ${missing} of the ${short.asked.length}. Have your own part ready for those.`}
+                {real && missing < short.asked.length && " Some lists ask for more bars than our pages show, so check the passages first."}
+              </p>
             </>
           )}
           <ol className="rows asked">
-            {short.asked.map((p, i) => <li key={p.id}><Piece piece={p} review={heard > 0} missed={heard > 0 && i >= heard} /></li>)}
+            {short.asked.map((p, i) => <li key={p.id}><Piece piece={p} music={music} review={heard > 0} missed={heard > 0 && i >= heard} /></li>)}
           </ol>
           <label className="check">
             <input type="checkbox" checked={strict} onChange={(e) => setStrict(e.target.checked)} />
             <span>
               Let the panel interrupt
-              <span className="soft">A bell means stop. They may also end the round early{round.value !== "first" && ", or ask to hear something again"}.</span>
+              <span className="soft">A bell and a bright screen mean stop. They may also end the round early{round.value !== "first" && ", or ask to hear something again"}.</span>
             </span>
           </label>
           <div className="actions">
             {heard > 0 && next && <button type="button" className="play" onClick={() => draw({ round: next.value })}>Go on to the {next.label.toLowerCase()}</button>}
             <button type="button" className={heard && next ? undefined : "play"} onClick={start}>{heard ? "Play this round again" : "Start the audition"}</button>
             <button type="button" onClick={() => draw()}>Draw again</button>
+            <button type="button" onClick={() => { readyBell(); ring(); }}>Test the bell</button>
+            {missing < short.asked.length && (
+              <button type="button" aria-expanded={open === address} onClick={() => setOpen(open === address ? "" : address)}>
+                {open === address ? "Close the music" : "See all the music in order"}
+              </button>
+            )}
           </div>
+          {open === address && <Booklet pieces={short.asked} music={music} />}
           <details>
             <summary><h3>Cut this time</h3><div className="side">{long.length - short.asked.length}</div></summary>
             <ul className="rows cut">
@@ -191,7 +216,7 @@ function Generator({ lists, excerpts, params }: Props & { params: URLSearchParam
             </ul>
           </details>
           {!source && <p><button type="button" className="text more" onClick={() => go({ long: String(newSeed()), draw: null })}>Make a different long list</button></p>}
-          {bell && <Stage key={address} short={short} strict={strict} round={round.label} ring={bell.ring} onLeave={leave} />}
+          {playing && <Stage key={address} short={short} music={music} strict={strict} round={round.label} onLeave={leave} />}
         </>
       )}
     </section>
@@ -214,13 +239,13 @@ function Choices<T extends string>({ legend, options, value, onChoose }: ChoiceP
   );
 }
 
-function Piece({ piece: p, review, missed }: { piece: MockPiece | Asked; review?: boolean; missed?: boolean }) {
-  const part = p.part ?? (p.instrument === "oboe" ? "" : capitalize(p.instrument));
+function Piece({ piece: p, music, review, missed }: { piece: MockPiece | Asked; music?: MusicFor; review?: boolean; missed?: boolean }) {
   return (
     <div className="row">
       <div>
         <h3>{together(p.title)}</h3>
-        <div className="soft">{[part, p.detail].filter(Boolean).join(": ")}</div>
+        <div className="soft">{passage(p)}</div>
+        {music && !review && !hasPages(p, music) && <div className="soft">Bring your own part. <PartLinks sets={musicOf(p, music)} /></div>}
         {missed && <div className="soft">Not heard</div>}
       </div>
       <div className="side">

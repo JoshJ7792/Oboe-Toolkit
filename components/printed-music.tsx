@@ -1,4 +1,5 @@
 import { ExternalLink } from "./external-link";
+import { Rights } from "./rights";
 import { SheetImage } from "./sheet-image";
 import type { Music } from "@/lib/types";
 
@@ -27,7 +28,7 @@ export function PrintedMusic({ title, pages }: { title: string; pages: Music[] }
       <figcaption>
         <h3>{title}</h3>
         <p className="soft">
-          {pages.length === 1 && `${pages[0].label}. `}{source && `${source}. `}{rights} <ExternalLink href={url}>Where it came from</ExternalLink>
+          {pages.length === 1 && `${pages[0].label}. `}{source && `${source}. `}<Rights text={rights} /> <ExternalLink href={url}>Where it came from</ExternalLink>
         </p>
       </figcaption>
       <ol className="pages">{pages.slice(0, first).map(page)}</ol>

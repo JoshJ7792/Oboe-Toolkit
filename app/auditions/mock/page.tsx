@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Page } from "@/components/page";
-import { mockLists, mockPieces } from "@/lib/data";
+import { mockLists, mockMusic, mockPieces } from "@/lib/data";
 import { MockAudition } from "./mock-audition";
 import "./mock.css";
 
@@ -20,7 +20,7 @@ export default function MockAuditionPage() {
         <h1>Mock audition</h1>
         <p>You prepare the long list. On the day, the panel asks for some of it, in its own order, and can stop you at any point.</p>
       </section>
-      <MockAudition lists={mockLists} excerpts={mockPieces} />
+      <MockAudition lists={mockLists} excerpts={mockPieces} music={mockMusic} />
     </Page>
   );
 }
