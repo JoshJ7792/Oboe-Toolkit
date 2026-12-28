@@ -3,7 +3,6 @@
 import { useEffect, useRef, useState } from "react";
 import { together } from "@/lib/format";
 import type { MusicFor, ShortList } from "@/lib/mock-audition";
-import { ring } from "./bell";
 import { hasPages, passage, PieceMusic } from "./music";
 
 type Props = {
@@ -35,10 +34,7 @@ export function Stage({ short, music, strict, round, onLeave }: Props) {
 
   useEffect(() => {
     if (stopAfter === undefined) return;
-    const timer = setTimeout(() => {
-      ring();
-      setPanel("stopped");
-    }, stopAfter * 1000);
+    const timer = setTimeout(() => setPanel("stopped"), stopAfter * 1000);
     return () => clearTimeout(timer);
   }, [index, stopAfter]);
 

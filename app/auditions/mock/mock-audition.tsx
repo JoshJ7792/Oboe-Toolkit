@@ -13,7 +13,6 @@ import { stop } from "@/lib/now-playing";
 import { usePracticeList } from "@/lib/practice-list";
 import { ownId, pieceOf } from "@/lib/prep";
 import { scrollToElement } from "@/lib/scroll";
-import { readyBell, ring } from "./bell";
 import { Booklet, hasPages, musicOf, PartLinks, passage } from "./music";
 import { SaveRound } from "./save-round";
 import { Stage } from "./stage";
@@ -108,7 +107,6 @@ function Generator({ lists, excerpts, music, params }: Props & { params: URLSear
   const start = () => {
     stop(); // a recording still playing in the corner would give the excerpt away
     setPlayed(null);
-    readyBell();
     setPlaying(true);
   };
   const leave = (count: number) => {
@@ -220,14 +218,13 @@ function Generator({ lists, excerpts, music, params }: Props & { params: URLSear
             <input type="checkbox" checked={strict} onChange={(e) => setStrict(e.target.checked)} />
             <span>
               Let the panel interrupt
-              <span className="soft">A bell and a bright screen mean stop. They may also end the round early{round.value !== "first" && ", or ask to hear something again"}.</span>
+              <span className="soft">When the screen turns bright, stop. They may also end the round early{round.value !== "first" && ", or ask to hear something again"}.</span>
             </span>
           </label>
           <div className="actions">
             {heard > 0 && next && <button type="button" className="play" onClick={() => draw({ round: next.value })}>Go on to the {next.label.toLowerCase()}</button>}
             <button type="button" className={heard && next ? undefined : "play"} onClick={start}>{heard ? "Play this round again" : "Start the audition"}</button>
             <button type="button" onClick={() => draw()}>Draw again</button>
-            <button type="button" onClick={() => { readyBell(); ring(); }}>Test the bell</button>
             {missing < short.asked.length && (
               <button type="button" aria-expanded={open === address} onClick={() => setOpen(open === address ? "" : address)}>
                 {open === address ? "Close the music" : "See all the music in order"}
