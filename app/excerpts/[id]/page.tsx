@@ -34,7 +34,7 @@ const ASKED_AT_FIRST = 6;
 
 function AskedBy({ auditions }: { auditions: Audition[] }) {
   return (
-    <ul className="asked">
+    <ul className="auditions-asking">
       {auditions.map((a) => (
         <li key={a.id}>
           <Link className="row" href={`/auditions#p-${a.id}`}>
