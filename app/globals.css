@@ -77,7 +77,7 @@ summary::after{content:"+";grid-column:3;grid-row:1;width:14px;text-align:center
 .open{padding:2px 0 24px;display:grid;gap:14px}.group{margin-top:36px}.group h2{margin-bottom:12px}
 .open>li>a{display:inline-block;padding-block:3px}.links{display:flex;flex-wrap:wrap;gap:4px 22px}.links a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
 footer{background:var(--stage);color:var(--stage-soft);font-size:15px;border-top:1px solid var(--stage-line)}footer p+p{margin-top:12px}footer a{color:inherit}footer b{color:var(--on-stage);font:400 23px var(--display)}
-dialog{width:96vw;max-width:none;max-height:94vh;border:0;border-radius:8px;background:#fff;color:#1f1315;padding:14px}.close-sheet{position:sticky;top:0;left:0;z-index:1;background:#fff}dialog::backdrop{background:#1a1012d9}
+dialog{width:96vw;max-width:none;max-height:94vh;border:0;border-radius:8px;background:#fff;color:#1f1315;padding:14px}dialog .scroll img{scroll-margin-top:64px}dialog .scroll img+img{border-top:1px solid #e6dfd6}.close-sheet{position:sticky;top:0;left:0;z-index:1;background:#fff}dialog::backdrop{background:#1a1012d9}
 /* While something plays, the enlarged page leaves the player uncovered. */
 dialog.beside-player{position:fixed;inset:0;z-index:6;width:100%;height:100%;max-height:none;border-radius:0;overflow:auto;padding-bottom:330px}html:has(dialog[open]){overflow:hidden}
 dialog img{min-width:min(1100px,200vw);width:100%;height:auto;margin-top:12px}
@@ -134,6 +134,14 @@ body:has(.dock) footer{padding-bottom:330px}
 @media(max-width:600px){.dock:not(.small) .who{display:none}.dock:not(.small){left:0;right:0;width:auto;border-width:1px 0;border-radius:0}.dock:not(.small).top-left,.dock:not(.small).top-right{top:93px}.dock:not(.small).bottom-left,.dock:not(.small).bottom-right{bottom:0}.dock:not(.small) .player.youtube{height:max(200px,56.25vw)}html:has(.dock:not(.small):is(.top-left,.top-right)){--under-player:calc(84px + max(200px,56.25vw));scroll-padding-top:calc(112px + var(--under-player))}html:has(.dock.spotify:not(.small):is(.top-left,.top-right)){--under-player:236px}main{padding-top:var(--under-player,0)}dialog.beside-player .scroll{margin-top:calc(var(--under-player,-35px) + 35px)}}
 /* Shrunk to the title, the players and the smallest size each service allows: YouTube 200 by 200, Spotify 280 wide. */
 .dock.small{width:264px}.dock.small.spotify{width:300px}.dock.small .extra{display:none}.dock.small .dock-head{padding:6px 6px 6px 10px;gap:8px;font-size:13px}.dock.small .dock-head a{font-size:14px;line-height:1.3;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;white-space:normal}.dock.small .dock-buttons{gap:2px}.dock.small .dock-buttons button{width:30px;height:32px}.dock.small .player.spotify,.dock.small .player iframe{height:80px}
+
+/* Recordings beside the title of an excerpt or the details of a piece */
+.with-recordings{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:28px clamp(28px,5vw,72px);align-items:start}@media(max-width:760px){.with-recordings{grid-template-columns:minmax(0,1fr)}}
+.open-facts{display:grid;gap:14px}
+.open .with-recordings{grid-template-columns:minmax(0,1fr)}@media(min-width:1100px){.open .with-recordings{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)}.open .with-recordings .recordings{grid-column:2}.open-facts{grid-column:1;grid-row:1}}
+.with-recordings .recordings .row{grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;padding:14px 0}.with-recordings .recordings .side{display:contents}.with-recordings .recordings .play{grid-column:2;grid-row:1;margin:0}
+.with-recordings .recordings .listen{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:0 18px;color:var(--soft);font-size:15px;text-align:start}
+.head .recordings>li,.head .recordings>li:last-child{border-color:var(--stage-line)}.head .recordings :is(.soft,.listen,p){color:var(--stage-soft);margin-top:0}.head h2{font-size:23px;margin-bottom:14px}.head .play{background:var(--cane);border-color:var(--cane);color:var(--on-cane)}
 
 /* The music on an excerpt page */
 .pages{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:20px;align-items:start}.pages li>button{display:block;width:100%;padding:12px;margin:6px 0 0;background:#fff;border:1px solid var(--line);cursor:zoom-in}

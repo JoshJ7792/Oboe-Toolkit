@@ -63,19 +63,28 @@ export default async function ExcerptPage({ params }: PageProps<"/excerpts/[id]"
   const links = music.filter((m) => !m.image && !files.some((s) => Number(s.imslp) === Number(m.imslp)));
   const KINDS = { part: `${capitalize(e.instrument)} part`, score: "Full score", reduction: "Reduced score" };
   const lesson = lessonLink([`${lastName(e.composer)}, ${e.work}`, e.name || e.movement].filter(Boolean).join(": "));
+  const track = { title: `${e.composer}, ${e.work}`, detail: placeOf(e), href: `/excerpts/${id}` };
   const askedBy = auditionsAskingFor(id).toSorted((a, b) => b.year - a.year || a.organization.localeCompare(b.organization, "en"));
   // A few left over aren't worth hiding.
   const first = askedBy.length > ASKED_AT_FIRST + 3 ? ASKED_AT_FIRST : askedBy.length;
 
   return (
     <Page>
-      <section className="head band">
-        <Link className="back" href="/excerpts">All excerpts</Link>
-        <h1>{together(e.work)}</h1>
-        <p className="by">{e.composer}</p>
-        <p>{placeOf(e)}</p>
-        <p><PracticeButton id={id} /></p>
-        {lesson && <p><Link href={lesson}>Work on this with a teacher</Link></p>}
+      <section className="head band with-recordings">
+        <div>
+          <Link className="back" href="/excerpts">All excerpts</Link>
+          <h1>{together(e.work)}</h1>
+          <p className="by">{e.composer}</p>
+          <p>{placeOf(e)}</p>
+          <p><PracticeButton id={id} /></p>
+          {lesson && <p><Link href={lesson}>Work on this with a teacher</Link></p>}
+        </div>
+        {!!e.recordings?.length && (
+          <div>
+            <h2>Recordings to learn from</h2>
+            <Recordings recordings={e.recordings} of={track} />
+          </div>
+        )}
       </section>
       <section className="band music">
         <h2>Score and part</h2>
@@ -107,10 +116,13 @@ export default async function ExcerptPage({ params }: PageProps<"/excerpts/[id]"
       <section className="band">
         <div className="detail">
           <div className="stackv">
-            <div className="block">
-              <h2>Recordings to learn from</h2>
-              {e.recordings?.length ? <Recordings recordings={e.recordings} of={{ title: `${e.composer}, ${e.work}`, detail: placeOf(e), href: `/excerpts/${id}` }} /> : <p className="empty">No recordings chosen yet.</p>}
-            </div>
+            {e.context && <div className="block"><h2>In the music</h2><p>{e.context}</p></div>}
+            {!!e.focus?.length && (
+              <div className="block">
+                <h2>What to focus on</h2>
+                <ul className="points">{e.focus.map((f) => <li key={f}>{f}</li>)}</ul>
+              </div>
+            )}
             {!!e.pitfalls?.length && (
               <div className="block">
                 <h2>Common pitfalls</h2>
@@ -126,7 +138,6 @@ export default async function ExcerptPage({ params }: PageProps<"/excerpts/[id]"
             )}
           </div>
           <div className="stackv">
-            {e.context && <div className="block"><h2>In the music</h2><p>{e.context}</p></div>}
             <div className="block">
               <h2>At a glance</h2>
               <Facts
@@ -137,12 +148,6 @@ export default async function ExcerptPage({ params }: PageProps<"/excerpts/[id]"
               />
               {e.skills?.map((s) => <span key={s} className="tag">{s}</span>)}
             </div>
-            {!!e.focus?.length && (
-              <div className="block">
-                <h2>What to focus on</h2>
-                <ul className="points">{e.focus.map((f) => <li key={f}>{f}</li>)}</ul>
-              </div>
-            )}
             {!!e.sources?.length && (
               <details>
                 <summary><h3>Sources</h3><div className="side">{e.sources.length}</div></summary>

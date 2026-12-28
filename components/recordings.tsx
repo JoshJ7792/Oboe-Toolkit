@@ -6,7 +6,7 @@ import type { Recording } from "@/lib/types";
 
 export function Recordings({ recordings, of }: { recordings: Recording[]; of: Omit<Track, "recording"> }) {
   return (
-    <ul className="rows">
+    <ul className="rows recordings">
       {recordings.map((r, i) => (
         <li key={i} className="row">
           <div>
@@ -16,7 +16,7 @@ export function Recordings({ recordings, of }: { recordings: Recording[]; of: Om
           </div>
           <div className="side">
             <PlayButton track={{ ...of, recording: r }} />
-            <ListenLinks recording={r} />
+            <div className="listen"><ListenLinks recording={r} /></div>
           </div>
         </li>
       ))}

@@ -12,16 +12,12 @@ export function PrintedMusic({ title, pages, preload }: { title: string; pages: 
   const first = pages.length > AT_FIRST + 1 ? AT_FIRST : pages.length;
   // "Full score (mm. 1-6)" under the title "Full score" only needs its bars.
   const detail = (label: string) => (label.startsWith(title) ? label.slice(title.length) : `: ${label}`);
+  const altOf = (m: Music, i: number) => (m.imageAlt || m.label) + (pages.length > 1 ? `, page ${i + 1} of ${pages.length}` : "");
+  const sheets = pages.map((m, i) => ({ src: `/${m.image}`, alt: altOf(m, i), width: m.imageWidth, height: m.imageHeight }));
   const page = (m: Music, i: number) => (
     <li key={m.image}>
       {pages.length > 1 && <p className="soft">{`Page ${i + 1} of ${pages.length}${detail(m.label)}`}</p>}
-      <SheetImage
-        src={`/${m.image}`}
-        alt={(m.imageAlt || m.label) + (pages.length > 1 ? `, page ${i + 1} of ${pages.length}` : "")}
-        width={m.imageWidth}
-        height={m.imageHeight}
-        preload={preload && i === 0}
-      />
+      <SheetImage pages={sheets} index={i} preload={preload && i === 0} />
     </li>
   );
   return (
