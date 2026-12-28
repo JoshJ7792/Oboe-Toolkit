@@ -36,9 +36,13 @@ yarn-error.log*
 # vercel
 .vercel
 
+# clerk, which keeps a test app's secret key here
+/.clerk/
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts
 
 # Audition packets are not cleared for sharing, and the score library is too big; see README
 *.pdf
+/public/scores/

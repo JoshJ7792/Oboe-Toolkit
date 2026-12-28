@@ -28,8 +28,11 @@ export const byLastName = (a: string, b: string) => lastName(a).localeCompare(la
 
 /** True when every word typed appears somewhere in the given fields. */
 export function matches(query: string, fields: unknown[]) {
-  const text = plain(fields.flat().filter(Boolean).join(" "));
-  return plain(query).split(/\s+/).every((word) => text.includes(word));
+  const text = plain(fields.flat(2).filter(Boolean).join(" "));
+  // People also write "K314", "Op.77" and "opus 77" for "K. 314" and "Op. 77".
+  const joined = text.replace(/\b([a-z]{1,3})\.? (?=\d)/g, "$1");
+  return plain(query).trim().replace(/\bopus\b/g, "op").split(/\s+/)
+    .every((word) => text.includes(word) || joined.includes(word.replace(/^([a-z]{1,3})\.(?=\d)/, "$1")));
 }
 
 // Dates are written the same way on the server and in the browser, so pages don't change as they load.
@@ -73,5 +76,8 @@ export const CATEGORIES: Record<string, string> = {
   chamber: "Chamber music",
   "english horn": "English horn",
 };
+
+/** The eras of the repertoire list, in order of time. */
+export const PERIODS = ["baroque", "classical", "romantic", "20th century", "contemporary"];
 
 export const firstName = (name: string) => name.split(" ")[0];

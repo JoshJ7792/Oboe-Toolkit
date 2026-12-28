@@ -4,15 +4,18 @@ import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { Suspense, useEffect, useRef, useState } from "react";
 import { PracticeButton } from "@/components/practice-button";
+import { usePrep } from "@/components/prep-provider";
 import { LISTS_SURVEYED, together } from "@/lib/format";
 import {
   drawRound, forInstrument, makeLongList, type Asked, type Instrument, type LongList, type MockPiece, type MusicFor, type Round,
 } from "@/lib/mock-audition";
 import { stop } from "@/lib/now-playing";
 import { usePracticeList } from "@/lib/practice-list";
+import { ownId, pieceOf } from "@/lib/prep";
 import { scrollToElement } from "@/lib/scroll";
 import { readyBell, ring } from "./bell";
 import { Booklet, hasPages, musicOf, PartLinks, passage } from "./music";
+import { SaveRound } from "./save-round";
 import { Stage } from "./stage";
 
 type Props = { lists: LongList[]; excerpts: MockPiece[]; music: MusicFor };
@@ -52,6 +55,7 @@ function FromAddress(props: Props) {
 /** Everything about the audition is in the address, so it can be reloaded or sent to a friend. */
 function Generator({ lists, excerpts, music, params }: Props & { params: URLSearchParams }) {
   const saved = usePracticeList();
+  const { who, prep } = usePrep();
   const [strict, setStrict] = useState(true);
   const [playing, setPlaying] = useState(false);
   // Which draw has its music open, so a new draw starts closed.
@@ -62,8 +66,9 @@ function Generator({ lists, excerpts, music, params }: Props & { params: URLSear
   const result = useRef<HTMLHeadingElement>(null);
 
   const real = lists.find((l) => l.id === params.get("list"));
-  const source = real ? real.id : params.get("list") === "practice" ? "practice" : "";
-  const from = real?.pieces ?? (source === "practice" ? excerpts.filter((e) => saved.includes(e.id)) : excerpts);
+  const own = prep.lists.find((l) => ownId(l.id) === params.get("list"));
+  const source = real ? real.id : own ? ownId(own.id) : params.get("list") === "practice" ? "practice" : "";
+  const from = real?.pieces ?? own?.pieces.map((key) => pieceOf(key, excerpts)) ?? (source === "practice" ? excerpts.filter((e) => saved.includes(e.id)) : excerpts);
   const has = (i: Instrument) => from.some((p) => p.type === "excerpt" && p.instrument === i);
   const mixed = has("oboe") && has("english horn");
   const wanted = INSTRUMENTS.find((i) => i.value === params.get("instrument"))?.value ?? (source ? "both" : "oboe");
@@ -111,6 +116,20 @@ function Generator({ lists, excerpts, music, params }: Props & { params: URLSear
     if (count) setPlayed({ address, count });
   };
 
+  // An own list arrives a moment after the page. Until then another list would show in its place.
+  if (!own && params.get("list")?.startsWith("own-") && who !== "off") {
+    return (
+      <section className="band mock">
+        {who === "loading" ? <p className="soft">Opening your list</p> : (
+          <p className="empty">
+            {who === "signed out" ? <>This list belongs to an account. <Link href="/sign-in?back=%2Fauditions%2Fprep">Sign in</Link> to use it, or </> : "This list isn’t in your account. "}
+            <button type="button" className="text" onClick={() => go({ list: null, draw: null })}>{who === "signed out" ? "play from another list" : "Play from another list"}</button>
+          </p>
+        )}
+      </section>
+    );
+  }
+
   return (
     <section className="band mock">
       <form ref={form} className="tools" onSubmit={(e) => e.preventDefault()}>
@@ -120,6 +139,11 @@ function Generator({ lists, excerpts, music, params }: Props & { params: URLSear
             <select value={source} onChange={(e) => go({ list: e.target.value, instrument: null, long: null, draw: null })}>
               <option value="">Made up from the most requested excerpts</option>
               <option value="practice">My practice list</option>
+              {prep.lists.length > 0 && (
+                <optgroup label="My own lists">
+                  {prep.lists.map((l) => <option key={l.id} value={ownId(l.id)}>{l.name}</option>)}
+                </optgroup>
+              )}
               {KINDS.map(([kind, label]) => {
                 const ofKind = lists.filter((l) => l.kind === kind);
                 return ofKind.length > 0 && (
@@ -175,6 +199,8 @@ function Generator({ lists, excerpts, music, params }: Props & { params: URLSear
                   : "The panel heard everything on the short list."}{" "}
                 Put anything that felt shaky on your practice list.
               </p>
+              <SaveRound key={address + heard} pieces={short.asked.slice(0, heard)} asked={short.asked.length} round={round.label}
+                list={real?.name ?? own?.name ?? (source ? "My practice list" : "Most requested excerpts")} />
             </>
           ) : (
             <>

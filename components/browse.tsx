@@ -16,8 +16,10 @@ export type Filter<T> = {
 type Props<T> = {
   items: T[];
   filters: Filter<T>[];
+  /** Other orders for the list, beside its usual one. The chosen one is passed to `children`. */
+  sort?: { usual: string; options: Filter<T>["options"] };
   search: (item: T, query: string) => boolean;
-  children: (items: T[]) => ReactNode;
+  children: (items: T[], sort: string) => ReactNode;
 };
 
 /** A search box and filters above a list. The choices live in the address, so a filtered list can be shared. */
@@ -31,6 +33,22 @@ export function Browse<T>(props: Props<T>) {
   );
 }
 
+type ChoicesProps = { name: string; label: string; options: { value: string; label: string }[]; chosen: string };
+
+function Choices({ name, label, options, chosen }: ChoicesProps) {
+  return (
+    <fieldset className="choices">
+      <legend>{label}</legend>
+      {options.map((o) => (
+        <label key={o.value}>
+          <input type="radio" name={name} value={o.value} defaultChecked={o.value === chosen} />
+          <span>{o.label}</span>
+        </label>
+      ))}
+    </fieldset>
+  );
+}
+
 function BrowseFromAddress<T>(props: Props<T>) {
   return <BrowseList {...props} params={useSearchParams()} />;
 }
@@ -40,9 +58,10 @@ function setParams(params: URLSearchParams) {
   window.history.replaceState(null, "", window.location.pathname + (query ? `?${query}` : ""));
 }
 
-function BrowseList<T>({ items, filters, search, children, params }: Props<T> & { params: URLSearchParams }) {
+function BrowseList<T>({ items, filters, sort, search, children, params }: Props<T> & { params: URLSearchParams }) {
   const form = useRef<HTMLFormElement>(null);
   const query = params.get("q") ?? "";
+  const order = params.get("sort") ?? "";
   const active = !!query || filters.some((f) => params.get(f.name));
   const found = items.filter(
     (item) =>
@@ -71,15 +90,7 @@ function BrowseList<T>({ items, filters, search, children, params }: Props<T> & 
           <label>Search<input type="search" name="q" defaultValue={query} autoComplete="off" /></label>
         </div>
         {filters.map((f) => f.buttons ? (
-          <fieldset className="choices" key={f.name}>
-            <legend>{f.label}</legend>
-            {[{ value: "", label: f.all }, ...f.options].map((o) => (
-              <label key={o.value}>
-                <input type="radio" name={f.name} value={o.value} defaultChecked={o.value === (params.get(f.name) ?? "")} />
-                <span>{o.label}</span>
-              </label>
-            ))}
-          </fieldset>
+          <Choices key={f.name} name={f.name} label={f.label} options={[{ value: "", label: f.all }, ...f.options]} chosen={params.get(f.name) ?? ""} />
         ) : (
           <div className="field" key={f.name}>
             <label>
@@ -91,12 +102,13 @@ function BrowseList<T>({ items, filters, search, children, params }: Props<T> & 
             </label>
           </div>
         ))}
+        {sort && <Choices name="sort" label="Sort by" options={[{ value: "", label: sort.usual }, ...sort.options]} chosen={order} />}
       </form>
       <div className="count">
         <span role="status">{found.length} of {items.length}</span>
-        {active && <button type="button" onClick={() => setParams(new URLSearchParams())}>Clear filters</button>}
+        {active && <button type="button" onClick={() => setParams(new URLSearchParams(order && { sort: order }))}>Clear filters</button>}
       </div>
-      {found.length ? children(found) : <p className="empty">Nothing matches these filters.</p>}
+      {found.length ? children(found, order) : <p className="empty">Nothing matches these filters.</p>}
     </>
   );
 }

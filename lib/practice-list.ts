@@ -47,13 +47,20 @@ function subscribe(listener: () => void) {
   };
 }
 
-export function togglePractice(id: string) {
-  const ids = parse(read());
-  current = JSON.stringify(ids.includes(id) ? ids.filter((x) => x !== id) : [...ids, id]);
+function save(ids: string[]) {
+  current = JSON.stringify(ids);
   try {
     localStorage.setItem(KEY, current);
   } catch {}
   changed();
+}
+
+export const addToPractice = (ids: string[]) => save([...new Set([...parse(read()), ...ids])]);
+export const removeFromPractice = (ids: string[]) => save(parse(read()).filter((id) => !ids.includes(id)));
+
+export function togglePractice(id: string) {
+  if (parse(read()).includes(id)) removeFromPractice([id]);
+  else addToPractice([id]);
 }
 
 export const usePracticeList = () => parse(useSyncExternalStore(subscribe, read, () => EMPTY));

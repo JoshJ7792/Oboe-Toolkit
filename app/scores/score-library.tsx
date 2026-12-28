@@ -4,18 +4,20 @@ import Link from "next/link";
 import { Browse } from "@/components/browse";
 import { ComposerIndex } from "@/components/composer-index";
 import { ScoreFiles } from "@/components/score-files";
-import { matches, together } from "@/lib/format";
+import { CATEGORIES, matches, together } from "@/lib/format";
 import type { ScoreWork } from "@/lib/types";
 
 export function ScoreLibrary({ works }: { works: ScoreWork[] }) {
   return (
     <Browse
       items={works}
-      search={(w, q) => matches(q, [w.composer, w.title, w.files.map((f) => [f.label, f.edition])])}
+      search={(w, q) => matches(q, [w.composer, w.title, CATEGORIES[w.type], w.files.map((f) => [f.kind, f.label, f.edition])])}
       filters={[
         {
           name: "type", label: "Music for", all: "All", buttons: true,
-          options: [{ value: "excerpt", label: "Orchestral excerpts" }, { value: "solo", label: "Solo repertoire" }],
+          options: Object.entries({ excerpt: "Orchestral excerpts", ...CATEGORIES })
+            .filter(([value]) => works.some((w) => w.type === value))
+            .map(([value, label]) => ({ value, label })),
           test: (w, v) => w.type === v,
         },
       ]}

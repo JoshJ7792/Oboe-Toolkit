@@ -40,6 +40,8 @@ export type Music = {
   imageHeight?: number;
   source?: string;
   rights?: string;
+  /** For a solo piece: the movement on this page, such as "II". */
+  movement?: string;
 };
 
 /** One PDF in the score library. */
@@ -68,7 +70,8 @@ export type ScoreWork = {
   id: string;
   composer: string;
   title: string;
-  type: "excerpt" | "solo";
+  /** "excerpt", or the category of a solo piece. */
+  type: string;
   links: { href: string; label: string }[];
   files: ScoreFile[];
 };
@@ -124,6 +127,8 @@ export type Piece = {
   unverified?: string[];
   scoreUrl?: string;
   scoreSource?: string;
+  /** Its part, for the mock audition. */
+  music?: Music[];
   recordings?: Recording[];
   sources?: Source[];
 };
@@ -175,6 +180,8 @@ export type Audition = {
 export type AuditionView = Omit<Audition, "repertoire"> & {
   /** True when its list is long enough for a mock audition. */
   mock: boolean;
+  /** This site's excerpts that the list asks for. Others from the same works are left out. */
+  excerptIds: string[];
   repertoire: { title: string; detail?: string; type: string; links: { href: string; label: string }[] }[];
 };
 

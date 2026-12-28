@@ -1,10 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Figtree, Newsreader } from "next/font/google";
+import { Accounts } from "@/components/accounts";
 import { ExternalLink } from "@/components/external-link";
 import { OldLinks } from "@/components/old-links";
 import { PlayerDock } from "@/components/player-dock";
 import { SiteNav } from "@/components/site-nav";
+import { accountsOpen } from "@/lib/accounts";
 import { showPolicies } from "@/lib/legal";
 import { teachers } from "@/lib/teachers";
 import "./globals.css";
@@ -21,24 +23,27 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en" className={`${newsreader.variable} ${figtree.variable}`}>
       <body>
-        <SiteNav lessons={teachers.length > 0} />
-        <main id="main" tabIndex={-1}>{children}</main>
-        <footer className="band">
-          <p><b>Oboe toolkit</b></p>
-          {showPolicies && <p><Link href="/privacy">Privacy</Link> and <Link href="/terms">terms</Link></p>}
-          <p>
-            Sheet music links go to the sites that host it. Check that a score is in the public domain where you live
-            before you download it, and always confirm an audition list with the organization itself.
-          </p>
-          <p>
-            Recordings play through YouTube and Spotify, which can set cookies and collect data once you press play. By
-            playing a YouTube video here you agree to <ExternalLink href="https://www.youtube.com/t/terms">YouTube’s Terms of Service</ExternalLink>.
-            See also <ExternalLink href="https://policies.google.com/privacy">Google’s</ExternalLink> and{" "}
-            <ExternalLink href="https://www.spotify.com/legal/privacy-policy/">Spotify’s</ExternalLink> privacy policies.
-          </p>
-        </footer>
-        <PlayerDock />
-        <OldLinks />
+        <Accounts>
+          <SiteNav lessons={teachers.length > 0} accounts={accountsOpen} />
+          <main id="main" tabIndex={-1}>{children}</main>
+          <footer className="band">
+            <p><b>Oboe toolkit</b></p>
+            {accountsOpen && <p><Link href="/membership">Membership</Link></p>}
+            {showPolicies && <p><Link href="/privacy">Privacy</Link> and <Link href="/terms">terms</Link></p>}
+            <p>
+              Sheet music links go to the sites that host it. Check that a score is in the public domain where you live
+              before you download it, and always confirm an audition list with the organization itself.
+            </p>
+            <p>
+              Recordings play through YouTube and Spotify, which can set cookies and collect data once you press play. By
+              playing a YouTube video here you agree to <ExternalLink href="https://www.youtube.com/t/terms">YouTube’s Terms of Service</ExternalLink>.
+              See also <ExternalLink href="https://policies.google.com/privacy">Google’s</ExternalLink> and{" "}
+              <ExternalLink href="https://www.spotify.com/legal/privacy-policy/">Spotify’s</ExternalLink> privacy policies.
+            </p>
+          </footer>
+          <PlayerDock />
+          <OldLinks />
+        </Accounts>
       </body>
     </html>
   );

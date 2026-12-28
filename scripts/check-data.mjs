@@ -1,5 +1,6 @@
 // Checks data/*.json. Runs before every build, or on its own with: npm run check-data
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
+import { PERIODS } from './repertoire-list.mjs';
 const root = new URL('../data/', import.meta.url), bad = [];
 const read = f => JSON.parse(readFileSync(new URL(f, root), 'utf8'));
 const need = { 'excerpts.json': ['id', 'composer', 'work', 'instrument'], 'repertoire.json': ['id', 'composer', 'title', 'category', 'period'], 'audition-packets.json': ['id', 'organization', 'kind', 'year'], 'teachers.json': ['id', 'name'] };
@@ -13,17 +14,20 @@ for (const [f, keys] of Object.entries(need)) {
   });
   console.log(f, rows.length, 'records');
 }
+// A piece with an unknown era would be left out when the list is sorted by era.
+for (const p of all['repertoire.json']) if (p.period && !PERIODS.includes(p.period)) bad.push(`${p.id}: unknown period ${p.period}`);
 // Start times are whole seconds, and an estimate has to say so, because the site shows it.
 for (const f of ['excerpts.json', 'repertoire.json']) for (const e of all[f]) for (const r of e.recordings || []) for (const site of ['youtube', 'spotify']) {
   const at = r[`${site}Start`], status = r[`${site}StartStatus`];
   if (at !== undefined && !(Number.isInteger(at) && at >= 0)) bad.push(`${e.id}: ${site}Start must be whole seconds: ${at}`);
   if (status !== undefined && (at === undefined || !['confirmed', 'published', 'estimated'].includes(status))) bad.push(`${e.id}: ${site}StartStatus "${status}" is unknown or has no time`);
 }
+const withMusic = [...all['excerpts.json'], ...all['repertoire.json']];
 const x = new Set(all['excerpts.json'].map(e => e.id));
-for (const e of all['excerpts.json']) for (const m of e.music || []) if (m.image && !existsSync(new URL('../public/' + m.image, root))) bad.push(`${e.id}: image not found ${m.image}`);
+for (const e of withMusic) for (const m of e.music || []) if (m.image && !existsSync(new URL('../public/' + m.image, root))) bad.push(`${e.id}: image not found ${m.image}`);
 // The repository is public: every image needs confirmed rights, and nothing else may sit in public/sheet.
 const cleared = new Set();
-for (const e of all['excerpts.json']) for (const m of e.music || []) if (m.image) {
+for (const e of withMusic) for (const m of e.music || []) if (m.image) {
   if (!/^sheet\/[\w.-]+$/.test(m.image)) bad.push(`${e.id}: image must be directly in sheet/: ${m.image}`);
   if (m.imageCleared === true && m.rights) cleared.add(m.image); else bad.push(`${e.id}: rights not confirmed for ${m.image}`);
 }

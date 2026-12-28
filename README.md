@@ -33,8 +33,8 @@ Every page is made at build time, so new content appears after the next deploy. 
 
 `/scores` lists complete parts and scores, and the same files appear on their excerpt and repertoire pages. `data/scores.json` describes them. The PDFs, about 640 MB, are too big for this repository, so they live in file storage with a public address.
 
-- Set `SCORES_URL` on the host to that address, such as `https://scores.example.com`, then redeploy. Until then, the pages link to IMSLP.
-- To see them on your own computer, put the PDFs in `public/scores/` (Git ignores them) and run `SCORES_URL=/scores npm run dev`.
+- Set `SCORES_URL` on the host to that address, such as `https://scores.example.com`, then redeploy. Until then, the public pages link to IMSLP.
+- On your own computer, `npm run dev` finds the PDFs in `Downloads/IMSLP`, copies them to `public/scores/` (Git ignores it) and opens them from there. Files it can't find link to IMSLP. For another folder, run `node scripts/find-scores.mjs <folder>` first.
 - `node scripts/check-scores.mjs <folder or address>` checks that every file is there and complete. Run it after each upload.
 
 A file belongs here only when someone has opened it, its edition is known, and it is in the public domain in the United States or its license allows a site that earns money to host it.
@@ -52,6 +52,46 @@ The form emails the teacher through [Resend](https://resend.com), and the reply 
 Until all three are set, and the privacy page and terms are public, a published teacher's page says requests aren't open yet.
 
 Each visitor can send 3 requests an hour, and each teacher gets at most 20 an hour (`lib/request-limit.ts`). The counts are kept in the server's memory, so they are looser on a host that runs several copies of the site. Before the form opens, also add a rate limit rule for `POST` requests to `/lessons/` in the host's firewall. If the host isn't Vercel, check that it sets `x-real-ip` or `x-forwarded-for` itself, or a visitor can fake an address.
+
+## Accounts
+
+People can sign in through [Clerk](https://clerk.com). Without Clerk's keys the site works as before, with no sign-in button and nothing loaded from Clerk.
+
+To try it on your computer, make a test app. It needs no Clerk account:
+
+1. In an empty folder outside this repository, run `npx clerk@latest init --accountless --starter --framework next --name oboe-test`.
+2. Copy `NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY` and `CLERK_SECRET_KEY` from the new project's `.env.local` into an `.env.local` file here. Git ignores that file. The secret key must never be committed.
+3. Run `npm run dev`. To sign up without a real mailbox, use an address such as `me+clerk_test@example.com` and the code `424242`.
+
+Running `clerk init` in this repository would overwrite our own set-up, which is why it goes in another folder.
+
+- `lib/accounts.ts` decides whether accounts are open. They need the keys, and like the lesson form they wait until the privacy page and terms are public.
+- `lib/age.ts` holds the lowest age, 16. [Clerk's terms](https://clerk.com/legal/standard-terms) don't allow details of anyone younger without proof that a parent agreed. The sign-up page asks for a month and year of birth and saves neither. The sign-in page can't create accounts, so it doesn't skip the question.
+- `proxy.ts` lets server code ask who is signed in. It doesn't protect any page by itself.
+
+Before real people sign up:
+
+1. Host the site on a domain you own. Clerk's live keys [need one](https://clerk.com/docs/guides/development/deployment/production).
+2. Make a Clerk account, claim or create the app there, and set its live keys on the host. For "Continue with Google", add Google credentials of your own.
+3. In Clerk's dashboard, turn on [consent to the terms and privacy page](https://clerk.com/docs/guides/secure/legal-compliance), and keep "Allow users to delete their accounts" on.
+4. Clerk also hosts its own sign-up page, which doesn't ask for an age. Point its sign-up path to ours in the dashboard's Paths settings.
+
+## Membership
+
+`/membership` says what members get, and `/auditions/prep` holds it: a day-by-day plan, their own lists and a record of their mock rounds. Mock auditions, scores, parts and recordings stay free. YouTube and Spotify don't allow charging for recordings.
+
+- `lib/membership.ts` has the plan's key (`member`) and the price shown until it is on sale.
+- `lib/prep.ts` has every change a member can make, and `app/auditions/prep/actions.ts` checks on the server that the person is a member before saving one. `lib/prep-plan.ts` sets out the days.
+- What members save is kept in their private metadata at Clerk, which holds 8 KB for each person. That saves running a database, but old rounds are dropped when it fills up. To move to a database later, change where `actions.ts` reads and writes.
+- To give someone a free membership, set `{"member": true}` as their public metadata in Clerk's dashboard.
+
+To try paying with test cards, Clerk needs an account that owns the test app:
+
+1. Run `npx clerk@latest auth login` in the test app's folder, or open its claim link.
+2. In Clerk's dashboard, turn on [Billing](https://clerk.com/docs/nextjs/guides/billing/for-b2c), use the shared test gateway, and add a plan for users with the key `member` at $4.99 a month.
+3. Add `CLERK_BILLING=1` to `.env.local` and restart.
+
+Real payments also need a Stripe account in the owner's legal name, a refund rule in the terms, and the steps under Accounts.
 
 ## Privacy page and terms
 
