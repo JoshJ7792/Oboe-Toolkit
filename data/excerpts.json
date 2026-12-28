@@ -2239,6 +2239,20 @@
   "music": [
    {
     "kind": "part",
+    "label": "Oboe 1 part (beginning to rehearsal B)",
+    "image": "sheet/strauss-don-juan-opening-oboe-part-1.png",
+    "imageAlt": "Oboe 1 part: Richard Strauss, Don Juan, Op. 20, beginning to rehearsal B",
+    "imageCleared": true,
+    "source": "Jos. Aibl, Munich, 1890 (later reprint)",
+    "rights": "Public domain in the United States. Published 1890; Strauss died in 1949. IMSLP lists this part as public domain.",
+    "url": "https://imslp.org/wiki/Don_Juan,_Op.20_(Strauss,_Richard)",
+    "imslp": "962189",
+    "fileUrl": "https://imslp.org/images/0/02/PMLP12183-ilovepdf_merged-16-20.pdf",
+    "imageWidth": 1789,
+    "imageHeight": 1120
+   },
+   {
+    "kind": "part",
     "label": "Oboe 1 part",
     "url": "https://imslp.org/wiki/Don_Juan,_Op.20_(Strauss,_Richard)",
     "imslp": "962189",
@@ -2468,6 +2482,20 @@
   "music": [
    {
     "kind": "part",
+    "label": "Oboe 1 part (from rehearsal L, with the solo to 17 bars after M)",
+    "image": "sheet/strauss-don-juan-solo-oboe-part-1.png",
+    "imageAlt": "Oboe 1 part: Richard Strauss, Don Juan, Op. 20, from rehearsal L, with the solo to 17 bars after M",
+    "imageCleared": true,
+    "source": "Jos. Aibl, Munich, 1890 (later reprint)",
+    "rights": "Public domain in the United States. Published 1890; Strauss died in 1949. IMSLP lists this part as public domain.",
+    "url": "https://imslp.org/wiki/Don_Juan,_Op.20_(Strauss,_Richard)",
+    "imslp": "962189",
+    "fileUrl": "https://imslp.org/images/0/02/PMLP12183-ilovepdf_merged-16-20.pdf",
+    "imageWidth": 1853,
+    "imageHeight": 778
+   },
+   {
+    "kind": "part",
     "label": "Oboe 1 part",
     "url": "https://imslp.org/wiki/Don_Juan,_Op.20_(Strauss,_Richard)",
     "imslp": "962189",
@@ -2618,6 +2646,34 @@
   "frequency": "common",
   "listCount": 4,
   "music": [
+   {
+    "kind": "part",
+    "label": "Oboe 1 and 2 part (beginning to rehearsal 18, with the solo from 17)",
+    "image": "sheet/debussy-la-mer-jeux-de-vagues-oboe-part-1.png",
+    "imageAlt": "Oboe 1 part: Claude Debussy, La mer, II. Jeux de vagues, beginning to rehearsal 18, with the solo from 17",
+    "imageCleared": true,
+    "source": "Durand & Fils, Paris, 1909 (later reprint)",
+    "rights": "Public domain in the United States. Published 1909; Debussy died in 1918. IMSLP lists this part as public domain.",
+    "url": "https://imslp.org/wiki/La_mer_(Debussy,_Claude)",
+    "imslp": "970652",
+    "fileUrl": "https://imslp.org/images/b/be/PMLP6033-Debussy-LaMer.Oboe1-2.pdf",
+    "imageWidth": 1933,
+    "imageHeight": 1310
+   },
+   {
+    "kind": "part",
+    "label": "Oboe 1 and 2 part (from 3 bars before rehearsal 25, with the solo at 25)",
+    "image": "sheet/debussy-la-mer-jeux-de-vagues-oboe-part-2.png",
+    "imageAlt": "Oboe 1 part: Claude Debussy, La mer, II. Jeux de vagues, from 3 bars before rehearsal 25, with the solo at 25",
+    "imageCleared": true,
+    "source": "Durand & Fils, Paris, 1909 (later reprint)",
+    "rights": "Public domain in the United States. Published 1909; Debussy died in 1918. IMSLP lists this part as public domain.",
+    "url": "https://imslp.org/wiki/La_mer_(Debussy,_Claude)",
+    "imslp": "970652",
+    "fileUrl": "https://imslp.org/images/b/be/PMLP6033-Debussy-LaMer.Oboe1-2.pdf",
+    "imageWidth": 1924,
+    "imageHeight": 848
+   },
    {
     "kind": "part",
     "label": "Oboe 1 and 2 part",
@@ -2837,6 +2893,20 @@
   "frequency": "occasional",
   "listCount": 2,
   "music": [
+   {
+    "kind": "part",
+    "label": "Oboe 1 part (the opening cadenza)",
+    "image": "sheet/saint-saens-bacchanale-oboe-part-1.png",
+    "imageAlt": "Oboe 1 part: Camille Saint-Saëns, Bacchanale from Samson et Dalila, Op. 47, Act III, Bacchanale, the opening cadenza",
+    "imageCleared": true,
+    "source": "Durand, Paris, 1877 (Kalmus reprint)",
+    "rights": "Public domain in the United States. Published 1877; Saint-Saëns died in 1921. IMSLP lists this part as public domain.",
+    "url": "https://imslp.org/wiki/Samson_et_Dalila,_Op.47_(Saint-Sa%C3%ABns,_Camille)",
+    "imslp": "561815",
+    "fileUrl": "https://imslp.org/images/e/e2/PMLP48364-Danse-Bacchanale-Saint-Saens-Oboe-I-and-II.pdf",
+    "imageWidth": 2098,
+    "imageHeight": 285
+   },
    {
     "kind": "part",
     "label": "Oboe 1 and 2 part (Bacchanale)",
