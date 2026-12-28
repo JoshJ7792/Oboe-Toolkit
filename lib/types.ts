@@ -30,6 +30,8 @@ export type Music = {
   label: string;
   url?: string;
   fileUrl?: string;
+  /** The file's number on IMSLP. */
+  imslp?: string;
   image?: string;
   /** True once the edition is identified and its rights are confirmed. */
   imageCleared?: boolean;
@@ -38,6 +40,37 @@ export type Music = {
   imageHeight?: number;
   source?: string;
   rights?: string;
+};
+
+/** One PDF in the score library. */
+export type Score = {
+  /** The file's number on IMSLP. */
+  imslp: string;
+  file: string;
+  kind: "part" | "score";
+  label: string;
+  /** The excerpts or pieces it holds, all from one work. */
+  for: string[];
+  edition: string;
+  /** The address of the Creative Commons license, for modern editions. */
+  license?: string;
+  /** Its page on IMSLP. */
+  url: string;
+  pages: number;
+  bytes: number;
+};
+
+/** A score with the address of its PDF, when this site has somewhere to keep the files. */
+export type ScoreFile = Score & { pdf?: string };
+
+/** A work and every file of it. */
+export type ScoreWork = {
+  id: string;
+  composer: string;
+  title: string;
+  type: "excerpt" | "solo";
+  links: { href: string; label: string }[];
+  files: ScoreFile[];
 };
 
 export type Pitfall = { point: string; who?: string; sourceTitle?: string; url?: string; time?: string };
@@ -140,5 +173,31 @@ export type Audition = {
 
 /** An audition whose repertoire already points at this site's own pages. */
 export type AuditionView = Omit<Audition, "repertoire"> & {
+  /** True when its list is long enough for a mock audition. */
+  mock: boolean;
   repertoire: { title: string; detail?: string; type: string; links: { href: string; label: string }[] }[];
+};
+
+export type Teacher = {
+  id: string;
+  name: string;
+  /** True until the teacher has approved the page. The public site leaves drafts out. */
+  draft?: boolean;
+  headline?: string;
+  about?: string[];
+  /** A path in public/, such as "teachers/kyle-cho.jpg". */
+  photo?: string;
+  photoAlt?: string;
+  background?: string[];
+  levels?: string;
+  helpsWith?: string[];
+  /** Teaches online. */
+  online?: boolean;
+  /** Where they teach in person, by area only: "Maryland", never an address. */
+  areas?: string[];
+  availability?: string;
+  price?: string;
+  firstLesson?: string;
+  clipUrl?: string;
+  clipTitle?: string;
 };

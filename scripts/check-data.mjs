@@ -2,7 +2,7 @@
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
 const root = new URL('../data/', import.meta.url), bad = [];
 const read = f => JSON.parse(readFileSync(new URL(f, root), 'utf8'));
-const need = { 'excerpts.json': ['id', 'composer', 'work', 'instrument'], 'repertoire.json': ['id', 'composer', 'title', 'category', 'period'], 'audition-packets.json': ['id', 'organization', 'kind', 'year'] };
+const need = { 'excerpts.json': ['id', 'composer', 'work', 'instrument'], 'repertoire.json': ['id', 'composer', 'title', 'category', 'period'], 'audition-packets.json': ['id', 'organization', 'kind', 'year'], 'teachers.json': ['id', 'name'] };
 const all = {};
 for (const [f, keys] of Object.entries(need)) {
   const rows = all[f] = read(f), ids = new Set();
@@ -29,5 +29,25 @@ for (const e of all['excerpts.json']) for (const m of e.music || []) if (m.image
 }
 const sheet = new URL('../public/sheet/', import.meta.url);
 if (existsSync(sheet)) for (const f of readdirSync(sheet)) if (!cleared.has(`sheet/${f}`)) bad.push(`public/sheet/${f}: no entry with confirmed rights`);
+// The score library: every file belongs to works on this site, and a modern edition names the license its editor chose.
+const works = new Map([...all['excerpts.json'].map(e => [e.id, `${e.composer}: ${e.work}`]), ...all['repertoire.json'].map(p => [p.id, `${p.composer}: ${p.title}`])]), scores = read('scores.json'), files = new Set();
+console.log('scores.json', scores.length, 'records');
+for (const s of scores) {
+  const at = `scores.json ${s.file}`;
+  for (const k of ['imslp', 'file', 'label', 'edition', 'url', 'pages', 'bytes']) if (!s[k]) bad.push(`${at}: missing ${k}`);
+  if (!/^[a-z0-9-]+\.pdf$/.test(s.file)) bad.push(`${at}: bad file name`);
+  if (files.has(s.file)) bad.push(`${at}: used twice`); files.add(s.file);
+  if (!['part', 'score'].includes(s.kind)) bad.push(`${at}: unknown kind ${s.kind}`);
+  const names = new Set((s.for || []).map(id => works.get(id)));
+  if (names.size !== 1 || names.has(undefined)) bad.push(`${at}: "for" must name excerpts or pieces of one work`);
+  if (/^modern edition/.test(s.edition) && !/^https:\/\/creativecommons\.org\/(licenses\/by(-sa)?|publicdomain\/zero)\/\d\.\d\/$/.test(s.license || '')) bad.push(`${at}: a modern edition needs a license that allows this site to host it`);
+}
 for (const p of all['audition-packets.json']) for (const r of p.repertoire || []) for (const id of [...(r.excerptIds || []), ...(r.relatedIds || [])]) if (!x.has(id)) bad.push(`${p.id}: unknown excerpt ${id}`);
+// A teacher's page goes public only when it is complete. Contact details never belong in this public repository.
+for (const t of all['teachers.json']) {
+  if (!t.draft) for (const k of ['headline', 'about', 'photo', 'photoAlt', 'levels', 'availability', 'price']) if (!t[k]?.length) bad.push(`${t.id}: needs ${k} before it can stop being a draft`);
+  if (!t.online && !t.areas?.length) bad.push(`${t.id}: needs online or areas`);
+  if (t.photo && !existsSync(new URL('../public/' + t.photo, root))) bad.push(`${t.id}: photo not found ${t.photo}`);
+  if (/[^\s@"]+@[^\s@"]+\.\w|\+?\d[\d\s().-]{8,}\d/.test(JSON.stringify({ ...t, clipUrl: undefined }))) bad.push(`${t.id}: looks like it has an email address or phone number, which must stay out of the repository`);
+}
 if (bad.length) { console.error(bad.join('\n')); process.exit(1); }

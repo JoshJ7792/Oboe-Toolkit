@@ -1,9 +1,12 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { Figtree, Newsreader } from "next/font/google";
 import { ExternalLink } from "@/components/external-link";
 import { OldLinks } from "@/components/old-links";
 import { PlayerDock } from "@/components/player-dock";
 import { SiteNav } from "@/components/site-nav";
+import { showPolicies } from "@/lib/legal";
+import { teachers } from "@/lib/teachers";
 import "./globals.css";
 
 const newsreader = Newsreader({ subsets: ["latin", "latin-ext"], axes: ["opsz"], variable: "--font-display" });
@@ -18,10 +21,11 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en" className={`${newsreader.variable} ${figtree.variable}`}>
       <body>
-        <SiteNav />
+        <SiteNav lessons={teachers.length > 0} />
         <main id="main" tabIndex={-1}>{children}</main>
         <footer className="band">
           <p><b>Oboe toolkit</b></p>
+          {showPolicies && <p><Link href="/privacy">Privacy</Link> and <Link href="/terms">terms</Link></p>}
           <p>
             Sheet music links go to the sites that host it. Check that a score is in the public domain where you live
             before you download it, and always confirm an audition list with the organization itself.

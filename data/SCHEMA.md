@@ -40,6 +40,22 @@ Every URL should be one you opened. Links go to the page that hosts the file (fo
 - scoreUrl, scoreSource ("IMSLP"), recordings (same shape as above), sources
     in repertoire.json, `url` may also be a Spotify album (when no single track link was found), and `unconfirmed`: true means the performers or the piece need checking
 
+## scores.json  (one record per PDF in the score library)
+- Made from score-library.json by scripts/import-content.mjs: only files that arrived, were opened and may be hosted
+- imslp* (file number), file* ("brahms-symphony-1-oboe-1.pdf"), kind*: "part" | "score", label* ("Oboe 1"), pages*, bytes*
+- for*: ids of the excerpts or the piece it holds, all from one work
+- edition* ("N. Simrock, 1877" or "modern edition by Yoshio Sakurai"), url* (its IMSLP page)
+- license: address of the Creative Commons license. Needed for every modern edition, and only BY, BY-SA and CC0 are allowed
+
+## teachers.json  (one record per teacher)
+- id*, name*, draft (true until the teacher has approved the page; the public site leaves drafts out)
+- online (true if they teach online), areas (array of where they teach in person: "Maryland", "New York City"). At least one of the two.
+    An area only, never an address. Spell it the same way for every teacher, because the page groups by it
+- Needed before `draft` can go: headline (one line), about (array of paragraphs), photo (path in public/, "teachers/kyle-cho.jpg"), photoAlt,
+    levels ("Middle school to college"), availability ("Weekday evenings, Eastern time"), price ("$60 for 60 minutes")
+- background (array of short strings: training, positions, prizes), helpsWith (array), firstLesson (any offer on the first lesson), clipUrl, clipTitle
+- Only what the teacher sent. No email address or phone number: the build stops if it finds one
+
 ## audition-packets.json  (one record per audition or festival per year)
 - id*, organization*, kind*: "orchestra" | "festival" | "youth orchestra" | "school"
 - position ("Second Oboe / English Horn"), year* (number), season ("2026-27"), date ("2027-03-14"), deadline ("2027-01-20")

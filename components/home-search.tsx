@@ -27,11 +27,12 @@ export function HomeSearch({ excerpts, pieces, auditions, children }: Props) {
         auditions: auditions.filter((a) => matches(query, [a.organization, a.position, a.place, a.year, a.works])),
       }
     : null;
+  const total = found ? found.excerpts.length + found.pieces.length + found.auditions.length : 0;
   const nothing = found && !found.excerpts.length && !found.pieces.length && !found.auditions.length;
 
   return (
     <>
-      <section className="hero band">
+      <section className={found ? "hero band searching" : "hero band"}>
         <h1>Excerpts, repertoire and audition lists for oboists</h1>
         <form
           role="search"
@@ -45,10 +46,12 @@ export function HomeSearch({ excerpts, pieces, auditions, children }: Props) {
             <input type="search" placeholder="Try Brahms" autoComplete="off" value={text} onChange={(e) => setText(e.target.value)} />
           </label>
         </form>
-        {children}
+        {/* The oboe makes way for the results, which would otherwise start off the screen on a phone. */}
+        <div hidden={!!found}>{children}</div>
+        <p className="hidden" role="status">{found && !nothing && `${total} ${total === 1 ? "result" : "results"}`}</p>
       </section>
-      <section className="band" ref={results} hidden={!found} aria-live="polite">
-        {nothing && <p>Nothing matches “{query}”. Try a composer’s last name.</p>}
+      <section className="band" ref={results} hidden={!found}>
+        {nothing && <p role="status">Nothing matches “{query}”. Try a composer’s last name.</p>}
         {found && !nothing && (
           <div className="cols">
             {found.excerpts.length > 0 && (

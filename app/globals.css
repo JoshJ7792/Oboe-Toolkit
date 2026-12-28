@@ -25,13 +25,15 @@ a{color:var(--thread);text-decoration-color:color-mix(in srgb,currentColor 35%,t
 .top nav a::after{content:"";position:absolute;left:0;right:0;bottom:7px;height:2px;background:var(--cane);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
 .top nav a:hover::after,.top nav a[aria-current]::after{transform:none}
 .top :focus-visible,.hero :focus-visible,.head :focus-visible{outline-color:var(--cane)}
-@media(max-width:640px){html{background:var(--stage);scroll-padding-top:112px}.top{flex-direction:column;align-items:stretch;height:auto;padding-top:4px}.top nav{justify-content:space-between;gap:8px;font-size:clamp(13px,3.7vw,15px);overflow-x:auto}.top nav a{flex:none;white-space:nowrap}.top a{min-height:40px}.top nav a::after{bottom:4px}}
+@media(max-width:640px){html{background:var(--stage);scroll-padding-top:112px}.top{flex-direction:column;align-items:stretch;height:auto;padding-top:4px}.top nav{justify-content:space-between;gap:8px;font-size:clamp(13px,3.7vw,15px);overflow-x:auto}.top nav a{flex:none;white-space:nowrap}.top a{min-height:40px}.top nav a::after{bottom:4px}
+/* Five names fit on one line, so Scores and Lessons go beside the site's name. */
+.top nav :is(.nav-scores,.nav-lessons){position:absolute;top:4px;right:max(16px,4vw)}.top nav:has(.nav-lessons) .nav-scores{right:calc(max(16px,4vw) + 72px)}}
 
 .hero,.head{background:var(--stage);color:var(--on-stage)}
 .hero{position:relative;padding-bottom:0;padding-top:clamp(36px,6vw,80px);overflow:hidden;isolation:isolate}
 .hero::before{content:"";position:absolute;z-index:-1;inset:20% -10% -35%;background:radial-gradient(closest-side,#d9a94f,#8a5a2a 45%,transparent)}
 .photo-credit{font-size:13px;color:var(--on-stage);padding-bottom:12px}.photo-credit a{color:inherit}
-.hero h1{max-width:17ch}.hero form{margin-top:28px;max-width:560px}
+.searching{padding-bottom:clamp(28px,4vw,48px)}.hero h1{max-width:17ch}.hero form{margin-top:28px;max-width:560px}
 .oboe{display:block;width:max(100vw,900px);max-width:none;height:auto;margin-left:calc(-1*max(16px,calc((100vw - 1240px)/2),4vw));margin-block:clamp(20px,4vw,48px) 20px;rotate:-2.5deg;transform-origin:0 60%}
 .head{padding-top:clamp(28px,5vw,64px);padding-bottom:clamp(28px,4vw,52px)}.head p{margin-top:14px;color:var(--stage-soft)}.head a{color:inherit}
 .back{display:inline-flex;align-items:center;min-height:44px;font-weight:500}
@@ -51,7 +53,7 @@ button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:va
 .row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 20px;align-items:center;padding:16px 0;color:inherit;text-decoration:none}
 a.row{transition:padding-left .4s var(--ease),background .4s}a.row:hover{padding-left:12px;background:var(--tint)}a.row h3{transition:color .25s}a.row:hover h3{color:var(--thread)}
 .row .side a{display:inline-flex;align-items:center;min-height:32px}.row .side{text-align:end;color:var(--soft);font-size:15px}
-.tag{display:inline-block;background:var(--tint);border-radius:4px;padding:2px 9px;font-size:14px;margin:6px 6px 0 0}
+dl+.tag{margin-top:14px}.tag{display:inline-block;background:var(--tint);border-radius:4px;padding:2px 9px;font-size:14px;margin:6px 6px 0 0}
 .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:40px clamp(32px,5vw,72px)}
 .cols h2,.block h2{margin-bottom:16px}.more{display:inline-flex;align-items:center;min-height:44px;margin-top:8px;font-weight:600}
 .wood{background:var(--stage);color:var(--on-stage)}
@@ -63,6 +65,7 @@ a.row{transition:padding-left .4s var(--ease),background .4s}a.row:hover{padding
 .stackv{display:grid;gap:44px}
 dl{margin:0;display:grid;grid-template-columns:fit-content(50%) minmax(0,1fr);gap:8px 18px}dt{color:var(--soft)}dd{margin:0;font-weight:500}
 figure{margin:0 0 32px}figure img{display:block;width:100%;height:auto}
+.asked-by{margin-top:44px}.asked{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:0 clamp(24px,4vw,56px)}.asked li{border-top:1px solid var(--line)}.asked .row{grid-template-columns:minmax(0,1fr) auto;height:100%;padding:12px 0}.asked .side{text-align:end}
 .points li{padding:10px 0 10px 26px;position:relative;max-width:68ch}.points li::before{content:"";position:absolute;left:2px;top:19px;width:11px;height:7px;border-radius:50%;background:var(--thread);transform:rotate(-20deg)}
 .empty{background:var(--tint);padding:18px 20px;border-radius:6px}
 .pager{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 32px;border-top:1px solid var(--line);padding-top:20px;margin-top:48px}
@@ -72,9 +75,9 @@ summary::-webkit-details-marker{display:none}summary h3{transition:color .25s}su
 /* The sign keeps to the right edge, also on phones where the text beside it moves under the title. */
 summary::after{content:"+";grid-column:3;grid-row:1;width:14px;text-align:center;font-size:22px;line-height:1;color:var(--thread)}details[open]>summary::after{content:"\2212"}
 .open{padding:2px 0 24px;display:grid;gap:14px}.group{margin-top:36px}.group h2{margin-bottom:12px}
-.links{display:flex;flex-wrap:wrap;gap:4px 22px}.links a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
-footer{background:var(--stage);color:var(--stage-soft);font-size:15px;border-top:1px solid var(--stage-line)}footer b{color:var(--on-stage);font:400 23px var(--display)}
-dialog{width:96vw;max-width:none;max-height:94vh;border:0;border-radius:8px;background:#fff;color:#1f1315;padding:14px}dialog::backdrop{background:#1a1012d9}
+.open>li>a{display:inline-block;padding-block:3px}.links{display:flex;flex-wrap:wrap;gap:4px 22px}.links a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
+footer{background:var(--stage);color:var(--stage-soft);font-size:15px;border-top:1px solid var(--stage-line)}footer p+p{margin-top:12px}footer a{color:inherit}footer b{color:var(--on-stage);font:400 23px var(--display)}
+dialog{width:96vw;max-width:none;max-height:94vh;border:0;border-radius:8px;background:#fff;color:#1f1315;padding:14px}.close-sheet{position:sticky;top:0;left:0;z-index:1;background:#fff}dialog::backdrop{background:#1a1012d9}
 /* While something plays, the enlarged page leaves the player uncovered. */
 dialog.beside-player{position:fixed;inset:0;z-index:6;width:100%;height:100%;max-height:none;border-radius:0;overflow:auto;padding-bottom:330px}html:has(dialog[open]){overflow:hidden}
 dialog img{min-width:min(1100px,200vw);width:100%;height:auto;margin-top:12px}
@@ -83,16 +86,16 @@ dialog img{min-width:min(1100px,200vw);width:100%;height:auto;margin-top:12px}
 .feed{background:var(--tint);border-radius:6px;padding:18px 20px;margin-top:22px}.feed code{overflow-wrap:anywhere}
 .month{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:14px}.month h2{margin:0}.month button{width:48px;font-size:24px;line-height:1;padding:0}
 .cal table{width:100%;border-collapse:collapse;table-layout:fixed}.cal th{font-size:14px;font-weight:600;color:var(--soft);padding:6px;text-align:start}
-.cal td{border:1px solid var(--line);height:96px;vertical-align:top;padding:6px}.d{font-weight:600;display:inline-block;min-width:26px;text-align:center;line-height:26px}
+.cal td{border:1px solid var(--line);height:96px;vertical-align:top;padding:4px}.d{font-weight:600;display:inline-block;min-width:26px;text-align:center;line-height:26px}
 .today .d{background:var(--ink);color:var(--bg);border-radius:50%}.cal td.has{background:var(--tint)}.cal td.past{color:var(--soft)}
-.cal td a{display:block;background:var(--cane);color:var(--on-cane);text-decoration:none;font-size:13px;line-height:1.25;font-weight:600;border-radius:4px;padding:4px 6px;margin-top:4px;overflow:hidden}.cal td a span{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}.cal td.past a{background:color-mix(in srgb,var(--cane) 32%,var(--bg));color:var(--ink)}
-.add{display:grid;justify-items:end}.add a,.text{display:inline-flex;align-items:center;min-height:40px}.text{border:0;padding:0;color:var(--thread);text-decoration:underline;font-weight:400;font-size:15px}.text.more{font-weight:600;font-size:inherit;text-decoration-color:color-mix(in srgb,currentColor 35%,transparent);text-underline-offset:4px}.all-dates{margin-top:18px}.all-dates p{margin-top:10px;font-size:15px}
-.cal td a{hyphens:auto;overflow-wrap:anywhere}.cal{margin-top:28px}
+.cal td a{display:block;background:var(--cane);color:var(--on-cane);text-decoration:none;font-size:12px;line-height:1.25;font-weight:600;border-radius:4px;padding:4px;margin-top:4px;overflow:hidden}.cal td a span{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}.cal td.past a{background:color-mix(in srgb,var(--cane) 32%,var(--bg));color:var(--ink)}
+.add{display:grid;justify-items:end}.add a,.text{display:inline-flex;align-items:center;min-height:40px}.text{border:0;padding:0;color:var(--thread);text-decoration:underline;font-weight:400;font-size:15px;text-decoration-color:color-mix(in srgb,currentColor 35%,transparent);text-underline-offset:4px}.text:hover{text-decoration-color:currentColor}.text.more{font-weight:600;font-size:inherit}.all-dates{margin-top:18px}.all-dates p{margin-top:10px;font-size:15px}
+.cal td a{hyphens:auto;overflow-wrap:anywhere}.cal{margin-top:28px}.cal+.group{margin-top:clamp(48px,6vw,72px)}
 .cal td a.live,.key .live{background:var(--thread);color:var(--bg)}.moreday{border:0;padding:2px 4px;min-height:28px;font-size:13px;color:var(--thread);text-decoration:underline}
 .key{display:flex;gap:10px;margin-top:10px;font-size:14px}.key span{padding:2px 10px;border-radius:4px;font-weight:600}.key .due{background:var(--cane);color:var(--on-cane)}
 .cal details .rows{padding-bottom:20px}.cal details .rows>li:last-child{border-bottom:0}.credit{margin-top:36px}
 @media(max-width:600px){.moreday{padding:0;min-width:100%}.moreday span{display:none}.add{flex-wrap:wrap;display:flex}
-.cal td{height:58px;padding:3px}.cal td a{height:22px;padding:0;margin-top:3px}.cal td a span{display:none}.cal th{padding:4px 2px}.add{justify-items:start;grid-auto-flow:column;justify-content:start;gap:0 20px}}
+.cal td{height:58px;padding:3px}.cal td a{height:24px;padding:0;margin-top:3px}.cal td a span{display:none}.cal th{padding:4px 2px}.add{justify-items:start;grid-auto-flow:column;justify-content:start;gap:0 20px}}
 @media(max-width:480px){.row{grid-template-columns:minmax(0,1fr)}summary{grid-template-columns:minmax(0,1fr) auto}summary::after{grid-column:2;grid-row:1/span 2}.row .side,summary .side{text-align:start}}
 .calendar-wait{min-height:100vh}
 
@@ -139,6 +142,11 @@ body:has(.dock) footer{padding-bottom:330px}
 .head .by{font:400 25px var(--display);color:var(--cane)}.music{padding-bottom:0}.music>h2{margin-bottom:18px}.music>figure+h2{margin-top:44px}
 .editions{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px}
 .editions li{background:var(--tint);border-radius:6px;padding:18px 20px;display:flex;flex-direction:column;gap:4px}.editions .links{margin-top:auto}
+
+/* The score library */
+.score-work+.score-work{margin-top:34px}.score-work>h2{margin-bottom:12px}.music .score-work{margin-bottom:44px}
+.score-files li{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0 28px;padding:10px 0;border-bottom:1px solid var(--line)}.score-files li>div:first-child{flex:1 1 300px}.score-files b{font-weight:600}.score-files .soft{font-size:15px}
+.score-work>h3+.score-files{margin-top:4px}
 
 /* Motion. Pages cross-fade, and the hero settles in once. */
 @keyframes rise{from{opacity:0;transform:translateY(14px)}}@keyframes fade-out{to{opacity:0}}@keyframes slide-in{from{opacity:0;transform:translateX(-40px)}}

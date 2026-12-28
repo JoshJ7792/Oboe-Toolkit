@@ -73,3 +73,5 @@ export const CATEGORIES: Record<string, string> = {
   chamber: "Chamber music",
   "english horn": "English horn",
 };
+
+export const firstName = (name: string) => name.split(" ")[0];

@@ -40,5 +40,5 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 
-# Audition packets are not cleared for sharing; see README
+# Audition packets are not cleared for sharing, and the score library is too big; see README
 *.pdf

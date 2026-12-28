@@ -6,12 +6,17 @@ import { usePathname } from "next/navigation";
 const SECTIONS = [
   ["/excerpts", "Excerpts"],
   ["/repertoire", "Repertoire"],
+  ["/scores", "Scores"],
   ["/auditions", "Auditions"],
   ["/calendar", "Calendar"],
   ["/repair", "The Oboe"],
 ];
 
-export function SiteNav() {
+/** On phones these sit beside the site's name, because the row below holds five. */
+const MOVED: Record<string, string> = { "/scores": "nav-scores", "/lessons": "nav-lessons" };
+
+/** `lessons` is false until there is a teacher to show. */
+export function SiteNav({ lessons }: { lessons: boolean }) {
   const pathname = usePathname();
   return (
     <header className="top">
@@ -28,8 +33,8 @@ export function SiteNav() {
       </a>
       <Link className="brand" href="/">Oboe toolkit</Link>
       <nav aria-label="Main">
-        {SECTIONS.map(([href, label]) => (
-          <Link key={href} href={href} aria-current={pathname === href || pathname.startsWith(`${href}/`) ? "page" : undefined}>
+        {(lessons ? [...SECTIONS, ["/lessons", "Lessons"]] : SECTIONS).map(([href, label]) => (
+          <Link key={href} href={href} className={MOVED[href]} aria-current={pathname === href || pathname.startsWith(`${href}/`) ? "page" : undefined}>
             {label}
           </Link>
         ))}

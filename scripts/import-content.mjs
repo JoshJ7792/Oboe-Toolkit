@@ -24,6 +24,11 @@ if (existsSync(join(from, 'repertoire.json'))) {
   if (kept.length) console.log(`Kept ${kept.length} pieces that are only in this repository: ${kept.map(p => p.id).join(', ')}`);
   save('repertoire.json', [...rows, ...kept]);
 }
+if (existsSync(join(from, 'score-library.json'))) {
+  // Only files that arrived, were opened and may be hosted. The PDFs themselves never come into this repository.
+  const files = read(join(from, 'score-library.json')).filter(s => s.received && ['host', 'host-with-credit'].includes(s.hosting));
+  save('scores.json', files.map(s => ({ imslp: String(s.imslp), file: s.file, kind: s.kind, label: s.label, for: s.workId, edition: s.edition, license: s.licenseUrl, url: s.page, pages: s.pages, bytes: s.bytes })));
+}
 if (existsSync(join(from, 'SCHEMA.md'))) cpSync(join(from, 'SCHEMA.md'), join(to, 'SCHEMA.md'));
 if (existsSync(join(from, 'audition-packets.json'))) {
   const norm = s => String(s || '').normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();

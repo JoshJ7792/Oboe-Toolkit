@@ -1,0 +1,37 @@
+import scoreData from "@/data/scores.json";
+import { excerpts, pieces } from "./data";
+import { placeOf, unique } from "./format";
+import type { Score, ScoreFile, ScoreWork } from "./types";
+
+/** Where the PDFs are kept. They are too big for the repository. Without it, every link goes to IMSLP instead. */
+const STORE = process.env.SCORES_URL?.replace(/\/$/, "");
+
+export const hasStore = !!STORE;
+
+const forOboe = (s: Score) => /oboe|english horn/i.test(s.label);
+const place = (s: Score) => (s.kind === "score" ? 2 : forOboe(s) ? 0 : 1);
+
+/** The player's own part first, then other parts, then scores. */
+const files: ScoreFile[] = (scoreData as Score[])
+  .map((s) => ({ ...s, pdf: STORE && `${STORE}/${s.file}` }))
+  .toSorted((a, b) => place(a) - place(b));
+
+export const scoresFor = (id: string) => files.filter((s) => s.for.includes(id));
+
+/** Every work that has files. Several excerpts can come from one work. */
+export const scoreWorks: ScoreWork[] = unique(files.map((s) => s.for[0])).map((id) => {
+  const own = scoresFor(id);
+  const piece = pieces.find((p) => p.id === id);
+  if (piece) {
+    return { id, composer: piece.composer, title: piece.title, type: "solo", links: [{ href: `/repertoire#r-${id}`, label: "About this piece" }], files: own };
+  }
+  const from = excerpts.filter((e) => own.some((s) => s.for.includes(e.id)));
+  return {
+    id,
+    composer: from[0].composer,
+    title: from[0].work,
+    type: "excerpt",
+    links: from.map((e) => ({ href: `/excerpts/${e.id}`, label: from.length > 1 ? `Excerpt: ${e.name || e.movement || placeOf(e)}` : "Study the excerpt" })),
+    files: own,
+  };
+});

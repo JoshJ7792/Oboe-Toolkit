@@ -7,9 +7,12 @@ import { Page } from "@/components/page";
 import { PracticeButton } from "@/components/practice-button";
 import { PrintedMusic } from "@/components/printed-music";
 import { Recordings } from "@/components/recordings";
+import { ScoreFiles } from "@/components/score-files";
 import { auditionsAskingFor, excerpts } from "@/lib/data";
 import { capitalize, howOften, lastName, placeOf, together, unique } from "@/lib/format";
-import type { Music } from "@/lib/types";
+import { scoresFor } from "@/lib/scores";
+import { lessonLink } from "@/lib/teachers";
+import type { Audition, Music } from "@/lib/types";
 
 export const ensureStatic = "navigation";
 
@@ -27,6 +30,22 @@ export async function generateMetadata({ params }: PageProps<"/excerpts/[id]">):
 }
 
 const ORDER = ["score", "reduction", "part"];
+const ASKED_AT_FIRST = 6;
+
+function AskedBy({ auditions }: { auditions: Audition[] }) {
+  return (
+    <ul className="asked">
+      {auditions.map((a) => (
+        <li key={a.id}>
+          <Link className="row" href={`/auditions#p-${a.id}`}>
+            <div><h3>{a.organization}</h3><div className="soft">{a.position}</div></div>
+            <div className="side">{a.year}</div>
+          </Link>
+        </li>
+      ))}
+    </ul>
+  );
+}
 
 export default async function ExcerptPage({ params }: PageProps<"/excerpts/[id]">) {
   const { id } = await params;
@@ -39,9 +58,14 @@ export default async function ExcerptPage({ params }: PageProps<"/excerpts/[id]"
   const images = [...music.filter((m) => m.kind === "part"), ...music.filter((m) => m.kind !== "part")].filter((m) => m.image);
   const editionOf = (m: Music) => [m.kind, m.source, m.url].join(" ");
   const editions = unique(images.map(editionOf)).map((edition) => images.filter((m) => editionOf(m) === edition));
-  const links = music.filter((m) => !m.image);
+  const files = scoresFor(id);
+  // The library already lists its own files.
+  const links = music.filter((m) => !m.image && !files.some((s) => Number(s.imslp) === Number(m.imslp)));
   const KINDS = { part: `${capitalize(e.instrument)} part`, score: "Full score", reduction: "Reduced score" };
-  const askedBy = auditionsAskingFor(id);
+  const lesson = lessonLink([`${lastName(e.composer)}, ${e.work}`, e.name || e.movement].filter(Boolean).join(": "));
+  const askedBy = auditionsAskingFor(id).toSorted((a, b) => b.year - a.year || a.organization.localeCompare(b.organization, "en"));
+  // A few left over aren't worth hiding.
+  const first = askedBy.length > ASKED_AT_FIRST + 3 ? ASKED_AT_FIRST : askedBy.length;
 
   return (
     <Page>
@@ -51,11 +75,18 @@ export default async function ExcerptPage({ params }: PageProps<"/excerpts/[id]"
         <p className="by">{e.composer}</p>
         <p>{placeOf(e)}</p>
         <p><PracticeButton id={id} /></p>
+        {lesson && <p><Link href={lesson}>Work on this with a teacher</Link></p>}
       </section>
       <section className="band music">
         <h2>Score and part</h2>
-        {editions.map((pages) => <PrintedMusic key={pages[0].image} title={KINDS[pages[0].kind]} pages={pages} />)}
-        {editions.length > 0 && links.length > 0 && <h2>Complete scores and parts</h2>}
+        {editions.map((pages, i) => <PrintedMusic key={pages[0].image} preload={i === 0} title={KINDS[pages[0].kind]} pages={pages} />)}
+        {files.length > 0 && (
+          <div className="score-work">
+            <h2>Complete scores and parts</h2>
+            <ScoreFiles files={files} of={`${e.composer}, ${e.work}`} />
+          </div>
+        )}
+        {editions.length + files.length > 0 && links.length > 0 && <h2>{files.length ? "More scores and parts" : "Complete scores and parts"}</h2>}
         {links.length > 0 && (
           <ul className="editions">
             {links.map((m, i) => (
@@ -71,7 +102,7 @@ export default async function ExcerptPage({ params }: PageProps<"/excerpts/[id]"
             ))}
           </ul>
         )}
-        {!e.music?.length && <p className="empty">No sheet music linked yet.</p>}
+        {!music.length && !files.length && <p className="empty">No sheet music linked yet.</p>}
       </section>
       <section className="band">
         <div className="detail">
@@ -112,20 +143,6 @@ export default async function ExcerptPage({ params }: PageProps<"/excerpts/[id]"
                 <ul className="points">{e.focus.map((f) => <li key={f}>{f}</li>)}</ul>
               </div>
             )}
-            {askedBy.length > 0 && (
-              <div className="block">
-                <h2>Who has asked for it</h2>
-                <ul className="rows">
-                  {askedBy.map((a) => (
-                    <li key={a.id}>
-                      <Link className="row" href={`/auditions#p-${a.id}`}>
-                        <h3>{a.organization}</h3><div className="side">{a.year}</div>
-                      </Link>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            )}
             {!!e.sources?.length && (
               <details>
                 <summary><h3>Sources</h3><div className="side">{e.sources.length}</div></summary>
@@ -137,6 +154,18 @@ export default async function ExcerptPage({ params }: PageProps<"/excerpts/[id]"
             {!!e.unverified?.length && <p className="soft">Not yet confirmed: {unique(e.unverified).join("; ")}.</p>}
           </div>
         </div>
+        {askedBy.length > 0 && (
+          <div className="block asked-by">
+            <h2>Who has asked for it</h2>
+            <AskedBy auditions={askedBy.slice(0, first)} />
+            {first < askedBy.length && (
+              <details>
+                <summary><h3>The other {askedBy.length - first} auditions</h3></summary>
+                <AskedBy auditions={askedBy.slice(first)} />
+              </details>
+            )}
+          </div>
+        )}
         <nav className="pager" aria-label="More excerpts">
           {previous ? <Link href={`/excerpts/${previous.id}`}>Previous: {lastName(previous.composer)}, {previous.work}</Link> : <span />}
           {next && <Link href={`/excerpts/${next.id}`}>Next: {lastName(next.composer)}, {next.work}</Link>}
