@@ -38,7 +38,17 @@ The form emails the teacher through [Resend](https://resend.com), and the reply 
 - `LESSONS_FROM`, an address on a domain verified in Resend, such as `Oboe toolkit <lessons@example.com>`
 - `LESSONS_TO_` and the teacher's id in capitals with underscores, such as `LESSONS_TO_KYLE_CHO`: where that teacher's requests go
 
-Until all three are set, a published teacher's page says requests aren't open yet.
+Until all three are set, and the privacy page and terms are public, a published teacher's page says requests aren't open yet.
+
+## Privacy page and terms
+
+`/privacy` and `/terms` are drafts, so only `npm run dev` or a build made with `SHOW_DRAFTS=1` shows them. YouTube and Spotify both require them of a site that uses their players, so finish them before the site goes public:
+
+1. Have a lawyer read both, and update the text. It has to stay true: change it whenever the site starts to collect, send or keep something new.
+2. Set `SITE_OWNER` (the legal name of whoever runs the site), `SITE_CONTACT_EMAIL` and `SITE_STATE` (whose law applies) on the host, never in the repository.
+3. In `lib/legal.ts`, set `DRAFT` to `false` and `EFFECTIVE` to the date, then redeploy.
+
+`RIGHTS.md` records where every image, model and font came from and why the site may use it.
 
 ## Add solo repertoire from a list
 
