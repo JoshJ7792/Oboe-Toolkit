@@ -20,6 +20,10 @@ export type Change =
   | { do: "delete plan" }
   | { do: "tick day"; day: string; done: boolean };
 
+/** What the server says back, after opening what is saved or changing it. */
+export type Problem = "not signed in" | "not a member" | "full" | "failed" | "offline";
+export type Answer = { member: boolean; prep: Prep } | { problem: Problem };
+
 export const EMPTY: Prep = { lists: [], rounds: [], tally: {} };
 
 export const MOST = { lists: 5, pieces: 30, text: 90, name: 60, note: 200, rounds: 30, tally: 80, days: 183 };
