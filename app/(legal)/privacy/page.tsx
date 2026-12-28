@@ -50,7 +50,8 @@ export default function PrivacyPage() {
       <Part title="When you ask for a lesson">
         <p>
           The form asks whether the lessons are for you or for someone under 18, your name and email address, the student’s
-          level, what you would like to work on, how you would like to meet, when you are free and your time zone.
+          level, what you would like to work on, how you would like to meet and how often, when you are free, your time zone, your city if you
+          give it, and whether you would like to buy reeds.
         </p>
         <p>We use this only to pass your request on. These are the people and companies that handle it:</p>
         <ul className="points">

@@ -3,7 +3,7 @@ import { ExternalLink } from "@/components/external-link";
 import { Facts } from "@/components/facts";
 import { PlayButton } from "@/components/play-button";
 import { firstName } from "@/lib/format";
-import { waysToMeet } from "@/lib/lesson-request";
+import { studentsAt, waysToMeet } from "@/lib/lesson-request";
 import type { Teacher } from "@/lib/types";
 import { AskButton } from "./ask-button";
 import { Needed, TeacherPhoto } from "./portrait";
@@ -62,9 +62,10 @@ export function Profile({ teacher: t, open }: { teacher: Teacher; open: boolean 
             <h2>The lessons</h2>
             <Facts
               rows={[
-                ["Good for", t.levels ?? (t.draft && <Needed teacher={t}>ages and levels</Needed>)],
+                ["Good for", (t.levels && studentsAt(t.levels)) ?? (t.draft && <Needed teacher={t}>ages and levels</Needed>)],
                 ["Covers", t.helpsWith?.join(", ") ?? (t.draft && <Needed teacher={t}>strongest topics</Needed>)],
                 ["Where", [places, t.areaNote].filter(Boolean).join(". ")],
+                ["Reeds", t.sellsReeds ? `${name} sells reeds to students` : t.sellsReeds === undefined && t.draft && <Needed teacher={t}>whether students can buy reeds</Needed>],
                 ["When", t.availability ?? (t.draft && <Needed teacher={t}>days, times and time zone</Needed>)],
               ]}
             />

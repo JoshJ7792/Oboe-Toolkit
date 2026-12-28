@@ -200,7 +200,10 @@ export type Teacher = {
   photo?: string;
   photoAlt?: string;
   background?: string[];
-  levels?: string;
+  /** Which of LEVELS in lib/lesson-request.ts they teach. */
+  levels?: string[];
+  /** Whether students can buy reeds from them. Leave out until they have said. */
+  sellsReeds?: boolean;
   helpsWith?: string[];
   /** Teaches online. */
   online?: boolean;

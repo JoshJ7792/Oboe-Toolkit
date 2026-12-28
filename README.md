@@ -41,7 +41,7 @@ A file belongs here only when someone has opened it, its edition is known, and i
 
 ## Lessons
 
-`/lessons` lists the teachers in `data/teachers.json`, and each has a page with a request form. A teacher with `"draft": true` shows only in `npm run dev`, or in a build made with `SHOW_DRAFTS=1`. A draft's form sends nothing: it shows the email the teacher would get. While every teacher is a draft, the public site has no Lessons link.
+`/lessons` asks a few questions and suggests teachers from `data/teachers.json` (`lib/match-teachers.ts` has the rules). Each teacher has a page with a request form, which starts with those answers. A teacher with `"draft": true` shows only in `npm run dev`, or in a build made with `SHOW_DRAFTS=1`. A draft's form sends nothing: it shows the email the teacher would get. While every teacher is a draft, the public site has no Lessons link.
 
 The form emails the teacher through [Resend](https://resend.com), and the reply goes straight to the person who asked. The site doesn't store requests. Set these on the host, never in the repository, then redeploy:
 

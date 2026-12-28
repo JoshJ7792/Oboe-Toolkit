@@ -14,7 +14,7 @@
       "Reed making and adjustment are also essential components of oboe education. I believe that understanding one’s reed is fundamental to becoming an independent and resourceful oboist, and I incorporate reed-making instruction and troubleshooting into my teaching.",
       "Ultimately, my goal is to cultivate confident, independent musicians who possess both the technical command and artistic understanding to develop their own musical voices."
     ],
-    "levels": "Beginner, intermediate, advanced and pre-professional students",
+    "levels": ["Beginner", "Intermediate", "Advanced", "Pre-professional"],
     "helpsWith": [
       "Technique",
       "musicianship",
