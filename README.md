@@ -80,15 +80,15 @@ Before real people sign up:
 
 `/membership` says what members get, and `/auditions/prep` holds it: a day-by-day plan, their own lists and a record of their mock rounds. Mock auditions, scores, parts and recordings stay free. YouTube and Spotify don't allow charging for recordings.
 
-- `lib/membership.ts` has the plan's key (`member`) and the price shown until it is on sale.
-- `lib/prep.ts` has every change a member can make, and `app/auditions/prep/actions.ts` checks on the server that the person is a member before saving one. `lib/prep-plan.ts` sets out the days.
-- What members save is kept in their private metadata at Clerk, which holds 8 KB for each person. That saves running a database, but old rounds are dropped when it fills up. To move to a database later, change where `actions.ts` reads and writes.
+- `lib/membership.ts` has the plan's key (`member`), its price and the length of its free trial. Clerk's dashboard decides what people pay, so change both together.
+- `lib/prep.ts` has every change a member can make, and `app/auditions/prep/saved/route.ts` checks on the server that the person is a member before saving one. `lib/prep-plan.ts` sets out the days.
+- What members save is kept in their private metadata at Clerk, which holds 8 KB for each person. That saves running a database, but old rounds are dropped when it fills up. To move to a database later, change where that route reads and writes.
 - To give someone a free membership, set `{"member": true}` as their public metadata in Clerk's dashboard.
 
 To try paying with test cards, Clerk needs an account that owns the test app:
 
 1. Run `npx clerk@latest auth login` in the test app's folder, or open its claim link.
-2. In Clerk's dashboard, turn on [Billing](https://clerk.com/docs/nextjs/guides/billing/for-b2c), use the shared test gateway, and add a plan for users with the key `member` at $4.99 a month.
+2. In Clerk's dashboard, turn on [Billing](https://clerk.com/docs/nextjs/guides/billing/for-b2c), use the shared test gateway, and add a plan for users with the key `member` at $4.99 a month and a 3-day free trial.
 3. Add `CLERK_BILLING=1` to `.env.local` and restart.
 
 Real payments also need a Stripe account in the owner's legal name, a refund rule in the terms, and the steps under Accounts.

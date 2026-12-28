@@ -30,7 +30,8 @@ export default function TermsPage() {
       <Part title="Membership">
         <ul className="points">
           <li>Membership is optional. Its price and what it includes are on the <Link href="/membership">membership page</Link>.</li>
-          <li>It renews by itself, at the same price, until you cancel. You can cancel at any time from “Manage account”, then “Billing”, and it lasts until the end of the time you paid for.</li>
+          <li>If you start with a free trial, you pay when it ends, unless you cancel before then. Each person gets one trial.</li>
+          <li>It renews by itself, at the same price, until you cancel. You can cancel at any time from “Manage account”, then “Billing”, then “Manage”, and it lasts until the end of the time you paid for.</li>
           <li>If the price changes, we tell members by email before it affects them.</li>
           <li>If you are under 18, a parent or guardian has to agree before you pay.</li>
           <li>Refunds: <Needed>the refund rule</Needed></li>

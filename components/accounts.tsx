@@ -9,6 +9,8 @@ const appearance = {
     colorMutedForeground: "var(--soft)", colorNeutral: "var(--ink)", colorInput: "var(--bg)", colorInputForeground: "var(--ink)",
     fontFamily: "var(--font-figtree), system-ui, sans-serif", borderRadius: "4px",
   },
+  // Clerk works out a badge's background from the colors above, and with light-dark() colors it comes out the same as its text.
+  elements: { badge: { background: "var(--tint)", color: "var(--ink)" } },
 };
 
 /** Clerk would otherwise use the name its own dashboard has for the site. */
