@@ -3,18 +3,22 @@
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { startTransition, useActionState, useEffect, useRef, type ReactNode } from "react";
-import { LEVELS, LONGEST, TOPICS, type RequestState } from "@/lib/lesson-request";
+import { LEVEL_HINTS, LEVELS, LONGEST, OFTEN, TOPICS, type RequestState } from "@/lib/lesson-request";
 import { requestLesson } from "./actions";
 
-type Props = { teacherId: string; teacher: string; ways: string[]; piece?: string; way?: string };
+type Props = { teacherId: string; teacher: string; ways: string[]; piece?: string; way?: string; level?: string; often?: string; city?: string; reeds?: boolean };
 
-/** The form, with the piece or the place already filled in when the address names one. */
+/** The form, with whatever the address already says filled in: a piece, or the answers to the questions. */
 export function RequestFormFromAddress(props: Props) {
   const address = useSearchParams();
-  return <RequestForm {...props} piece={address.get("piece")?.slice(0, 300)} way={address.get("meet") ?? undefined} />;
+  const known = (key: string) => address.get(key)?.slice(0, 300);
+  return (
+    <RequestForm {...props} piece={known("piece")} way={known("meet")} level={known("level")} often={known("often")}
+      city={known("city")?.slice(0, LONGEST.city)} reeds={address.get("reeds") === "yes"} />
+  );
 }
 
-export function RequestForm({ teacherId, teacher, ways, piece, way }: Props) {
+export function RequestForm({ teacherId, teacher, ways, piece, way, level, often, city, reeds }: Props) {
   const [state, send, sending] = useActionState<RequestState, FormData>(requestLesson.bind(null, teacherId), { status: "idle" });
   const answer = useRef<HTMLDivElement>(null);
   const form = useRef<HTMLFormElement>(null);
@@ -78,9 +82,9 @@ export function RequestForm({ teacherId, teacher, ways, piece, way }: Props) {
         </div>
         <div className="field full">
           <label htmlFor="level">The student’s level</label>
-          <select id="level" name="level" required defaultValue="" {...errorOf("level").field}>
+          <select id="level" name="level" required defaultValue={LEVELS.find((l) => l === level) ?? ""} {...errorOf("level").field}>
             <option value="" disabled>Choose one</option>
-            {LEVELS.map((level) => <option key={level}>{level}</option>)}
+            {LEVELS.map((l) => <option key={l} value={l}>{l}: {LEVEL_HINTS[l].toLowerCase()}</option>)}
           </select>
           {errorOf("level").message}
         </div>
@@ -101,6 +105,17 @@ export function RequestForm({ teacherId, teacher, ways, piece, way }: Props) {
         </div>
         {pick("format", "How would you like to meet?", ways.map((w) => [w, w]))}
         <div className="field">
+          <label htmlFor="often">How often?</label>
+          <select id="often" name="often" defaultValue={OFTEN.find((o) => o === often) ?? "Not sure yet"}>
+            {OFTEN.map((o) => <option key={o}>{o}</option>)}
+          </select>
+        </div>
+        <div className="field">
+          <label htmlFor="city">Your city, if you like</label>
+          <input id="city" name="city" autoComplete="address-level2" maxLength={LONGEST.city} defaultValue={city} {...errorOf("city").field} />
+          {errorOf("city").message}
+        </div>
+        <div className="field">
           <label htmlFor="times">When are you usually free?</label>
           <input id="times" name="times" placeholder="Weekday evenings" required maxLength={LONGEST.times} {...errorOf("times").field} />
           {errorOf("times").message}
@@ -113,6 +128,9 @@ export function RequestForm({ teacherId, teacher, ways, piece, way }: Props) {
             }} />
           {errorOf("zone").message}
         </div>
+        <label className="full tick">
+          <input type="checkbox" name="reeds" value="yes" defaultChecked={reeds} />I’d also like to buy reeds, if {teacher} sells them
+        </label>
         <div className="hidden" aria-hidden="true">
           <label>Leave this empty <input name="website" tabIndex={-1} autoComplete="off" /></label>
         </div>

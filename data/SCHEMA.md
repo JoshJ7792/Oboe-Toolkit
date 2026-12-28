@@ -52,7 +52,9 @@ Every URL should be one you opened. Links go to the page that hosts the file (fo
 - online (true if they teach online), areas (array of where they teach in person: "Maryland", "New York City"). At least one of the two.
     An area only, never an address. Spell it the same way for every teacher, because the page groups by it
 - Needed before `draft` can go: headline (one line), about (array of paragraphs), photo (path in public/, "teachers/kyle-cho.jpg"), photoAlt,
-    levels ("Middle school to college"), availability ("Weekday evenings, Eastern time"), price ("$60 for 60 minutes")
+    levels (array, any of "Beginner", "Intermediate", "Advanced", "Pre-professional", "Professional"), availability ("Weekday evenings, Eastern time"), price ("$60 for 60 minutes")
+- sellsReeds (true or false, only once the teacher has said)
+- summary (one sentence on the lessons), teaching (array of paragraphs, in the teacher's own words), areaNote ("In person near Juilliard")
 - background (array of short strings: training, positions, prizes), helpsWith (array), firstLesson (any offer on the first lesson), clipUrl, clipTitle
 - Only what the teacher sent. No email address or phone number: the build stops if it finds one
 

@@ -1,7 +1,19 @@
 // What the lesson form asks for, and the email it becomes. No imports, so the tests can load it on its own.
 
-export const LEVELS = ["Just starting", "A few years in", "Preparing for college auditions", "College or conservatory", "Professional", "Playing for fun"];
+export const LEVEL_HINTS: Record<string, string> = {
+  Beginner: "New to the oboe, or in the first year or two",
+  Intermediate: "Comfortable with the basics and playing in a group",
+  Advanced: "Playing concertos, sonatas and harder orchestra parts",
+  "Pre-professional": "Preparing for conservatory or professional auditions",
+  Professional: "Already playing for a living",
+};
+export const LEVELS = Object.keys(LEVEL_HINTS);
+export const OFTEN = ["Every week", "Every two weeks", "Now and then", "Just one lesson", "Not sure yet"];
 export const TOPICS = ["Orchestral excerpts", "Solo repertoire", "Audition preparation", "Tone and intonation", "Technique", "Reeds"];
+
+/** ["Beginner", "Advanced"] as "Beginner and advanced students". */
+export const studentsAt = (levels: string[]) =>
+  `${[levels.slice(0, -1).join(", "), levels.at(-1)].filter(Boolean).join(" and ").toLowerCase().replace(/^./, (c) => c.toUpperCase())} students`;
 
 export const inPerson = (area: string) => `In person, ${area}`;
 
@@ -21,6 +33,9 @@ export type LessonRequest = {
   format: string;
   times: string;
   zone: string;
+  often: string;
+  city: string;
+  reeds: boolean;
 };
 
 export type RequestState = {
@@ -32,7 +47,7 @@ export type RequestState = {
   email?: { subject: string; text: string };
 };
 
-export const LONGEST = { name: 100, email: 254, goal: 2000, times: 500, zone: 60 };
+export const LONGEST = { name: 100, email: 254, goal: 2000, times: 500, zone: 60, city: 100 };
 
 /** Reads the form. Never trusts the browser's own checks, since anyone can post to the address directly. */
 export function readRequest(form: FormData, ways: string[]): { request: LessonRequest; errors: NonNullable<RequestState["errors"]> } {
@@ -48,6 +63,9 @@ export function readRequest(form: FormData, ways: string[]): { request: LessonRe
     format: line("format"),
     times: text("times"),
     zone: line("zone"),
+    often: OFTEN.find((o) => o === line("often")) ?? "",
+    city: line("city"),
+    reeds: form.get("reeds") === "yes",
   };
   const errors: NonNullable<RequestState["errors"]> = {};
   if (!["adult", "guardian"].includes(request.who)) errors.who = "Choose who the lessons are for.";
@@ -76,7 +94,10 @@ export function writeEmail(r: LessonRequest) {
         `Level: ${r.level}`,
         r.topics.length ? `Interested in: ${r.topics.join(", ")}` : "",
         `Meeting: ${r.format}`,
+        r.often ? `How often: ${r.often}` : "",
+        r.city ? `City: ${r.city}` : "",
         r.zone ? `Time zone: ${r.zone}` : "",
+        r.reeds ? "Reeds: would like to buy reeds from you, if you sell them" : "",
       ].filter(Boolean).join("\n"),
       `What they want to work on:\n${r.goal}`,
       `When they are free:\n${r.times}`,
