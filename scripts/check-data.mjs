@@ -1,5 +1,6 @@
 // Checks data/*.json. Runs before every build, or on its own with: npm run check-data
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
+import { PERIODS } from './repertoire-list.mjs';
 const root = new URL('../data/', import.meta.url), bad = [];
 const read = f => JSON.parse(readFileSync(new URL(f, root), 'utf8'));
 const need = { 'excerpts.json': ['id', 'composer', 'work', 'instrument'], 'repertoire.json': ['id', 'composer', 'title', 'category', 'period'], 'audition-packets.json': ['id', 'organization', 'kind', 'year'], 'teachers.json': ['id', 'name'] };
@@ -13,6 +14,8 @@ for (const [f, keys] of Object.entries(need)) {
   });
   console.log(f, rows.length, 'records');
 }
+// A piece with an unknown era would be left out when the list is sorted by era.
+for (const p of all['repertoire.json']) if (p.period && !PERIODS.includes(p.period)) bad.push(`${p.id}: unknown period ${p.period}`);
 // Start times are whole seconds, and an estimate has to say so, because the site shows it.
 for (const f of ['excerpts.json', 'repertoire.json']) for (const e of all[f]) for (const r of e.recordings || []) for (const site of ['youtube', 'spotify']) {
   const at = r[`${site}Start`], status = r[`${site}StartStatus`];

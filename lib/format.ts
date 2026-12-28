@@ -77,4 +77,7 @@ export const CATEGORIES: Record<string, string> = {
   "english horn": "English horn",
 };
 
+/** The eras of the repertoire list, in order of time. */
+export const PERIODS = ["baroque", "classical", "romantic", "20th century", "contemporary"];
+
 export const firstName = (name: string) => name.split(" ")[0];
