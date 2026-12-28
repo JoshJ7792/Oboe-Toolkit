@@ -3,8 +3,29 @@
     "id": "kyle-cho",
     "name": "Kyle Cho",
     "draft": true,
+    "headline": "Juilliard Oboist",
+    "summary": "Personalized oboe instruction in technique, musicianship, and artistic expression.",
+    "about": [
+      "Kyle Cho is a sophomore and a Kovner Fellowship recipient at the Juilliard School studying oboe performance under Elaine Douvas. Kyle has performed several oboe concertos with various ensembles including the Juilliard Pre-College Symphony, the US Marine Band and the US Army Orchestra. He was a winner with distinction of the 2024 YoungArts Competition. Kyle spent two summers with the NYO-USA, touring South America and Asia in 2024 and 2025."
+    ],
+    "teaching": [
+      "My teaching philosophy centers on musical expression, storytelling, and the development of strong technical foundations. I believe that technical proficiency should serve musical ideas, allowing students to communicate their interpretations and artistic intentions with clarity and individuality.",
+      "My approach emphasizes developing technique through musical exploration, using both solo repertoire and orchestral literature to introduce students to a wide range of musical styles and challenges. I strive to help each student develop a deeper understanding of the music they perform, while building the technical skills necessary to bring their musical ideas to life.",
+      "Reed making and adjustment are also essential components of oboe education. I believe that understanding one’s reed is fundamental to becoming an independent and resourceful oboist, and I incorporate reed-making instruction and troubleshooting into my teaching.",
+      "Ultimately, my goal is to cultivate confident, independent musicians who possess both the technical command and artistic understanding to develop their own musical voices."
+    ],
+    "levels": ["Beginner", "Intermediate", "Advanced", "Pre-professional"],
+    "helpsWith": [
+      "Technique",
+      "musicianship",
+      "solo repertoire",
+      "orchestral literature",
+      "reed making and adjustment"
+    ],
     "online": true,
-    "areas": ["Maryland", "New York City"],
-    "background": ["Studies at The Juilliard School"]
+    "areas": [
+      "New York City"
+    ],
+    "areaNote": "In person near Juilliard"
   }
 ]

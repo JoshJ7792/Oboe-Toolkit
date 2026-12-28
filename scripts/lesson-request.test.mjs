@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { readRequest as read, waysToMeet, writeEmail } from '../lib/lesson-request.ts';
+import { readFileSync } from 'node:fs';
+import { LEVELS, readRequest as read, studentsAt, waysToMeet, writeEmail } from '../lib/lesson-request.ts';
 
 const ways = waysToMeet({ online: true, areas: ['Maryland'] }), readRequest = f => read(f, ways);
 const good = { who: 'adult', name: 'Ada Reed', email: 'ada@example.com', level: 'Professional', goal: 'Brahms\r\nTombeau', format: 'Online', times: 'Evenings', zone: 'America/Chicago' };
@@ -40,4 +41,17 @@ test('offers only the ways this teacher can meet', () => {
   assert.deepEqual(waysToMeet({ areas: ['Maryland'] }), ['In person, Maryland']);
   assert.deepEqual(readRequest(form({ format: 'In person, Maryland' })).errors, {});
   assert.ok(readRequest(form({ format: 'In person, Ohio' })).errors.format);
+});
+
+test('passes on how often, the city and reeds, and only when given', () => {
+  const text = writeEmail(readRequest(form({ often: 'Every week', city: 'Chicago', reeds: 'yes' })).request).text;
+  assert.match(text, /How often: Every week\nCity: Chicago\n/); assert.match(text, /buy reeds/);
+  assert.doesNotMatch(writeEmail(readRequest(form({ often: 'Hourly' })).request).text, /How often|City|reeds/);
+  assert.ok(readRequest(form({ city: 'x'.repeat(101) })).errors.city);
+});
+
+test('every teacher uses the levels the questions offer', () => {
+  for (const t of JSON.parse(readFileSync(new URL('../data/teachers.json', import.meta.url), 'utf8'))) for (const l of t.levels ?? []) assert.ok(LEVELS.includes(l), `${t.id}: ${l}`);
+  assert.equal(studentsAt(['Beginner', 'Intermediate', 'Advanced']), 'Beginner, intermediate and advanced students');
+  assert.equal(studentsAt(['Advanced']), 'Advanced students');
 });

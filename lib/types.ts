@@ -191,17 +191,26 @@ export type Teacher = {
   /** True until the teacher has approved the page. The public site leaves drafts out. */
   draft?: boolean;
   headline?: string;
+  /** One sentence on what the lessons offer. */
+  summary?: string;
   about?: string[];
+  /** How they teach, in their own words. */
+  teaching?: string[];
   /** A path in public/, such as "teachers/kyle-cho.jpg". */
   photo?: string;
   photoAlt?: string;
   background?: string[];
-  levels?: string;
+  /** Which of LEVELS in lib/lesson-request.ts they teach. */
+  levels?: string[];
+  /** Whether students can buy reeds from them. Leave out until they have said. */
+  sellsReeds?: boolean;
   helpsWith?: string[];
   /** Teaches online. */
   online?: boolean;
   /** Where they teach in person, by area only: "Maryland", never an address. */
   areas?: string[];
+  /** More on where in the area, still without an address: "In person near Juilliard". */
+  areaNote?: string;
   availability?: string;
   price?: string;
   firstLesson?: string;

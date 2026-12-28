@@ -1,11 +1,10 @@
 "use client";
 
-import Link from "next/link";
 import { useState } from "react";
 import { unique } from "@/lib/format";
-import { inPerson } from "@/lib/lesson-request";
+import { inPerson, studentsAt } from "@/lib/lesson-request";
 import type { Teacher } from "@/lib/types";
-import { TeacherPhoto } from "./portrait";
+import { TeacherCard } from "./teacher-card";
 
 const ANY = "any", ONLINE = "online", ELSEWHERE = "elsewhere";
 
@@ -37,16 +36,10 @@ export function TeacherFinder({ teachers }: { teachers: Teacher[] }) {
       </p>
       <ul className="teachers">
         {found.map((t) => (
-          <li key={t.id}>
-            <TeacherPhoto teacher={t} sizes="200px" />
-            <div>
-              <h2><Link href={`/lessons/${t.id}${meet && `?meet=${encodeURIComponent(meet)}`}`}>{t.name}</Link></h2>
-              {t.headline && <p>{t.headline}</p>}
-              <p className="soft">{[t.online && "Online", ...(t.areas ?? [])].filter(Boolean).join(", ")}</p>
-              {[t.levels, t.price].filter(Boolean).map((line) => <p key={line} className="soft">{line}</p>)}
-              <span className="more" aria-hidden="true">See profile and ask for a lesson</span>
-            </div>
-          </li>
+          <TeacherCard key={t.id} teacher={t} href={`/lessons/${t.id}${meet && `?meet=${encodeURIComponent(meet)}`}`}>
+            <p className="soft">{[t.online && "Online", ...(t.areas ?? [])].filter(Boolean).join(", ")}</p>
+            {t.levels && <p className="soft">{studentsAt(t.levels)}</p>}
+          </TeacherCard>
         ))}
       </ul>
     </div>

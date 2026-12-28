@@ -1,9 +1,9 @@
-import { Fragment, Suspense } from "react";
+import { Suspense } from "react";
 import { ExternalLink } from "@/components/external-link";
 import { Facts } from "@/components/facts";
 import { PlayButton } from "@/components/play-button";
 import { firstName } from "@/lib/format";
-import { waysToMeet } from "@/lib/lesson-request";
+import { studentsAt, waysToMeet } from "@/lib/lesson-request";
 import type { Teacher } from "@/lib/types";
 import { AskButton } from "./ask-button";
 import { Needed, TeacherPhoto } from "./portrait";
@@ -20,6 +20,7 @@ export function Profile({ teacher: t, open }: { teacher: Teacher; open: boolean 
           {t.draft && <p className="draft-note">Draft. Only a preview shows this page, and its form sends nothing.</p>}
           <h1>{t.name}</h1>
           <p className="by">{t.headline ?? <Needed teacher={t}>a one-line introduction</Needed>}</p>
+          {t.summary && <p>{t.summary}</p>}
           <p className="price">{t.price ?? <Needed teacher={t}>price and lesson length</Needed>}</p>
           {t.firstLesson && <p>{t.firstLesson}</p>}
           {open && <p><AskButton>Ask {name} for a lesson</AskButton></p>}
@@ -31,8 +32,14 @@ export function Profile({ teacher: t, open }: { teacher: Teacher; open: boolean 
           <div className="stackv">
             <div className="block prose">
               <h2>About {name}</h2>
-              {t.about?.map((p) => <p key={p}>{p}</p>) ?? <p><Needed teacher={t}>a short bio and approach to teaching</Needed></p>}
+              {t.about?.map((p) => <p key={p}>{p}</p>) ?? <p><Needed teacher={t}>a short bio</Needed></p>}
             </div>
+            {(t.teaching || t.draft) && (
+              <div className="block prose">
+                <h2>How {name} teaches</h2>
+                {t.teaching?.map((p) => <p key={p}>{p}</p>) ?? <p><Needed teacher={t}>approach to teaching</Needed></p>}
+              </div>
+            )}
             {(t.clipUrl || t.draft) && (
               <div className="block">
                 <h2>Hear {name} play</h2>
@@ -44,11 +51,10 @@ export function Profile({ teacher: t, open }: { teacher: Teacher; open: boolean 
                 ) : <p><Needed teacher={t}>a link to one short recording</Needed></p>}
               </div>
             )}
-            {(t.background || t.draft) && (
+            {t.background && (
               <div className="block">
                 <h2>Training and experience</h2>
-                {t.background && <ul className="points">{t.background.map((b) => <li key={b}>{b}</li>)}</ul>}
-                {t.draft && <p><Needed teacher={t}>the resume, to fill this in</Needed></p>}
+                <ul className="points">{t.background.map((b) => <li key={b}>{b}</li>)}</ul>
               </div>
             )}
           </div>
@@ -56,9 +62,10 @@ export function Profile({ teacher: t, open }: { teacher: Teacher; open: boolean 
             <h2>The lessons</h2>
             <Facts
               rows={[
-                ["Good for", t.levels ?? (t.draft && <Needed teacher={t}>ages and levels</Needed>)],
+                ["Good for", (t.levels && studentsAt(t.levels)) ?? (t.draft && <Needed teacher={t}>ages and levels</Needed>)],
                 ["Covers", t.helpsWith?.join(", ") ?? (t.draft && <Needed teacher={t}>strongest topics</Needed>)],
-                ["Where", <Fragment key="where">{places} <Needed teacher={t}>a yes to these places</Needed></Fragment>],
+                ["Where", [places, t.areaNote].filter(Boolean).join(". ")],
+                ["Reeds", t.sellsReeds ? `${name} sells reeds to students` : t.sellsReeds === undefined && t.draft && <Needed teacher={t}>whether students can buy reeds</Needed>],
                 ["When", t.availability ?? (t.draft && <Needed teacher={t}>days, times and time zone</Needed>)],
               ]}
             />
