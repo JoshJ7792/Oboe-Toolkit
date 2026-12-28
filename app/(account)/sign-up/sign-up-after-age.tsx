@@ -45,7 +45,7 @@ export function SignUpAfterAge() {
   if (answer === "no") {
     return (
       <div className="empty" role="status">
-        <p>We can’t make an account for you right now, and we didn’t send or save your birthday. You can still use the excerpts, scores, audition lists and everything else here without one.</p>
+        <p>We can’t make an account for you right now, and we didn’t send or save your birthday. You can still use the excerpts, scores, audition lists and mock auditions without one.</p>
         <p><Link className="more" href="/excerpts">Go to the excerpts</Link></p>
       </div>
     );

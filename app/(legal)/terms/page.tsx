@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { ExternalLink } from "@/components/external-link";
 import { MIN_AGE } from "@/lib/age";
-import { Contact, LegalPage, legalMetadata, Owner, Part, State } from "../parts";
+import { Contact, LegalPage, legalMetadata, Needed, Owner, Part, State } from "../parts";
 
 export const metadata = legalMetadata("Terms", "The terms for using the Oboe toolkit and asking for lessons through it.");
 
@@ -14,7 +14,7 @@ export default function TermsPage() {
           <Link href="/privacy">privacy page</Link> says how personal details are handled.
         </p>
         <p>
-          The site is free to use for your own practice, study and teaching. Please don’t misuse it, for example by sending
+          You may use the site for your own practice, study and teaching. Most of it is free. Please don’t misuse it, for example by sending
           false lesson requests or trying to break it.
         </p>
       </Part>
@@ -25,6 +25,16 @@ export default function TermsPage() {
           password to yourself. You can delete your account at any time. We may close an account that is used to harm the site or
           other people.
         </p>
+      </Part>
+
+      <Part title="Membership">
+        <ul className="points">
+          <li>Membership is optional. Its price and what it includes are on the <Link href="/membership">membership page</Link>.</li>
+          <li>It renews by itself, at the same price, until you cancel. You can cancel at any time from “Manage account”, then “Billing”, and it lasts until the end of the time you paid for.</li>
+          <li>If the price changes, we tell members by email before it affects them.</li>
+          <li>If you are under 18, a parent or guardian has to agree before you pay.</li>
+          <li>Refunds: <Needed>the refund rule</Needed></li>
+        </ul>
       </Part>
 
       <Part title="Check what matters to you">
