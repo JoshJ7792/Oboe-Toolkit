@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import test from 'node:test';
 import { licenseIn } from '../lib/license.ts';
-import { drawRound, forInstrument, longListFrom, makeLongList, pieceFrom, sheetsFor } from '../lib/mock-audition.ts';
+import { drawRound, forInstrument, longListFrom, makeLongList, pagesFor, pieceFrom, sheetsFor } from '../lib/mock-audition.ts';
 
 const read = f => JSON.parse(readFileSync(new URL(`../data/${f}`, import.meta.url), 'utf8'));
 const excerpts = read('excerpts.json'), lists = read('audition-packets.json').flatMap(a => longListFrom(a, excerpts, new Set()) ?? []);
@@ -76,4 +76,13 @@ test('shows the part before a score, and only pages from one edition', () => {
   const none = sheets('stravinsky-pulcinella-serenata');
   assert.equal(none.pages.length, 0); assert.match(none.link, /^https:/);
   for (const e of excerpts) assert.ok(sheetsFor(e).pages.length || sheetsFor(e).link, e.id);
+});
+
+test('a concerto shows the movement the list asks for', () => {
+  const { title, music } = read('repertoire.json').find(p => p.id === 'mozart-concerto-k314');
+  const shown = detail => pagesFor({ detail }, sheetsFor({ work: title, music })).pages.map(p => p.movement).join();
+  for (const first of ['I, exposition', 'I, mm. 32-97 (exposition)', 'Exposition', 'I', undefined]) assert.equal(shown(first), 'I,I,I', first);
+  assert.equal(shown('II, beginning to m. 50'), 'II');
+  const [tombeau] = excerpts.filter(e => e.id === 'ravel-tombeau-prelude').map(sheetsFor);
+  assert.deepEqual(pagesFor({ detail: 'IV, beginning' }, tombeau), tombeau);
 });

@@ -58,7 +58,10 @@ export const mockLists = auditions
 
 /** Links for solos, pages for excerpts. */
 export const mockMusic: MusicFor = Object.fromEntries([
-  ...pieces.filter((p) => p.scoreUrl).map((p) => [`/repertoire#r-${p.id}`, { name: p.title, pages: [], link: p.scoreUrl }]),
+  ...pieces.filter((p) => p.scoreUrl || p.music).map((p) => {
+    const set = sheetsFor({ work: p.title, music: p.music });
+    return [`/repertoire#r-${p.id}`, { ...set, link: set.link ?? p.scoreUrl }];
+  }),
   ...excerpts.map((e) => [`/excerpts/${e.id}`, sheetsFor(e)]),
 ]);
 

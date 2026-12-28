@@ -40,6 +40,8 @@ export type Music = {
   imageHeight?: number;
   source?: string;
   rights?: string;
+  /** For a solo piece: the movement on this page, such as "II". */
+  movement?: string;
 };
 
 /** One PDF in the score library. */
@@ -125,6 +127,8 @@ export type Piece = {
   unverified?: string[];
   scoreUrl?: string;
   scoreSource?: string;
+  /** Its part, for the mock audition. */
+  music?: Music[];
   recordings?: Recording[];
   sources?: Source[];
 };
