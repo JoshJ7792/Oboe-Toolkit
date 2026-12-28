@@ -1,4 +1,4 @@
-import type { Audition, AuditionPiece, Excerpt, ExcerptSummary } from "./types";
+import type { Audition, AuditionPiece, Excerpt, ExcerptSummary, Music } from "./types";
 
 /** One thing a panel can ask for. */
 export type MockPiece = {
@@ -15,6 +15,17 @@ export type MockPiece = {
   /** How many of the surveyed lists ask for it. */
   weight?: number;
 };
+
+/** The music this site can show for one of its pages, and where to find a part if that isn't enough. */
+export type SheetSet = {
+  name: string;
+  kind?: Music["kind"];
+  source?: string;
+  pages: { src: string; alt: string; width: number; height: number }[];
+  link?: string;
+};
+/** Music by the address of the page it belongs to. */
+export type MusicFor = Record<string, SheetSet>;
 
 export type LongList = { id: string; name: string; kind: string; pieces: MockPiece[] };
 
@@ -70,6 +81,18 @@ export function longListFrom(a: Audition, excerpts: Excerpt[], pieceIds: Set<str
   });
   if (pieces.filter((p) => p.type === "excerpt").length < FEWEST) return undefined;
   return { id: a.id, name: [a.organization, a.position, a.year].filter(Boolean).join(", "), kind: a.kind, pieces };
+}
+
+/** The edition a player would rather read from: their own part, then a full score, then a reduction. */
+export function sheetsFor(e: Excerpt): SheetSet {
+  const all = e.music ?? [];
+  const first = (["part", "score", "reduction"] as const).flatMap((kind) => all.find((m) => m.kind === kind && m.image) ?? [])[0];
+  const pages = first ? all.filter((m) => m.image && m.kind === first.kind && m.source === first.source) : [];
+  const part = all.find((m) => m.kind === "part" && !m.image) ?? all.find((m) => !m.image);
+  return {
+    name: e.name || e.movement || e.work, kind: first?.kind, source: first?.source, link: part?.fileUrl ?? part?.url,
+    pages: pages.map((m) => ({ src: `/${m.image}`, alt: m.imageAlt || m.label, width: m.imageWidth ?? 1900, height: m.imageHeight ?? 2400 })),
+  };
 }
 
 /** One of this site's own excerpts. */
