@@ -1,0 +1,38 @@
+"use client";
+
+import Link from "next/link";
+import { Browse } from "@/components/browse";
+import { ComposerIndex } from "@/components/composer-index";
+import { ScoreFiles } from "@/components/score-files";
+import { matches, together } from "@/lib/format";
+import type { ScoreWork } from "@/lib/types";
+
+export function ScoreLibrary({ works }: { works: ScoreWork[] }) {
+  return (
+    <Browse
+      items={works}
+      search={(w, q) => matches(q, [w.composer, w.title, w.files.map((f) => [f.label, f.edition])])}
+      filters={[
+        {
+          name: "type", label: "Music for", all: "All", buttons: true,
+          options: [{ value: "excerpt", label: "Orchestral excerpts" }, { value: "solo", label: "Solo repertoire" }],
+          test: (w, v) => w.type === v,
+        },
+      ]}
+    >
+      {(found) => (
+        <ComposerIndex heading="h2" items={found}>
+          {(byComposer) => byComposer
+            .toSorted((a, b) => a.title.localeCompare(b.title, "en", { numeric: true }))
+            .map((w) => (
+              <article key={w.id} className="score-work">
+                <h3>{together(w.title)}</h3>
+                <ScoreFiles files={w.files} of={`${w.composer}, ${w.title}`} />
+                <div className="links">{w.links.map((l) => <Link key={l.href} href={l.href}>{l.label}</Link>)}</div>
+              </article>
+            ))}
+        </ComposerIndex>
+      )}
+    </Browse>
+  );
+}

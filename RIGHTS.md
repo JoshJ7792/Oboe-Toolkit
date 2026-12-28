@@ -4,41 +4,71 @@ Checked 2026-12-28. This is a working record, not legal advice. Update it whenev
 
 ## Sheet music shown on the site
 
-All 100 images come from editions first published in 1930 or earlier, which are in the public domain in the United States as of 2026. Most countries outside it count from the deaths of the composer, editor and arranger instead, and those haven't been checked one by one. The composers here all died in 1949 or earlier.
+The build checks that every image has a line about its rights. All 133 except two come from editions first published in 1930 or earlier, or undated ones that look older, which are in the public domain in the United States as of 2026. Most countries outside it count from the deaths of the composer, editor and arranger instead, and those haven't been checked one by one. The composers here all died in 1949 or earlier. The two exceptions are the La scala di seta oboe part, typeset by Rutger Hofman and shared under CC BY 3.0, with the credit beside it.
 
 Dates come from the library catalogs, the printed pages and IMSLP. "About" marks a date that a catalog or IMSLP estimates. Where the scan is of a later reprint, only the original music page is shown, without the reprint's added text.
 
 | Work | Kind | Edition | Images | Source |
 |---|---|---|---|---|
+| Antonín Dvořák, Cello Concerto in B minor | part | N. Simrock, Berlin, 1896 (later reprint) | 1 | [scan](https://imslp.org/wiki/Cello_Concerto,_Op.104_%28Dvo%C5%99%C3%A1k,_Anton%C3%ADn%29) |
 | Antonín Dvořák, Cello Concerto in B minor | score | N. Simrock, Berlin, 1896 (Dover reprint) | 1 | [scan](https://archive.org/details/imslp-concerto-op104-dvok-antonn) |
+| Antonín Dvořák, Symphony No. 9 in E minor | part | N. Simrock, Berlin, 1894 (later reprint) | 1 | [scan](https://imslp.org/wiki/Symphony_No.9,_Op.95_%28Dvo%C5%99%C3%A1k,_Anton%C3%ADn%29) |
 | Antonín Dvořák, Symphony No. 9 in E minor | score | Ernst Eulenburg, Leipzig, 1903 (plate 11892) | 2 | [scan](https://archive.org/details/ausderneuenwelts00dvok) |
+| Camille Saint-Saëns, Bacchanale from Samson et Dalila | part | Durand, Paris, 1877 (Kalmus reprint) | 1 | [scan](https://imslp.org/wiki/Samson_et_Dalila,_Op.47_%28Saint-Sa%C3%ABns,_Camille%29) |
 | Camille Saint-Saëns, Bacchanale from Samson et Dalila | reduction | A. Durand & Fils, Paris, 1892, vocal score | 1 | [scan](https://archive.org/details/samsonetdalilaop00sain) |
+| Claude Debussy, La mer | part | Durand & Fils, Paris, 1909 (later reprint) | 2 | [scan](https://imslp.org/wiki/La_mer_%28Debussy,_Claude%29) |
+| Felix Mendelssohn, Symphony No. 3 in A minor | part | Breitkopf & Härtel, Leipzig, about 1890 (Kalmus reprint) | 1 | [scan](https://imslp.org/wiki/Symphony_No.3,_Op.56_%28Mendelssohn,_Felix%29) |
 | Felix Mendelssohn, Symphony No. 3 in A minor | score | Breitkopf & Härtel, Leipzig, first edition (plate 6823) | 10 | [scan](https://archive.org/details/agn5574.0001.001.umich.edu) |
+| Franz Schubert, Symphony No. 8 in B minor | part | Breitkopf & Härtel, Leipzig, about 1890 (later reprint) | 1 | [scan](https://imslp.org/wiki/Symphony_No.8,_D.759_%28Schubert,_Franz%29) |
 | Franz Schubert, Symphony No. 8 in B minor | score | Breitkopf & Härtel complete edition, 1885, edited by Brahms (Dover reprint) | 2 | [scan](https://archive.org/details/foursymphoniesin0000fran) |
+| Franz Schubert, Symphony No. 9 in C major | part | Breitkopf & Härtel, Leipzig, about 1890 (later reprint) | 1 | [scan](https://imslp.org/wiki/Symphony_No.9,_D.944_%28Schubert,_Franz%29) |
 | Franz Schubert, Symphony No. 9 in C major | score | Breitkopf & Härtel complete edition, 1885, edited by Brahms (Dover reprint) | 2 | [scan](https://archive.org/details/foursymphoniesin0000fran) |
+| Gioachino Rossini, Overture to La scala di seta | part | Typeset by Rutger Hofman | 2 | [scan](https://imslp.org/wiki/La_scala_di_seta_%28Rossini,_Gioacchino%29) |
 | Gioachino Rossini, Overture to La scala di seta | reduction | Sauer & Leidesdorf, Vienna, early 1800s (plate 641), arranged by M. J. Leidesdorf | 2 | [scan](https://archive.org/details/imslp-scala-di-seta-rossini-gioacchino) |
+| Gioachino Rossini, Overture to William Tell | part | Breitkopf & Härtel, Leipzig, 1899 (later reprint) | 1 | [scan](https://imslp.org/wiki/Guillaume_Tell_%28Rossini,_Gioacchino%29) |
 | Gioachino Rossini, Overture to William Tell | reduction | Boosey, London, about 1870, vocal score edited by Sullivan and Pittman | 3 | [scan](https://archive.org/details/guglielmotellwil00ross_0) |
 | Gustav Mahler, Das Lied von der Erde | part | Universal Edition, Vienna, 1912 (Kalmus reprint) | 1 | [scan](https://archive.org/details/imslp-lied-von-der-erde-mahler-gustav) |
+| Hector Berlioz, Roman Carnival Overture | part | Breitkopf & Härtel, Leipzig, about 1910 (later reprint) | 1 | [scan](https://imslp.org/wiki/Le_carnaval_romain,_H_95_%28Berlioz,_Hector%29) |
 | Hector Berlioz, Roman Carnival Overture | score | Ernst Eulenburg, Leipzig, 1929 (plate E.E. 3720) | 3 | [scan](https://archive.org/details/lacarnavalromainop09unse) |
+| Hector Berlioz, Symphonie fantastique | part | Breitkopf & Härtel, Leipzig, 1900 (later reprint) | 2 | [scan](https://imslp.org/wiki/Symphonie_fantastique,_H_48_%28Berlioz,_Hector%29) |
 | Hector Berlioz, Symphonie fantastique | reduction | F. E. C. Leuckart, Leipzig, second edition (plate F.E.C.L. 2893), arranged by Franz Liszt | 1 | [scan](https://archive.org/details/imslp-fantastique-h-48-berlioz-hector) |
 | Johann Sebastian Bach, Cantata No. 82, Ich habe genug | score | Bach-Gesellschaft edition, volume 20, 1872 | 2 | [scan](https://archive.org/details/bach-gesellschaft-ausgabe) |
+| Johannes Brahms, Symphony No. 1 in C minor | part | Breitkopf & Härtel, Leipzig, about 1927 (later reprint) | 2 | [scan](https://imslp.org/wiki/Symphony_No.1,_Op.68_%28Brahms,_Johannes%29) |
 | Johannes Brahms, Symphony No. 1 in C minor | reduction | C. F. Peters, Leipzig, about 1900 (plate 8900), arranged by Brahms | 6 | [scan](https://archive.org/details/imslp-no1-op68-brahms-johannes) |
+| Johannes Brahms, Symphony No. 2 in D major | part | Breitkopf & Härtel, Leipzig, about 1927 (later reprint) | 1 | [scan](https://imslp.org/wiki/Symphony_No.2,_Op.73_%28Brahms,_Johannes%29) |
 | Johannes Brahms, Symphony No. 2 in D major | reduction | C. F. Peters, Leipzig, 1903 (plate 8900), arranged by Brahms | 4 | [scan](https://archive.org/details/imslp-no2-op73-brahms-johannes) |
+| Johannes Brahms, Variations on a Theme by Haydn | part | Breitkopf & Härtel, Leipzig, about 1927 (later reprint) | 1 | [scan](https://imslp.org/wiki/Variations_on_a_Theme_by_Haydn,_Op.56_%28Brahms,_Johannes%29) |
 | Johannes Brahms, Violin Concerto in D major | part | Breitkopf & Härtel, Leipzig, about 1927 (Kalmus reprint) | 1 | [scan](https://imslp.org/wiki/Violin_Concerto,_Op.77_%28Brahms,_Johannes%29) |
 | Johannes Brahms, Violin Concerto in D major | score | N. Simrock, Berlin, 1879 (first edition, plate 8133) | 6 | [scan](https://archive.org/details/concertfrvioline00brah) |
+| Joseph Haydn, Symphony No. 96 in D major | part | Breitkopf & Härtel, Leipzig, undated (Kalmus reprint) | 1 | [scan](https://imslp.org/wiki/Symphony_No.96_in_D_major,_Hob.I:96_%28Haydn,_Joseph%29) |
+| Ludwig van Beethoven, Symphony No. 3 in E-flat major | part | Breitkopf & Härtel, Leipzig, 1863 (later reprint) | 4 | [scan](https://imslp.org/wiki/Symphony_No.3,_Op.55_%28Beethoven,_Ludwig_van%29) |
 | Ludwig van Beethoven, Symphony No. 3 in E-flat major | score | Breitkopf & Härtel, Leipzig, about 1900 (plate B. 3) | 13 | [scan](https://archive.org/details/drittesymphoniee00beet) |
+| Ludwig van Beethoven, Symphony No. 6 in F major | part | Breitkopf & Härtel, Leipzig, 1863 (later reprint) | 1 | [scan](https://imslp.org/wiki/Symphony_No.6,_Op.68_%28Beethoven,_Ludwig_van%29) |
 | Ludwig van Beethoven, Symphony No. 6 in F major | reduction | Breitkopf & Härtel, Leipzig, 1876 (plate V.A. 42), arranged by Selmar Bagge | 2 | [scan](https://archive.org/details/imslp-no6-op68-beethoven-ludwig-van) |
+| Ludwig van Beethoven, Symphony No. 7 in A major | part | Breitkopf & Härtel, Leipzig, about 1864 (later reprint) | 2 | [scan](https://imslp.org/wiki/Symphony_No.7,_Op.92_%28Beethoven,_Ludwig_van%29) |
 | Ludwig van Beethoven, Symphony No. 7 in A major | reduction | Breitkopf & Härtel, Leipzig, 1889 (plate V.A. 42), arranged by Julius Schäffer | 4 | [scan](https://archive.org/details/imslp-no7-op92-beethoven-ludwig-van) |
 | Maurice Ravel, Le tombeau de Couperin | part | Durand, Paris, 1919 (Kalmus reprint) | 3 | [scan](https://imslp.org/wiki/Le_tombeau_de_Couperin,_M.68a_%28Ravel,_Maurice%29) |
 | Maurice Ravel, Le tombeau de Couperin | score | Durand, Paris, 1919 | 8 | [scan](https://archive.org/details/letombeaudecoupe00rave_0) |
 | Nikolai Rimsky-Korsakov, Scheherazade | part | M. P. Belaieff, Leipzig, 1889 (plate 179, Kalmus reprint) | 1 | [scan](https://archive.org/details/imslp-op35-rimsky-korsakov-nikolay) |
 | Nikolai Rimsky-Korsakov, Scheherazade | score | Ernst Eulenburg, Leipzig, about 1920 or earlier (plate 2957) | 2 | [scan](https://archive.org/details/scheherazadenach0035unse) |
+| Pyotr Ilyich Tchaikovsky, Symphony No. 4 in F minor | part | P. Jurgenson, Moscow, 1888 (Kalmus reprint) | 2 | [scan](https://imslp.org/wiki/Symphony_No.4,_Op.36_%28Tchaikovsky,_Pyotr%29) |
+| Richard Strauss, Don Juan | part | Jos. Aibl, Munich, 1890 (later reprint) | 2 | [scan](https://imslp.org/wiki/Don_Juan,_Op.20_%28Strauss,_Richard%29) |
 | Richard Strauss, Don Juan | score | Eulenburg miniature score from the Aibl plates, copyright 1904 (plates 11129 and U.E. 1061) | 15 | [scan](https://archive.org/details/eulenburgskleine0000unse) |
+| Richard Wagner, Tristan und Isolde | part | Breitkopf & Härtel, Leipzig, about 1892 (Kalmus reprint) | 1 | [scan](https://imslp.org/wiki/Tristan_und_Isolde,_WWV_90_%28Wagner,_Richard%29) |
 | Richard Wagner, Tristan und Isolde | score | C. F. Peters, Leipzig, about 1910 (plate 9904) | 1 | [scan](https://archive.org/details/tristanundisolde00wagn_1) |
+| Robert Schumann, Symphony No. 2 in C major | part | Breitkopf & Härtel, Leipzig, about 1890 (later reprint) | 1 | [scan](https://imslp.org/wiki/Symphony_No.2,_Op.61_%28Schumann,_Robert%29) |
 | Robert Schumann, Symphony No. 2 in C major | score | C. F. Peters, Leipzig, edited by Dörffel (plate 7085) | 2 | [scan](https://archive.org/details/agn7849.0001.001.umich.edu) |
+| Wolfgang Amadeus Mozart, Symphony No. 41 in C major | part | Breitkopf & Härtel, Leipzig, undated (Kalmus reprint) | 1 | [scan](https://imslp.org/wiki/Symphony_No.41_in_C_major,_K.551_%28Mozart,_Wolfgang_Amadeus%29) |
 | Wolfgang Amadeus Mozart, Symphony No. 41 in C major | reduction | C. F. Peters, Leipzig, 1920 (plate 10028), arranged by Otto Singer | 2 | [scan](https://archive.org/details/imslp-no41-in-c-major-k551-mozart-wolfgang-amadeus) |
 
 The Don Juan pages print a 1904 copyright and a 1932 renewal, and the Ravel pages a 1919 copyright. United States copyright on works from those years has ended, renewed or not.
+
+## Score library
+
+`data/scores.json` lists the 93 PDFs on `/scores`, each with its edition, IMSLP page and, for modern editions, its license. Each was opened and compared with its IMSLP listing on 2026-12-28. The old editions are in the public domain in the United States. The modern ones are CC BY, CC BY-SA or CC0, and the page names the editor and license. Held back:
+
+- Nine files whose print date isn't confirmed, including a Haydn concerto marked "Copyright 1926/1954".
+- Files that are free only in the United States, or licensed for non-commercial use only.
 
 ## Sheet music the site only links to
 

@@ -29,6 +29,16 @@ Every page is made at build time, so new content appears after the next deploy. 
 
 `node scripts/import-content.mjs <folder>` copies newly gathered content into `data/`.
 
+## Score library
+
+`/scores` lists complete parts and scores, and the same files appear on their excerpt and repertoire pages. `data/scores.json` describes them. The PDFs, about 640 MB, are too big for this repository, so they live in file storage with a public address.
+
+- Set `SCORES_URL` on the host to that address, such as `https://scores.example.com`, then redeploy. Until then, the pages link to IMSLP.
+- To see them on your own computer, put the PDFs in `public/scores/` (Git ignores them) and run `SCORES_URL=/scores npm run dev`.
+- `node scripts/check-scores.mjs <folder or address>` checks that every file is there and complete. Run it after each upload.
+
+A file belongs here only when someone has opened it, its edition is known, and it is in the public domain in the United States or its license allows a site that earns money to host it.
+
 ## Lessons
 
 `/lessons` lists the teachers in `data/teachers.json`, and each has a page with a request form. A teacher with `"draft": true` shows only in `npm run dev`, or in a build made with `SHOW_DRAFTS=1`. A draft's form sends nothing: it shows the email the teacher would get. While every teacher is a draft, the public site has no Lessons link.

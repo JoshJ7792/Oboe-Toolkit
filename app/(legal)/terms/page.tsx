@@ -27,8 +27,8 @@ export default function TermsPage() {
 
       <Part title="Sheet music">
         <p>
-          The scores and parts shown here come from editions that we believe are in the public domain in the United States. Each
-          page names its edition. Other countries have other rules, so check yours before you copy or perform from them. Links to
+          The scores and parts shown here come from editions that we believe are in the public domain in the United States, or from
+          modern ones whose editors share them under the license named beside them. Each page names its edition. Other countries have other rules, so check yours before you copy or perform from them. Links to
           other sites, such as IMSLP, lead to files we don’t control, and some of those are still under copyright in some countries.
         </p>
         <p>

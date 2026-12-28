@@ -7,8 +7,10 @@ import { Page } from "@/components/page";
 import { PracticeButton } from "@/components/practice-button";
 import { PrintedMusic } from "@/components/printed-music";
 import { Recordings } from "@/components/recordings";
+import { ScoreFiles } from "@/components/score-files";
 import { auditionsAskingFor, excerpts } from "@/lib/data";
 import { capitalize, howOften, lastName, placeOf, together, unique } from "@/lib/format";
+import { scoresFor } from "@/lib/scores";
 import { lessonLink } from "@/lib/teachers";
 import type { Audition, Music } from "@/lib/types";
 
@@ -56,7 +58,9 @@ export default async function ExcerptPage({ params }: PageProps<"/excerpts/[id]"
   const images = [...music.filter((m) => m.kind === "part"), ...music.filter((m) => m.kind !== "part")].filter((m) => m.image);
   const editionOf = (m: Music) => [m.kind, m.source, m.url].join(" ");
   const editions = unique(images.map(editionOf)).map((edition) => images.filter((m) => editionOf(m) === edition));
-  const links = music.filter((m) => !m.image);
+  const files = scoresFor(id);
+  // The library already lists its own files.
+  const links = music.filter((m) => !m.image && !files.some((s) => Number(s.imslp) === Number(m.imslp)));
   const KINDS = { part: `${capitalize(e.instrument)} part`, score: "Full score", reduction: "Reduced score" };
   const lesson = lessonLink([`${lastName(e.composer)}, ${e.work}`, e.name || e.movement].filter(Boolean).join(": "));
   const askedBy = auditionsAskingFor(id).toSorted((a, b) => b.year - a.year || a.organization.localeCompare(b.organization, "en"));
@@ -76,7 +80,13 @@ export default async function ExcerptPage({ params }: PageProps<"/excerpts/[id]"
       <section className="band music">
         <h2>Score and part</h2>
         {editions.map((pages, i) => <PrintedMusic key={pages[0].image} preload={i === 0} title={KINDS[pages[0].kind]} pages={pages} />)}
-        {editions.length > 0 && links.length > 0 && <h2>Complete scores and parts</h2>}
+        {files.length > 0 && (
+          <div className="score-work">
+            <h2>Complete scores and parts</h2>
+            <ScoreFiles files={files} of={`${e.composer}, ${e.work}`} />
+          </div>
+        )}
+        {editions.length + files.length > 0 && links.length > 0 && <h2>{files.length ? "More scores and parts" : "Complete scores and parts"}</h2>}
         {links.length > 0 && (
           <ul className="editions">
             {links.map((m, i) => (
@@ -92,7 +102,7 @@ export default async function ExcerptPage({ params }: PageProps<"/excerpts/[id]"
             ))}
           </ul>
         )}
-        {!e.music?.length && <p className="empty">No sheet music linked yet.</p>}
+        {!music.length && !files.length && <p className="empty">No sheet music linked yet.</p>}
       </section>
       <section className="band">
         <div className="detail">

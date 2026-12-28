@@ -8,14 +8,17 @@ import { Facts } from "@/components/facts";
 import { OpenFromAddress } from "@/components/open-from-address";
 import { RandomPlayer } from "@/components/random-player";
 import { Recordings } from "@/components/recordings";
+import { ScoreFiles } from "@/components/score-files";
 import { capitalize, CATEGORIES, matches, together } from "@/lib/format";
 import { onOpenPiece } from "@/lib/open-piece";
 import { scrollToElement } from "@/lib/scroll";
-import type { Piece } from "@/lib/types";
+import type { Piece, ScoreFile } from "@/lib/types";
+
+type PieceWithFiles = Piece & { files: ScoreFile[] };
 
 const trackOf = (p: Piece) => ({ title: `${p.composer}, ${p.title}`, href: `/repertoire#r-${p.id}` });
 
-export function PieceList({ pieces }: { pieces: Piece[] }) {
+export function PieceList({ pieces }: { pieces: PieceWithFiles[] }) {
   const [opened, setOpened] = useState("");
   useEffect(() => onOpenPiece(open), []);
   function open(id: string) {
@@ -64,7 +67,7 @@ const CATEGORY_OF_ONE: Record<string, string> = {
   concerto: "Concerto", sonata: "Sonata", solo: "Solo oboe", "with piano": "With piano", chamber: "Chamber music", "english horn": "English horn",
 };
 
-function PieceEntry({ piece: p, show, onShown }: { piece: Piece; show: boolean; onShown: () => void }) {
+function PieceEntry({ piece: p, show, onShown }: { piece: PieceWithFiles; show: boolean; onShown: () => void }) {
   const entry = useRef<HTMLDetailsElement>(null);
   useEffect(() => {
     if (!show) return;
@@ -94,6 +97,7 @@ function PieceEntry({ piece: p, show, onShown }: { piece: Piece; show: boolean; 
         />
         {!!p.unverified?.length && <p className="soft">Not yet confirmed: {p.unverified.join("; ")}.</p>}
         {!!p.recordings?.length && <Recordings recordings={p.recordings} of={trackOf(p)} />}
+        {p.files.length > 0 && <ScoreFiles files={p.files} of={`${p.composer}, ${p.title}`} />}
         <div className="links">
           <ExternalLink href={p.scoreUrl}>Score{p.scoreSource && ` on ${p.scoreSource}`}</ExternalLink>
           {p.sources?.filter((s) => s.url !== p.scoreUrl).map((s, i) => <ExternalLink key={i} href={s.url}>{s.title}</ExternalLink>)}
