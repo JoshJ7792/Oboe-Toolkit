@@ -4,7 +4,7 @@ A reference site for oboists: orchestral excerpts, solo repertoire, audition lis
 
 ## Run it
 
-You need Node.js 20.9 or later.
+You need Node.js 20.9 or later, or 22.18 or later to run the tests.
 
 ```bash
 npm install
@@ -27,6 +27,18 @@ Then open http://localhost:3000. Before you push, run `npm run lint`, `npm run t
 Every page is made at build time, so new content appears after the next deploy. `npm run build` checks the data first and stops if something is wrong.
 
 `node scripts/import-content.mjs <folder>` copies newly gathered content into `data/`.
+
+## Lessons
+
+`/lessons` lists the teachers in `data/teachers.json`, and each has a page with a request form. A teacher with `"draft": true` shows only in `npm run dev`, or in a build made with `SHOW_DRAFTS=1`. A draft's form sends nothing: it shows the email the teacher would get. While every teacher is a draft, the public site has no Lessons link.
+
+The form emails the teacher through [Resend](https://resend.com), and the reply goes straight to the person who asked. The site doesn't store requests. Set these on the host, never in the repository, then redeploy:
+
+- `RESEND_API_KEY`
+- `LESSONS_FROM`, an address on a domain verified in Resend, such as `Oboe toolkit <lessons@example.com>`
+- `LESSONS_TO_` and the teacher's id in capitals with underscores, such as `LESSONS_TO_KYLE_CHO`: where that teacher's requests go
+
+Until all three are set, a published teacher's page says requests aren't open yet.
 
 ## Add solo repertoire from a list
 

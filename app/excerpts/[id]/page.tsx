@@ -9,6 +9,7 @@ import { PrintedMusic } from "@/components/printed-music";
 import { Recordings } from "@/components/recordings";
 import { auditionsAskingFor, excerpts } from "@/lib/data";
 import { capitalize, howOften, lastName, placeOf, together, unique } from "@/lib/format";
+import { lessonLink } from "@/lib/teachers";
 import type { Music } from "@/lib/types";
 
 export const ensureStatic = "navigation";
@@ -41,6 +42,7 @@ export default async function ExcerptPage({ params }: PageProps<"/excerpts/[id]"
   const editions = unique(images.map(editionOf)).map((edition) => images.filter((m) => editionOf(m) === edition));
   const links = music.filter((m) => !m.image);
   const KINDS = { part: `${capitalize(e.instrument)} part`, score: "Full score", reduction: "Reduced score" };
+  const lesson = lessonLink([`${lastName(e.composer)}, ${e.work}`, e.name || e.movement].filter(Boolean).join(": "));
   const askedBy = auditionsAskingFor(id);
 
   return (
@@ -51,6 +53,7 @@ export default async function ExcerptPage({ params }: PageProps<"/excerpts/[id]"
         <p className="by">{e.composer}</p>
         <p>{placeOf(e)}</p>
         <p><PracticeButton id={id} /></p>
+        {lesson && <p><Link href={lesson}>Work on this with a teacher</Link></p>}
       </section>
       <section className="band music">
         <h2>Score and part</h2>

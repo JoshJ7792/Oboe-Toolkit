@@ -2,7 +2,7 @@
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
 const root = new URL('../data/', import.meta.url), bad = [];
 const read = f => JSON.parse(readFileSync(new URL(f, root), 'utf8'));
-const need = { 'excerpts.json': ['id', 'composer', 'work', 'instrument'], 'repertoire.json': ['id', 'composer', 'title', 'category', 'period'], 'audition-packets.json': ['id', 'organization', 'kind', 'year'] };
+const need = { 'excerpts.json': ['id', 'composer', 'work', 'instrument'], 'repertoire.json': ['id', 'composer', 'title', 'category', 'period'], 'audition-packets.json': ['id', 'organization', 'kind', 'year'], 'teachers.json': ['id', 'name'] };
 const all = {};
 for (const [f, keys] of Object.entries(need)) {
   const rows = all[f] = read(f), ids = new Set();
@@ -30,4 +30,11 @@ for (const e of all['excerpts.json']) for (const m of e.music || []) if (m.image
 const sheet = new URL('../public/sheet/', import.meta.url);
 if (existsSync(sheet)) for (const f of readdirSync(sheet)) if (!cleared.has(`sheet/${f}`)) bad.push(`public/sheet/${f}: no entry with confirmed rights`);
 for (const p of all['audition-packets.json']) for (const r of p.repertoire || []) for (const id of [...(r.excerptIds || []), ...(r.relatedIds || [])]) if (!x.has(id)) bad.push(`${p.id}: unknown excerpt ${id}`);
+// A teacher's page goes public only when it is complete. Contact details never belong in this public repository.
+for (const t of all['teachers.json']) {
+  if (!t.draft) for (const k of ['headline', 'about', 'photo', 'photoAlt', 'levels', 'availability', 'price']) if (!t[k]?.length) bad.push(`${t.id}: needs ${k} before it can stop being a draft`);
+  if (!t.online && !t.areas?.length) bad.push(`${t.id}: needs online or areas`);
+  if (t.photo && !existsSync(new URL('../public/' + t.photo, root))) bad.push(`${t.id}: photo not found ${t.photo}`);
+  if (/[^\s@"]+@[^\s@"]+\.\w|\+?\d[\d\s().-]{8,}\d/.test(JSON.stringify({ ...t, clipUrl: undefined }))) bad.push(`${t.id}: looks like it has an email address or phone number, which must stay out of the repository`);
+}
 if (bad.length) { console.error(bad.join('\n')); process.exit(1); }
