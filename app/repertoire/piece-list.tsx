@@ -86,21 +86,25 @@ function PieceEntry({ piece: p, show, onShown }: { piece: PieceWithFiles; show: 
         </div>
       </summary>
       <div className="open">
-        {p.note && <p>{p.note}</p>}
-        {p.files.length > 0 && <ScoreFiles files={p.files} of={`${p.composer}, ${p.title}`} />}
-        <Facts
-          rows={[
-            ["Composer", [p.composer, p.dates].filter(Boolean).join(", ")],
-            ["For", capitalize(p.forces)],
-            ["Key", p.key],
-            ["Movements", p.movements?.length ? p.movements.map((m, i) => <div key={i}>{m}</div>) : null],
-            ["Length", p.minutes && `About ${p.minutes} minutes`],
-            ["Period", capitalize(p.period)],
-            ["Level", capitalize(p.level)],
-          ]}
-        />
-        {!!p.unverified?.length && <p className="soft">Not yet confirmed: {p.unverified.join("; ")}.</p>}
-        {!!p.recordings?.length && <Recordings recordings={p.recordings} of={trackOf(p)} />}
+        <div className={p.recordings?.length ? "with-recordings" : undefined}>
+          {!!p.recordings?.length && <Recordings recordings={p.recordings} of={trackOf(p)} />}
+          <div className="open-facts">
+            {p.note && <p>{p.note}</p>}
+            {p.files.length > 0 && <ScoreFiles files={p.files} of={`${p.composer}, ${p.title}`} />}
+            <Facts
+              rows={[
+                ["Composer", [p.composer, p.dates].filter(Boolean).join(", ")],
+                ["For", capitalize(p.forces)],
+                ["Key", p.key],
+                ["Movements", p.movements?.length ? p.movements.map((m, i) => <div key={i}>{m}</div>) : null],
+                ["Length", p.minutes && `About ${p.minutes} minutes`],
+                ["Period", capitalize(p.period)],
+                ["Level", capitalize(p.level)],
+              ]}
+            />
+            {!!p.unverified?.length && <p className="soft">Not yet confirmed: {p.unverified.join("; ")}.</p>}
+          </div>
+        </div>
         <div className="links">
           <ExternalLink href={p.scoreUrl}>Score{p.scoreSource && ` on ${p.scoreSource}`}</ExternalLink>
           {p.sources?.filter((s) => s.url !== p.scoreUrl).map((s, i) => <ExternalLink key={i} href={s.url}>{s.title}</ExternalLink>)}

@@ -16,6 +16,14 @@ type Props = {
 
 const SHOWN = 8;
 
+/** Pages that a search for a task, such as "fingering" or "deadline", should find. */
+const PAGES = [
+  { href: "/repair", title: "The Oboe", about: "Fingerings for every note, and the adjustment screws", words: "fingering chart notes flat sharp keys 3d repair adjusting" },
+  { href: "/auditions/mock", title: "Mock audition", about: "Draws a short list and stops you like a real panel", words: "practice round excerpts" },
+  { href: "/scores", title: "Score library", about: "Complete parts and scores", words: "sheet music pdf imslp download" },
+  { href: "/calendar", title: "Deadline calendar", about: "Application deadlines and audition dates", words: "due apply festivals" },
+];
+
 export function HomeSearch({ excerpts, pieces, auditions, children }: Props) {
   const [text, setText] = useState("");
   const results = useRef<HTMLElement>(null);
@@ -23,12 +31,13 @@ export function HomeSearch({ excerpts, pieces, auditions, children }: Props) {
   const found = query
     ? {
         excerpts: excerpts.filter((e) => matches(query, [e.composer, e.work, e.movement, e.name, e.instrument, e.skills])),
+        pages: PAGES.filter((p) => matches(query, [p.title, p.about, p.words])),
         pieces: pieces.filter((p) => matches(query, [p.composer, p.title, p.category])),
         auditions: auditions.filter((a) => matches(query, [a.organization, a.position, a.place, a.year, a.works])),
       }
     : null;
-  const total = found ? found.excerpts.length + found.pieces.length + found.auditions.length : 0;
-  const nothing = found && !found.excerpts.length && !found.pieces.length && !found.auditions.length;
+  const total = found ? found.excerpts.length + found.pieces.length + found.auditions.length + found.pages.length : 0;
+  const nothing = found && !total;
 
   return (
     <>
@@ -57,7 +66,7 @@ export function HomeSearch({ excerpts, pieces, auditions, children }: Props) {
             {found.excerpts.length > 0 && (
               <div>
                 <h2>Excerpts</h2>
-                <ul className="rows">{found.excerpts.slice(0, SHOWN).map((e) => <ExcerptRow key={e.id} excerpt={e} />)}</ul>
+                <ul className="rows">{found.excerpts.map((e) => <ExcerptRow key={e.id} excerpt={e} />)}</ul>
               </div>
             )}
             {found.pieces.length > 0 && (
@@ -73,6 +82,7 @@ export function HomeSearch({ excerpts, pieces, auditions, children }: Props) {
                     </li>
                   ))}
                 </ul>
+                {found.pieces.length > SHOWN && <Link className="more" href={`/repertoire?q=${encodeURIComponent(query)}`}>See all {found.pieces.length} pieces</Link>}
               </div>
             )}
             {found.auditions.length > 0 && (
@@ -86,6 +96,17 @@ export function HomeSearch({ excerpts, pieces, auditions, children }: Props) {
                         <div className="side">{a.year}</div>
                       </Link>
                     </li>
+                  ))}
+                </ul>
+                {found.auditions.length > SHOWN && <Link className="more" href={`/auditions?q=${encodeURIComponent(query)}`}>See all {found.auditions.length} auditions</Link>}
+              </div>
+            )}
+            {found.pages.length > 0 && (
+              <div>
+                <h2>Tools</h2>
+                <ul className="rows">
+                  {found.pages.map((p) => (
+                    <li key={p.href}><Link className="row" href={p.href}><div><h3>{p.title}</h3><div className="soft">{p.about}</div></div></Link></li>
                   ))}
                 </ul>
               </div>

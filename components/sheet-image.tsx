@@ -2,18 +2,28 @@
 
 import Image from "next/image";
 import { useLayoutEffect, useRef, useState } from "react";
+import { flushSync } from "react-dom";
 import { useNowPlaying } from "@/lib/now-playing";
 
-/** A sheet music image that opens larger. Images live in public/sheet/. */
-export function SheetImage({ src, alt, width = 1900, height = 2400, preload }: { src: string; alt: string; width?: number; height?: number; preload?: boolean }) {
+type Sheet = { src: string; alt: string; width?: number; height?: number };
+
+/** One page of sheet music. It opens larger, with the rest of its edition above and below it. Images live in public/sheet/. */
+export function SheetImage({ pages, index, preload }: { pages: Sheet[]; index: number; preload?: boolean }) {
+  const { src, alt, width = 1900, height = 2400 } = pages[index];
   const dialog = useRef<HTMLDialogElement>(null);
   const playing = !!useNowPlaying();
   const [besidePlayer, setBesidePlayer] = useState(false);
+  const [opened, setOpened] = useState(false);
   const open = () => {
-    // A modal dialog would cover the player and stop its buttons working.
-    setBesidePlayer(playing);
+    // The large pages have to be in place before one can be scrolled to.
+    flushSync(() => {
+      setOpened(true);
+      // A modal dialog would cover the player and stop its buttons working.
+      setBesidePlayer(playing);
+    });
     if (playing) dialog.current?.show();
     else dialog.current?.showModal();
+    if (index) dialog.current?.querySelectorAll("img")[index].scrollIntoView({ block: "start", inline: "start", behavior: "instant" });
   };
   // Next.js keeps recent pages in memory, so close the dialog when this one is left.
   useLayoutEffect(() => {
@@ -29,6 +39,7 @@ export function SheetImage({ src, alt, width = 1900, height = 2400, preload }: {
         ref={dialog}
         className={besidePlayer ? "beside-player" : undefined}
         aria-label="Sheet music, enlarged"
+        onClose={() => setOpened(false)}
         onKeyDown={(e) => {
           if (besidePlayer && e.key === "Escape") dialog.current?.close();
         }}
@@ -39,8 +50,12 @@ export function SheetImage({ src, alt, width = 1900, height = 2400, preload }: {
         }}
       >
         <button type="button" className="close-sheet" onClick={() => dialog.current?.close()}>Close</button>
-        {/* eslint-disable-next-line @next/next/no-img-element -- the untouched scan, loaded only when opened */}
-        <div className="scroll"><img src={src} alt={alt} width={width} height={height} loading="lazy" /></div>
+        <div className="scroll">
+          {opened && pages.map((p) => (
+            // eslint-disable-next-line @next/next/no-img-element -- the untouched scans, loaded only when opened
+            <img key={p.src} src={p.src} alt={p.alt} width={p.width ?? 1900} height={p.height ?? 2400} loading="lazy" />
+          ))}
+        </div>
       </dialog>
     </>
   );

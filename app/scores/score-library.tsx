@@ -11,7 +11,7 @@ export function ScoreLibrary({ works }: { works: ScoreWork[] }) {
   return (
     <Browse
       items={works}
-      search={(w, q) => matches(q, [w.composer, w.title, CATEGORIES[w.type], w.files.map((f) => [f.label, f.edition])])}
+      search={(w, q) => matches(q, [w.composer, w.title, CATEGORIES[w.type], w.files.map((f) => [f.kind, f.label, f.edition])])}
       filters={[
         {
           name: "type", label: "Music for", all: "All", buttons: true,
