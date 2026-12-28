@@ -1,0 +1,2 @@
+.compare{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:40px clamp(32px,5vw,72px)}.compare h2{margin-bottom:8px}
+.price{background:var(--tint);display:grid;grid-template-columns:minmax(0,1fr);gap:18px}

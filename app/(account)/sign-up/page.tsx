@@ -13,7 +13,7 @@ export default function SignUpPage() {
   if (!accountsOpen) notFound();
   return (
     <Page>
-      <PageHead title="Create an account">Everything on the site is open without one.</PageHead>
+      <PageHead title="Create an account">Excerpts, scores, audition lists and mock auditions are open without one.</PageHead>
       <section className="band account-page">
         <Suspense><SignUpAfterAge /></Suspense>
       </section>

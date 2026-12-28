@@ -33,6 +33,15 @@ export default function PrivacyPage() {
           account, from the account button at the top of any page: choose “Manage account”, then “Security” to delete it.
         </p>
         <p>
+          If you are a member, Clerk also stores what you save here for us: your own lists, your plan, and your mock rounds with
+          which pieces felt shaky and your notes. You can delete each of these on the audition prep page, and deleting your
+          account deletes them all.
+        </p>
+        <p>
+          Membership is paid through <ExternalLink href="https://stripe.com/privacy">Stripe</ExternalLink>, which gets your card
+          details. We never see your full card number. Clerk and we can see that you paid, when and how much.
+        </p>
+        <p>
           So that the site knows whether you are signed in, every page loads Clerk’s code. Clerk therefore sees the IP address and
           browser of all visitors, whether or not they have an account.
         </p>

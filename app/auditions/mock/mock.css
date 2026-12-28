@@ -4,6 +4,7 @@
 .asked>li::before{content:counter(asked);position:absolute;left:0;top:14px;font:300 30px/1.1 var(--display);color:var(--thread)}
 .mock .side div+div{margin-top:6px}.cut{padding-bottom:20px}.cut h3{color:var(--soft)}
 .check{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;align-items:start;font-weight:600;padding-block:10px;max-width:68ch;cursor:pointer}
+.mock .tools .check{grid-column:1/-1}
 .check input{width:22px;height:22px;margin:2px 0 0;accent-color:var(--thread)}.check .soft{display:block;font-weight:400;font-size:15px}
 
 .stage{width:100%;height:100%;max-height:none;border-radius:0;margin:0;background:var(--stage);color:var(--on-stage);padding:clamp(16px,4vw,48px)}
@@ -24,3 +25,5 @@
   .sheets{display:block;max-width:none}.sheets img{width:auto;max-width:100%;max-height:22cm;margin:8px auto;break-inside:avoid}
 }
 .go-on{flex:none;min-height:clamp(56px,10vh,88px);font-size:22px;background:var(--cane);border-color:var(--cane);color:var(--on-cane)}.stage :focus-visible{outline-color:var(--on-stage)}
+.keep{display:grid;gap:18px;justify-items:start;background:var(--tint);border-radius:6px;padding:20px 22px;margin-block:8px}.keep .field{width:100%;max-width:560px}.keep .choices span{background:var(--bg);padding-block:8px}.keep .choices input:checked+span{background:var(--ink)}
+.keep input:not([type]){width:100%;min-height:48px;padding:8px 14px;border:1px solid color-mix(in srgb,var(--ink) 45%,transparent);border-radius:4px;background:var(--bg)}

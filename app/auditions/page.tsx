@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Page } from "@/components/page";
 import { PageHead } from "@/components/page-head";
+import { accountsOpen } from "@/lib/accounts";
 import { auditionViews } from "@/lib/data";
 import { AuditionList } from "./audition-list";
 
@@ -17,7 +18,8 @@ export default function AuditionsPage() {
     <Page>
       <PageHead title="Audition packets">
         What orchestras and summer festivals have asked oboists to play, year by year. When you know a list,{" "}
-        <Link href="/auditions/mock">try a mock audition</Link>.
+        <Link href="/auditions/mock">try a mock audition</Link>
+        {accountsOpen && <> or <Link href="/auditions/prep">plan your days up to it</Link></>}.
       </PageHead>
       <AuditionList auditions={auditionViews} />
     </Page>
