@@ -20,14 +20,19 @@ a{color:var(--thread);text-decoration-color:color-mix(in srgb,currentColor 35%,t
 
 .top{position:sticky;top:0;z-index:5;view-transition-name:site-top;background:var(--stage);display:flex;align-items:center;justify-content:space-between;column-gap:24px;height:60px;border-bottom:1px solid var(--stage-line)}
 .top a:not(.skip){color:var(--on-stage);text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
-.brand{font-size:23px;white-space:nowrap}.top nav{display:flex;gap:clamp(14px,3vw,34px);font-weight:500}
-.top nav a{position:relative;color:var(--stage-soft)}.top nav a:hover,.top nav a[aria-current]{color:var(--on-stage)}
+.brand{font-size:23px;white-space:nowrap}.top nav{margin-left:auto;display:flex;gap:clamp(14px,3vw,34px);font-weight:500}
+.top nav a{position:relative;white-space:nowrap;color:var(--stage-soft)}.top nav a:hover,.top nav a[aria-current]{color:var(--on-stage)}
 .top nav a::after{content:"";position:absolute;left:0;right:0;bottom:7px;height:2px;background:var(--cane);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
 .top nav a:hover::after,.top nav a[aria-current]::after{transform:none}
+/* The size is set so the menu doesn't move when the picture arrives. */
+.account{flex:none;display:grid;place-items:center;width:44px;height:44px}.account>a:not(.skip){width:44px;justify-content:center;color:var(--stage-soft)}.account>a:hover{color:var(--on-stage)}
+.account svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round}
 .top :focus-visible,.hero :focus-visible,.head :focus-visible{outline-color:var(--cane)}
-@media(max-width:640px){html{background:var(--stage);scroll-padding-top:112px}.top{flex-direction:column;align-items:stretch;height:auto;padding-top:4px}.top nav{justify-content:space-between;gap:8px;font-size:clamp(13px,3.7vw,15px);overflow-x:auto}.top nav a{flex:none;white-space:nowrap}.top a{min-height:40px}.top nav a::after{bottom:4px}
+@media(max-width:920px){html{background:var(--stage);scroll-padding-top:112px}.top{flex-direction:column;align-items:stretch;height:auto;padding-top:4px}.top nav{justify-content:space-between;gap:8px;font-size:clamp(13px,3.7vw,15px);overflow-x:auto}.top nav a{flex:none;white-space:nowrap}.top a{min-height:40px}.top nav a::after{bottom:4px}
 /* Five names fit on one line, so Scores and Lessons go beside the site's name. */
-.top nav :is(.nav-scores,.nav-lessons){position:absolute;top:4px;right:max(16px,4vw)}.top nav:has(.nav-lessons) .nav-scores{right:calc(max(16px,4vw) + 72px)}}
+.top{--beside:max(16px,4vw)}.top:has(.account){--beside:calc(max(16px,4vw) + 48px)}.top nav{margin-left:0}
+.account{position:absolute;top:2px;right:calc(max(16px,4vw) - 8px)}
+.top nav :is(.nav-scores,.nav-lessons){position:absolute;top:4px;right:var(--beside)}.top nav:has(.nav-lessons) .nav-scores{right:calc(var(--beside) + 72px)}}
 
 .hero,.head{background:var(--stage);color:var(--on-stage)}
 .hero{position:relative;padding-bottom:0;padding-top:clamp(36px,6vw,80px);overflow:hidden;isolation:isolate}
@@ -125,7 +130,7 @@ dialog img{min-width:min(1100px,200vw);width:100%;height:auto;margin-top:12px}
 .dock-head{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:start;padding:10px 12px;font-size:14px;line-height:1.4}.dock-head a{color:inherit;font-weight:600;font-size:15px}.dock-head a,.dock-head p{display:block;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}.dock-head p,.dock-note{color:var(--stage-soft)}.dock-head{cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none}.dock-head:active{cursor:grabbing}.dock-buttons{display:flex;gap:4px}.dock-buttons button{display:grid;place-items:center;width:34px;height:34px;min-height:0;padding:0}.dock-buttons svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}.dock-note{padding:8px 12px 10px;font-size:14px;line-height:1.4}
 /* The top corners sit below the menu. */
 .dock.top-left,.dock.top-right{top:76px}.dock.bottom-left,.dock.bottom-right{bottom:16px}.dock.top-left,.dock.bottom-left{left:16px}.dock.top-right,.dock.bottom-right{right:16px}
-@media(max-width:640px){.dock.top-left,.dock.top-right{top:109px}}
+@media(max-width:920px){.dock.top-left,.dock.top-right{top:109px}}
 body:has(.dock:is(.top-left,.top-right)) dialog.beside-player{padding-bottom:14px}
 .dock :focus-visible{outline-color:var(--cane)}
 .player{display:block;width:100%;border:0}.player.youtube{height:200px}.player.spotify{height:152px}.player iframe{display:block;width:100%;height:152px;border:0}

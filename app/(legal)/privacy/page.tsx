@@ -1,4 +1,5 @@
 import { ExternalLink } from "@/components/external-link";
+import { MIN_AGE } from "@/lib/age";
 import { Contact, LegalPage, legalMetadata, Owner, Part } from "../parts";
 
 export const metadata = legalMetadata("Privacy", "What the Oboe toolkit collects, who sees it and how to have it deleted.");
@@ -8,12 +9,33 @@ export default function PrivacyPage() {
     <LegalPage title="Privacy">
       <Part title="The short version">
         <ul className="points">
-          <li>You can use everything except the lesson form without telling us anything about yourself.</li>
+          <li>You can use everything except the lesson form without an account and without telling us who you are.</li>
+          <li>If you make an account, a company called Clerk keeps your sign-in details for us.</li>
           <li>What you write in the lesson form is emailed to the teacher you chose.</li>
-          <li>We have no accounts, no ads and no visitor statistics, and we don’t sell personal details.</li>
+          <li>We have no ads and no visitor statistics, and we don’t sell personal details.</li>
           <li>YouTube and Spotify load only when you play something, and then they follow their own policies.</li>
         </ul>
         <p>The Oboe toolkit is run by <Owner />, called “we” here. Write to <Contact /> about anything on this page.</p>
+      </Part>
+
+      <Part title="When you make an account">
+        <p>
+          Accounts are optional and run by <ExternalLink href="https://clerk.com/legal/privacy">Clerk</ExternalLink>, a company in
+          the United States that handles sign-in for us. It may store details in other countries too. Clerk keeps:
+        </p>
+        <ul className="points">
+          <li><b>What you give it:</b> your email address, a password if you choose one, in a form nobody can read back, and your name or picture if you add them.</li>
+          <li><b>What Google passes on</b> if you sign in that way: your name, email address and picture.</li>
+          <li><b>When you sign in:</b> the time, your IP address, the rough location it suggests, and your browser and device.</li>
+        </ul>
+        <p>
+          We can see these details and use them only to run your account and keep it safe. You can change them, or delete the
+          account, from the account button at the top of any page: choose “Manage account”, then “Security” to delete it.
+        </p>
+        <p>
+          So that the site knows whether you are signed in, every page loads Clerk’s code. Clerk therefore sees the IP address and
+          browser of all visitors, whether or not they have an account.
+        </p>
       </Part>
 
       <Part title="When you ask for a lesson">
@@ -40,19 +62,28 @@ export default function PrivacyPage() {
 
       <Part title="Students under 18">
         <p>
+          You need to be {MIN_AGE} or older to make an account. The sign-up page asks for the month and year you were born, checks
+          them in your browser, and sends us neither. The rest of the site works without an account at any age.
+        </p>
+        <p>
           We ask a parent or guardian to fill in the form for anyone under 18, and the teacher writes to that adult. Please
           leave out the student’s full name, school and address.
         </p>
         <p>
           This site is not aimed at children under 13, and we don’t knowingly collect personal details from them. If you think
-          a child has used the form, write to <Contact /> and we will delete what we have and ask the teacher to do the same.
+          a child has used the form, or that someone under {MIN_AGE} has an account, write to <Contact />. We will delete what we have
+          and ask the teacher to do the same.
         </p>
       </Part>
 
       <Part title="What stays in your browser">
         <p>
           Your practice list, and the size and corner you choose for the player, are saved in your own browser and never sent to
-          us. Clearing this site’s data in your browser removes them. We don’t set cookies ourselves.
+          us. Clearing this site’s data in your browser removes them.
+        </p>
+        <p>
+          Clerk sets cookies that keep you signed in and protect sign-in from bots. They aren’t used for ads or to follow you
+          across other sites.
         </p>
       </Part>
 

@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { ExternalLink } from "@/components/external-link";
+import { MIN_AGE } from "@/lib/age";
 import { Contact, LegalPage, legalMetadata, Owner, Part, State } from "../parts";
 
 export const metadata = legalMetadata("Terms", "The terms for using the Oboe toolkit and asking for lessons through it.");
@@ -15,6 +16,14 @@ export default function TermsPage() {
         <p>
           The site is free to use for your own practice, study and teaching. Please don’t misuse it, for example by sending
           false lesson requests or trying to break it.
+        </p>
+      </Part>
+
+      <Part title="Accounts">
+        <p>
+          You need to be {MIN_AGE} or older to make an account, and to give your real month and year of birth when we ask. Keep your
+          password to yourself. You can delete your account at any time. We may close an account that is used to harm the site or
+          other people.
         </p>
       </Part>
 

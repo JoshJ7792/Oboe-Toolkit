@@ -53,6 +53,29 @@ Until all three are set, and the privacy page and terms are public, a published 
 
 Each visitor can send 3 requests an hour, and each teacher gets at most 20 an hour (`lib/request-limit.ts`). The counts are kept in the server's memory, so they are looser on a host that runs several copies of the site. Before the form opens, also add a rate limit rule for `POST` requests to `/lessons/` in the host's firewall. If the host isn't Vercel, check that it sets `x-real-ip` or `x-forwarded-for` itself, or a visitor can fake an address.
 
+## Accounts
+
+People can sign in through [Clerk](https://clerk.com). Without Clerk's keys the site works as before, with no sign-in button and nothing loaded from Clerk.
+
+To try it on your computer, make a test app. It needs no Clerk account:
+
+1. In an empty folder outside this repository, run `npx clerk@latest init --accountless --starter --framework next --name oboe-test`.
+2. Copy `NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY` and `CLERK_SECRET_KEY` from the new project's `.env.local` into an `.env.local` file here. Git ignores that file. The secret key must never be committed.
+3. Run `npm run dev`. To sign up without a real mailbox, use an address such as `me+clerk_test@example.com` and the code `424242`.
+
+Running `clerk init` in this repository would overwrite our own set-up, which is why it goes in another folder.
+
+- `lib/accounts.ts` decides whether accounts are open. They need the keys, and like the lesson form they wait until the privacy page and terms are public.
+- `lib/age.ts` holds the lowest age, 16. [Clerk's terms](https://clerk.com/legal/standard-terms) don't allow details of anyone younger without proof that a parent agreed. The sign-up page asks for a month and year of birth and saves neither. The sign-in page can't create accounts, so it doesn't skip the question.
+- `proxy.ts` lets server code ask who is signed in. It doesn't protect any page by itself.
+
+Before real people sign up:
+
+1. Host the site on a domain you own. Clerk's live keys [need one](https://clerk.com/docs/guides/development/deployment/production).
+2. Make a Clerk account, claim or create the app there, and set its live keys on the host. For "Continue with Google", add Google credentials of your own.
+3. In Clerk's dashboard, turn on [consent to the terms and privacy page](https://clerk.com/docs/guides/secure/legal-compliance), and keep "Allow users to delete their accounts" on.
+4. Clerk also hosts its own sign-up page, which doesn't ask for an age. Point its sign-up path to ours in the dashboard's Paths settings.
+
 ## Privacy page and terms
 
 `/privacy` and `/terms` are drafts, so only `npm run dev` or a build made with `SHOW_DRAFTS=1` shows them. YouTube and Spotify both require them of a site that uses their players, so finish them before the site goes public:

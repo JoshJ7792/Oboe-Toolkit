@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { AccountButton } from "./account-button";
 
 const SECTIONS = [
   ["/excerpts", "Excerpts"],
@@ -15,8 +16,8 @@ const SECTIONS = [
 /** On phones these sit beside the site's name, because the row below holds five. */
 const MOVED: Record<string, string> = { "/scores": "nav-scores", "/lessons": "nav-lessons" };
 
-/** `lessons` is false until there is a teacher to show. */
-export function SiteNav({ lessons }: { lessons: boolean }) {
+/** `lessons` is false until there is a teacher to show, and `accounts` until people can sign in. */
+export function SiteNav({ lessons, accounts }: { lessons: boolean; accounts: boolean }) {
   const pathname = usePathname();
   return (
     <header className="top">
@@ -39,6 +40,7 @@ export function SiteNav({ lessons }: { lessons: boolean }) {
           </Link>
         ))}
       </nav>
+      {accounts && <AccountButton />}
     </header>
   );
 }
