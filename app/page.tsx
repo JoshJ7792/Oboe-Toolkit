@@ -26,7 +26,10 @@ export default function Home() {
         <div>
           <h2>Excerpts to know first</h2>
           <ul className="rows">{excerptSummaries.toSorted(byImportance).slice(0, 6).map((e) => <ExcerptRow key={e.id} excerpt={e} />)}</ul>
-          <Link className="more" href="/excerpts">See all excerpts</Link>
+          <div className="links">
+            <Link href="/excerpts">See all excerpts</Link>
+            <Link href="/auditions/mock">Run a mock audition</Link>
+          </div>
         </div>
         <div>
           <UpcomingDeadlines
