@@ -11,7 +11,12 @@ import { useNow } from "@/lib/use-now";
 import type { AuditionView } from "@/lib/types";
 import { PracticeAll } from "./practice-all";
 
+const byName = (a: AuditionView, b: AuditionView) => a.organization.localeCompare(b.organization, "en");
+
 export function AuditionList({ auditions }: { auditions: AuditionView[] }) {
+  const now = useNow();
+  // Until the visitor's clock is known, every audition with a deadline counts, so few entries move once it is.
+  const open = (a: AuditionView) => (now ? isOpen(a, now) : !!a.deadline);
   const years = unique(auditions.map((a) => a.year)).sort((a, b) => b - a);
   return (
     <Browse
@@ -30,20 +35,23 @@ export function AuditionList({ auditions }: { auditions: AuditionView[] }) {
         },
       ]}
     >
-      {(found) => (
-        <>
-          {years.filter((y) => found.some((a) => a.year === y)).map((y) => (
-            <div className="group" key={y}>
-              <h2>{y}</h2>
-              {found
-                .filter((a) => a.year === y)
-                .sort((a, b) => a.organization.localeCompare(b.organization, "en"))
-                .map((a) => <AuditionEntry key={a.id} audition={a} />)}
-            </div>
-          ))}
-          <OpenFromAddress />
-        </>
-      )}
+      {(found) => {
+        const groups = [
+          { title: "Open for applications", list: found.filter(open).sort((a, b) => a.deadline!.localeCompare(b.deadline!) || byName(a, b)) },
+          ...years.map((y) => ({ title: String(y), list: found.filter((a) => a.year === y && !open(a)).sort(byName) })),
+        ];
+        return (
+          <>
+            {groups.filter((g) => g.list.length).map((g) => (
+              <div className="group" key={g.title}>
+                <h2>{g.title}</h2>
+                {g.list.map((a) => <AuditionEntry key={a.id} audition={a} />)}
+              </div>
+            ))}
+            <OpenFromAddress />
+          </>
+        );
+      }}
     </Browse>
   );
 }
