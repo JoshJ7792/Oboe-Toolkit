@@ -26,8 +26,8 @@ a{color:var(--thread);text-decoration-color:color-mix(in srgb,currentColor 35%,t
 .top nav a:hover::after,.top nav a[aria-current]::after{transform:none}
 .top :focus-visible,.hero :focus-visible,.head :focus-visible{outline-color:var(--cane)}
 @media(max-width:640px){html{background:var(--stage);scroll-padding-top:112px}.top{flex-direction:column;align-items:stretch;height:auto;padding-top:4px}.top nav{justify-content:space-between;gap:8px;font-size:clamp(13px,3.7vw,15px);overflow-x:auto}.top nav a{flex:none;white-space:nowrap}.top a{min-height:40px}.top nav a::after{bottom:4px}
-/* Six names don't fit on one line, so Lessons goes beside the site's name. */
-.top nav .nav-lessons{position:absolute;top:4px;right:max(16px,4vw)}}
+/* Five names fit on one line, so Scores and Lessons go beside the site's name. */
+.top nav :is(.nav-scores,.nav-lessons){position:absolute;top:4px;right:max(16px,4vw)}.top nav:has(.nav-lessons) .nav-scores{right:calc(max(16px,4vw) + 72px)}}
 
 .hero,.head{background:var(--stage);color:var(--on-stage)}
 .hero{position:relative;padding-bottom:0;padding-top:clamp(36px,6vw,80px);overflow:hidden;isolation:isolate}
@@ -141,6 +141,11 @@ body:has(.dock) footer{padding-bottom:330px}
 .head .by{font:400 25px var(--display);color:var(--cane)}.music{padding-bottom:0}.music>h2{margin-bottom:18px}.music>figure+h2{margin-top:44px}
 .editions{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px}
 .editions li{background:var(--tint);border-radius:6px;padding:18px 20px;display:flex;flex-direction:column;gap:4px}.editions .links{margin-top:auto}
+
+/* The score library */
+.score-work+.score-work{margin-top:34px}.score-work>h2{margin-bottom:12px}.music .score-work{margin-bottom:44px}
+.score-files li{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0 28px;padding:10px 0;border-bottom:1px solid var(--line)}.score-files li>div:first-child{flex:1 1 300px}.score-files b{font-weight:600}.score-files .soft{font-size:15px}
+.score-work>h3+.score-files{margin-top:4px}
 
 /* Motion. Pages cross-fade, and the hero settles in once. */
 @keyframes rise{from{opacity:0;transform:translateY(14px)}}@keyframes fade-out{to{opacity:0}}@keyframes slide-in{from{opacity:0;transform:translateX(-40px)}}

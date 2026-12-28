@@ -1,0 +1,1237 @@
+[
+ {
+  "imslp": "107060",
+  "file": "brahms-violin-concerto-full-score.pdf",
+  "kind": "score",
+  "label": "Full score",
+  "for": [
+   "brahms-violin-concerto-adagio"
+  ],
+  "edition": "N. Simrock, 1879",
+  "url": "https://imslp.org/wiki/Violin_Concerto,_Op.77_(Brahms,_Johannes)",
+  "pages": 207,
+  "bytes": 22123264
+ },
+ {
+  "imslp": "43064",
+  "file": "brahms-violin-concerto-oboe-1-and-2.pdf",
+  "kind": "part",
+  "label": "Oboe 1 and 2",
+  "for": [
+   "brahms-violin-concerto-adagio"
+  ],
+  "edition": "Breitkopf & Härtel, about 1927",
+  "url": "https://imslp.org/wiki/Violin_Concerto,_Op.77_(Brahms,_Johannes)",
+  "pages": 10,
+  "bytes": 583695
+ },
+ {
+  "imslp": "231725",
+  "file": "ravel-le-tombeau-de-couperin-full-score.pdf",
+  "kind": "score",
+  "label": "Full score",
+  "for": [
+   "ravel-tombeau-prelude",
+   "ravel-tombeau-menuet"
+  ],
+  "edition": "Durand & Fils, 1919",
+  "url": "https://imslp.org/wiki/Le_tombeau_de_Couperin,_M.68a_(Ravel,_Maurice)",
+  "pages": 58,
+  "bytes": 8265867
+ },
+ {
+  "imslp": "48031",
+  "file": "ravel-le-tombeau-de-couperin-oboe-and-english-horn.pdf",
+  "kind": "part",
+  "label": "Oboe and English horn",
+  "for": [
+   "ravel-tombeau-prelude",
+   "ravel-tombeau-menuet"
+  ],
+  "edition": "Durand & Cie., 1919",
+  "url": "https://imslp.org/wiki/Le_tombeau_de_Couperin,_M.68a_(Ravel,_Maurice)",
+  "pages": 12,
+  "bytes": 1220302
+ },
+ {
+  "imslp": "50258",
+  "file": "rossini-la-scala-di-seta-overture-oboe-1.pdf",
+  "kind": "part",
+  "label": "Oboe 1",
+  "for": [
+   "rossini-scala-di-seta-andantino",
+   "rossini-scala-di-seta-allegro"
+  ],
+  "edition": "modern edition by Rutger Hofman",
+  "license": "https://creativecommons.org/licenses/by/3.0/",
+  "url": "https://imslp.org/wiki/La_scala_di_seta_(Rossini,_Gioacchino)",
+  "pages": 3,
+  "bytes": 612569
+ },
+ {
+  "imslp": "978926",
+  "file": "beethoven-symphony-3-full-score.pdf",
+  "kind": "score",
+  "label": "Full score",
+  "for": [
+   "beethoven-3-funeral-march",
+   "beethoven-3-scherzo",
+   "beethoven-3-finale"
+  ],
+  "edition": "Beethoven complete works, Breitkopf & Härtel, 1862",
+  "url": "https://imslp.org/wiki/Symphony_No.3,_Op.55_(Beethoven,_Ludwig_van)",
+  "pages": 94,
+  "bytes": 12377900
+ },
+ {
+  "imslp": "35366",
+  "file": "beethoven-symphony-3-oboe-1-and-2.pdf",
+  "kind": "part",
+  "label": "Oboe 1 and 2",
+  "for": [
+   "beethoven-3-funeral-march",
+   "beethoven-3-scherzo",
+   "beethoven-3-finale"
+  ],
+  "edition": "Breitkopf & Härtel, 1863",
+  "url": "https://imslp.org/wiki/Symphony_No.3,_Op.55_(Beethoven,_Ludwig_van)",
+  "pages": 15,
+  "bytes": 1319009
+ },
+ {
+  "imslp": "312394",
+  "file": "beethoven-symphony-6-full-score.pdf",
+  "kind": "score",
+  "label": "Full score",
+  "for": [
+   "beethoven-6-scherzo"
+  ],
+  "edition": "Beethoven complete works, Breitkopf & Härtel, 1863",
+  "url": "https://imslp.org/wiki/Symphony_No.6,_Op.68_(Beethoven,_Ludwig_van)",
+  "pages": 86,
+  "bytes": 15023272
+ },
+ {
+  "imslp": "36598",
+  "file": "beethoven-symphony-6-oboe-1-and-2.pdf",
+  "kind": "part",
+  "label": "Oboe 1 and 2",
+  "for": [
+   "beethoven-6-scherzo"
+  ],
+  "edition": "Breitkopf & Härtel, 1863",
+  "url": "https://imslp.org/wiki/Symphony_No.6,_Op.68_(Beethoven,_Ludwig_van)",
+  "pages": 11,
+  "bytes": 1028850
+ },
+ {
+  "imslp": "312601",
+  "file": "beethoven-symphony-7-full-score.pdf",
+  "kind": "score",
+  "label": "Full score",
+  "for": [
+   "beethoven-7-first-movement"
+  ],
+  "edition": "Beethoven complete works, Breitkopf & Härtel, 1863",
+  "url": "https://imslp.org/wiki/Symphony_No.7,_Op.92_(Beethoven,_Ludwig_van)",
+  "pages": 92,
+  "bytes": 17606581
+ },
+ {
+  "imslp": "36607",
+  "file": "beethoven-symphony-7-oboe-1-and-2.pdf",
+  "kind": "part",
+  "label": "Oboe 1 and 2",
+  "for": [
+   "beethoven-7-first-movement"
+  ],
+  "edition": "Breitkopf & Härtel, about 1864",
+  "url": "https://imslp.org/wiki/Symphony_No.7,_Op.92_(Beethoven,_Ludwig_van)",
+  "pages": 18,
+  "bytes": 1908885
+ },
+ {
+  "imslp": "724021",
+  "file": "tchaikovsky-symphony-4-oboe-1.pdf",
+  "kind": "part",
+  "label": "Oboe 1",
+  "for": [
+   "tchaikovsky-4-andantino",
+   "tchaikovsky-4-scherzo"
+  ],
+  "edition": "P. Jurgenson, 1888",
+  "url": "https://imslp.org/wiki/Symphony_No.4,_Op.36_(Tchaikovsky,_Pyotr)",
+  "pages": 12,
+  "bytes": 1319359
+ },
+ {
+  "imslp": "983342",
+  "file": "mendelssohn-symphony-3-full-score.pdf",
+  "kind": "score",
+  "label": "Full score",
+  "for": [
+   "mendelssohn-3-scherzo"
+  ],
+  "edition": "Mendelssohn complete works, Breitkopf & Härtel, 1877",
+  "url": "https://imslp.org/wiki/Symphony_No.3,_Op.56_(Mendelssohn,_Felix)",
+  "pages": 78,
+  "bytes": 10012567
+ },
+ {
+  "imslp": "35393",
+  "file": "mendelssohn-symphony-3-oboe-1-and-2.pdf",
+  "kind": "part",
+  "label": "Oboe 1 and 2",
+  "for": [
+   "mendelssohn-3-scherzo"
+  ],
+  "edition": "Breitkopf & Härtel, about 1890",
+  "url": "https://imslp.org/wiki/Symphony_No.3,_Op.56_(Mendelssohn,_Felix)",
+  "pages": 15,
+  "bytes": 1431802
+ },
+ {
+  "imslp": "18774",
+  "file": "strauss-don-juan-full-score.pdf",
+  "kind": "score",
+  "label": "Full score",
+  "for": [
+   "strauss-don-juan-opening",
+   "strauss-don-juan-solo"
+  ],
+  "edition": "Jos. Aibl Verlag, 1890",
+  "url": "https://imslp.org/wiki/Don_Juan,_Op.20_(Strauss,_Richard)",
+  "pages": 96,
+  "bytes": 10557085
+ },
+ {
+  "imslp": "962189",
+  "file": "strauss-don-juan-oboe-1.pdf",
+  "kind": "part",
+  "label": "Oboe 1",
+  "for": [
+   "strauss-don-juan-opening",
+   "strauss-don-juan-solo"
+  ],
+  "edition": "Jos. Aibl Verlag, 1890",
+  "url": "https://imslp.org/wiki/Don_Juan,_Op.20_(Strauss,_Richard)",
+  "pages": 5,
+  "bytes": 2055732
+ },
+ {
+  "imslp": "15420",
+  "file": "debussy-la-mer-full-score.pdf",
+  "kind": "score",
+  "label": "Full score",
+  "for": [
+   "debussy-la-mer-jeux-de-vagues"
+  ],
+  "edition": "Durand & Fils, 1909",
+  "url": "https://imslp.org/wiki/La_mer_(Debussy,_Claude)",
+  "pages": 137,
+  "bytes": 8756111
+ },
+ {
+  "imslp": "970652",
+  "file": "debussy-la-mer-oboe-1-and-2.pdf",
+  "kind": "part",
+  "label": "Oboe 1 and 2",
+  "for": [
+   "debussy-la-mer-jeux-de-vagues"
+  ],
+  "edition": "Durand & Fils, 1909",
+  "url": "https://imslp.org/wiki/La_mer_(Debussy,_Claude)",
+  "pages": 13,
+  "bytes": 892941
+ },
+ {
+  "imslp": "924692",
+  "file": "rimsky-korsakov-scheherazade-full-score.pdf",
+  "kind": "score",
+  "label": "Full score",
+  "for": [
+   "rimsky-korsakov-scheherazade-kalendar-prince"
+  ],
+  "edition": "M.P. Belaieff, 1889",
+  "url": "https://imslp.org/wiki/Scheherazade,_Op.35_(Rimsky-Korsakov,_Nikolay)",
+  "pages": 227,
+  "bytes": 21080358
+ },
+ {
+  "imslp": "40969",
+  "file": "rimsky-korsakov-scheherazade-oboe-1-and-2.pdf",
+  "kind": "part",
+  "label": "Oboe 1 and 2",
+  "for": [
+   "rimsky-korsakov-scheherazade-kalendar-prince"
+  ],
+  "edition": "M.P. Belaieff, 1889",
+  "url": "https://imslp.org/wiki/Scheherazade,_Op.35_(Rimsky-Korsakov,_Nikolay)",
+  "pages": 23,
+  "bytes": 2202811
+ },
+ {
+  "imslp": "874155",
+  "file": "saint-saens-bacchanale-full-score.pdf",
+  "kind": "score",
+  "label": "Full score",
+  "for": [
+   "saint-saens-bacchanale"
+  ],
+  "edition": "Durand & Cie., about 1929",
+  "url": "https://imslp.org/wiki/Samson_et_Dalila,_Op.47_(Saint-Sa%C3%ABns,_Camille)",
+  "pages": 46,
+  "bytes": 7494187
+ },
+ {
+  "imslp": "561815",
+  "file": "saint-saens-bacchanale-oboe-1-and-2.pdf",
+  "kind": "part",
+  "label": "Oboe 1 and 2",
+  "for": [
+   "saint-saens-bacchanale"
+  ],
+  "edition": "Durand, 1877",
+  "url": "https://imslp.org/wiki/Samson_et_Dalila,_Op.47_(Saint-Sa%C3%ABns,_Camille)",
+  "pages": 6,
+  "bytes": 9006899
+ },
+ {
+  "imslp": "1238",
+  "file": "bach-cantata-82-full-score.pdf",
+  "kind": "score",
+  "label": "Full score",
+  "for": [
+   "bach-ich-habe-genug"
+  ],
+  "edition": "Bach-Gesellschaft edition, 1872",
+  "url": "https://imslp.org/wiki/Ich_habe_genug,_BWV_82_(Bach,_Johann_Sebastian)",
+  "pages": 26,
+  "bytes": 1676734
+ },
+ {
+  "imslp": "23098",
+  "file": "brahms-symphony-1-full-score.pdf",
+  "kind": "score",
+  "label": "Full score",
+  "for": [
+   "brahms-1-andante",
+   "brahms-1-introduction"
+  ],
+  "edition": "N. Simrock, 1877",
+  "url": "https://imslp.org/wiki/Symphony_No.1,_Op.68_(Brahms,_Johannes)",
+  "pages": 101,
+  "bytes": 22028731
+ },
+ {
+  "imslp": "967105",
+  "file": "brahms-symphony-1-oboe-1.pdf",
+  "kind": "part",
+  "label": "Oboe 1",
+  "for": [
+   "brahms-1-andante",
+   "brahms-1-introduction"
+  ],
+  "edition": "Breitkopf & Härtel, about 1927",
+  "url": "https://imslp.org/wiki/Symphony_No.1,_Op.68_(Brahms,_Johannes)",
+  "pages": 10,
+  "bytes": 574013
+ },
+ {
+  "imslp": "23103",
+  "file": "brahms-symphony-2-full-score.pdf",
+  "kind": "score",
+  "label": "Full score",
+  "for": [
+   "brahms-2-allegretto"
+  ],
+  "edition": "N. Simrock, 1878",
+  "url": "https://imslp.org/wiki/Symphony_No.2,_Op.73_(Brahms,_Johannes)",
+  "pages": 73,
+  "bytes": 17914509
+ },
+ {
+  "imslp": "37959",
+  "file": "brahms-symphony-2-oboe-1-and-2.pdf",
+  "kind": "part",
+  "label": "Oboe 1 and 2",
+  "for": [
+   "brahms-2-allegretto"
+  ],
+  "edition": "Breitkopf & Härtel, about 1927",
+  "url": "https://imslp.org/wiki/Symphony_No.2,_Op.73_(Brahms,_Johannes)",
+  "pages": 16,
+  "bytes": 1027276
+ },
+ {
+  "imslp": "23074",
+  "file": "brahms-haydn-variations-full-score.pdf",
+  "kind": "score",
+  "label": "Full score",
+  "for": [
+   "brahms-haydn-variations-theme"
+  ],
+  "edition": "N. Simrock, 1874",
+  "url": "https://imslp.org/wiki/Variations_on_a_Theme_by_Haydn,_Op.56_(Brahms,_Johannes)",
+  "pages": 85,
+  "bytes": 22046163
+ },
+ {
+  "imslp": "44922",
+  "file": "brahms-haydn-variations-oboe-1-and-2.pdf",
+  "kind": "part",
+  "label": "Oboe 1 and 2",
+  "for": [
+   "brahms-haydn-variations-theme"
+  ],
+  "edition": "Breitkopf & Härtel, about 1927",
+  "url": "https://imslp.org/wiki/Variations_on_a_Theme_by_Haydn,_Op.56_(Brahms,_Johannes)",
+  "pages": 7,
+  "bytes": 641035
+ },
+ {
+  "imslp": "52208",
+  "file": "haydn-symphony-96-oboe-1-and-2.pdf",
+  "kind": "part",
+  "label": "Oboe 1 and 2",
+  "for": [
+   "haydn-96-trio"
+  ],
+  "edition": "Breitkopf & Härtel, undated",
+  "url": "https://imslp.org/wiki/Symphony_No.96_in_D_major,_Hob.I:96_(Haydn,_Joseph)",
+  "pages": 7,
+  "bytes": 819500
+ },
+ {
+  "imslp": "100325",
+  "file": "mozart-symphony-41-full-score.pdf",
+  "kind": "score",
+  "label": "Full score",
+  "for": [
+   "mozart-41-finale"
+  ],
+  "edition": "Mozart complete works, Breitkopf & Härtel, 1880",
+  "url": "https://imslp.org/wiki/Symphony_No.41_in_C_major,_K.551_(Mozart,_Wolfgang_Amadeus)",
+  "pages": 56,
+  "bytes": 5990597
+ },
+ {
+  "imslp": "51181",
+  "file": "mozart-symphony-41-oboe-1-and-2.pdf",
+  "kind": "part",
+  "label": "Oboe 1 and 2",
+  "for": [
+   "mozart-41-finale"
+  ],
+  "edition": "Breitkopf & Härtel, undated",
+  "url": "https://imslp.org/wiki/Symphony_No.41_in_C_major,_K.551_(Mozart,_Wolfgang_Amadeus)",
+  "pages": 10,
+  "bytes": 1001180
+ },
+ {
+  "imslp": "73284",
+  "file": "schubert-symphony-8-full-score.pdf",
+  "kind": "score",
+  "label": "Full score",
+  "for": [
+   "schubert-8-andante"
+  ],
+  "edition": "Schubert complete works, Breitkopf & Härtel, 1885",
+  "url": "https://imslp.org/wiki/Symphony_No.8,_D.759_(Schubert,_Franz)",
+  "pages": 32,
+  "bytes": 10117554
+ },
+ {
+  "imslp": "36143",
+  "file": "schubert-symphony-8-oboe-1-and-2.pdf",
+  "kind": "part",
+  "label": "Oboe 1 and 2",
+  "for": [
+   "schubert-8-andante"
+  ],
+  "edition": "Breitkopf & Härtel, about 1890",
+  "url": "https://imslp.org/wiki/Symphony_No.8,_D.759_(Schubert,_Franz)",
+  "pages": 6,
+  "bytes": 561767
+ },
+ {
+  "imslp": "24719",
+  "file": "schubert-symphony-9-full-score.pdf",
+  "kind": "score",
+  "label": "Full score",
+  "for": [
+   "schubert-9-andante"
+  ],
+  "edition": "Schubert complete works, Breitkopf & Härtel, 1885",
+  "url": "https://imslp.org/wiki/Symphony_No.9,_D.944_(Schubert,_Franz)",
+  "pages": 122,
+  "bytes": 17903347
+ },
+ {
+  "imslp": "36132",
+  "file": "schubert-symphony-9-oboe-1-and-2.pdf",
+  "kind": "part",
+  "label": "Oboe 1 and 2",
+  "for": [
+   "schubert-9-andante"
+  ],
+  "edition": "Breitkopf & Härtel, about 1890",
+  "url": "https://imslp.org/wiki/Symphony_No.9,_D.944_(Schubert,_Franz)",
+  "pages": 23,
+  "bytes": 2162398
+ },
+ {
+  "imslp": "981379",
+  "file": "schumann-symphony-2-full-score.pdf",
+  "kind": "score",
+  "label": "Full score",
+  "for": [
+   "schumann-2-adagio"
+  ],
+  "edition": "Schumann complete works, Breitkopf & Härtel, 1887",
+  "url": "https://imslp.org/wiki/Symphony_No.2,_Op.61_(Schumann,_Robert)",
+  "pages": 134,
+  "bytes": 10374252
+ },
+ {
+  "imslp": "39195",
+  "file": "schumann-symphony-2-oboe-1-and-2.pdf",
+  "kind": "part",
+  "label": "Oboe 1 and 2",
+  "for": [
+   "schumann-2-adagio"
+  ],
+  "edition": "Breitkopf & Härtel, about 1890",
+  "url": "https://imslp.org/wiki/Symphony_No.2,_Op.61_(Schumann,_Robert)",
+  "pages": 18,
+  "bytes": 1280763
+ },
+ {
+  "imslp": "20582",
+  "file": "mahler-das-lied-von-der-erde-full-score.pdf",
+  "kind": "score",
+  "label": "Full score",
+  "for": [
+   "mahler-das-lied-der-einsame"
+  ],
+  "edition": "Universal Edition, 1912",
+  "url": "https://imslp.org/wiki/Das_Lied_von_der_Erde_(Mahler,_Gustav)",
+  "pages": 145,
+  "bytes": 10897463
+ },
+ {
+  "imslp": "962026",
+  "file": "mahler-das-lied-von-der-erde-oboe-1.pdf",
+  "kind": "part",
+  "label": "Oboe 1",
+  "for": [
+   "mahler-das-lied-der-einsame"
+  ],
+  "edition": "Universal Edition, 1912",
+  "url": "https://imslp.org/wiki/Das_Lied_von_der_Erde_(Mahler,_Gustav)",
+  "pages": 12,
+  "bytes": 881690
+ },
+ {
+  "imslp": "8476",
+  "file": "dvorak-cello-concerto-full-score.pdf",
+  "kind": "score",
+  "label": "Full score",
+  "for": [
+   "dvorak-cello-concerto-adagio"
+  ],
+  "edition": "N. Simrock, 1896",
+  "url": "https://imslp.org/wiki/Cello_Concerto,_Op.104_(Dvo%C5%99%C3%A1k,_Anton%C3%ADn)",
+  "pages": 76,
+  "bytes": 7006571
+ },
+ {
+  "imslp": "43215",
+  "file": "dvorak-cello-concerto-oboe-1-and-2.pdf",
+  "kind": "part",
+  "label": "Oboe 1 and 2",
+  "for": [
+   "dvorak-cello-concerto-adagio"
+  ],
+  "edition": "N. Simrock, 1896",
+  "url": "https://imslp.org/wiki/Cello_Concerto,_Op.104_(Dvo%C5%99%C3%A1k,_Anton%C3%ADn)",
+  "pages": 13,
+  "bytes": 1272459
+ },
+ {
+  "imslp": "11357",
+  "file": "berlioz-roman-carnival-full-score.pdf",
+  "kind": "score",
+  "label": "Full score",
+  "for": [
+   "berlioz-roman-carnival"
+  ],
+  "edition": "Berlioz complete works, Breitkopf & Härtel, 1901",
+  "url": "https://imslp.org/wiki/Le_carnaval_romain,_H_95_(Berlioz,_Hector)",
+  "pages": 45,
+  "bytes": 2517238
+ },
+ {
+  "imslp": "47167",
+  "file": "berlioz-roman-carnival-oboes-and-english-horn.pdf",
+  "kind": "part",
+  "label": "Oboes and English horn",
+  "for": [
+   "berlioz-roman-carnival"
+  ],
+  "edition": "Breitkopf & Härtel, about 1910",
+  "url": "https://imslp.org/wiki/Le_carnaval_romain,_H_95_(Berlioz,_Hector)",
+  "pages": 8,
+  "bytes": 656479
+ },
+ {
+  "imslp": "405834",
+  "file": "dvorak-symphony-9-full-score.pdf",
+  "kind": "score",
+  "label": "Full score",
+  "for": [
+   "dvorak-9-largo"
+  ],
+  "edition": "N. Simrock, 1894",
+  "url": "https://imslp.org/wiki/Symphony_No.9,_Op.95_(Dvo%C5%99%C3%A1k,_Anton%C3%ADn)",
+  "pages": 80,
+  "bytes": 11033688
+ },
+ {
+  "imslp": "27735",
+  "file": "dvorak-symphony-9-oboe-2-and-english-horn.pdf",
+  "kind": "part",
+  "label": "Oboe 2 and English horn",
+  "for": [
+   "dvorak-9-largo"
+  ],
+  "edition": "N. Simrock, 1894",
+  "url": "https://imslp.org/wiki/Symphony_No.9,_Op.95_(Dvo%C5%99%C3%A1k,_Anton%C3%ADn)",
+  "pages": 7,
+  "bytes": 481210
+ },
+ {
+  "imslp": "33461",
+  "file": "rossini-william-tell-overture-full-score.pdf",
+  "kind": "score",
+  "label": "Full score",
+  "for": [
+   "rossini-william-tell"
+  ],
+  "edition": "Breitkopf & Härtel, 1899",
+  "url": "https://imslp.org/wiki/Guillaume_Tell_(Rossini,_Gioacchino)",
+  "pages": 51,
+  "bytes": 3543667
+ },
+ {
+  "imslp": "47455",
+  "file": "rossini-william-tell-overture-oboes-and-english-horn.pdf",
+  "kind": "part",
+  "label": "Oboes and English horn",
+  "for": [
+   "rossini-william-tell"
+  ],
+  "edition": "Breitkopf & Härtel, 1899",
+  "url": "https://imslp.org/wiki/Guillaume_Tell_(Rossini,_Gioacchino)",
+  "pages": 7,
+  "bytes": 604884
+ },
+ {
+  "imslp": "894499",
+  "file": "berlioz-symphonie-fantastique-full-score.pdf",
+  "kind": "score",
+  "label": "Full score",
+  "for": [
+   "berlioz-symphonie-fantastique-scene-aux-champs"
+  ],
+  "edition": "Berlioz complete works, Breitkopf & Härtel, 1900",
+  "url": "https://imslp.org/wiki/Symphonie_fantastique,_H_48_(Berlioz,_Hector)",
+  "pages": 148,
+  "bytes": 23121246
+ },
+ {
+  "imslp": "965883",
+  "file": "berlioz-symphonie-fantastique-oboe-1.pdf",
+  "kind": "part",
+  "label": "Oboe 1",
+  "for": [
+   "berlioz-symphonie-fantastique-scene-aux-champs"
+  ],
+  "edition": "Breitkopf & Härtel, 1900",
+  "url": "https://imslp.org/wiki/Symphonie_fantastique,_H_48_(Berlioz,_Hector)",
+  "pages": 12,
+  "bytes": 1202774
+ },
+ {
+  "imslp": "965884",
+  "file": "berlioz-symphonie-fantastique-oboe-2-and-english-horn.pdf",
+  "kind": "part",
+  "label": "Oboe 2 and English horn",
+  "for": [
+   "berlioz-symphonie-fantastique-scene-aux-champs"
+  ],
+  "edition": "Breitkopf & Härtel, 1900",
+  "url": "https://imslp.org/wiki/Symphonie_fantastique,_H_48_(Berlioz,_Hector)",
+  "pages": 8,
+  "bytes": 791168
+ },
+ {
+  "imslp": "63746",
+  "file": "wagner-tristan-und-isolde-full-score.pdf",
+  "kind": "score",
+  "label": "Full score",
+  "for": [
+   "wagner-tristan-shepherd"
+  ],
+  "edition": "Peters, about 1912",
+  "url": "https://imslp.org/wiki/Tristan_und_Isolde,_WWV_90_(Wagner,_Richard)",
+  "pages": 653,
+  "bytes": 51650606
+ },
+ {
+  "imslp": "965961",
+  "file": "wagner-tristan-und-isolde-english-horn.pdf",
+  "kind": "part",
+  "label": "English horn",
+  "for": [
+   "wagner-tristan-shepherd"
+  ],
+  "edition": "Breitkopf & Härtel, about 1892",
+  "url": "https://imslp.org/wiki/Tristan_und_Isolde,_WWV_90_(Wagner,_Richard)",
+  "pages": 24,
+  "bytes": 2422627
+ },
+ {
+  "imslp": "684924",
+  "file": "albinoni-concertos-op-7-all-parts.pdf",
+  "kind": "part",
+  "label": "Parts for all 12 concertos",
+  "for": [
+   "albinoni-concerto-op7-no6"
+  ],
+  "edition": "Estienne Roger, 1715",
+  "url": "https://imslp.org/wiki/12_Concerti_a_cinque,_Op.7_(Albinoni,_Tomaso)",
+  "pages": 125,
+  "bytes": 130400326
+ },
+ {
+  "imslp": "618454",
+  "file": "albinoni-concertos-op-9-nos-1-6-score.pdf",
+  "kind": "score",
+  "label": "Score, concertos 1 to 6",
+  "for": [
+   "albinoni-concerto-op9-no2"
+  ],
+  "edition": "modern edition by Alain Brunet",
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "url": "https://imslp.org/wiki/12_Concerti_a_cinque,_Op.9_(Albinoni,_Tomaso)",
+  "pages": 191,
+  "bytes": 2772892
+ },
+ {
+  "imslp": "618461",
+  "file": "albinoni-concertos-op-9-nos-1-6-oboe-1.pdf",
+  "kind": "part",
+  "label": "Oboe 1, concertos 1 to 6",
+  "for": [
+   "albinoni-concerto-op9-no2"
+  ],
+  "edition": "modern edition by Alain Brunet",
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "url": "https://imslp.org/wiki/12_Concerti_a_cinque,_Op.9_(Albinoni,_Tomaso)",
+  "pages": 14,
+  "bytes": 1206645
+ },
+ {
+  "imslp": "872204",
+  "file": "marcello-concerto-in-d-minor-score.pdf",
+  "kind": "score",
+  "label": "Score",
+  "for": [
+   "marcello-concerto-d-minor"
+  ],
+  "edition": "modern edition by Yoshio Sakurai",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "url": "https://imslp.org/wiki/Oboe_Concerto_in_D_minor,_S.Z799_(Marcello,_Alessandro)",
+  "pages": 17,
+  "bytes": 350342
+ },
+ {
+  "imslp": "872205",
+  "file": "marcello-concerto-in-d-minor-oboe.pdf",
+  "kind": "part",
+  "label": "Oboe",
+  "for": [
+   "marcello-concerto-d-minor"
+  ],
+  "edition": "modern edition by Yoshio Sakurai",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "url": "https://imslp.org/wiki/Oboe_Concerto_in_D_minor,_S.Z799_(Marcello,_Alessandro)",
+  "pages": 7,
+  "bytes": 157172
+ },
+ {
+  "imslp": "103998",
+  "file": "bach-concerto-for-oboe-and-violin-score-with-piano.pdf",
+  "kind": "score",
+  "label": "Score with piano",
+  "for": [
+   "bach-concerto-bwv1060r"
+  ],
+  "edition": "Peters, 1920",
+  "url": "https://imslp.org/wiki/Concerto_for_Violin_and_Oboe_in_C_minor,_BWV_1060R_(Bach,_Johann_Sebastian)",
+  "pages": 21,
+  "bytes": 1986217
+ },
+ {
+  "imslp": "111380",
+  "file": "bach-concerto-for-oboe-and-violin-oboe.pdf",
+  "kind": "part",
+  "label": "Oboe",
+  "for": [
+   "bach-concerto-bwv1060r"
+  ],
+  "edition": "Peters, 1920",
+  "url": "https://imslp.org/wiki/Concerto_for_Violin_and_Oboe_in_C_minor,_BWV_1060R_(Bach,_Johann_Sebastian)",
+  "pages": 8,
+  "bytes": 557362
+ },
+ {
+  "imslp": "613740",
+  "file": "cpe-bach-concerto-in-e-flat-score.pdf",
+  "kind": "score",
+  "label": "Score",
+  "for": [
+   "cpe-bach-concerto-wq165"
+  ],
+  "edition": "modern edition by Bernard Meylan",
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "url": "https://imslp.org/wiki/Oboe_Concerto_in_E-flat_major,_H.468_(Bach,_Carl_Philipp_Emanuel)",
+  "pages": 32,
+  "bytes": 1146662
+ },
+ {
+  "imslp": "33631",
+  "file": "mozart-oboe-concerto-oboe.pdf",
+  "kind": "part",
+  "label": "Oboe",
+  "for": [
+   "mozart-concerto-k314"
+  ],
+  "edition": "modern edition by Notenschreiber",
+  "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "url": "https://imslp.org/wiki/Oboe_Concerto_in_C_major,_K.314%2F271k_(Mozart,_Wolfgang_Amadeus)",
+  "pages": 7,
+  "bytes": 149796
+ },
+ {
+  "imslp": "779604",
+  "file": "lebrun-concerto-1-parts.pdf",
+  "kind": "part",
+  "label": "Parts",
+  "for": [
+   "lebrun-concerto-no1"
+  ],
+  "edition": "Johann André, 1804",
+  "url": "https://imslp.org/wiki/6_Oboe_Concertos_(Lebrun,_Ludwig_August)",
+  "pages": 33,
+  "bytes": 15553348
+ },
+ {
+  "imslp": "988873",
+  "file": "krommer-concerto-op-52-oboe.pdf",
+  "kind": "part",
+  "label": "Oboe",
+  "for": [
+   "krommer-concerto-op52"
+  ],
+  "edition": "Bureau d'arts et d'industrie, Vienna, early 1800s",
+  "url": "https://imslp.org/wiki/Oboe_Concerto_No.2_in_F_major,_Op.52_(Krommer,_Franz)",
+  "pages": 11,
+  "bytes": 3636906
+ },
+ {
+  "imslp": "90605",
+  "file": "bellini-concerto-in-e-flat-score.pdf",
+  "kind": "score",
+  "label": "Score",
+  "for": [
+   "bellini-concerto"
+  ],
+  "edition": "modern edition by Alexander Gagarinov",
+  "license": "https://creativecommons.org/licenses/by/3.0/",
+  "url": "https://imslp.org/wiki/Oboe_Concerto_in_E-flat_major_(Bellini,_Vincenzo)",
+  "pages": 19,
+  "bytes": 517844
+ },
+ {
+  "imslp": "90841",
+  "file": "bellini-concerto-in-e-flat-oboe.pdf",
+  "kind": "part",
+  "label": "Oboe",
+  "for": [
+   "bellini-concerto"
+  ],
+  "edition": "modern edition by Alexander Gagarinov",
+  "license": "https://creativecommons.org/licenses/by/3.0/",
+  "url": "https://imslp.org/wiki/Oboe_Concerto_in_E-flat_major_(Bellini,_Vincenzo)",
+  "pages": 3,
+  "bytes": 82515
+ },
+ {
+  "imslp": "855240",
+  "file": "kalliwoda-concertino-op-110-score-with-piano.pdf",
+  "kind": "score",
+  "label": "Score with piano",
+  "for": [
+   "kalliwoda-concertino-op110"
+  ],
+  "edition": "Schott, first-edition plates (1841)",
+  "url": "https://imslp.org/wiki/Oboe_Concertino,_Op.110_(Kalliwoda,_Johann_Wenzel)",
+  "pages": 22,
+  "bytes": 4543365
+ },
+ {
+  "imslp": "1006127",
+  "file": "kalliwoda-concertino-op-110-oboe.pdf",
+  "kind": "part",
+  "label": "Oboe",
+  "for": [
+   "kalliwoda-concertino-op110"
+  ],
+  "edition": "Schott, first-edition plates (1841)",
+  "url": "https://imslp.org/wiki/Oboe_Concertino,_Op.110_(Kalliwoda,_Johann_Wenzel)",
+  "pages": 5,
+  "bytes": 1304386
+ },
+ {
+  "imslp": "617378",
+  "file": "pasculli-la-favorita-concerto-score.pdf",
+  "kind": "score",
+  "label": "Score",
+  "for": [
+   "pasculli-la-favorita"
+  ],
+  "edition": "Ricordi, about 1880",
+  "url": "https://imslp.org/wiki/Concerto_sopra_motivi_dell'opera_'La_favorita'_di_Donizetti_(Pasculli,_Antonino)",
+  "pages": 24,
+  "bytes": 37381869
+ },
+ {
+  "imslp": "396849",
+  "file": "handel-sonata-in-c-minor-score-with-piano.pdf",
+  "kind": "score",
+  "label": "Score with piano",
+  "for": [
+   "handel-sonata-hwv366"
+  ],
+  "edition": "Peters, about 1905",
+  "url": "https://imslp.org/wiki/Oboe_Sonata_in_C_minor,_HWV_366_(Handel,_George_Frideric)",
+  "pages": 8,
+  "bytes": 798139
+ },
+ {
+  "imslp": "396850",
+  "file": "handel-sonata-in-c-minor-oboe.pdf",
+  "kind": "part",
+  "label": "Oboe",
+  "for": [
+   "handel-sonata-hwv366"
+  ],
+  "edition": "Peters, about 1905",
+  "url": "https://imslp.org/wiki/Oboe_Sonata_in_C_minor,_HWV_366_(Handel,_George_Frideric)",
+  "pages": 2,
+  "bytes": 229009
+ },
+ {
+  "imslp": "248269",
+  "file": "telemann-sonata-in-a-minor-score.pdf",
+  "kind": "score",
+  "label": "Score",
+  "for": [
+   "telemann-sonata-twv41a3"
+  ],
+  "edition": "modern edition by Hans-Thomas Müller-Schmidt",
+  "license": "https://creativecommons.org/licenses/by/3.0/",
+  "url": "https://imslp.org/wiki/Oboe_Sonata,_TWV_41:a3_(Telemann,_Georg_Philipp)",
+  "pages": 5,
+  "bytes": 66938
+ },
+ {
+  "imslp": "593826",
+  "file": "telemann-sonata-in-a-minor-parts.pdf",
+  "kind": "part",
+  "label": "Parts",
+  "for": [
+   "telemann-sonata-twv41a3"
+  ],
+  "edition": "modern edition by Daniel Van Gilst",
+  "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "url": "https://imslp.org/wiki/Oboe_Sonata,_TWV_41:a3_(Telemann,_Georg_Philipp)",
+  "pages": 20,
+  "bytes": 353771
+ },
+ {
+  "imslp": "24297",
+  "file": "cpe-bach-sonata-in-g-minor-manuscript.pdf",
+  "kind": "score",
+  "label": "Manuscript",
+  "for": [
+   "cpe-bach-sonata-wq135"
+  ],
+  "edition": "handwritten manuscript",
+  "url": "https://imslp.org/wiki/Oboe_Sonata_(Bach,_Carl_Philipp_Emanuel)",
+  "pages": 5,
+  "bytes": 209479
+ },
+ {
+  "imslp": "71555",
+  "file": "saint-saens-sonata-score.pdf",
+  "kind": "score",
+  "label": "Score",
+  "for": [
+   "saint-saens-sonata"
+  ],
+  "edition": "Durand, 1921",
+  "url": "https://imslp.org/wiki/Oboe_Sonata,_Op.166_(Saint-Sa%C3%ABns,_Camille)",
+  "pages": 19,
+  "bytes": 2262193
+ },
+ {
+  "imslp": "71558",
+  "file": "saint-saens-sonata-oboe.pdf",
+  "kind": "part",
+  "label": "Oboe",
+  "for": [
+   "saint-saens-sonata"
+  ],
+  "edition": "Durand, 1921",
+  "url": "https://imslp.org/wiki/Oboe_Sonata,_Op.166_(Saint-Sa%C3%ABns,_Camille)",
+  "pages": 8,
+  "bytes": 653794
+ },
+ {
+  "imslp": "1004022",
+  "file": "marais-folies-despagne-score.pdf",
+  "kind": "score",
+  "label": "Score",
+  "for": [
+   "marais-folies-despagne"
+  ],
+  "edition": "modern edition by Martin Sheen",
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "url": "https://imslp.org/wiki/Couplets_de_folies_(Marais,_Marin)",
+  "pages": 17,
+  "bytes": 381925
+ },
+ {
+  "imslp": "1004020",
+  "file": "marais-folies-despagne-solo-part-viola-da-gamba.pdf",
+  "kind": "part",
+  "label": "Solo part (viola da gamba)",
+  "for": [
+   "marais-folies-despagne"
+  ],
+  "edition": "modern edition by Martin Sheen",
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "url": "https://imslp.org/wiki/Couplets_de_folies_(Marais,_Marin)",
+  "pages": 7,
+  "bytes": 286290
+ },
+ {
+  "imslp": "1005756",
+  "file": "telemann-12-fantasias-modern-edition.pdf",
+  "kind": "score",
+  "label": "Modern edition",
+  "for": [
+   "telemann-fantasias"
+  ],
+  "edition": "modern edition by Alexander Kelsey",
+  "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "url": "https://imslp.org/wiki/12_Fantasias_for_Flute_without_Bass,_TWV_40:2-13_(Telemann,_Georg_Philipp)",
+  "pages": 24,
+  "bytes": 297091
+ },
+ {
+  "imslp": "915328",
+  "file": "telemann-12-fantasias-original-print.pdf",
+  "kind": "score",
+  "label": "Original print",
+  "for": [
+   "telemann-fantasias"
+  ],
+  "edition": "Telemann's own print, 1732-33",
+  "url": "https://imslp.org/wiki/12_Fantasias_for_Flute_without_Bass,_TWV_40:2-13_(Telemann,_Georg_Philipp)",
+  "pages": 13,
+  "bytes": 20970082
+ },
+ {
+  "imslp": "327930",
+  "file": "schumann-3-romances-score.pdf",
+  "kind": "score",
+  "label": "Score",
+  "for": [
+   "schumann-three-romances"
+  ],
+  "edition": "N. Simrock, 1851",
+  "url": "https://imslp.org/wiki/3_Romanzen,_Op.94_(Schumann,_Robert)",
+  "pages": 13,
+  "bytes": 1612881
+ },
+ {
+  "imslp": "1002068",
+  "file": "schumann-3-romances-oboe.pdf",
+  "kind": "part",
+  "label": "Oboe",
+  "for": [
+   "schumann-three-romances"
+  ],
+  "edition": "N. Simrock, 1851",
+  "url": "https://imslp.org/wiki/3_Romanzen,_Op.94_(Schumann,_Robert)",
+  "pages": 3,
+  "bytes": 362374
+ },
+ {
+  "imslp": "2835",
+  "file": "nielsen-fantasy-pieces-score.pdf",
+  "kind": "score",
+  "label": "Score",
+  "for": [
+   "nielsen-fantasy-pieces"
+  ],
+  "edition": "Wilhelm Hansen, 1891",
+  "url": "https://imslp.org/wiki/Fantasy_Pieces_for_Oboe_and_Piano,_Op.2_(Nielsen,_Carl)",
+  "pages": 11,
+  "bytes": 1141800
+ },
+ {
+  "imslp": "1003358",
+  "file": "nielsen-fantasy-pieces-oboe.pdf",
+  "kind": "part",
+  "label": "Oboe",
+  "for": [
+   "nielsen-fantasy-pieces"
+  ],
+  "edition": "Wilhelm Hansen, 1891",
+  "url": "https://imslp.org/wiki/Fantasy_Pieces_for_Oboe_and_Piano,_Op.2_(Nielsen,_Carl)",
+  "pages": 3,
+  "bytes": 280300
+ },
+ {
+  "imslp": "64156",
+  "file": "mozart-oboe-quartet-score.pdf",
+  "kind": "score",
+  "label": "Score",
+  "for": [
+   "mozart-quartet-k370"
+  ],
+  "edition": "Mozart complete works, Breitkopf & Härtel, 1882",
+  "url": "https://imslp.org/wiki/Oboe_Quartet_in_F_major,_K.370%2F368b_(Mozart,_Wolfgang_Amadeus)",
+  "pages": 11,
+  "bytes": 1892935
+ },
+ {
+  "imslp": "26718",
+  "file": "mozart-oboe-quartet-parts.pdf",
+  "kind": "part",
+  "label": "Parts",
+  "for": [
+   "mozart-quartet-k370"
+  ],
+  "edition": "Breitkopf & Härtel, about 1910",
+  "url": "https://imslp.org/wiki/Oboe_Quartet_in_F_major,_K.370%2F368b_(Mozart,_Wolfgang_Amadeus)",
+  "pages": 19,
+  "bytes": 875674
+ },
+ {
+  "imslp": "257011",
+  "file": "reinecke-trio-op-188-score.pdf",
+  "kind": "score",
+  "label": "Score",
+  "for": [
+   "reinecke-trio-op188"
+  ],
+  "edition": "Breitkopf & Härtel, about 1900",
+  "url": "https://imslp.org/wiki/Trio,_Op.188_(Reinecke,_Carl)",
+  "pages": 35,
+  "bytes": 4401807
+ },
+ {
+  "imslp": "257009",
+  "file": "reinecke-trio-op-188-oboe.pdf",
+  "kind": "part",
+  "label": "Oboe",
+  "for": [
+   "reinecke-trio-op188"
+  ],
+  "edition": "Breitkopf & Härtel, about 1900",
+  "url": "https://imslp.org/wiki/Trio,_Op.188_(Reinecke,_Carl)",
+  "pages": 8,
+  "bytes": 854911
+ },
+ {
+  "imslp": "257010",
+  "file": "reinecke-trio-op-188-horn.pdf",
+  "kind": "part",
+  "label": "Horn",
+  "for": [
+   "reinecke-trio-op188"
+  ],
+  "edition": "Breitkopf & Härtel, about 1900",
+  "url": "https://imslp.org/wiki/Trio,_Op.188_(Reinecke,_Carl)",
+  "pages": 6,
+  "bytes": 1003609
+ },
+ {
+  "imslp": "112223",
+  "file": "loeffler-two-rhapsodies-score.pdf",
+  "kind": "score",
+  "label": "Score",
+  "for": [
+   "loeffler-two-rhapsodies"
+  ],
+  "edition": "G. Schirmer, 1905",
+  "url": "https://imslp.org/wiki/2_Rhapsodies_(Loeffler,_Charles_Martin)",
+  "pages": 48,
+  "bytes": 4346132
+ },
+ {
+  "imslp": "112224",
+  "file": "loeffler-two-rhapsodies-oboe.pdf",
+  "kind": "part",
+  "label": "Oboe",
+  "for": [
+   "loeffler-two-rhapsodies"
+  ],
+  "edition": "G. Schirmer, 1905",
+  "url": "https://imslp.org/wiki/2_Rhapsodies_(Loeffler,_Charles_Martin)",
+  "pages": 8,
+  "bytes": 543573
+ },
+ {
+  "imslp": "112225",
+  "file": "loeffler-two-rhapsodies-viola.pdf",
+  "kind": "part",
+  "label": "Viola",
+  "for": [
+   "loeffler-two-rhapsodies"
+  ],
+  "edition": "G. Schirmer, 1905",
+  "url": "https://imslp.org/wiki/2_Rhapsodies_(Loeffler,_Charles_Martin)",
+  "pages": 8,
+  "bytes": 555151
+ },
+ {
+  "imslp": "10609",
+  "file": "bax-oboe-quintet-score-and-parts.pdf",
+  "kind": "part",
+  "label": "Score and parts",
+  "for": [
+   "bax-quintet"
+  ],
+  "edition": "Murdoch, Murdoch & Co., 1925",
+  "url": "https://imslp.org/wiki/Oboe_Quintet,_GP_258_(Bax,_Arnold)",
+  "pages": 49,
+  "bytes": 2871466
+ }
+]

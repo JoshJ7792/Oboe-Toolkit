@@ -30,6 +30,8 @@ export type Music = {
   label: string;
   url?: string;
   fileUrl?: string;
+  /** The file's number on IMSLP. */
+  imslp?: string;
   image?: string;
   /** True once the edition is identified and its rights are confirmed. */
   imageCleared?: boolean;
@@ -38,6 +40,37 @@ export type Music = {
   imageHeight?: number;
   source?: string;
   rights?: string;
+};
+
+/** One PDF in the score library. */
+export type Score = {
+  /** The file's number on IMSLP. */
+  imslp: string;
+  file: string;
+  kind: "part" | "score";
+  label: string;
+  /** The excerpts or pieces it holds, all from one work. */
+  for: string[];
+  edition: string;
+  /** The address of the Creative Commons license, for modern editions. */
+  license?: string;
+  /** Its page on IMSLP. */
+  url: string;
+  pages: number;
+  bytes: number;
+};
+
+/** A score with the address of its PDF, when this site has somewhere to keep the files. */
+export type ScoreFile = Score & { pdf?: string };
+
+/** A work and every file of it. */
+export type ScoreWork = {
+  id: string;
+  composer: string;
+  title: string;
+  type: "excerpt" | "solo";
+  links: { href: string; label: string }[];
+  files: ScoreFile[];
 };
 
 export type Pitfall = { point: string; who?: string; sourceTitle?: string; url?: string; time?: string };
