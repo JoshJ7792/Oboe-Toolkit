@@ -3124,6 +3124,20 @@
   "music": [
    {
     "kind": "part",
+    "label": "Oboe 1 part (mm. 1-49, with the solos in mm. 17-23 and 38-43)",
+    "image": "sheet/brahms-1-andante-oboe-part-1.png",
+    "imageAlt": "Oboe 1 part: Johannes Brahms, Symphony No. 1 in C minor, Op. 68, II. Andante sostenuto, mm. 1-49, with the solos in mm. 17-23 and 38-43",
+    "imageCleared": true,
+    "source": "Breitkopf & Härtel, Leipzig, about 1927 (later reprint)",
+    "rights": "Public domain in the United States. Published about 1927; Brahms died in 1897. IMSLP lists this part as public domain.",
+    "url": "https://imslp.org/wiki/Symphony_No.1,_Op.68_(Brahms,_Johannes)",
+    "imslp": "967105",
+    "fileUrl": "https://imslp.org/images/a/a2/PMLP1662-Brahms-Op068.Oboe1.pdf",
+    "imageWidth": 1904,
+    "imageHeight": 879
+   },
+   {
+    "kind": "part",
     "label": "Oboe 1 part",
     "url": "https://imslp.org/wiki/Symphony_No.1,_Op.68_(Brahms,_Johannes)",
     "imslp": "967105",
@@ -3271,6 +3285,20 @@
   "music": [
    {
     "kind": "part",
+    "label": "Oboe 1 part (mm. 15-39, with the solo in mm. 25-33)",
+    "image": "sheet/brahms-1-introduction-oboe-part-1.png",
+    "imageAlt": "Oboe 1 part: Johannes Brahms, Symphony No. 1 in C minor, Op. 68, I. Un poco sostenuto, mm. 15-39, with the solo in mm. 25-33",
+    "imageCleared": true,
+    "source": "Breitkopf & Härtel, Leipzig, about 1927 (later reprint)",
+    "rights": "Public domain in the United States. Published about 1927; Brahms died in 1897. IMSLP lists this part as public domain.",
+    "url": "https://imslp.org/wiki/Symphony_No.1,_Op.68_(Brahms,_Johannes)",
+    "imslp": "967105",
+    "fileUrl": "https://imslp.org/images/a/a2/PMLP1662-Brahms-Op068.Oboe1.pdf",
+    "imageWidth": 1898,
+    "imageHeight": 446
+   },
+   {
+    "kind": "part",
     "label": "Oboe 1 part",
     "url": "https://imslp.org/wiki/Symphony_No.1,_Op.68_(Brahms,_Johannes)",
     "imslp": "967105",
@@ -3382,6 +3410,20 @@
   "frequency": "common",
   "listCount": 1,
   "music": [
+   {
+    "kind": "part",
+    "label": "Oboe 1 part (mm. 1-28, with the solo in mm. 1-27)",
+    "image": "sheet/brahms-2-allegretto-oboe-part-1.png",
+    "imageAlt": "Oboe 1 part: Johannes Brahms, Symphony No. 2 in D major, Op. 73, III. Allegretto grazioso, mm. 1-28, with the solo in mm. 1-27",
+    "imageCleared": true,
+    "source": "Breitkopf & Härtel, Leipzig, about 1927 (later reprint)",
+    "rights": "Public domain in the United States. Published about 1927; Brahms died in 1897. IMSLP lists this part as public domain.",
+    "url": "https://imslp.org/wiki/Symphony_No.2,_Op.73_(Brahms,_Johannes)",
+    "imslp": "37959",
+    "fileUrl": "https://imslp.org/images/2/22/PMLP01697-Brahms-Op073.Oboe.pdf",
+    "imageWidth": 1945,
+    "imageHeight": 710
+   },
    {
     "kind": "part",
     "label": "Oboe 1 and 2 part",
@@ -3519,6 +3561,20 @@
   "music": [
    {
     "kind": "part",
+    "label": "Oboe 1 part (the complete theme, mm. 1-29)",
+    "image": "sheet/brahms-haydn-variations-theme-oboe-part-1.png",
+    "imageAlt": "Oboe 1 part: Johannes Brahms, Variations on a Theme by Haydn, Op. 56a, Theme: Chorale St. Antoni, the complete theme, mm. 1-29",
+    "imageCleared": true,
+    "source": "Breitkopf & Härtel, Leipzig, about 1927 (later reprint)",
+    "rights": "Public domain in the United States. Published about 1927; Brahms died in 1897. IMSLP lists this part as public domain.",
+    "url": "https://imslp.org/wiki/Variations_on_a_Theme_by_Haydn,_Op.56_(Brahms,_Johannes)",
+    "imslp": "44922",
+    "fileUrl": "https://imslp.org/wiki/File:PMLP03585-Brahms-Op056a.Oboe.pdf",
+    "imageWidth": 1822,
+    "imageHeight": 604
+   },
+   {
+    "kind": "part",
     "label": "Oboe 1 and 2 part",
     "url": "https://imslp.org/wiki/Variations_on_a_Theme_by_Haydn,_Op.56_(Brahms,_Johannes)",
     "imslp": "44922",
@@ -3621,6 +3677,20 @@
   "music": [
    {
     "kind": "part",
+    "label": "Oboe 1 part (end of the Menuetto and the complete Trio)",
+    "image": "sheet/haydn-96-trio-oboe-part-1.png",
+    "imageAlt": "Oboe 1 part: Joseph Haydn, Symphony No. 96 in D major (Miracle), III. Menuetto, end of the Menuetto and the complete Trio",
+    "imageCleared": true,
+    "source": "Breitkopf & Härtel, Leipzig, undated (Kalmus reprint)",
+    "rights": "Public domain in the United States. The printing is undated and looks 19th century; Haydn died in 1809. IMSLP lists this part as public domain.",
+    "url": "https://imslp.org/wiki/Symphony_No.96_in_D_major,_Hob.I:96_(Haydn,_Joseph)",
+    "imslp": "52208",
+    "fileUrl": "https://imslp.org/images/7/76/PMLP61606-Haydn-Sym096.Oboe.pdf",
+    "imageWidth": 1863,
+    "imageHeight": 649
+   },
+   {
+    "kind": "part",
     "label": "Oboe 1 and 2 part",
     "url": "https://imslp.org/wiki/Symphony_No.96_in_D_major,_Hob.I:96_(Haydn,_Joseph)",
     "imslp": "52208",
@@ -3693,6 +3763,20 @@
   "frequency": "common",
   "listCount": 1,
   "music": [
+   {
+    "kind": "part",
+    "label": "Oboe 1 part (mm. 1-52, with the excerpt in mm. 9-35)",
+    "image": "sheet/mozart-41-finale-oboe-part-1.png",
+    "imageAlt": "Oboe 1 part: Wolfgang Amadeus Mozart, Symphony No. 41 in C major, K. 551 (Jupiter), IV. Molto allegro, mm. 1-52, with the excerpt in mm. 9-35",
+    "imageCleared": true,
+    "source": "Breitkopf & Härtel, Leipzig, undated (Kalmus reprint)",
+    "rights": "Public domain in the United States. The printing is undated and looks 19th century; Mozart died in 1791. IMSLP lists this part as public domain.",
+    "url": "https://imslp.org/wiki/Symphony_No.41_in_C_major,_K.551_(Mozart,_Wolfgang_Amadeus)",
+    "imslp": "51181",
+    "fileUrl": "https://imslp.org/images/8/87/PMLP01573-Mozart-K551.Oboe.pdf",
+    "imageWidth": 1809,
+    "imageHeight": 589
+   },
    {
     "kind": "part",
     "label": "Oboe 1 and 2 part",
@@ -3800,6 +3884,20 @@
   "music": [
    {
     "kind": "part",
+    "label": "Oboe 1 part (mm. 54-125, with the solo in mm. 84-111)",
+    "image": "sheet/schubert-8-andante-oboe-part-1.png",
+    "imageAlt": "Oboe 1 part: Franz Schubert, Symphony No. 8 in B minor, D. 759 (Unfinished), II. Andante con moto, mm. 54-125, with the solo in mm. 84-111",
+    "imageCleared": true,
+    "source": "Breitkopf & Härtel, Leipzig, about 1890 (later reprint)",
+    "rights": "Public domain in the United States. Published about 1890; Schubert died in 1828. IMSLP lists this part as public domain.",
+    "url": "https://imslp.org/wiki/Symphony_No.8,_D.759_(Schubert,_Franz)",
+    "imslp": "36143",
+    "fileUrl": "https://imslp.org/images/2/2b/PMLP05477-Schubert-Sym8.Oboe.pdf",
+    "imageWidth": 1916,
+    "imageHeight": 1149
+   },
+   {
+    "kind": "part",
     "label": "Oboe 1 and 2 part",
     "url": "https://imslp.org/wiki/Symphony_No.8,_D.759_(Schubert,_Franz)",
     "imslp": "36143",
@@ -3895,6 +3993,20 @@
   "frequency": "common",
   "listCount": 2,
   "music": [
+   {
+    "kind": "part",
+    "label": "Oboe 1 part (mm. 1-36, with the solo from m. 8 to rehearsal A)",
+    "image": "sheet/schubert-9-andante-oboe-part-1.png",
+    "imageAlt": "Oboe 1 part: Franz Schubert, Symphony No. 9 in C major, D. 944 (Great), II. Andante con moto, mm. 1-36, with the solo from m. 8 to rehearsal A",
+    "imageCleared": true,
+    "source": "Breitkopf & Härtel, Leipzig, about 1890 (later reprint)",
+    "rights": "Public domain in the United States. Published about 1890; Schubert died in 1828. IMSLP lists this part as public domain.",
+    "url": "https://imslp.org/wiki/Symphony_No.9,_D.944_(Schubert,_Franz)",
+    "imslp": "36132",
+    "fileUrl": "https://imslp.org/images/9/95/PMLP25384-Schubert-Sym9.Oboe.pdf",
+    "imageWidth": 1781,
+    "imageHeight": 572
+   },
    {
     "kind": "part",
     "label": "Oboe 1 and 2 part",
@@ -4005,6 +4117,20 @@
   "frequency": "common",
   "listCount": 1,
   "music": [
+   {
+    "kind": "part",
+    "label": "Oboe 1 part (mm. 1-23, with the solo in mm. 8-19)",
+    "image": "sheet/schumann-2-adagio-oboe-part-1.png",
+    "imageAlt": "Oboe 1 part: Robert Schumann, Symphony No. 2 in C major, Op. 61, III. Adagio espressivo, mm. 1-23, with the solo in mm. 8-19",
+    "imageCleared": true,
+    "source": "Breitkopf & Härtel, Leipzig, about 1890 (later reprint)",
+    "rights": "Public domain in the United States. Published about 1890; Schumann died in 1856. IMSLP lists this part as public domain.",
+    "url": "https://imslp.org/wiki/Symphony_No.2,_Op.61_(Schumann,_Robert)",
+    "imslp": "39195",
+    "fileUrl": "https://imslp.org/images/c/c3/PMLP10836-Schumann-Op061.Oboe.pdf",
+    "imageWidth": 1815,
+    "imageHeight": 478
+   },
    {
     "kind": "part",
     "label": "Oboe 1 and 2 part",

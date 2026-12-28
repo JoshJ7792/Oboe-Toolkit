@@ -63,7 +63,12 @@ test('a made-up long list favours what auditions ask for', () => {
 test('shows the part before a score, and only pages from one edition', () => {
   const sheets = id => sheetsFor(excerpts.find(e => e.id === id));
   assert.equal(sheets('ravel-tombeau-prelude').kind, 'part'); assert.equal(sheets('ravel-tombeau-prelude').pages.length, 2);
-  assert.equal(sheets('schumann-2-adagio').kind, 'score');
+  // Made up, so that adding a real part to the site doesn't change the answer.
+  const page = kind => ({ kind, label: kind, image: `sheet/${kind}.png`, imageCleared: true, source: kind, rights: 'Public domain' });
+  const best = (...kinds) => sheetsFor({ ...excerpts[0], music: kinds.map(page) }).kind;
+  assert.equal(best('reduction', 'score', 'part'), 'part');
+  assert.equal(best('reduction', 'score'), 'score');
+  assert.equal(best('reduction'), 'reduction');
   assert.equal(sheets('rossini-scala-di-seta-allegro').kind, 'part');
   assert.equal(licenseIn(sheets('rossini-scala-di-seta-allegro').rights).name, 'CC BY 3.0');
   const none = sheets('stravinsky-pulcinella-serenata');
