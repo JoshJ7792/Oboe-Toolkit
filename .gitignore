@@ -42,3 +42,4 @@ next-env.d.ts
 
 # Audition packets are not cleared for sharing, and the score library is too big; see README
 *.pdf
+/public/scores/

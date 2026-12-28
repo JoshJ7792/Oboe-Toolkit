@@ -146,6 +146,7 @@ body:has(.dock) footer{padding-bottom:330px}
 /* The score library */
 .score-work+.score-work{margin-top:34px}.score-work>h2{margin-bottom:12px}.music .score-work{margin-bottom:44px}
 .score-files li{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0 28px;padding:10px 0;border-bottom:1px solid var(--line)}.score-files li>div:first-child{flex:1 1 300px}.score-files b{font-weight:600}.score-files .soft{font-size:15px}
+.has-score{margin:0 10px 0 0;color:var(--ink)}
 .score-work>h3+.score-files{margin-top:4px}
 
 /* Motion. Pages cross-fade, and the hero settles in once. */
