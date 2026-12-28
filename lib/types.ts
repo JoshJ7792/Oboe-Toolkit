@@ -142,3 +142,27 @@ export type Audition = {
 export type AuditionView = Omit<Audition, "repertoire"> & {
   repertoire: { title: string; detail?: string; type: string; links: { href: string; label: string }[] }[];
 };
+
+export type Teacher = {
+  id: string;
+  name: string;
+  /** True until the teacher has approved the page. The public site leaves drafts out. */
+  draft?: boolean;
+  headline?: string;
+  about?: string[];
+  /** A path in public/, such as "teachers/kyle-cho.jpg". */
+  photo?: string;
+  photoAlt?: string;
+  background?: string[];
+  levels?: string;
+  helpsWith?: string[];
+  /** Teaches online. */
+  online?: boolean;
+  /** Where they teach in person, by area only: "Maryland", never an address. */
+  areas?: string[];
+  availability?: string;
+  price?: string;
+  firstLesson?: string;
+  clipUrl?: string;
+  clipTitle?: string;
+};

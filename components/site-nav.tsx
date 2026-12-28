@@ -11,7 +11,8 @@ const SECTIONS = [
   ["/repair", "The Oboe"],
 ];
 
-export function SiteNav() {
+/** `lessons` is false until there is a teacher to show. */
+export function SiteNav({ lessons }: { lessons: boolean }) {
   const pathname = usePathname();
   return (
     <header className="top">
@@ -28,8 +29,8 @@ export function SiteNav() {
       </a>
       <Link className="brand" href="/">Oboe toolkit</Link>
       <nav aria-label="Main">
-        {SECTIONS.map(([href, label]) => (
-          <Link key={href} href={href} aria-current={pathname === href || pathname.startsWith(`${href}/`) ? "page" : undefined}>
+        {(lessons ? [...SECTIONS, ["/lessons", "Lessons"]] : SECTIONS).map(([href, label]) => (
+          <Link key={href} href={href} className={href === "/lessons" ? "nav-lessons" : undefined} aria-current={pathname === href || pathname.startsWith(`${href}/`) ? "page" : undefined}>
             {label}
           </Link>
         ))}

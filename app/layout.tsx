@@ -4,6 +4,7 @@ import { ExternalLink } from "@/components/external-link";
 import { OldLinks } from "@/components/old-links";
 import { PlayerDock } from "@/components/player-dock";
 import { SiteNav } from "@/components/site-nav";
+import { teachers } from "@/lib/teachers";
 import "./globals.css";
 
 const newsreader = Newsreader({ subsets: ["latin", "latin-ext"], axes: ["opsz"], variable: "--font-display" });
@@ -18,7 +19,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en" className={`${newsreader.variable} ${figtree.variable}`}>
       <body>
-        <SiteNav />
+        <SiteNav lessons={teachers.length > 0} />
         <main id="main" tabIndex={-1}>{children}</main>
         <footer className="band">
           <p><b>Oboe toolkit</b></p>
