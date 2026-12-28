@@ -9,6 +9,7 @@ import { eventName, eventsFrom, eventWhen, isOpen } from "@/lib/calendar";
 import { capitalize, longDate, matches, unique } from "@/lib/format";
 import { useNow } from "@/lib/use-now";
 import type { AuditionView } from "@/lib/types";
+import { PracticeAll } from "./practice-all";
 
 export function AuditionList({ auditions }: { auditions: AuditionView[] }) {
   const years = unique(auditions.map((a) => a.year)).sort((a, b) => b - a);
@@ -82,6 +83,7 @@ function AuditionEntry({ audition: a }: { audition: AuditionView }) {
         ) : (
           <p className="soft">No repertoire list on file for this one.</p>
         )}
+        {a.excerptIds.length > 0 && <PracticeAll ids={a.excerptIds} of={[a.organization, a.position, a.year].filter(Boolean).join(", ")} />}
         {a.mock && <p><Link className="more" href={`/auditions/mock?list=${a.id}`}>Run a mock audition from this list</Link></p>}
         {a.notes && <p>{a.notes}</p>}
         <div className="links">

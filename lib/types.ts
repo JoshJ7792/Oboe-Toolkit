@@ -176,6 +176,8 @@ export type Audition = {
 export type AuditionView = Omit<Audition, "repertoire"> & {
   /** True when its list is long enough for a mock audition. */
   mock: boolean;
+  /** This site's excerpts that the list asks for. Others from the same works are left out. */
+  excerptIds: string[];
   repertoire: { title: string; detail?: string; type: string; links: { href: string; label: string }[] }[];
 };
 

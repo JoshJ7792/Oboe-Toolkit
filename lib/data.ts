@@ -1,7 +1,7 @@
 import excerptData from "@/data/excerpts.json";
 import repertoireData from "@/data/repertoire.json";
 import auditionData from "@/data/audition-packets.json";
-import { indexName, placeOf } from "./format";
+import { indexName, placeOf, unique } from "./format";
 import { longListFrom, pieceFrom, sheetsFor, type MusicFor } from "./mock-audition";
 import type { Audition, AuditionPiece, AuditionView, Excerpt, ExcerptSummary, Piece, Recording } from "./types";
 
@@ -67,6 +67,7 @@ export const mockPieces = excerptSummaries.map((e) => pieceFrom(e, placeOf(e)));
 export const auditionViews: AuditionView[] = auditions.map((a) => ({
   ...a,
   mock: mockLists.some((l) => l.id === a.id),
+  excerptIds: unique((a.repertoire ?? []).flatMap((r) => r.excerptIds ?? [])).filter((id) => excerpts.some((e) => e.id === id)),
   repertoire: (a.repertoire ?? []).map((r) => ({
     title: [r.composer, r.work].filter(Boolean).join(", "),
     detail: r.detail,
