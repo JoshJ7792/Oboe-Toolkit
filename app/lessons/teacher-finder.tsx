@@ -42,6 +42,7 @@ export function TeacherFinder({ teachers }: { teachers: Teacher[] }) {
             <div>
               <h2><Link href={`/lessons/${t.id}${meet && `?meet=${encodeURIComponent(meet)}`}`}>{t.name}</Link></h2>
               {t.headline && <p>{t.headline}</p>}
+              {t.summary && <p>{t.summary}</p>}
               <p className="soft">{[t.online && "Online", ...(t.areas ?? [])].filter(Boolean).join(", ")}</p>
               {[t.levels, t.price].filter(Boolean).map((line) => <p key={line} className="soft">{line}</p>)}
               <span className="more" aria-hidden="true">See profile and ask for a lesson</span>
