@@ -1,6 +1,7 @@
 import Image from "next/image";
 import { useRef } from "react";
 import { ExternalLink } from "@/components/external-link";
+import { licenseIn } from "@/lib/license";
 import { capitalize, together } from "@/lib/format";
 import type { MockPiece, MusicFor, SheetSet } from "@/lib/mock-audition";
 
@@ -21,7 +22,7 @@ export function PieceMusic({ piece, music }: { piece: MockPiece; music: MusicFor
   return sets.map((set) => (
     <div key={set.name} className="sheets">
       <p className="soft">
-        {[sets.length > 1 && set.name, set.kind && KINDS[set.kind], set.source].filter(Boolean).join(". ")}
+        {[sets.length > 1 && set.name, set.kind && KINDS[set.kind], set.source].filter(Boolean).join(". ")}<Credit rights={set.rights} />
         {!set.pages.length && <>. Use your own part. <PartLinks sets={[set]} /></>}
       </p>
       {set.pages.map((p) => (
@@ -29,6 +30,12 @@ export function PieceMusic({ piece, music }: { piece: MockPiece; music: MusicFor
       ))}
     </div>
   ));
+}
+
+/** A Creative Commons scan has to name its license wherever it appears, and say that it was changed. */
+function Credit({ rights }: { rights?: string }) {
+  const license = licenseIn(rights);
+  return license && <>, <ExternalLink href={license.url}>{license.name}</ExternalLink>{/cropped/.test(rights!) && ", cropped"}</>;
 }
 
 export function PartLinks({ sets }: { sets: SheetSet[] }) {

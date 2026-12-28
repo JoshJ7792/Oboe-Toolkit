@@ -21,6 +21,7 @@ export type SheetSet = {
   name: string;
   kind?: Music["kind"];
   source?: string;
+  rights?: string;
   pages: { src: string; alt: string; width: number; height: number }[];
   link?: string;
 };
@@ -90,7 +91,7 @@ export function sheetsFor(e: Excerpt): SheetSet {
   const pages = first ? all.filter((m) => m.image && m.kind === first.kind && m.source === first.source) : [];
   const part = all.find((m) => m.kind === "part" && !m.image) ?? all.find((m) => !m.image);
   return {
-    name: e.name || e.movement || e.work, kind: first?.kind, source: first?.source, link: part?.fileUrl ?? part?.url,
+    name: e.name || e.movement || e.work, kind: first?.kind, source: first?.source, rights: first?.rights, link: part?.fileUrl ?? part?.url,
     pages: pages.map((m) => ({ src: `/${m.image}`, alt: m.imageAlt || m.label, width: m.imageWidth ?? 1900, height: m.imageHeight ?? 2400 })),
   };
 }

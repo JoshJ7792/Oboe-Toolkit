@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import test from 'node:test';
+import { licenseIn } from '../lib/license.ts';
 import { drawRound, forInstrument, longListFrom, makeLongList, pieceFrom, sheetsFor } from '../lib/mock-audition.ts';
 
 const read = f => JSON.parse(readFileSync(new URL(`../data/${f}`, import.meta.url), 'utf8'));
@@ -63,7 +64,9 @@ test('shows the part before a score, and only pages from one edition', () => {
   const sheets = id => sheetsFor(excerpts.find(e => e.id === id));
   assert.equal(sheets('ravel-tombeau-prelude').kind, 'part'); assert.equal(sheets('ravel-tombeau-prelude').pages.length, 2);
   assert.equal(sheets('schumann-2-adagio').kind, 'score');
-  const none = sheets('tchaikovsky-4-andantino');
+  assert.equal(sheets('rossini-scala-di-seta-allegro').kind, 'part');
+  assert.equal(licenseIn(sheets('rossini-scala-di-seta-allegro').rights).name, 'CC BY 3.0');
+  const none = sheets('stravinsky-pulcinella-serenata');
   assert.equal(none.pages.length, 0); assert.match(none.link, /^https:/);
   for (const e of excerpts) assert.ok(sheetsFor(e).pages.length || sheetsFor(e).link, e.id);
 });

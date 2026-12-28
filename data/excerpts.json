@@ -593,6 +593,20 @@
   "music": [
    {
     "kind": "part",
+    "label": "Oboe 1 part (mm. 1-21, with the solo in mm. 5-21)",
+    "image": "sheet/rossini-scala-di-seta-andantino-oboe-part-1.png",
+    "imageAlt": "Oboe 1 part: Gioachino Rossini, Overture to La scala di seta, Overture, mm. 1-21, with the solo in mm. 5-21",
+    "imageCleared": true,
+    "source": "Typeset by Rutger Hofman",
+    "rights": "Creative Commons Attribution 3.0. Typeset by Rutger Hofman; cropped from the full part. https://creativecommons.org/licenses/by/3.0/",
+    "url": "https://imslp.org/wiki/La_scala_di_seta_(Rossini,_Gioacchino)",
+    "imslp": "50258",
+    "fileUrl": "https://imslp.org/images/f/f2/PMLP48518-Rossini-La_Scala_di_Seta_oboe-1.pdf",
+    "imageWidth": 1719,
+    "imageHeight": 720
+   },
+   {
+    "kind": "part",
     "label": "Oboe 1 part",
     "url": "https://imslp.org/wiki/La_scala_di_seta_(Rossini,_Gioacchino)",
     "imslp": "50258",
@@ -725,6 +739,20 @@
   "frequency": "core",
   "listCount": 11,
   "music": [
+   {
+    "kind": "part",
+    "label": "Oboe 1 part (mm. 22-56, with the solo in mm. 37-54)",
+    "image": "sheet/rossini-scala-di-seta-allegro-oboe-part-1.png",
+    "imageAlt": "Oboe 1 part: Gioachino Rossini, Overture to La scala di seta, Overture, mm. 22-56, with the solo in mm. 37-54",
+    "imageCleared": true,
+    "source": "Typeset by Rutger Hofman",
+    "rights": "Creative Commons Attribution 3.0. Typeset by Rutger Hofman; cropped from the full part. https://creativecommons.org/licenses/by/3.0/",
+    "url": "https://imslp.org/wiki/La_scala_di_seta_(Rossini,_Gioacchino)",
+    "imslp": "50258",
+    "fileUrl": "https://imslp.org/images/f/f2/PMLP48518-Rossini-La_Scala_di_Seta_oboe-1.pdf",
+    "imageWidth": 1722,
+    "imageHeight": 622
+   },
    {
     "kind": "part",
     "label": "Oboe 1 part",
@@ -881,6 +909,32 @@
   "frequency": "core",
   "listCount": 6,
   "music": [
+   {
+    "kind": "part",
+    "label": "Oboe 1 part (mm. 1-53, with the solos in mm. 8-16 and 36-47)",
+    "image": "sheet/beethoven-3-funeral-march-oboe-part-1.png",
+    "imageAlt": "Oboe 1 part: Ludwig van Beethoven, Symphony No. 3 in E-flat major, Op. 55 (Eroica), II. Marcia funebre, mm. 1-53, with the solos in mm. 8-16 and 36-47",
+    "imageCleared": true,
+    "source": "Breitkopf & Härtel, Leipzig, 1863 (later reprint)",
+    "rights": "Public domain in the United States. Published 1863; Beethoven died in 1827. IMSLP lists this part as public domain.",
+    "url": "https://imslp.org/wiki/Symphony_No.3,_Op.55_(Beethoven,_Ludwig_van)",
+    "imslp": "35366",
+    "imageWidth": 1962,
+    "imageHeight": 691
+   },
+   {
+    "kind": "part",
+    "label": "Oboe 1 part (mm. 69-129, with the Maggiore solo in mm. 69-101)",
+    "image": "sheet/beethoven-3-funeral-march-oboe-part-2.png",
+    "imageAlt": "Oboe 1 part: Ludwig van Beethoven, Symphony No. 3 in E-flat major, Op. 55 (Eroica), II. Marcia funebre, mm. 69-129, with the Maggiore solo in mm. 69-101",
+    "imageCleared": true,
+    "source": "Breitkopf & Härtel, Leipzig, 1863 (later reprint)",
+    "rights": "Public domain in the United States. Published 1863; Beethoven died in 1827. IMSLP lists this part as public domain.",
+    "url": "https://imslp.org/wiki/Symphony_No.3,_Op.55_(Beethoven,_Ludwig_van)",
+    "imslp": "35366",
+    "imageWidth": 1966,
+    "imageHeight": 821
+   },
    {
     "kind": "score",
     "label": "Full score (from m. 6)",
@@ -1068,6 +1122,19 @@
   "listCount": 3,
   "music": [
    {
+    "kind": "part",
+    "label": "Oboe 1 part (mm. 1-30, with the solo in mm. 7-28)",
+    "image": "sheet/beethoven-3-scherzo-oboe-part-1.png",
+    "imageAlt": "Oboe 1 part: Ludwig van Beethoven, Symphony No. 3 in E-flat major, Op. 55 (Eroica), III. Scherzo, mm. 1-30, with the solo in mm. 7-28",
+    "imageCleared": true,
+    "source": "Breitkopf & Härtel, Leipzig, 1863 (later reprint)",
+    "rights": "Public domain in the United States. Published 1863; Beethoven died in 1827. IMSLP lists this part as public domain.",
+    "url": "https://imslp.org/wiki/Symphony_No.3,_Op.55_(Beethoven,_Ludwig_van)",
+    "imslp": "35366",
+    "imageWidth": 1965,
+    "imageHeight": 462
+   },
+   {
     "kind": "score",
     "label": "Full score (beginning)",
     "image": "sheet/beethoven-3-scherzo-score-1.png",
@@ -1164,6 +1231,19 @@
   "listCount": 1,
   "music": [
    {
+    "kind": "part",
+    "label": "Oboe 1 part (mm. 339-382, with the solo from m. 348)",
+    "image": "sheet/beethoven-3-finale-oboe-part-1.png",
+    "imageAlt": "Oboe 1 part: Ludwig van Beethoven, Symphony No. 3 in E-flat major, Op. 55 (Eroica), IV. Finale, mm. 339-382, with the solo from m. 348",
+    "imageCleared": true,
+    "source": "Breitkopf & Härtel, Leipzig, 1863 (later reprint)",
+    "rights": "Public domain in the United States. Published 1863; Beethoven died in 1827. IMSLP lists this part as public domain.",
+    "url": "https://imslp.org/wiki/Symphony_No.3,_Op.55_(Beethoven,_Ludwig_van)",
+    "imslp": "35366",
+    "imageWidth": 1976,
+    "imageHeight": 775
+   },
+   {
     "kind": "score",
     "label": "Full score (Poco Andante)",
     "image": "sheet/beethoven-3-finale-score-1.png",
@@ -1259,6 +1339,19 @@
   "listCount": 3,
   "music": [
    {
+    "kind": "part",
+    "label": "Oboe 1 part (mm. 83-148, with the solo in mm. 91-122)",
+    "image": "sheet/beethoven-6-scherzo-oboe-part-1.png",
+    "imageAlt": "Oboe 1 part: Ludwig van Beethoven, Symphony No. 6 in F major, Op. 68 (Pastoral), III. Merry gathering of country folk, mm. 83-148, with the solo in mm. 91-122",
+    "imageCleared": true,
+    "source": "Breitkopf & Härtel, Leipzig, 1863 (later reprint)",
+    "rights": "Public domain in the United States. Published 1863; Beethoven died in 1827. IMSLP lists this part as public domain.",
+    "url": "https://imslp.org/wiki/Symphony_No.6,_Op.68_(Beethoven,_Ludwig_van)",
+    "imslp": "36598",
+    "imageWidth": 1960,
+    "imageHeight": 701
+   },
+   {
     "kind": "score",
     "label": "Scores and parts on IMSLP",
     "url": "https://imslp.org/wiki/Symphony_No.6,_Op.68_(Beethoven,_Ludwig_van)",
@@ -1344,6 +1437,32 @@
   "frequency": "occasional",
   "listCount": 1,
   "music": [
+   {
+    "kind": "part",
+    "label": "Oboe 1 part (mm. 1-22, with the opening solo in mm. 1-10)",
+    "image": "sheet/beethoven-7-first-movement-oboe-part-1.png",
+    "imageAlt": "Oboe 1 part: Ludwig van Beethoven, Symphony No. 7 in A major, Op. 92, I. Poco sostenuto - Vivace, mm. 1-22, with the opening solo in mm. 1-10",
+    "imageCleared": true,
+    "source": "Breitkopf & Härtel, Leipzig, about 1864 (later reprint)",
+    "rights": "Public domain in the United States. Published about 1864; Beethoven died in 1827. IMSLP lists this part as public domain.",
+    "url": "https://imslp.org/wiki/Symphony_No.7,_Op.92_(Beethoven,_Ludwig_van)",
+    "imslp": "36607",
+    "imageWidth": 2027,
+    "imageHeight": 468
+   },
+   {
+    "kind": "part",
+    "label": "Oboe 1 part (mm. 296-316, with the solo in mm. 300-310)",
+    "image": "sheet/beethoven-7-first-movement-oboe-part-2.png",
+    "imageAlt": "Oboe 1 part: Ludwig van Beethoven, Symphony No. 7 in A major, Op. 92, I. Poco sostenuto - Vivace, mm. 296-316, with the solo in mm. 300-310",
+    "imageCleared": true,
+    "source": "Breitkopf & Härtel, Leipzig, about 1864 (later reprint)",
+    "rights": "Public domain in the United States. Published about 1864; Beethoven died in 1827. IMSLP lists this part as public domain.",
+    "url": "https://imslp.org/wiki/Symphony_No.7,_Op.92_(Beethoven,_Ludwig_van)",
+    "imslp": "36607",
+    "imageWidth": 2031,
+    "imageHeight": 424
+   },
    {
     "kind": "score",
     "label": "Scores and parts on IMSLP",
@@ -1462,6 +1581,20 @@
   "music": [
    {
     "kind": "part",
+    "label": "Oboe 1 part (mm. 1-45, with the solo in mm. 1-21)",
+    "image": "sheet/tchaikovsky-4-andantino-oboe-part-1.png",
+    "imageAlt": "Oboe 1 part: Pyotr Ilyich Tchaikovsky, Symphony No. 4 in F minor, Op. 36, II. Andantino in modo di canzona, mm. 1-45, with the solo in mm. 1-21",
+    "imageCleared": true,
+    "source": "P. Jurgenson, Moscow, 1888 (Kalmus reprint)",
+    "rights": "Public domain in the United States. Published 1888; Tchaikovsky died in 1893. IMSLP lists this part as public domain.",
+    "url": "https://imslp.org/wiki/Symphony_No.4,_Op.36_(Tchaikovsky,_Pyotr)",
+    "imslp": "724021",
+    "fileUrl": "https://imslp.org/images/d/dd/PMLP02735-2190-04.ob1.pdf",
+    "imageWidth": 1851,
+    "imageHeight": 789
+   },
+   {
+    "kind": "part",
     "label": "Oboe 1 part",
     "url": "https://imslp.org/wiki/Symphony_No.4,_Op.36_(Tchaikovsky,_Pyotr)",
     "imslp": "724021",
@@ -1561,6 +1694,20 @@
   "frequency": "common",
   "listCount": 3,
   "music": [
+   {
+    "kind": "part",
+    "label": "Oboe 1 part (mm. 1-147, with the solo from m. 133)",
+    "image": "sheet/tchaikovsky-4-scherzo-oboe-part-1.png",
+    "imageAlt": "Oboe 1 part: Pyotr Ilyich Tchaikovsky, Symphony No. 4 in F minor, Op. 36, III. Scherzo, mm. 1-147, with the solo from m. 133",
+    "imageCleared": true,
+    "source": "P. Jurgenson, Moscow, 1888 (Kalmus reprint)",
+    "rights": "Public domain in the United States. Published 1888; Tchaikovsky died in 1893. IMSLP lists this part as public domain.",
+    "url": "https://imslp.org/wiki/Symphony_No.4,_Op.36_(Tchaikovsky,_Pyotr)",
+    "imslp": "724021",
+    "fileUrl": "https://imslp.org/images/d/dd/PMLP02735-2190-04.ob1.pdf",
+    "imageWidth": 1849,
+    "imageHeight": 560
+   },
    {
     "kind": "part",
     "label": "Oboe 1 part",
@@ -1860,6 +2007,20 @@
   "frequency": "common",
   "listCount": 5,
   "music": [
+   {
+    "kind": "part",
+    "label": "Oboe 1 part (mm. 1-111, with the solos in mm. 32-67 and 83-100)",
+    "image": "sheet/mendelssohn-3-scherzo-oboe-part-1.png",
+    "imageAlt": "Oboe 1 part: Felix Mendelssohn, Symphony No. 3 in A minor, Op. 56 (Scottish), II. Vivace non troppo, mm. 1-111, with the solos in mm. 32-67 and 83-100",
+    "imageCleared": true,
+    "source": "Breitkopf & Härtel, Leipzig, about 1890 (Kalmus reprint)",
+    "rights": "Public domain in the United States. Published about 1890; Mendelssohn died in 1847. IMSLP lists this part as public domain.",
+    "url": "https://imslp.org/wiki/Symphony_No.3,_Op.56_(Mendelssohn,_Felix)",
+    "imslp": "35393",
+    "fileUrl": "https://imslp.org/images/d/d0/PMLP18973-Mendelssohn-Sym3.Oboe.pdf",
+    "imageWidth": 1932,
+    "imageHeight": 1361
+   },
    {
     "kind": "part",
     "label": "Oboe 1 and 2 part",
@@ -2681,8 +2842,8 @@
     "label": "Oboe 1 and 2 part (Bacchanale)",
     "url": "https://imslp.org/wiki/Samson_et_Dalila,_Op.47_(Saint-Saëns,_Camille)",
     "imslp": "561815",
-    "source": "IMSLP scan",
-    "rights": "Not confirmed: IMSLP hosts it, but its rights line could not be read",
+    "source": "Durand, Paris, 1877 (Kalmus reprint)",
+    "rights": "Public domain (IMSLP listing)",
     "fileUrl": "https://imslp.org/images/e/e2/PMLP48364-Danse-Bacchanale-Saint-Saens-Oboe-I-and-II.pdf"
    },
    {
@@ -4683,8 +4844,8 @@
     "label": "English horn part",
     "url": "https://imslp.org/wiki/Tristan_und_Isolde,_WWV_90_(Wagner,_Richard)",
     "imslp": "965961",
-    "source": "IMSLP scan, edition not stated",
-    "rights": "Not confirmed: IMSLP hosts it, but its rights line could not be read",
+    "source": "Breitkopf & Härtel, Leipzig, about 1892 (Kalmus reprint)",
+    "rights": "Public domain (IMSLP listing)",
     "fileUrl": "https://imslp.org/images/b/b6/PMLP3546-Wagner-WWV090.englishhorn.pdf"
    },
    {
