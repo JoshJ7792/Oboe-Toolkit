@@ -33,8 +33,8 @@ Every page is made at build time, so new content appears after the next deploy. 
 
 `/scores` lists complete parts and scores, and the same files appear on their excerpt and repertoire pages. `data/scores.json` describes them. The PDFs, about 640 MB, are too big for this repository, so they live in file storage with a public address.
 
-- Set `SCORES_URL` on the host to that address, such as `https://scores.example.com`, then redeploy. Until then, the pages link to IMSLP.
-- To see them on your own computer, put the PDFs in `public/scores/` (Git ignores them) and run `SCORES_URL=/scores npm run dev`.
+- Set `SCORES_URL` on the host to that address, such as `https://scores.example.com`, then redeploy. Until then, the public pages link to IMSLP.
+- On your own computer, `npm run dev` finds the PDFs in `Downloads/IMSLP`, copies them to `public/scores/` (Git ignores it) and opens them from there. Files it can't find link to IMSLP. For another folder, run `node scripts/find-scores.mjs <folder>` first.
 - `node scripts/check-scores.mjs <folder or address>` checks that every file is there and complete. Run it after each upload.
 
 A file belongs here only when someone has opened it, its edition is known, and it is in the public domain in the United States or its license allows a site that earns money to host it.
