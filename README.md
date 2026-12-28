@@ -19,7 +19,7 @@ Then open http://localhost:3000. Before you push, run `npm run lint`, `npm run t
 - `components/` has the pieces that several pages share.
 - `lib/` loads the data (`data.ts`), handles dates and calendar files (`calendar.ts`) and keeps the practice list (`practice-list.ts`).
 - `components/player-dock.tsx` is the player in the corner. It keeps going between pages, and starts at the solo when the recording has a start time. Visitors can shrink it and drag it to another corner (`lib/player-place.ts`, `lib/use-drag-to-corner.ts`). YouTube requires it to stay visible, uncovered and at least 200 by 200 pixels, and Spotify's player can't be covered either, so the small version still shows them.
-- `app/auditions/mock/` is the mock audition. `lib/mock-audition.ts` makes the long list, draws each round from it and decides where the panel stops the player. The address holds the list and the draw, so the same address gives the same audition.
+- `app/auditions/mock/` is the mock audition. `lib/mock-audition.ts` makes the long list, draws each round from it and decides where the panel stops the player. The address holds the list and the draw, so the same address gives the same audition. The sheet music comes from the cleared images in `excerpts.json`: an oboe part if there is one, then a full score, then a reduction. A new part image shows up here by itself.
 - The random buttons on the excerpts and repertoire pages play anything whose `recordings` include a YouTube video or a Spotify track.
 - `images/oboe.webp` is [Yamaha’s photo of its YOB-831](https://commons.wikimedia.org/wiki/File:Yamaha_Oboe_YOB-831.tif) with the background removed. Photo and cut-out are under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), so keep the credit on the home page.
 - `public/oboe/` is the 3D oboe on the page called The Oboe (`/repair`), a [model by WarderiiK](https://sketchfab.com/3d-models/oboe-howarth-conservatoire-s20c-instrument-bfa1bb7fd7ef4f7c9d3c843f481a38c8) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), so keep the credit on that page. `app/repair/spots.ts` says where each screw sits on it, `app/repair/keys.ts` where each key is, and `app/repair/fingerings.ts` which keys each note uses.
@@ -49,7 +49,19 @@ The form emails the teacher through [Resend](https://resend.com), and the reply 
 - `LESSONS_FROM`, an address on a domain verified in Resend, such as `Oboe toolkit <lessons@example.com>`
 - `LESSONS_TO_` and the teacher's id in capitals with underscores, such as `LESSONS_TO_KYLE_CHO`: where that teacher's requests go
 
-Until all three are set, a published teacher's page says requests aren't open yet.
+Until all three are set, and the privacy page and terms are public, a published teacher's page says requests aren't open yet.
+
+Each visitor can send 3 requests an hour, and each teacher gets at most 20 an hour (`lib/request-limit.ts`). The counts are kept in the server's memory, so they are looser on a host that runs several copies of the site. Before the form opens, also add a rate limit rule for `POST` requests to `/lessons/` in the host's firewall. If the host isn't Vercel, check that it sets `x-real-ip` or `x-forwarded-for` itself, or a visitor can fake an address.
+
+## Privacy page and terms
+
+`/privacy` and `/terms` are drafts, so only `npm run dev` or a build made with `SHOW_DRAFTS=1` shows them. YouTube and Spotify both require them of a site that uses their players, so finish them before the site goes public:
+
+1. Have a lawyer read both, and update the text. It has to stay true: change it whenever the site starts to collect, send or keep something new.
+2. Set `SITE_OWNER` (the legal name of whoever runs the site), `SITE_CONTACT_EMAIL` and `SITE_STATE` (whose law applies) on the host, never in the repository.
+3. In `lib/legal.ts`, set `DRAFT` to `false` and `EFFECTIVE` to the date, then redeploy.
+
+`RIGHTS.md` records where every image, model and font came from and why the site may use it.
 
 ## Add solo repertoire from a list
 

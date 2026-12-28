@@ -2,7 +2,7 @@ import teacherData from "@/data/teachers.json";
 import type { Teacher } from "./types";
 
 /** Drafts show while developing, or in a build made with SHOW_DRAFTS=1. The public site leaves them out. */
-const showDrafts = process.env.NODE_ENV === "development" || process.env.SHOW_DRAFTS === "1";
+export const showDrafts = process.env.NODE_ENV === "development" || process.env.SHOW_DRAFTS === "1";
 
 export const teachers = (teacherData as Teacher[]).filter((t) => showDrafts || !t.draft);
 

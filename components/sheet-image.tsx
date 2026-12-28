@@ -5,7 +5,7 @@ import { useLayoutEffect, useRef, useState } from "react";
 import { useNowPlaying } from "@/lib/now-playing";
 
 /** A sheet music image that opens larger. Images live in public/sheet/. */
-export function SheetImage({ src, alt, width = 1900, height = 2400 }: { src: string; alt: string; width?: number; height?: number }) {
+export function SheetImage({ src, alt, width = 1900, height = 2400, preload }: { src: string; alt: string; width?: number; height?: number; preload?: boolean }) {
   const dialog = useRef<HTMLDialogElement>(null);
   const playing = !!useNowPlaying();
   const [besidePlayer, setBesidePlayer] = useState(false);
@@ -23,7 +23,7 @@ export function SheetImage({ src, alt, width = 1900, height = 2400 }: { src: str
   return (
     <>
       <button type="button" aria-label={`Enlarge: ${alt}`} onClick={open}>
-        <Image src={src} alt={alt} width={width} height={height} sizes="(max-width: 960px) 100vw, 600px" />
+        <Image src={src} alt={alt} width={width} height={height} sizes="(max-width: 960px) 100vw, 600px" preload={preload} />
       </button>
       <dialog
         ref={dialog}
@@ -38,7 +38,7 @@ export function SheetImage({ src, alt, width = 1900, height = 2400 }: { src: str
           if (besidePlayer && next && !next.closest("dialog[open], .dock")) e.currentTarget.querySelector("button")?.focus();
         }}
       >
-        <button type="button" onClick={() => dialog.current?.close()}>Close</button>
+        <button type="button" className="close-sheet" onClick={() => dialog.current?.close()}>Close</button>
         {/* eslint-disable-next-line @next/next/no-img-element -- the untouched scan, loaded only when opened */}
         <div className="scroll"><img src={src} alt={alt} width={width} height={height} loading="lazy" /></div>
       </dialog>

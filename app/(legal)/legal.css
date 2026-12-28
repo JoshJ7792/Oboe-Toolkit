@@ -1,0 +1,2 @@
+.legal{display:grid;gap:36px;max-width:72ch}.legal h2{margin-bottom:12px}.legal p+p,.legal ul+p{margin-top:14px}.legal .points{margin-top:10px}
+.legal .needed{border:1px dashed color-mix(in srgb,currentColor 60%,transparent);border-radius:4px;padding:1px 8px;font-size:15px;color:var(--soft)}

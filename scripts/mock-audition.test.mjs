@@ -1,7 +1,8 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import test from 'node:test';
-import { drawRound, forInstrument, longListFrom, makeLongList, pieceFrom } from '../lib/mock-audition.ts';
+import { licenseIn } from '../lib/license.ts';
+import { drawRound, forInstrument, longListFrom, makeLongList, pieceFrom, sheetsFor } from '../lib/mock-audition.ts';
 
 const read = f => JSON.parse(readFileSync(new URL(`../data/${f}`, import.meta.url), 'utf8'));
 const excerpts = read('excerpts.json'), lists = read('audition-packets.json').flatMap(a => longListFrom(a, excerpts, new Set()) ?? []);
@@ -57,4 +58,22 @@ test('a made-up long list favours what auditions ask for', () => {
   }
   assert.ok(count['ravel-tombeau-prelude'] > 1.5 * count['haydn-96-trio']);
   assert.equal(makeLongList(own, 'english horn', 1).length, 7);
+});
+
+test('shows the part before a score, and only pages from one edition', () => {
+  const sheets = id => sheetsFor(excerpts.find(e => e.id === id));
+  assert.equal(sheets('ravel-tombeau-prelude').kind, 'part'); assert.equal(sheets('ravel-tombeau-prelude').pages.length, 2);
+  // Made up, so that adding a real part to the site doesn't change the answer.
+  const page = kind => ({ kind, label: kind, image: `sheet/${kind}.png`, imageCleared: true, source: kind, rights: 'Public domain' });
+  const best = (...kinds) => sheetsFor({ ...excerpts[0], music: kinds.map(page) }).kind;
+  assert.equal(best('reduction', 'score', 'part'), 'part');
+  assert.equal(best('reduction', 'score'), 'score');
+  assert.equal(best('reduction'), 'reduction');
+  assert.equal(sheets('rossini-scala-di-seta-allegro').kind, 'part');
+  assert.equal(licenseIn(sheets('rossini-scala-di-seta-allegro').rights).name, 'CC BY 3.0');
+  assert.deepEqual(sheets('berlioz-symphonie-fantastique-scene-aux-champs').pages.map(p => p.src),
+    ['/sheet/berlioz-symphonie-fantastique-scene-aux-champs-english-horn-part-1.png']);
+  const none = sheets('stravinsky-pulcinella-serenata');
+  assert.equal(none.pages.length, 0); assert.match(none.link, /^https:/);
+  for (const e of excerpts) assert.ok(sheetsFor(e).pages.length || sheetsFor(e).link, e.id);
 });

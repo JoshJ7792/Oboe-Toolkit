@@ -2,7 +2,7 @@ import excerptData from "@/data/excerpts.json";
 import repertoireData from "@/data/repertoire.json";
 import auditionData from "@/data/audition-packets.json";
 import { indexName, placeOf } from "./format";
-import { longListFrom, pieceFrom } from "./mock-audition";
+import { longListFrom, pieceFrom, sheetsFor, type MusicFor } from "./mock-audition";
 import type { Audition, AuditionPiece, AuditionView, Excerpt, ExcerptSummary, Piece, Recording } from "./types";
 
 const alphabetical = (a: string, b: string) => a.localeCompare(b, "en", { numeric: true });
@@ -55,6 +55,12 @@ export const mockLists = auditions
   .toSorted((a, b) => b.year - a.year || alphabetical(a.organization, b.organization))
   .filter((a, i, all) => !all.slice(0, i).some((b) => b.organization === a.organization && JSON.stringify(b.repertoire) === JSON.stringify(a.repertoire)))
   .flatMap((a) => longListFrom(a, excerpts, new Set(pieces.map((p) => p.id))) ?? []);
+
+/** Links for solos, pages for excerpts. */
+export const mockMusic: MusicFor = Object.fromEntries([
+  ...pieces.filter((p) => p.scoreUrl).map((p) => [`/repertoire#r-${p.id}`, { name: p.title, pages: [], link: p.scoreUrl }]),
+  ...excerpts.map((e) => [`/excerpts/${e.id}`, sheetsFor(e)]),
+]);
 
 export const mockPieces = excerptSummaries.map((e) => pieceFrom(e, placeOf(e)));
 

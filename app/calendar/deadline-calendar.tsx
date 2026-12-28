@@ -41,8 +41,9 @@ function Calendar({ auditions, now }: { auditions: Audition[]; now: Date }) {
   const wanted = (e: CalendarEvent) =>
     (!kind || e.audition.kind === kind) && (show === "all" || isDue(e) === (show === "due"));
   const next = coming.filter(wanted);
-  // Only the current month starts open, or the first one with dates when this month has none left.
   const months = unique(next.map((e) => e.day.slice(0, 7)));
+  // Months start open until a few dates show, so the end of a month doesn't leave the list nearly empty.
+  const opensAtFirst = (m: string) => m <= today.slice(0, 7) || next.filter((e) => e.day.slice(0, 7) < m).length < 4;
   const firstDeadline = coming.find(isDue);
   const month = chosenMonth ?? (firstDeadline?.day ?? today).slice(0, 7);
 
@@ -101,7 +102,7 @@ function Calendar({ auditions, now }: { auditions: Audition[]; now: Date }) {
             {months.map((m) => {
               const dates = next.filter((e) => e.day.startsWith(m));
               return (
-                <details key={m} open={m === months[0] || m <= today.slice(0, 7)}>
+                <details key={m} open={opensAtFirst(m)}>
                   <summary><h3>{monthName(m)}</h3><div className="side">{countOf(dates.length, show)}</div></summary>
                   <ul className="rows">{dates.map((e) => <DateRow key={e.uid} event={e} now={now} />)}</ul>
                 </details>

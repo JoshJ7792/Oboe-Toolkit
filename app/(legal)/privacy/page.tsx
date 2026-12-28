@@ -1,0 +1,98 @@
+import { ExternalLink } from "@/components/external-link";
+import { Contact, LegalPage, legalMetadata, Owner, Part } from "../parts";
+
+export const metadata = legalMetadata("Privacy", "What the Oboe toolkit collects, who sees it and how to have it deleted.");
+
+export default function PrivacyPage() {
+  return (
+    <LegalPage title="Privacy">
+      <Part title="The short version">
+        <ul className="points">
+          <li>You can use everything except the lesson form without telling us anything about yourself.</li>
+          <li>What you write in the lesson form is emailed to the teacher you chose.</li>
+          <li>We have no accounts, no ads and no visitor statistics, and we don’t sell personal details.</li>
+          <li>YouTube and Spotify load only when you play something, and then they follow their own policies.</li>
+        </ul>
+        <p>The Oboe toolkit is run by <Owner />, called “we” here. Write to <Contact /> about anything on this page.</p>
+      </Part>
+
+      <Part title="When you ask for a lesson">
+        <p>
+          The form asks whether the lessons are for you or for someone under 18, your name and email address, the student’s
+          level, what you would like to work on, how you would like to meet, when you are free and your time zone.
+        </p>
+        <p>We use this only to pass your request on. These are the people and companies that handle it:</p>
+        <ul className="points">
+          <li><b>The teacher</b> gets it as an email and replies to you directly. It stays in the teacher’s mailbox until the teacher deletes it.</li>
+          <li>
+            <b>Resend</b>, the company that delivers the email, stores it in the United States and{" "}
+            <ExternalLink href="https://resend.com/security/gdpr">keeps it for 30 days</ExternalLink>.
+          </li>
+          <li><b>Our hosting company</b> carries the form from your browser to Resend.</li>
+        </ul>
+        <p>The website itself keeps no copy. If sending fails, it records that it failed, but not who you are or what you wrote.</p>
+        <p>To stop floods of requests, the server notes your IP address when you send one. It keeps that only in memory for a while and never saves it.</p>
+        <p>
+          If you start lessons, the teacher may tell us that a student came from this site, so that we can work out the
+          teacher’s fee to us.
+        </p>
+      </Part>
+
+      <Part title="Students under 18">
+        <p>
+          We ask a parent or guardian to fill in the form for anyone under 18, and the teacher writes to that adult. Please
+          leave out the student’s full name, school and address.
+        </p>
+        <p>
+          This site is not aimed at children under 13, and we don’t knowingly collect personal details from them. If you think
+          a child has used the form, write to <Contact /> and we will delete what we have and ask the teacher to do the same.
+        </p>
+      </Part>
+
+      <Part title="What stays in your browser">
+        <p>
+          Your practice list, and the size and corner you choose for the player, are saved in your own browser and never sent to
+          us. Clearing this site’s data in your browser removes them. We don’t set cookies ourselves.
+        </p>
+      </Part>
+
+      <Part title="YouTube and Spotify">
+        <p>
+          Recordings play through YouTube API Services and Spotify’s embedded player. Neither loads until you press play. After
+          that, the company can see your IP address and what you play, and it can set cookies and use them to recognize you on
+          other sites. You can block or clear cookies in your browser’s settings, though a player may then stop working.
+        </p>
+        <p>
+          Their own policies apply: <ExternalLink href="https://policies.google.com/privacy">Google’s privacy policy</ExternalLink>, which
+          covers YouTube, and <ExternalLink href="https://www.spotify.com/legal/privacy-policy/">Spotify’s privacy policy</ExternalLink>. We
+          don’t receive your account details or listening history from either one.
+        </p>
+      </Part>
+
+      <Part title="Visits to the site">
+        <p>
+          Like almost every website, ours is delivered by a hosting company that handles your IP address, browser type and the
+          pages you open, to deliver the site and keep it secure. If you subscribe to the deadline calendar, your calendar app
+          fetches it from us in the same way.
+        </p>
+      </Part>
+
+      <Part title="Your choices">
+        <p>
+          Write to <Contact /> to ask what we have about you, or to have it corrected or deleted. We answer within 30 days, and we
+          pass your request on to the teacher. You can also ask the teacher directly.
+        </p>
+        <p>
+          We don’t follow you across other websites, so a “Do Not Track” or Global Privacy Control signal changes nothing here.
+          YouTube and Spotify may track you once you play something.
+        </p>
+      </Part>
+
+      <Part title="Changes">
+        <p>
+          When this page changes, we change the date at the top.
+        </p>
+      </Part>
+    </LegalPage>
+  );
+}
