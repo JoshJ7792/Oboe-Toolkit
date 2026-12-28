@@ -16,7 +16,9 @@ export default function LessonsPage() {
   return (
     <Page>
       <PageHead title="Find an oboe teacher">
-        Answer a few quick questions and see who fits. Lessons are online, or in person where a teacher is near you.
+        {teachers.length
+          ? "Answer a few quick questions and see who fits. Lessons are online, or in person where a teacher is near you."
+          : "Soon you’ll be able to find lessons here, online or in person."}
       </PageHead>
       <section className="band">
         <div className="detail">
