@@ -36,6 +36,9 @@ yarn-error.log*
 # vercel
 .vercel
 
+# clerk, which keeps a test app's secret key here
+/.clerk/
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts
