@@ -1,20 +1,28 @@
+import { existsSync } from "node:fs";
+import { join } from "node:path";
 import scoreData from "@/data/scores.json";
 import { excerpts, pieces } from "./data";
 import { placeOf, unique } from "./format";
 import type { Score, ScoreFile, ScoreWork } from "./types";
 
-/** Where the PDFs are kept. They are too big for the repository. Without it, every link goes to IMSLP instead. */
+/** Where the PDFs are kept. They are too big for the repository. */
 const STORE = process.env.SCORES_URL?.replace(/\/$/, "");
 
-export const hasStore = !!STORE;
+/** Without storage, the copies on this computer open instead. scripts/find-scores.mjs puts them there. The rest link to IMSLP. */
+function pdfOf({ file }: Score) {
+  if (STORE) return `${STORE}/${file}`;
+  return existsSync(join(process.cwd(), "public/scores", file)) ? `/scores/${file}` : undefined;
+}
 
 const forOboe = (s: Score) => /oboe|english horn/i.test(s.label);
 const place = (s: Score) => (s.kind === "score" ? 2 : forOboe(s) ? 0 : 1);
 
 /** The player's own part first, then other parts, then scores. */
 const files: ScoreFile[] = (scoreData as Score[])
-  .map((s) => ({ ...s, pdf: STORE && `${STORE}/${s.file}` }))
+  .map((s) => ({ ...s, pdf: pdfOf(s) }))
   .toSorted((a, b) => place(a) - place(b));
+
+export const hasPdfs = files.some((s) => s.pdf);
 
 export const scoresFor = (id: string) => files.filter((s) => s.for.includes(id));
 
@@ -23,7 +31,7 @@ export const scoreWorks: ScoreWork[] = unique(files.map((s) => s.for[0])).map((i
   const own = scoresFor(id);
   const piece = pieces.find((p) => p.id === id);
   if (piece) {
-    return { id, composer: piece.composer, title: piece.title, type: "solo", links: [{ href: `/repertoire#r-${id}`, label: "About this piece" }], files: own };
+    return { id, composer: piece.composer, title: piece.title, type: piece.category, links: [{ href: `/repertoire#r-${id}`, label: "About this piece" }], files: own };
   }
   const from = excerpts.filter((e) => own.some((s) => s.for.includes(e.id)));
   return {

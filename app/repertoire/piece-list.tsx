@@ -80,10 +80,14 @@ function PieceEntry({ piece: p, show, onShown }: { piece: PieceWithFiles; show: 
     <details id={`r-${p.id}`} ref={entry}>
       <summary>
         <h3>{together(p.title)}</h3>
-        <div className="side">{[CATEGORY_OF_ONE[p.category], p.yearText || p.year].filter(Boolean).join(", ")}</div>
+        <div className="side">
+          {p.files.length > 0 && <span className="tag has-score">Sheet music</span>}
+          {[CATEGORY_OF_ONE[p.category], p.yearText || p.year].filter(Boolean).join(", ")}
+        </div>
       </summary>
       <div className="open">
         {p.note && <p>{p.note}</p>}
+        {p.files.length > 0 && <ScoreFiles files={p.files} of={`${p.composer}, ${p.title}`} />}
         <Facts
           rows={[
             ["Composer", [p.composer, p.dates].filter(Boolean).join(", ")],
@@ -97,7 +101,6 @@ function PieceEntry({ piece: p, show, onShown }: { piece: PieceWithFiles; show: 
         />
         {!!p.unverified?.length && <p className="soft">Not yet confirmed: {p.unverified.join("; ")}.</p>}
         {!!p.recordings?.length && <Recordings recordings={p.recordings} of={trackOf(p)} />}
-        {p.files.length > 0 && <ScoreFiles files={p.files} of={`${p.composer}, ${p.title}`} />}
         <div className="links">
           <ExternalLink href={p.scoreUrl}>Score{p.scoreSource && ` on ${p.scoreSource}`}</ExternalLink>
           {p.sources?.filter((s) => s.url !== p.scoreUrl).map((s, i) => <ExternalLink key={i} href={s.url}>{s.title}</ExternalLink>)}

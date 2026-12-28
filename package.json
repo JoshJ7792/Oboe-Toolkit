@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
+    "dev": "node scripts/find-scores.mjs && next dev",
     "build": "npm run check-data && next build",
     "start": "next start",
     "lint": "eslint",

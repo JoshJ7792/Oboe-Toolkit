@@ -68,7 +68,8 @@ export type ScoreWork = {
   id: string;
   composer: string;
   title: string;
-  type: "excerpt" | "solo";
+  /** "excerpt", or the category of a solo piece. */
+  type: string;
   links: { href: string; label: string }[];
   files: ScoreFile[];
 };
