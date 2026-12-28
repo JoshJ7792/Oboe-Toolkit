@@ -14,7 +14,7 @@ export function AuditionPrep({ lists, excerpts }: { lists: LongList[]; excerpts:
   const { who, prep, problem } = usePrep();
   const now = useNow();
   if (who === "loading" || !now) return <section className="band prep"><p className="soft">Opening your prep</p></section>;
-  if (who === "unreachable") return <section className="band prep"><p className="empty">We couldn’t open your prep. Check your connection, then reload the page.</p></section>;
+  if (who === "unreachable") return <section className="band prep"><p className="empty" role="alert">{problem}</p></section>;
 
   const own = prep.lists.map((l): LongList => ({ id: ownId(l.id), name: l.name, kind: "own", pieces: l.pieces.map((key) => pieceOf(key, excerpts)) }));
   return (
