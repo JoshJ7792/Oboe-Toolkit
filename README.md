@@ -51,6 +51,15 @@ The form emails the teacher through [Resend](https://resend.com), and the reply 
 
 Until all three are set, and the privacy page and terms are public, a published teacher's page says requests aren't open yet.
 
+To try real sending before any of that, use a free Resend account of your own. Add these lines to `.env.local` in this folder, which Git ignores, then run `npm run dev` and send a request from http://localhost:3000/lessons:
+
+```
+RESEND_API_KEY=your key
+LESSONS_TEST_TO=the address you signed up to Resend with
+```
+
+While they are set, every request goes to that address and none goes to a teacher. This works only in `npm run dev`; a built site ignores `LESSONS_TEST_TO`. If a test fails, the terminal shows Resend's reason.
+
 Each visitor can send 3 requests an hour, and each teacher gets at most 20 an hour (`lib/request-limit.ts`). The counts are kept in the server's memory, so they are looser on a host that runs several copies of the site. Before the form opens, also add a rate limit rule for `POST` requests to `/lessons/` in the host's firewall. If the host isn't Vercel, check that it sets `x-real-ip` or `x-forwarded-for` itself, or a visitor can fake an address.
 
 ## Accounts

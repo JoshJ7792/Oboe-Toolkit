@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Page } from "@/components/page";
-import { canEmail } from "@/lib/send-email";
+import { canEmail, testing } from "@/lib/send-email";
 import { teachers } from "@/lib/teachers";
 import { Profile } from "../profile";
 
@@ -30,7 +30,7 @@ export default async function TeacherPage({ params }: PageProps<"/lessons/[id]">
   return (
     <Page>
       {teachers.length > 1 && <div className="band all-teachers"><Link className="back" href="/lessons">All teachers</Link></div>}
-      <Profile teacher={teacher} open={Boolean(teacher.draft) || canEmail(teacher.id)} />
+      <Profile teacher={teacher} open={testing || Boolean(teacher.draft) || canEmail(teacher.id)} testing={testing} />
     </Page>
   );
 }
