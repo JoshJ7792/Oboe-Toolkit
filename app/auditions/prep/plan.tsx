@@ -4,8 +4,10 @@ import Link from "next/link";
 import { useState, type FormEvent } from "react";
 import { usePrep } from "@/components/prep-provider";
 import { longDate, together } from "@/lib/format";
-import type { LongList, MockPiece } from "@/lib/mock-audition";
+import { answerTo, chosenFrom, questionFor, type LongList, type MockPiece } from "@/lib/mock-audition";
 import { keyOf, MOST, pieceOf, type Plan } from "@/lib/prep";
+import { Choices } from "../choices";
+import { passage } from "../mock/music";
 import { addDays, aimFor, daysBetween, planDays, roundFor, type PlanDay } from "@/lib/prep-plan";
 
 type Props = { lists: LongList[]; excerpts: MockPiece[]; today: string };
@@ -15,7 +17,7 @@ const KINDS = [["own", "My own lists"], ["orchestra", "Orchestras"], ["festival"
 const SAMPLE_DAYS = 3;
 
 const weekday = (day: string) => new Date(`${day}T12:00:00Z`).toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric", timeZone: "UTC" });
-const excerptKeys = (list: LongList) => [...new Set(list.pieces.filter((p) => p.type === "excerpt").map(keyOf))];
+const excerptKeys = (pieces: MockPiece[]) => [...new Set(pieces.filter((p) => p.type === "excerpt").map(keyOf))];
 
 export function PlanSection({ lists, excerpts, today }: Props) {
   const { who, prep, change } = usePrep();
@@ -24,17 +26,20 @@ export function PlanSection({ lists, excerpts, today }: Props) {
   const plan = prep.plan ?? tried;
   const list = plan && lists.find((l) => l.id === plan.list);
 
+  const keep = (next: Plan) => {
+    if (who === "member") void change({ do: "save plan", plan: next });
+    else setTried(next);
+  };
   const make = (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     const form = new FormData(e.currentTarget);
     const chosen = lists.find((l) => l.id === form.get("list"))!;
-    const ours = excerptKeys(chosen);
+    const ours = excerptKeys(chosen.pieces);
     // An excerpt counts as shaky when it felt that way at least a third of the time.
     const shaky = ours.filter((k) => prep.tally[k] && prep.tally[k][1] * 3 >= prep.tally[k][0]);
     const next: Plan = { list: chosen.id, from: today, to: String(form.get("to")), perDay: Number(form.get("perDay")), shaky, done: [] };
     setEditing(false);
-    if (who === "member") void change({ do: "save plan", plan: next });
-    else setTried(next);
+    keep(next);
   };
 
   if (!plan || !list || editing) {
@@ -70,11 +75,25 @@ export function PlanSection({ lists, excerpts, today }: Props) {
     );
   }
 
-  const days = planDays(plan, excerptKeys(list));
+  const question = questionFor(list);
+  const choice = answerTo(question, plan.choice);
+  const asking = question && <div className="tools"><Choices legend={question.ask} options={question.options} value={choice} onChoose={(v) => keep({ ...plan, choice: v })} /></div>;
+  if (question && !choice) {
+    return (
+      <div>
+        <h2>{list.name}</h2>
+        {asking}
+        <div className="actions"><button type="button" onClick={() => setEditing(true)}>Choose another list</button></div>
+      </div>
+    );
+  }
+
+  const pieces = chosenFrom(list, choice);
+  const days = planDays(plan, excerptKeys(pieces));
   const coming = days.filter((d) => d.day >= today);
   const shown = who === "member" ? coming : coming.slice(0, SAMPLE_DAYS);
   const left = daysBetween(today, plan.to);
-  const solos = list.pieces.filter((p) => p.type === "solo");
+  const solos = pieces.filter((p) => p.type === "solo");
   // The advice shows on the first day it applies to, not on every one.
   const newAim = (d: PlanDay) => d === shown[0] || aimFor(d.left) !== aimFor(d.left + 1);
   const row = (d: PlanDay) => <Day key={d.day} day={d} aim={newAim(d) ? aimFor(d.left) : undefined} today={today} plan={plan} list={list} excerpts={excerpts} />;
@@ -86,6 +105,7 @@ export function PlanSection({ lists, excerpts, today }: Props) {
         {who === "member" && ` ${plan.done.length} of ${days.length} days done.`}
       </p>
       {left > 0 && solos.length > 0 && <p>Play some of your solo every day too: {solos.length > 1 ? "the ones you chose from this list" : together(solos[0].title)}.</p>}
+      {asking}
       {plan.shaky.length > 0 && <p>{plan.shaky.length === 1 ? "One excerpt comes" : `${plan.shaky.length} excerpts come`} back more often, because {plan.shaky.length === 1 ? "it" : "they"} felt shaky in your mock rounds.</p>}
       {shown.length > 0 && <ol className="rows days">{shown.slice(0, 7).map(row)}</ol>}
       {shown.length > 7 && (
@@ -107,7 +127,7 @@ function Day({ day: d, aim, today, plan, list, excerpts }: { day: PlanDay; aim?:
       <div>
         <h3>{d.day === today ? "Today" : weekday(d.day)}</h3>
         {d.kind === "mock" && (
-          <p><Link href={`/auditions/mock?list=${encodeURIComponent(list.id)}&round=${roundFor(d.left)}`}>Play a mock {roundFor(d.left) === "first" ? "first round" : roundFor(d.left)}</Link>, then go over whatever slipped.</p>
+          <p><Link href={`/auditions/mock?list=${encodeURIComponent(list.id)}&round=${roundFor(d.left)}${plan.choice ? `&choice=${encodeURIComponent(plan.choice)}` : ""}`}>Play a mock {roundFor(d.left) === "first" ? "first round" : roundFor(d.left)}</Link>, then go over whatever slipped.</p>
         )}
         {d.kind === "light" && <p>Keep it light. Play the openings once, choose your reed, pack your music, and rest.</p>}
         {d.kind === "practice" && (
@@ -115,7 +135,7 @@ function Day({ day: d, aim, today, plan, list, excerpts }: { day: PlanDay; aim?:
             {d.pieces.map((key) => {
               const piece = list.pieces.find((p) => keyOf(p) === key) ?? pieceOf(key, excerpts);
               const study = piece.study[0];
-              const name = [together(piece.title), piece.detail].filter(Boolean).join(", ");
+              const name = [together(piece.title), passage(piece)].filter(Boolean).join(", ");
               return <li key={key}>{study ? <Link href={study.href}>{name}</Link> : name}{plan.shaky.includes(key) && <span className="tag">Shaky</span>}</li>;
             })}
           </ul>

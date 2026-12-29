@@ -29,8 +29,8 @@ export const pieces = publicRecordings(repertoireData as unknown as Piece[]);
 export const auditions = auditionData as unknown as Audition[];
 
 export const excerptSummaries: ExcerptSummary[] = excerpts.map(
-  ({ id, composer, work, movement, name, location, instrument, frequency, listCount, skills }) => ({
-    id, composer, work, movement, name, location, instrument, frequency, listCount, skills,
+  ({ id, composer, work, movement, name, location, instrument, part, frequency, listCount, skills }) => ({
+    id, composer, work, movement, name, location, instrument, part, frequency, listCount, skills,
   }),
 );
 
@@ -67,10 +67,19 @@ export const mockMusic: MusicFor = Object.fromEntries([
 
 export const mockPieces = excerptSummaries.map((e) => pieceFrom(e, placeOf(e)));
 
+/** Splits what an audition asks for into what everyone plays and what a player can leave out. */
+function askedOf(a: Audition) {
+  const horn = (id: string) => excerpts.some((e) => e.id === id && e.instrument === "english horn");
+  const asked = (a.repertoire ?? []).flatMap((r) => (r.excerptIds ?? []).map((id) => ({ id, extra: /\boptional\b/i.test(r.detail ?? "") || (!!a.separateLists && horn(id)) })));
+  const ids = (extra: boolean) => unique(asked.filter((x) => x.extra === extra && excerpts.some((e) => e.id === x.id)).map((x) => x.id));
+  const excerptIds = ids(false);
+  return { excerptIds, extraIds: ids(true).filter((id) => !excerptIds.includes(id)) };
+}
+
 export const auditionViews: AuditionView[] = auditions.map((a) => ({
   ...a,
   mock: mockLists.some((l) => l.id === a.id),
-  excerptIds: unique((a.repertoire ?? []).flatMap((r) => r.excerptIds ?? [])).filter((id) => excerpts.some((e) => e.id === id)),
+  ...askedOf(a),
   repertoire: (a.repertoire ?? []).map((r) => ({
     title: [r.composer, r.work].filter(Boolean).join(", "),
     detail: r.detail,

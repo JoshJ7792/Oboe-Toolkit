@@ -10,6 +10,7 @@ import { Recordings } from "@/components/recordings";
 import { ScoreFiles } from "@/components/score-files";
 import { auditionsAskingFor, excerpts } from "@/lib/data";
 import { capitalize, howOften, lastName, placeOf, together, unique } from "@/lib/format";
+import { partNames, partsOf } from "@/lib/parts";
 import { scoresFor } from "@/lib/scores";
 import { lessonLink } from "@/lib/teachers";
 import type { Audition, Music } from "@/lib/types";
@@ -75,7 +76,7 @@ export default async function ExcerptPage({ params }: PageProps<"/excerpts/[id]"
           <Link className="back" href="/excerpts">All excerpts</Link>
           <h1>{together(e.work)}</h1>
           <p className="by">{e.composer}</p>
-          <p>{placeOf(e)}</p>
+          <p>{partNames(partsOf(e))}: {placeOf(e)}</p>
           <p><PracticeButton id={id} /></p>
           {lesson && <p><Link href={lesson}>Work on this with a teacher</Link></p>}
         </div>

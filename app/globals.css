@@ -111,7 +111,7 @@ dialog img{min-width:min(1100px,200vw);width:100%;height:auto;margin-top:12px}
 .composer details:first-child{border-top:0}.composer details:last-of-type{border-bottom:0}.composer details{scroll-margin-top:40px}.composer summary{padding:8px 0}
 .composer>div:has(>details){margin-top:-8px}
 .eras{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.era{margin-top:56px}.era>h2{font-size:clamp(34px,4vw,46px);font-weight:300;scroll-margin-top:24px;outline-offset:6px}
-.parts{display:grid;gap:clamp(48px,6vw,80px)}.part>h2{padding-bottom:14px;border-bottom:1px solid var(--line)}.part>.rows>li:first-child{border-top:0}
+.parts{display:grid;gap:clamp(48px,6vw,80px)}.part>h2{padding-bottom:14px;border-bottom:1px solid var(--line)}.part>.rows>li:first-child{border-top:0}.part>h2:focus{outline:0}.part>h2{scroll-margin-top:90px}.part-jumps{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
 .columns{columns:2 380px;column-gap:clamp(32px,6vw,88px);padding-top:30px}.columns .composer{display:block;break-inside:avoid;border:0;padding:0 0 30px}.columns .composer h3{font-size:24px;font-weight:400;margin-bottom:6px}
 .work-entry h4{margin:0;font-size:inherit;font-weight:600}
 .work-entry+.work-entry{margin-top:12px}.work-entry li{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0 20px}

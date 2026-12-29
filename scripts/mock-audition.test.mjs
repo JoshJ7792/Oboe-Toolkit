@@ -2,12 +2,13 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import test from 'node:test';
 import { licenseIn } from '../lib/license.ts';
-import { drawRound, forInstrument, longListFrom, makeLongList, pagesFor, pieceFrom, sheetsFor } from '../lib/mock-audition.ts';
+import { answerTo, chosenFrom, drawRound, forInstrument, longListFrom, makeLongList, pagesFor, pieceFrom, questionFor, sheetsFor } from '../lib/mock-audition.ts';
+import { partNames, partsOf } from '../lib/parts.ts';
 
 const read = f => JSON.parse(readFileSync(new URL(`../data/${f}`, import.meta.url), 'utf8'));
 const excerpts = read('excerpts.json'), lists = read('audition-packets.json').flatMap(a => longListFrom(a, excerpts, new Set()) ?? []);
 const own = excerpts.map(e => pieceFrom(e, ''));
-const list = id => lists.find(l => l.id === id).pieces;
+const whole = id => lists.find(l => l.id === id), list = id => whole(id).pieces;
 const seeds = Array.from({ length: 300 }, (_, i) => i + 1);
 
 test('every real list can be drawn from in every round', () => {
@@ -85,4 +86,47 @@ test('a concerto shows the movement the list asks for', () => {
   assert.equal(shown('II, beginning to m. 50'), 'II');
   const [tombeau] = excerpts.filter(e => e.id === 'ravel-tombeau-prelude').map(sheetsFor);
   assert.deepEqual(pagesFor({ detail: 'IV, beginning' }, tombeau), tombeau);
+});
+
+test('knows the first oboe from the second', () => {
+  const parts = id => partNames(partsOf(excerpts.find(e => e.id === id)));
+  assert.equal(parts('brahms-1-andante'), 'Oboe 1'); assert.equal(parts('brahms-2-adagio'), 'Oboe 2');
+  assert.equal(parts('brahms-haydn-variations-theme'), 'Oboe 1 and 2'); assert.equal(parts('dvorak-9-largo'), 'English horn');
+  // Lists name the part in three ways.
+  const oslo = list('oslo-philharmonic-co-principal-oboe-2027').find(p => /Finlandia/.test(p.title));
+  assert.deepEqual([oslo.part, oslo.detail], ['Oboe 2', 'mm. 132-155']);
+  const pannon = list('pannon-philharmonic-second-oboe-english-horn-2027');
+  assert.ok(pannon.some(p => p.part === 'Oboe 1') && pannon.some(p => p.part === 'Oboe 2'));
+  assert.ok(pannon.every(p => !/oboe:/.test(p.detail ?? '')));
+  const ham = forInstrument(list('hamilton-philharmonic-second-oboe-2027'), 'oboe 2').filter(p => p.type === 'excerpt');
+  assert.equal(ham.length, 3); assert.ok(ham.every(p => p.part === 'Oboe 2'));
+});
+
+test('each player gets their own page', () => {
+  const haydn = sheetsFor(excerpts.find(e => e.id === 'brahms-haydn-variations-theme')), shown = part => pagesFor({ part }, haydn).pages.map(p => p.part).join();
+  assert.equal(shown('Oboe 1'), 'Oboe 1'); assert.equal(shown('Oboe 2'), 'Oboe 2'); assert.equal(shown(undefined), 'Oboe 1,Oboe 2');
+  // Both oboes of La mer are printed on one page.
+  assert.equal(pagesFor({ part: 'Oboe 2' }, sheetsFor(excerpts.find(e => e.id === 'debussy-la-mer-jeux-de-vagues'))).pages.length, 2);
+});
+
+test('a second oboe list has second oboe parts and principal solos', () => {
+  const long = makeLongList(own, 'oboe 2', 3), second = long.filter(p => p.part === 'Oboe 2');
+  assert.equal(second.length, excerpts.filter(e => partsOf(e).includes('Oboe 2')).length);
+  assert.equal(long.length, second.length + 8); assert.ok(long.every(p => p.instrument === 'oboe'));
+  assert.ok(seeds.every(s => !makeLongList(own, 'oboe', s).some(p => p.id === 'brahms-2-adagio')));
+});
+
+test('asks before including anything a list leaves up to the player', () => {
+  const nyo = whole('nyo-usa-2027'), horns = pieces => pieces.filter(p => p.instrument === 'english horn').length;
+  assert.match(questionFor(nyo).ask, /English horn is optional/);
+  assert.equal(horns(chosenFrom(nyo, 'yes')), 1); assert.equal(horns(chosenFrom(nyo, 'no')), 0); assert.equal(horns(chosenFrom(nyo)), 0);
+  assert.equal(answerTo(questionFor(nyo), 'both'), undefined); assert.equal(answerTo(questionFor(nyo), 'no'), 'no');
+  const canada = whole('nyo-canada-2027'), all = canada.pieces.length;
+  assert.deepEqual(['no', 'oboe', 'english horn'].map(c => all - chosenFrom(canada, c).length), [3, 2, 1]);
+  const spoleto = whole('spoleto-festival-usa-oboe-2027');
+  assert.equal(horns(chosenFrom(spoleto, 'oboe')), 0); assert.ok(chosenFrom(spoleto, 'english horn').every(p => p.type === 'solo' || p.instrument === 'english horn'));
+  // The English horn is part of this job, so there is nothing to ask.
+  assert.equal(questionFor(whole('hamilton-philharmonic-second-oboe-2027')), undefined);
+  // The practice list button says that everything left up to the player is for English horn.
+  for (const a of read('audition-packets.json')) for (const r of a.repertoire ?? []) if (/optional/i.test(r.detail ?? '')) for (const id of r.excerptIds ?? []) assert.equal(excerpts.find(e => e.id === id).instrument, 'english horn', a.id);
 });

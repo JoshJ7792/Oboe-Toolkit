@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useRef, useState, type ReactNode } from "react";
 import { CATEGORIES, matches, together } from "@/lib/format";
+import { partsOf } from "@/lib/parts";
 import { scrollToElement } from "@/lib/scroll";
 import type { Audition, ExcerptSummary, Piece } from "@/lib/types";
 import { ExcerptRow } from "./excerpt-row";
@@ -30,7 +31,7 @@ export function HomeSearch({ excerpts, pieces, auditions, children }: Props) {
   const query = text.trim();
   const found = query
     ? {
-        excerpts: excerpts.filter((e) => matches(query, [e.composer, e.work, e.movement, e.name, e.instrument, e.skills])),
+        excerpts: excerpts.filter((e) => matches(query, [e.composer, e.work, e.movement, e.name, e.instrument, partsOf(e).map((p) => [p, p === "Oboe 2" && "second oboe"]), e.skills])),
         pages: PAGES.filter((p) => matches(query, [p.title, p.about, p.words])),
         pieces: pieces.filter((p) => matches(query, [p.composer, p.title, p.category])),
         auditions: auditions.filter((a) => matches(query, [a.organization, a.position, a.place, a.year, a.works])),

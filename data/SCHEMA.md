@@ -67,4 +67,6 @@ Every URL should be one you opened. Links go to the page that hosts the file (fo
 - missingDates: array of strings for dates not posted yet ("Audition date"); datesUrl: page where the dates were read
 - place ("Victoria, BC, Canada"), pageUrl, packetUrl (the PDF), 
 - repertoire: array of {composer, work*, detail ("II, opening to m. 32"), type: "solo" | "excerpt", (excerptIds, relatedIds and repertoireId are added by site/scripts/import-content.mjs)}
+- separateLists: true when the oboe and the English horn are separate auditions with their own lists. A piece counts as optional when its detail says "(optional)" or "Optional". The site asks before it includes either.
+- a detail starts with the part when the list names one: "Oboe 1: ", "Oboe 2: ", "English horn: " or "English horn (optional): "
 - notes, checked ("2026-12-27")

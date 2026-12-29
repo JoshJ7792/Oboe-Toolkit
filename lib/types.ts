@@ -106,7 +106,7 @@ export type Excerpt = {
 /** The part of an excerpt that lists and search need. */
 export type ExcerptSummary = Pick<
   Excerpt,
-  "id" | "composer" | "work" | "movement" | "name" | "location" | "instrument" | "frequency" | "listCount" | "skills"
+  "id" | "composer" | "work" | "movement" | "name" | "location" | "instrument" | "part" | "frequency" | "listCount" | "skills"
 >;
 
 export type Piece = {
@@ -172,6 +172,8 @@ export type Audition = {
   packetUrl?: string;
   repertoireListUrl?: string;
   repertoire?: AuditionPiece[];
+  /** True when the oboe and the English horn are separate auditions, each with its own list. */
+  separateLists?: boolean;
   notes?: string;
   checked?: string;
 };
@@ -180,8 +182,10 @@ export type Audition = {
 export type AuditionView = Omit<Audition, "repertoire"> & {
   /** True when its list is long enough for a mock audition. */
   mock: boolean;
-  /** This site's excerpts that the list asks for. Others from the same works are left out. */
+  /** This site's excerpts that everyone has to prepare. Others from the same works are left out. */
   excerptIds: string[];
+  /** The ones a player can leave out: optional, or from a separate English horn list. */
+  extraIds: string[];
   repertoire: { title: string; detail?: string; type: string; links: { href: string; label: string }[] }[];
 };
 
