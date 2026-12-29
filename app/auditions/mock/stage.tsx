@@ -68,7 +68,7 @@ export function Stage({ short, music, strict, round, onLeave }: Props) {
 
   const reading = (panel === "listening" || panel === "again") && hasPages(piece, music);
   return (
-    <dialog ref={dialog} className={`stage${panel === "stopped" ? " stopped" : ""}`} aria-label="Mock audition" onCancel={(e) => { e.preventDefault(); onLeave(0); }}
+    <dialog ref={dialog} className={`mock-stage${panel === "stopped" ? " stopped" : ""}`} aria-label="Mock audition" onCancel={(e) => { e.preventDefault(); onLeave(0); }}
       onKeyDown={(e) => {
         // The Next button keeps the focus, so the arrows turn the page from there. A Bluetooth page pedal sends the same keys.
         const by = { ArrowDown: 0.8, PageDown: 0.8, ArrowRight: 0.8, ArrowUp: -0.8, PageUp: -0.8, ArrowLeft: -0.8 }[e.key];

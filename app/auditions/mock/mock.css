@@ -7,23 +7,24 @@
 .mock .tools .check{grid-column:1/-1}
 .check input{width:22px;height:22px;margin:2px 0 0;accent-color:var(--brass)}.check .soft{display:block;font-weight:400;font-size:15px}
 
-.stage{width:100%;height:100%;max-height:none;border-radius:0;margin:0;background:var(--stage);color:var(--on-stage);padding:clamp(16px,4vw,48px)}
-.stage[open]{display:flex;flex-direction:column;gap:clamp(12px,2vw,24px)}.stage.stopped{background:var(--cane);color:var(--on-cane)}.stage.stopped :is(.who,.now p){color:inherit}.stage.stopped .go-on{background:var(--stage);color:var(--on-stage)}
-.stage .who{display:flex;justify-content:space-between;align-items:center;gap:16px;max-width:none;color:var(--stage-soft)}
-.stage .now{margin-block:auto;display:grid;gap:16px;max-width:900px}.stage h2{font-size:clamp(32px,6vw,64px);font-weight:300}.stage .now p{font-size:clamp(18px,2.500vw,24px);color:var(--stage-soft)}
-.stage .now .number,.stage .now .request{color:var(--cane)}.stage .now .request{font-family:var(--display);font-size:clamp(24px,3.500vw,34px)}
-.stage .now.small{margin-block:0;gap:4px;max-width:none}.now.small h2{font-size:clamp(20px,2.600vw,30px);margin:0}.now.small p{font-size:16px;max-width:none}.now.small .request{font-size:22px}
+/* Styles stay on after the visitor leaves for another page, so this name can't be one that other pages use. */
+.mock-stage{width:100%;height:100%;max-height:none;border-radius:0;margin:0;background:var(--stage);color:var(--on-stage);padding:clamp(16px,4vw,48px)}
+.mock-stage[open]{display:flex;flex-direction:column;gap:clamp(12px,2vw,24px)}.mock-stage.stopped{background:var(--cane);color:var(--on-cane)}.mock-stage.stopped :is(.who,.now p){color:inherit}.mock-stage.stopped .go-on{background:var(--stage);color:var(--on-stage)}
+.mock-stage .who{display:flex;justify-content:space-between;align-items:center;gap:16px;max-width:none;color:var(--stage-soft)}
+.mock-stage .now{margin-block:auto;display:grid;gap:16px;max-width:900px}.mock-stage h2{font-size:clamp(32px,6vw,64px);font-weight:300}.mock-stage .now p{font-size:clamp(18px,2.500vw,24px);color:var(--stage-soft)}
+.mock-stage .now .number,.mock-stage .now .request{color:var(--cane)}.mock-stage .now .request{font-family:var(--display);font-size:clamp(24px,3.500vw,34px)}
+.mock-stage .now.small{margin-block:0;gap:4px;max-width:none}.now.small h2{font-size:clamp(20px,2.600vw,30px);margin:0}.now.small p{font-size:16px;max-width:none}.now.small .request{font-size:22px}
 .reading{flex:1;min-height:0;overflow-y:auto;background:#fff;color:#1f1315;border-radius:2px;padding:clamp(8px,2vw,24px)}
-.sheets{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;max-width:1000px;margin-inline:auto}.sheets+.sheets{margin-top:28px}.stage .sheets img{min-width:0;margin-top:0}.sheets img{display:block;width:100%;height:auto;background:#fff}
-.reading .soft{color:#6b5f59;font-size:14px}.stage .own-part{color:var(--stage-soft)}.stage .own-part a{color:var(--cane)}
+.sheets{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;max-width:1000px;margin-inline:auto}.sheets+.sheets{margin-top:28px}.mock-stage .sheets img{min-width:0;margin-top:0}.sheets img{display:block;width:100%;height:auto;background:#fff}
+.reading .soft{color:#6b5f59;font-size:14px}.mock-stage .own-part{color:var(--stage-soft)}.mock-stage .own-part a{color:var(--cane)}
 .booklet ol{display:grid;grid-template-columns:minmax(0,1fr);gap:44px}.booklet li{border-top:1px solid var(--line);padding-top:20px}.booklet .sheets{margin:12px 0 0}.booklet .own-part{margin-top:12px}.booklet .print{margin-bottom:20px}
 /* A phone on its side: the music gets the height. */
-@media(max-height:560px){.stage[open]{gap:8px;padding:8px 12px}.stage .who{position:absolute;right:12px;top:8px}.stage .who span{display:none}.stage .who button{min-height:40px}.now.small{padding-right:90px;display:flex;flex-wrap:wrap;align-items:baseline;gap:0 14px}.stage .now.small h2{font-size:19px}.stage .now.small .request{font-size:18px}.stage .go-on{min-height:44px;padding-block:4px}}
+@media(max-height:560px){.mock-stage[open]{gap:8px;padding:8px 12px}.mock-stage .who{position:absolute;right:12px;top:8px}.mock-stage .who span{display:none}.mock-stage .who button{min-height:40px}.now.small{min-height:40px;padding-right:90px;display:flex;flex-wrap:wrap;align-items:baseline;gap:0 14px}.mock-stage .now.small h2{font-size:19px}.mock-stage .now.small .request{font-size:18px}.mock-stage .go-on{min-height:44px;padding-block:4px}}
 @media print{
   :root{color-scheme:light}body:has(.booklet) :is(.top,.head,.dock,footer,.print,.mock>:not(.booklet)){display:none!important}
   .mock{display:block;padding:0}.booklet ol{display:block}.booklet li{border:0;padding:0 0 16px}.booklet li:has(img):not(:first-child){break-before:page}
   .sheets{display:block;max-width:none}.sheets img{width:auto;max-width:100%;max-height:22cm;margin:8px auto;break-inside:avoid}
 }
-.go-on{flex:none;min-height:clamp(56px,10vh,88px);font-size:22px;background:var(--cane);border-color:var(--cane);color:var(--on-cane)}.stage :focus-visible{outline-color:var(--on-stage)}
+.go-on{flex:none;min-height:clamp(56px,10vh,88px);font-size:22px;background:var(--cane);border-color:var(--cane);color:var(--on-cane)}.mock-stage :focus-visible{outline-color:var(--on-stage)}
 .keep{display:grid;gap:18px;justify-items:start;background:var(--tint);border-radius:2px;padding:20px 22px;margin-block:8px}.keep .field{width:100%;max-width:560px}.keep .choices span{background:var(--bg);padding-block:8px}.keep .choices input:checked+span{background:var(--ink)}
 .keep input:not([type]){width:100%;min-height:48px;padding:8px 14px;border:1px solid color-mix(in srgb,var(--ink) 45%,transparent);border-radius:2px;background:var(--bg)}

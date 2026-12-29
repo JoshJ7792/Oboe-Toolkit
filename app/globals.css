@@ -21,7 +21,7 @@ a{color:inherit;text-decoration-thickness:1px;text-decoration-color:color-mix(in
 .top{position:sticky;top:0;z-index:5;view-transition-name:site-top;background:var(--stage);display:flex;align-items:center;justify-content:space-between;column-gap:24px;height:60px;border-bottom:1px solid var(--stage-line)}
 .top a:not(.skip){color:var(--on-stage);text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
 .brand{font-size:23px;white-space:nowrap}.top nav{margin-left:auto;display:flex;gap:clamp(14px,3vw,34px);font-weight:500}
-.top nav a{position:relative;white-space:nowrap;color:var(--stage-soft)}.top nav a:hover,.top nav a[aria-current]{color:var(--on-stage)}
+.top nav a:not(.skip){position:relative;white-space:nowrap;color:var(--stage-soft)}.top nav a:is(:hover,[aria-current]):not(.skip){color:var(--on-stage)}
 .top nav a::after{content:"";position:absolute;left:0;right:0;bottom:7px;height:2px;background:var(--cane);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
 .top nav a:hover::after,.top nav a[aria-current]::after{transform:none}
 /* The size is set so the menu doesn't move when the picture arrives. */
@@ -47,17 +47,21 @@ a{color:inherit;text-decoration-thickness:1px;text-decoration-color:color-mix(in
 
 input,select,button{font:inherit;color:inherit}
 input[type=search],select{width:100%;min-height:48px;padding:8px 0;border:0;border-bottom:1px solid color-mix(in srgb,var(--ink) 55%,transparent);border-radius:0;background:var(--bg);transition:border-color .25s}input[type=search]:hover,select:hover{border-color:var(--ink)}
+/* Safari draws its own grey button unless told not to. */
+select{appearance:none;-webkit-appearance:none;padding-right:26px;text-overflow:ellipsis;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9' fill='none' stroke='%23897c74' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m1.500 1.500 5.500 5.500 5.500-5.500'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 4px center}select option{background:var(--bg);color:var(--ink)}
 .field input[type=search]{padding-left:30px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' fill='none' stroke='%23897c74' stroke-width='1.5' stroke-linecap='round'%3E%3Ccircle cx='8.5' cy='8.5' r='6'/%3E%3Cpath d='m13 13 5 5'/%3E%3C/svg%3E") 0 50% no-repeat}
 button{cursor:pointer;min-height:44px;border:1px solid color-mix(in srgb,currentColor 45%,transparent);border-radius:2px;background:none;padding:8px 18px;font-weight:500;transition:background .25s,color .25s,border-color .25s}button:hover{border-color:currentColor}
 button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
 .head button{color:var(--on-stage)}.head button[aria-pressed=true]{background:var(--cane);border-color:var(--cane);color:var(--on-cane)}
-.tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:14px;align-items:start;margin-bottom:12px}
+.tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:14px;align-items:start;margin-bottom:12px}
 .field.wide{grid-column:span 2}@media(max-width:440px){.field.wide{grid-column:auto}}
 .count{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;margin-block:14px 6px;color:var(--soft)}
 
 .rows>li{border-top:1px solid var(--line)}.rows>li:last-child{border-bottom:1px solid var(--line)}
 .row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 20px;align-items:center;padding:16px 0;color:inherit;text-decoration:none}
-a.row{transition:padding-left .4s var(--ease),background .4s}a.row:hover{padding-left:12px;background:var(--tint)}a.row h3{transition:color .25s}a.row:hover h3{color:var(--brass)}
+a.row{transition:padding-left .4s var(--ease),background .4s}a.row h3{transition:color .25s}
+/* On a touch screen a tapped row would keep this look after coming Back. */
+@media(hover:hover){a.row:hover{padding-left:12px;background:var(--tint)}a.row:hover h3{color:var(--brass)}}
 .row .side :is(a,.text),.score-files li>a{color:var(--ink)}.head .row .side a{color:inherit}.row .side a{display:inline-flex;align-items:center;min-height:32px}.row .side{text-align:end;color:var(--soft);font-size:15px}
 dl+.tag{margin-top:14px}.tag{display:inline-block;background:var(--tint);border-radius:2px;padding:2px 9px;font-size:14px;margin:6px 6px 0 0}
 .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:40px clamp(32px,5vw,72px)}
@@ -74,7 +78,7 @@ figure{margin:0 0 32px}figure img{display:block;width:100%;height:auto}
 .pager{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 32px;border-top:1px solid var(--line);padding-top:20px;margin-top:48px}
 details{border-top:1px solid var(--line)}details:last-of-type{border-bottom:1px solid var(--line)}
 summary{cursor:pointer;padding:14px 0;display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:2px 12px;list-style:none;align-items:center}
-summary::-webkit-details-marker{display:none}summary :is(h3,h4){transition:color .25s}summary:hover :is(h3,h4){color:var(--brass)}details::details-content{height:0;opacity:0;overflow:clip;transition:height .4s var(--ease),opacity .3s,content-visibility .4s allow-discrete}details[open]::details-content{height:auto;opacity:1}summary .side{color:var(--soft);font-size:15px;text-align:end}
+summary::-webkit-details-marker{display:none}summary :is(h3,h4){transition:color .25s}@media(hover:hover){summary:hover :is(h3,h4){color:var(--brass)}}details::details-content{height:0;opacity:0;overflow:clip;transition:height .4s var(--ease),opacity .3s,content-visibility .4s allow-discrete}details[open]::details-content{height:auto;opacity:1}summary .side{color:var(--soft);font-size:15px;text-align:end}
 /* The sign keeps to the right edge, also on phones where the text beside it moves under the title. */
 summary::after{content:"+";grid-column:3;grid-row:1;width:14px;text-align:center;font-size:22px;line-height:1;color:var(--brass)}details[open]>summary::after{content:"\2212"}
 .open{padding:2px 0 24px;display:grid;gap:14px}.group{margin-top:36px}.group h2{margin-bottom:12px}
@@ -116,7 +120,9 @@ dialog img{min-width:min(1100px,200vw);width:100%;height:auto;margin-top:12px}
 .choices label{position:relative}.choices input{position:absolute;opacity:0;inset:0;margin:0;width:100%;height:100%;cursor:pointer}
 .choices span{display:flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid color-mix(in srgb,var(--ink) 45%,transparent);border-radius:2px;font-weight:500;transition:background .25s,color .25s,border-color .25s}.choices label:hover span{border-color:var(--ink)}
 .choices input:checked+span{background:var(--ink);border-color:var(--ink);color:var(--bg)}.choices input:focus-visible+span{outline:3px solid var(--brass);outline-offset:2px}
-@media(max-width:760px){.choices{grid-column:1/-1}.composer{grid-template-columns:minmax(0,1fr)}}@media(max-width:600px){.work-entry li{padding-bottom:8px}.work-entry li a{min-height:32px}}
+@media(max-width:1000px){.choices{grid-column:1/-1}.columns{column-width:300px}}
+@media(min-width:761px) and (max-width:1000px){.composer{grid-template-columns:minmax(0,1fr) minmax(0,2.900fr)}}
+@media(max-width:760px){.composer{grid-template-columns:minmax(0,1fr)}}@media(max-width:600px){.work-entry li{padding-bottom:8px}.work-entry li a{min-height:32px}}
 
 /* Random recordings */
 .play{background:var(--ink);color:var(--bg);border-color:var(--ink);padding-inline:22px}
