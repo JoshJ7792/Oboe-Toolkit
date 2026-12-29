@@ -16,7 +16,7 @@
 .ask-band{background:var(--tint)}.ask-band:focus{outline:0}
 .ask{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 20px;align-items:start;margin-top:22px}.ask .full,.ask .choices{grid-column:1/-1}
 .ask input:not([type=radio],[type=checkbox]),.ask textarea{width:100%;font:inherit;color:inherit;min-height:48px;padding:10px 14px;border:1px solid color-mix(in srgb,var(--ink) 45%,transparent);border-radius:2px;background:var(--bg);margin-top:6px;display:block}
-.ask textarea{resize:vertical}.ask .choices span{background:var(--bg)}.ask .choices input:checked+span{background:var(--ink)}.ask .choices p{flex-basis:100%}
+.ask select{padding-left:14px;border:1px solid color-mix(in srgb,var(--ink) 45%,transparent);border-radius:2px;background-position:right 14px center;padding-right:36px}.ask textarea{resize:vertical}.ask .choices span{background:var(--bg)}.ask .choices input:checked+span{background:var(--ink)}.ask .choices p{flex-basis:100%}
 .ask ::placeholder{color:var(--soft);opacity:1}.ask .soft{font-size:15px}
 .ask .error{color:light-dark(#a3221b,#ffb0a6);font-weight:500;font-size:15px;margin-top:6px}.ask [aria-invalid=true]:not([type=radio]),.ask [aria-invalid=true]+span{border-color:light-dark(#a3221b,#ffb0a6)!important}
 .send{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center}.send .play{min-height:48px}.send button:disabled{opacity:.6;cursor:default}.send p{flex:1 1 260px}

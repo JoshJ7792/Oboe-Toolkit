@@ -25,7 +25,7 @@ export const generateStaticParams = () => excerpts.map(({ id }) => ({ id }));
 export async function generateMetadata({ params }: PageProps<"/excerpts/[id]">): Promise<Metadata> {
   const { id } = await params;
   const e = excerpts.find((x) => x.id === id);
-  if (!e) return {};
+  if (!e) return { title: "Page not found" };
   return { title: [`${lastName(e.composer)}, ${e.work}`, e.name || e.movement].filter(Boolean).join(": "), description: e.context };
 }
 

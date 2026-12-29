@@ -88,8 +88,12 @@ export async function createOboe(stage: HTMLElement, signal: AbortSignal): Promi
   stage.prepend(renderer.domElement);
   const scene = new Scene();
   const camera = new PerspectiveCamera(FIELD / DEGREE, 1, 1, 600);
-  const environment = new PMREMGenerator(renderer);
-  scene.environment = environment.fromScene(new RoomEnvironment(), 0.03).texture;
+  let environment: PMREMGenerator;
+  function lightRoom() {
+    environment = new PMREMGenerator(renderer);
+    scene.environment = environment.fromScene(new RoomEnvironment(), 0.03).texture;
+  }
+  lightRoom();
   scene.environmentIntensity = 0.8;
   const sun = new DirectionalLight("#fff", 1.6);
   sun.position.set(-30, 90, 60);
@@ -321,6 +325,12 @@ export async function createOboe(stage: HTMLElement, signal: AbortSignal): Promi
     action();
     wake();
   });
+
+  // iPads drop the picture of a page left in the background. Three.js reloads the oboe, but not the light we made for it.
+  renderer.domElement.addEventListener("webglcontextrestored", () => {
+    lightRoom();
+    wake();
+  }, { signal: stop.signal });
 
   const resizing = new ResizeObserver(() => {
     [width, height] = [stage.clientWidth || 1, stage.clientHeight || 1];
