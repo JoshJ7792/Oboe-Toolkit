@@ -18,7 +18,6 @@ export default function MockAuditionPage() {
   return (
     <Page>
       <section className="head band">
-        <Link className="back" href="/auditions">Audition packets</Link>
         <h1>Mock audition</h1>
         <p>You prepare the long list. On the day, the panel asks for some of it, in its own order, and can stop you at any point.</p>
         {accountsOpen && <p><Link href="/auditions/prep">Plan your days up to an audition</Link></p>}

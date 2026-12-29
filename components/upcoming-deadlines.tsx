@@ -6,32 +6,30 @@ import { capitalize, longDate } from "@/lib/format";
 import { useNow } from "@/lib/use-now";
 import type { Audition } from "@/lib/types";
 
+const SHOWN = 3;
+
+/** The next few dates to apply by, for the home page. */
 export function UpcomingDeadlines({ auditions }: { auditions: Audition[] }) {
   const now = useNow();
   const next = now
     ? auditions
         .filter((a) => isOpen(a, now))
         .sort((a, b) => a.deadline!.localeCompare(b.deadline!))
-        .slice(0, 6)
+        .slice(0, SHOWN)
     : [];
+  if (now && !next.length) return <p>No application deadlines are coming up.</p>;
   return (
-    <>
-      <h2>Upcoming deadlines</h2>
-      {now && !next.length && <p className="empty">No application deadlines are coming up.</p>}
-      <ul className="rows">
-        {next.map((a) => (
-          <li key={a.id}>
-            <Link className="row" href={`/auditions#p-${a.id}`}>
-              <div>
-                <h3>{a.organization}</h3>
-                <div className="soft">{a.position || capitalize(a.kind)}</div>
-              </div>
-              <div className="side">{longDate(a.deadline!)}</div>
-            </Link>
-          </li>
-        ))}
-      </ul>
-      <Link className="more" href="/calendar">Open the deadline calendar</Link>
-    </>
+    <ul className="next-dates">
+      {next.map((a) => (
+        <li key={a.id}>
+          <Link href={`/auditions#p-${a.id}`}>
+            {/* The year goes without saying for the next few. */}
+            <time dateTime={a.deadline}>{longDate(a.deadline!).split(",")[0]}</time>
+            <h3>{a.organization}</h3>
+            <p className="soft">{a.position || capitalize(a.kind)}</p>
+          </Link>
+        </li>
+      ))}
+    </ul>
   );
 }
