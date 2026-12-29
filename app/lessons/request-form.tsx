@@ -46,6 +46,15 @@ export function RequestForm({ teacherId, teacher, ways, piece, way, level, often
     </fieldset>
   );
 
+  if (state.status === "sent" && state.test) {
+    return (
+      <div className="answer" ref={answer} tabIndex={-1}>
+        <h3>Your test request was sent</h3>
+        <p>It went to your test address, not to {teacher}. Replying to it writes to {state.replyTo}. If nothing arrives in a few minutes, check your spam folder.</p>
+      </div>
+    );
+  }
+
   if (state.status === "sent") {
     return (
       <div className="answer" ref={answer} tabIndex={-1}>
