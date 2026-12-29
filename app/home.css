@@ -1,6 +1,5 @@
-/* The home page: one thing at a time, with room around it. Links are ink here, so the brass and the music stand out. */
+/* The home page: one thing at a time, with room around it. */
 .home>.band:not(.hero){padding-block:clamp(64px,10vw,144px)}.home>.band:has(+.also),.home>.also{padding-block:clamp(56px,8vw,112px)}
-.home .more,.home .actions a{color:var(--ink)}
 .home h2{font-size:clamp(32px,4.600vw,60px);font-weight:300;line-height:1.06;letter-spacing:-.02em}
 
 .home .hero{display:flex;flex-direction:column;padding-top:clamp(56px,9vw,128px)}
@@ -8,7 +7,7 @@
 .home .hero::before{inset:30% -20% -50%;background:radial-gradient(closest-side,#8a6238,#4a301d 45%,transparent)}
 .home .hero h1{max-width:none;font-size:clamp(44px,7.200vw,104px);line-height:1}
 .home .hero form{width:100%;max-width:520px;margin-top:clamp(28px,4vw,48px)}.home .hero label{font-weight:400;color:var(--stage-soft)}
-.home .hero input{background:none;color:var(--on-stage);border:0;border-bottom:1px solid var(--stage-soft);border-radius:0;padding:6px 0;min-height:52px;margin:0;font-size:21px}
+.home .hero input{background:none;color:var(--on-stage);border-color:var(--stage-soft);min-height:52px;margin:0;font-size:21px}
 .home .hero input::placeholder{color:var(--stage-soft);opacity:1}.home .hero input:hover{border-color:var(--on-stage)}
 .home .hero input:focus-visible{outline:0;border-color:var(--cane);box-shadow:0 1px 0 var(--cane)}
 .home .hero>div{margin-top:auto}
