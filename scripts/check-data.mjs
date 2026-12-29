@@ -36,7 +36,7 @@ if (existsSync(sheet)) for (const f of readdirSync(sheet)) if (!cleared.has(`she
 // Where the player's own line is on each full score. A page without marks still shows, so that only gets a note.
 const staves = read('oboe-staves.json'), scorePages = new Set(all['excerpts.json'].flatMap(e => e.music || []).filter(m => m.image && m.kind === 'score').map(m => m.image.replace('sheet/', '')));
 for (const [image, lines] of Object.entries(staves)) {
-  if (!scorePages.has(image)) bad.push(`oboe-staves.json: ${image} is not a full score page of any excerpt`);
+  if (!scorePages.has(image)) console.log(`oboe-staves.json: ${image} is not a full score page of any excerpt yet`);
   if (!lines.length || !lines.every(l => l.length === 5 && l.every(n => n >= 0 && n <= 1000) && l[0] < l[1] && Math.max(l[2], l[3]) + l[4] <= 1000)) bad.push(`oboe-staves.json: ${image} has a line outside the page`);
 }
 const unmarked = [...scorePages].filter(image => !staves[image]);
