@@ -65,7 +65,7 @@ The Don Juan pages print a 1904 copyright and a 1932 renewal, and the Ravel page
 
 ## Score library
 
-`data/scores.json` lists the 93 PDFs on `/scores`, each with its edition, IMSLP page and, for modern editions, its license. Each was opened and compared with its IMSLP listing on 2026-12-28. The old editions are in the public domain in the United States. The modern ones are CC BY, CC BY-SA or CC0, and the page names the editor and license. Held back:
+`data/scores.json` lists the 93 PDFs on `/scores`, each with its edition, IMSLP page and, for modern editions, its license. Each was opened and compared with its IMSLP listing on 2026-12-28. The old editions are in the public domain in the United States. The modern ones are CC BY, CC BY-SA or CC0, and the page names the editor and license. 48 of them, the parts, are copied into this repository (`public/scores/`); the others link to IMSLP. Held back:
 
 - Nine files whose print date isn't confirmed, including a Haydn concerto marked "Copyright 1926/1954".
 - Files that are free only in the United States, or licensed for non-commercial use only.

@@ -5,10 +5,10 @@ import { excerpts, pieces } from "./data";
 import { placeOf, unique } from "./format";
 import type { Score, ScoreFile, ScoreWork } from "./types";
 
-/** Where the PDFs are kept. They are too big for the repository. */
+/** Where all the PDFs are kept, once there is such a place. Only the parts are small enough for the repository. */
 const STORE = process.env.SCORES_URL?.replace(/\/$/, "");
 
-/** Without storage, the copies on this computer open instead. scripts/find-scores.mjs puts them there. The rest link to IMSLP. */
+/** Without storage, the parts in the repository open, and on a computer also what scripts/find-scores.mjs found. The rest link to IMSLP. */
 function pdfOf({ file }: Score) {
   if (STORE) return `${STORE}/${file}`;
   return existsSync(join(process.cwd(), "public/scores", file)) ? `/scores/${file}` : undefined;
@@ -22,7 +22,7 @@ const files: ScoreFile[] = (scoreData as Score[])
   .map((s) => ({ ...s, pdf: pdfOf(s) }))
   .toSorted((a, b) => place(a) - place(b));
 
-export const hasPdfs = files.some((s) => s.pdf);
+export const pdfs = files.every((s) => s.pdf) ? "all" : files.some((s) => s.pdf) ? "some" : "none";
 
 export const scoresFor = (id: string) => files.filter((s) => s.for.includes(id));
 
