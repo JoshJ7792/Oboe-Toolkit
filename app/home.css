@@ -1,24 +1,17 @@
-/* The home page: one thing at a time, with room around it. Links are ink here, so the brass and the music stand out. */
-.home>.band:not(.hero){padding-block:clamp(64px,10vw,144px)}.home>.band:has(+.also),.home>.also{padding-block:clamp(56px,8vw,112px)}
-.home .more,.home .actions a{color:var(--ink)}
-.home h2{font-size:clamp(32px,4.600vw,60px);font-weight:300;line-height:1.06;letter-spacing:-.02em}
+/* The home page: a large oboe and the search, then straight to the excerpts. */
+.home>.parts{padding-top:clamp(28px,3.500vw,48px);gap:clamp(32px,4vw,56px)}.home>:is(.dates,.also){padding-block:clamp(56px,8vw,112px)}
+.dates h2{font-size:clamp(32px,4.600vw,60px);font-weight:300;line-height:1.06;letter-spacing:-.02em}
 
-.home .hero{display:flex;flex-direction:column;padding-top:clamp(56px,9vw,128px)}
-.home .hero:not(.searching){min-height:min(calc(100svh - 60px),900px)}
+.home .hero{display:flex;flex-direction:column;padding-top:clamp(36px,4vw,56px)}
 .home .hero::before{inset:30% -20% -50%;background:radial-gradient(closest-side,#8a6238,#4a301d 45%,transparent)}
-.home .hero h1{max-width:none;font-size:clamp(44px,7.200vw,104px);line-height:1}
-.home .hero form{width:100%;max-width:520px;margin-top:clamp(28px,4vw,48px)}.home .hero label{font-weight:400;color:var(--stage-soft)}
-.home .hero input{background:none;color:var(--on-stage);border:0;border-bottom:1px solid var(--stage-soft);border-radius:0;padding:6px 0;min-height:52px;margin:0;font-size:21px}
+.home .hero h1{max-width:none;font-size:clamp(44px,6.400vw,88px);line-height:1}
+.home .hero form{width:100%;max-width:520px;margin-top:clamp(20px,2.500vw,32px)}.home .hero label{font-weight:400;color:var(--stage-soft)}
+.home .hero input{background:none;color:var(--on-stage);border-color:var(--stage-soft);min-height:52px;margin:0;font-size:21px}
 .home .hero input::placeholder{color:var(--stage-soft);opacity:1}.home .hero input:hover{border-color:var(--on-stage)}
 .home .hero input:focus-visible{outline:0;border-color:var(--cane);box-shadow:0 1px 0 var(--cane)}
-.home .hero>div{margin-top:auto}
 /* The oboe is larger than the screen, so the keywork fills it. */
-.home .oboe{width:max(150vw,1150px);translate:-22% 0;margin-block:clamp(36px,5vw,64px) clamp(20px,3vw,40px);rotate:-4deg;transform-origin:50% 50%}
+.home .oboe{width:max(150vw,1150px);translate:-22% 0;margin-block:clamp(12px,1.500vw,24px) clamp(12px,1.500vw,24px);rotate:-4deg;transform-origin:50% 50%}
 .home .photo-credit{color:var(--stage-soft)}
-
-.featured header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:14px 40px;margin-bottom:clamp(24px,3vw,40px)}.featured header>div{flex:1 1 440px}.featured header div p{margin-top:12px;font-size:18px}
-.featured>button{display:block;width:100%;padding:clamp(10px,2.500vw,36px);background:#fff;border:1px solid var(--line);border-radius:0;cursor:zoom-in}.featured>button img{display:block;width:100%;height:auto}
-.actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;margin-block:20px clamp(40px,5vw,72px)}.actions .play{padding-inline:30px}.actions a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;margin-left:auto}
 
 .dates{background:var(--tint)}
 .next-dates{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:36px clamp(28px,5vw,72px);min-height:150px;margin-block:clamp(28px,4vw,56px) 28px}
@@ -29,5 +22,5 @@
 .also a{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 32px;padding:clamp(18px,2.200vw,30px) 0;color:inherit;text-decoration:none;transition:color .25s}
 .also a span:first-child{font:300 clamp(30px,4.200vw,54px)/1.1 var(--display);letter-spacing:-.02em}.also a span:last-child{color:var(--stage-soft)}.also a:hover{color:var(--cane)}
 .also :focus-visible{outline-color:var(--cane)}
-@media(min-width:601px) and (max-width:1000px) and (orientation:portrait){.home .hero:not(.searching){min-height:0}.home .oboe{width:230vw;translate:-32% 0;margin-block:88px 64px}}
-@media(max-width:600px){.home .hero:not(.searching){min-height:0}.home .oboe{width:1500px;translate:-37% 0;margin-block:56px 36px}.actions a{margin-left:0;flex-basis:100%}}
+@media(min-width:601px) and (max-width:1000px) and (orientation:portrait){.home .oboe{width:230vw;translate:-32% 0;margin-block:64px 48px}}
+@media(max-width:600px){.home .oboe{width:1500px;translate:-37% 0;margin-block:56px 36px}}

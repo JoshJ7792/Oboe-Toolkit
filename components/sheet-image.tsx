@@ -8,7 +8,7 @@ import { useNowPlaying } from "@/lib/now-playing";
 type Sheet = { src: string; alt: string; width?: number; height?: number };
 
 /** One page of sheet music. It opens larger, with the rest of its edition above and below it. Images live in public/sheet/. */
-export function SheetImage({ pages, index, preload, sizes = "(max-width: 960px) 100vw, 600px" }: { pages: Sheet[]; index: number; preload?: boolean; sizes?: string }) {
+export function SheetImage({ pages, index, preload }: { pages: Sheet[]; index: number; preload?: boolean }) {
   const { src, alt, width = 1900, height = 2400 } = pages[index];
   const dialog = useRef<HTMLDialogElement>(null);
   const playing = !!useNowPlaying();
@@ -33,7 +33,7 @@ export function SheetImage({ pages, index, preload, sizes = "(max-width: 960px) 
   return (
     <>
       <button type="button" aria-label={`Enlarge: ${alt}`} onClick={open}>
-        <Image src={src} alt={alt} width={width} height={height} sizes={sizes} preload={preload} />
+        <Image src={src} alt={alt} width={width} height={height} sizes="(max-width: 960px) 100vw, 600px" preload={preload} />
       </button>
       <dialog
         ref={dialog}
