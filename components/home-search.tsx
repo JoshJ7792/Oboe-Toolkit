@@ -11,6 +11,8 @@ type Props = {
   excerpts: ExcerptSummary[];
   pieces: Pick<Piece, "id" | "composer" | "title" | "category">[];
   auditions: (Pick<Audition, "id" | "organization" | "position" | "place" | "year"> & { works: string[] })[];
+  /** Oboists who teach at summer festivals. */
+  teachers: { id: string; name: string; festivals: string }[];
   children: ReactNode;
 };
 
@@ -21,10 +23,12 @@ const PAGES = [
   { href: "/repair", title: "The Oboe", about: "Fingerings for every note, and the adjustment screws", words: "fingering chart notes flat sharp keys 3d repair adjusting" },
   { href: "/auditions/mock", title: "Mock audition", about: "Draws a short list and stops you like a real panel", words: "practice round excerpts" },
   { href: "/scores", title: "Score library", about: "Complete parts and scores", words: "sheet music pdf imslp download" },
+  { href: "/festivals", title: "Summer festivals and camps", about: "Who teaches there, dates, costs and how you get in", words: "summer program camp masterclass tuition no audition wishlist" },
+  { href: "/festivals/teachers", title: "Find a teacher", about: "See which festivals and camps an oboist teaches at", words: "festival professor faculty study with" },
   { href: "/calendar", title: "Deadline calendar", about: "Application deadlines and audition dates", words: "due apply festivals" },
 ];
 
-export function HomeSearch({ excerpts, pieces, auditions, children }: Props) {
+export function HomeSearch({ excerpts, pieces, auditions, teachers, children }: Props) {
   const [text, setText] = useState("");
   const results = useRef<HTMLElement>(null);
   const query = text.trim();
@@ -32,11 +36,12 @@ export function HomeSearch({ excerpts, pieces, auditions, children }: Props) {
     ? {
         excerpts: excerpts.filter((e) => matches(query, [e.composer, e.work, e.movement, e.name, e.instrument, e.skills])),
         pages: PAGES.filter((p) => matches(query, [p.title, p.about, p.words])),
+        teachers: teachers.filter((t) => matches(query, [t.name])),
         pieces: pieces.filter((p) => matches(query, [p.composer, p.title, p.category])),
         auditions: auditions.filter((a) => matches(query, [a.organization, a.position, a.place, a.year, a.works])),
       }
     : null;
-  const total = found ? found.excerpts.length + found.pieces.length + found.auditions.length + found.pages.length : 0;
+  const total = found ? found.excerpts.length + found.pieces.length + found.auditions.length + found.teachers.length + found.pages.length : 0;
   const nothing = found && !total;
 
   return (
@@ -99,6 +104,16 @@ export function HomeSearch({ excerpts, pieces, auditions, children }: Props) {
                   ))}
                 </ul>
                 {found.auditions.length > SHOWN && <Link className="more" href={`/auditions?q=${encodeURIComponent(query)}`}>See all {found.auditions.length} auditions</Link>}
+              </div>
+            )}
+            {found.teachers.length > 0 && (
+              <div>
+                <h2>Teachers at summer festivals</h2>
+                <ul className="rows">
+                  {found.teachers.slice(0, SHOWN).map((t) => (
+                    <li key={t.id}><Link className="row" href={`/festivals/teachers#${t.id}`}><div><h3>{t.name}</h3><div className="soft">{t.festivals}</div></div></Link></li>
+                  ))}
+                </ul>
               </div>
             )}
             {found.pages.length > 0 && (

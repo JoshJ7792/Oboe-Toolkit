@@ -4,6 +4,7 @@ import { OboePhoto } from "@/components/oboe-photo";
 import { Page } from "@/components/page";
 import { UpcomingDeadlines } from "@/components/upcoming-deadlines";
 import { auditions, excerptSummaries, pieces } from "@/lib/data";
+import { festivalPeople } from "@/lib/festivals";
 import { AllExcerpts } from "./excerpts/all-excerpts";
 import "./home.css";
 
@@ -22,6 +23,7 @@ export default function Home() {
       <div className="home">
         <HomeSearch
           excerpts={excerptSummaries}
+          teachers={festivalPeople.map((p) => ({ id: p.id, name: p.name, festivals: p.festivals.map((f) => f.name).join(", ") }))}
           pieces={pieces.map(({ id, composer, title, category }) => ({ id, composer, title, category }))}
           auditions={auditions.map(({ id, organization, position, place, year, repertoire }) => ({
             id, organization, position, place, year,
