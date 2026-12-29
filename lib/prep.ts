@@ -1,12 +1,12 @@
 // What a member's audition prep holds, and every change that can be made to it. The browser and the server share this:
 // the browser shows a change at once, and the server makes the same change to the saved copy.
-import type { MockPiece } from "./mock-audition";
+import type { Choice, MockPiece } from "./mock-audition";
 
 /** An excerpt on this site by its id, or anything else as typed, after an equals sign. */
 export type PieceKey = string;
 export type OwnList = { id: string; name: string; pieces: PieceKey[] };
 export type PlayedRound = { at: string; list: string; round: string; heard: number; asked: number; shaky: PieceKey[]; note?: string };
-export type Plan = { list: string; from: string; to: string; perDay: number; shaky: PieceKey[]; done: string[] };
+export type Plan = { list: string; from: string; to: string; perDay: number; shaky: PieceKey[]; done: string[]; /** What the player said about optional excerpts. */ choice?: Choice };
 /** How often a piece came up, and how often it felt shaky. This outlasts the rounds themselves. */
 export type Tally = Record<PieceKey, [played: number, shaky: number]>;
 export type Prep = { lists: OwnList[]; rounds: PlayedRound[]; tally: Tally; plan?: Plan };
@@ -37,6 +37,8 @@ const keys = (v: unknown, most = MOST.pieces) =>
   [...new Set(Array.isArray(v) ? v.map((k) => text(k, MOST.text)).filter((k) => k && k !== "=") : [])].slice(0, most);
 const record = (v: unknown) => (v && typeof v === "object" ? v : {}) as Record<string, unknown>;
 
+const CHOICES: Choice[] = ["yes", "no", "oboe", "english horn", "both"];
+
 /** Checks a change that came from a browser, and drops anything that doesn't belong in it. */
 export function readChange(input: unknown): Change | undefined {
   const c = record(input);
@@ -62,7 +64,8 @@ export function readChange(input: unknown): Change | undefined {
     const p = record(c.plan);
     const list = text(p.list, 90);
     if (!list || !isDay(p.from) || !isDay(p.to) || p.to <= p.from) return undefined;
-    return { do: c.do, plan: { list, from: p.from, to: p.to, perDay: number(p.perDay, 1, 10), shaky: keys(p.shaky), done: (Array.isArray(p.done) ? p.done : []).filter(isDay).slice(0, MOST.days) } };
+    const choice = CHOICES.find((x) => x === p.choice);
+    return { do: c.do, plan: { ...(choice && { choice }), list, from: p.from, to: p.to, perDay: number(p.perDay, 1, 10), shaky: keys(p.shaky), done: (Array.isArray(p.done) ? p.done : []).filter(isDay).slice(0, MOST.days) } };
   }
 }
 
@@ -126,4 +129,4 @@ export const keyOf = (p: MockPiece): PieceKey =>
   (p.study.filter((s) => s.excerptId).length === 1 ? p.study.find((s) => s.excerptId)!.excerptId! : `=${p.title}${p.detail ? `, ${p.detail}` : ""}`).slice(0, MOST.text);
 
 export const pieceOf = (key: PieceKey, excerpts: MockPiece[]): MockPiece =>
-  excerpts.find((e) => e.id === key) ?? { id: key, title: key.replace(/^=/, ""), type: "excerpt", instrument: "oboe", study: [] };
+  excerpts.find((e) => e.id === key) ?? { id: key, title: key.replace(/^=/, ""), type: "excerpt", instrument: "oboe", parts: ["Oboe 1"], study: [] };

@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { useRef } from "react";
+import { Fragment, useRef } from "react";
 import { ExternalLink } from "@/components/external-link";
 import { licenseIn } from "@/lib/license";
 import { capitalize, together } from "@/lib/format";
@@ -25,8 +25,12 @@ export function PieceMusic({ piece, music }: { piece: MockPiece; music: MusicFor
         {[sets.length > 1 && set.name, set.kind && KINDS[set.kind], set.source].filter(Boolean).join(". ")}<Credit rights={set.rights} />
         {!set.pages.length && <>. Use your own part. <PartLinks sets={[set]} /></>}
       </p>
-      {set.pages.map((p) => (
-        <Image key={p.src} src={p.src} alt={p.alt} width={p.width} height={p.height} loading="eager" sizes="(max-width: 1000px) 100vw, 1000px" />
+      {set.pages.map((p, i) => (
+        <Fragment key={p.src}>
+          {/* When both oboes have a page and the list doesn't say which to play, say whose is whose. */}
+          {p.part && set.pages.some((other) => other.part !== p.part) && set.pages[i - 1]?.part !== p.part && <p className="soft">{p.part}</p>}
+          <Image src={p.src} alt={p.alt} width={p.width} height={p.height} loading="eager" sizes="(max-width: 1000px) 100vw, 1000px" />
+        </Fragment>
       ))}
     </div>
   ));

@@ -2607,7 +2607,7 @@
   "year": 1905,
   "instrument": "oboe",
   "movement": "II. Jeux de vagues",
-  "part": "Oboe 1",
+  "part": "Oboe 1 and Oboe 2",
   "location": "Rehearsal 17 to 18; rehearsal 25 to 5 bars after 25",
   "skills": [
    "colour",
@@ -3366,6 +3366,83 @@
   "unverified": []
  },
  {
+  "id": "brahms-2-adagio",
+  "composer": "Johannes Brahms",
+  "work": "Symphony No. 2 in D major, Op. 73",
+  "year": 1877,
+  "instrument": "oboe",
+  "movement": "II. Adagio non troppo",
+  "part": "Oboe 2",
+  "location": "mm. 3-26",
+  "tempo": "Adagio non troppo",
+  "key": "B major",
+  "meter": "4/4",
+  "skills": [
+   "low register",
+   "soft dynamics",
+   "rhythm"
+  ],
+  "context": "The second oboe slips in very quietly under the opening cello tune. At m. 19 it enters on its own line, imitating the horn from two bars earlier, and stays exposed until m. 26.",
+  "focus": [
+   "Start the first F-sharp at pp, without an accent",
+   "Know the horn entrance in m. 17, because you imitate it in m. 19",
+   "Keep counting through the ties in mm. 22-26, where the notes fall off the beat"
+  ],
+  "frequency": "common",
+  "recordings": [],
+  "music": [
+   {
+    "kind": "part",
+    "label": "Oboe 2 part (mm. 1-28, with the excerpt in mm. 3-26)",
+    "image": "sheet/brahms-2-adagio-oboe-2-part-1.png",
+    "imageAlt": "Oboe 2 part: Johannes Brahms, Symphony No. 2 in D major, Op. 73, II. Adagio non troppo, mm. 1-28, with the excerpt in mm. 3-26",
+    "imageCleared": true,
+    "source": "Breitkopf & Härtel, Leipzig, about 1927 (later reprint)",
+    "rights": "Public domain in the United States. Published about 1927; Brahms died in 1897. IMSLP lists this part as public domain.",
+    "url": "https://imslp.org/wiki/Symphony_No.2,_Op.73_(Brahms,_Johannes)",
+    "imslp": "37959",
+    "fileUrl": "https://imslp.org/images/2/22/PMLP01697-Brahms-Op073.Oboe.pdf",
+    "imageWidth": 1900,
+    "imageHeight": 876
+   },
+   {
+    "kind": "part",
+    "label": "Oboe 1 and 2 part",
+    "url": "https://imslp.org/wiki/Symphony_No.2,_Op.73_(Brahms,_Johannes)",
+    "imslp": "37959",
+    "source": "Breitkopf & Härtel, ca. 1927, reprinted by Kalmus",
+    "rights": "Public domain (IMSLP listing)",
+    "fileUrl": "https://imslp.org/images/2/22/PMLP01697-Brahms-Op073.Oboe.pdf"
+   },
+   {
+    "kind": "score",
+    "label": "Full score",
+    "url": "https://imslp.org/wiki/Symphony_No.2,_Op.73_(Brahms,_Johannes)",
+    "imslp": "23103",
+    "source": "First edition, Simrock, 1878",
+    "rights": "Public domain (IMSLP listing)",
+    "fileUrl": "https://imslp.org/images/3/3c/PMLP01697-BraWV%2C_S._311.pdf"
+   }
+  ],
+  "pitfalls": [],
+  "sources": [
+   {
+    "title": "Hamilton Philharmonic Orchestra, Second Oboe, 2027",
+    "url": "https://www.hpo.org/wp-content/uploads/2026/10/HPO-2nd-Oboe-Audition-Repertoire.pdf"
+   },
+   {
+    "title": "Eastern Festival of Music, Oboe (Orchestra Program), 2027",
+    "url": "https://www.easternfestivalofmusic.org/auditions/oboe"
+   },
+   {
+    "title": "Symphony San Jose, Second Oboe / English Horn, 2027",
+    "url": "https://www.symphonysanjose.org/wp-content/uploads/2026/12/Second-Oboe-Audition-Repertoire.pdf"
+   }
+  ],
+  "checked": "2026-12-28",
+  "unverified": []
+ },
+ {
   "id": "brahms-2-allegretto",
   "composer": "Johannes Brahms",
   "work": "Symphony No. 2 in D major, Op. 73",
@@ -3572,6 +3649,20 @@
     "fileUrl": "https://imslp.org/wiki/File:PMLP03585-Brahms-Op056a.Oboe.pdf",
     "imageWidth": 1822,
     "imageHeight": 604
+   },
+   {
+    "kind": "part",
+    "label": "Oboe 2 part (the complete theme, mm. 1-29)",
+    "image": "sheet/brahms-haydn-variations-theme-oboe-2-part-1.png",
+    "imageAlt": "Oboe 2 part: Johannes Brahms, Variations on a Theme by Haydn, Op. 56a, Theme: Chorale St. Antoni, the complete theme, mm. 1-29",
+    "imageCleared": true,
+    "source": "Breitkopf & Härtel, Leipzig, about 1927 (later reprint)",
+    "rights": "Public domain in the United States. Published about 1927; Brahms died in 1897. IMSLP lists this part as public domain.",
+    "url": "https://imslp.org/wiki/Variations_on_a_Theme_by_Haydn,_Op.56_(Brahms,_Johannes)",
+    "imslp": "44922",
+    "fileUrl": "https://imslp.org/wiki/File:PMLP03585-Brahms-Op056a.Oboe.pdf",
+    "imageWidth": 1900,
+    "imageHeight": 770
    },
    {
     "kind": "part",

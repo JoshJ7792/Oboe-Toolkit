@@ -7,12 +7,14 @@ import { PracticeButton } from "@/components/practice-button";
 import { usePrep } from "@/components/prep-provider";
 import { LISTS_SURVEYED, together } from "@/lib/format";
 import {
-  drawRound, forInstrument, makeLongList, type Asked, type Instrument, type LongList, type MockPiece, type MusicFor, type Round,
+  answerTo, chosenFrom, drawRound, forInstrument, makeLongList, questionFor, type Asked, type Instrument, type LongList, type MockPiece, type MusicFor, type Round,
 } from "@/lib/mock-audition";
 import { stop } from "@/lib/now-playing";
+import { PARTS } from "@/lib/parts";
 import { usePracticeList } from "@/lib/practice-list";
 import { ownId, pieceOf } from "@/lib/prep";
 import { scrollToElement } from "@/lib/scroll";
+import { Choices } from "../choices";
 import { Booklet, hasPages, musicOf, PartLinks, passage } from "./music";
 import { SaveRound } from "./save-round";
 import { Stage } from "./stage";
@@ -24,18 +26,20 @@ const ROUNDS: { value: Round; label: string }[] = [
   { value: "semifinal", label: "Semifinal" },
   { value: "final", label: "Final" },
 ];
-const INSTRUMENTS: { value: Instrument; label: string }[] = [
-  { value: "oboe", label: "Oboe" },
+/** What a made-up list is for. */
+const CHAIRS: { value: Instrument; label: string }[] = [
+  { value: "oboe", label: "First oboe" },
+  { value: "oboe 2", label: "Second oboe" },
   { value: "english horn", label: "English horn" },
-  { value: "both", label: "Both" },
+  { value: "both", label: "Oboe and English horn" },
 ];
 const KINDS = [["orchestra", "Orchestras"], ["festival", "Festivals"], ["youth orchestra", "Youth orchestras"], ["school", "Schools"]];
 
 const MOZART: MockPiece = {
-  id: "mozart", title: "Wolfgang Amadeus Mozart, Oboe Concerto in C major, K. 314", detail: "I, exposition", type: "solo", instrument: "oboe",
+  id: "mozart", title: "Wolfgang Amadeus Mozart, Oboe Concerto in C major, K. 314", detail: "I, exposition", type: "solo", instrument: "oboe", parts: ["Oboe 1"],
   study: [{ href: "/repertoire#r-mozart-concerto-k314", label: "About this piece" }],
 };
-const OWN_SOLO: MockPiece = { id: "own-solo", title: "A solo of your choice", detail: "About two minutes", type: "solo", instrument: "oboe", study: [] };
+const OWN_SOLO: MockPiece = { id: "own-solo", title: "A solo of your choice", detail: "About two minutes", type: "solo", instrument: "oboe", parts: ["Oboe 1"], study: [] };
 
 const newSeed = () => 1 + Math.floor(Math.random() * 999_999);
 
@@ -67,11 +71,18 @@ function Generator({ lists, excerpts, music, params }: Props & { params: URLSear
   const real = lists.find((l) => l.id === params.get("list"));
   const own = prep.lists.find((l) => ownId(l.id) === params.get("list"));
   const source = real ? real.id : own ? ownId(own.id) : params.get("list") === "practice" ? "practice" : "";
-  const from = real?.pieces ?? own?.pieces.map((key) => pieceOf(key, excerpts)) ?? (source === "practice" ? excerpts.filter((e) => saved.includes(e.id)) : excerpts);
-  const has = (i: Instrument) => from.some((p) => p.type === "excerpt" && p.instrument === i);
-  const mixed = has("oboe") && has("english horn");
-  const wanted = INSTRUMENTS.find((i) => i.value === params.get("instrument"))?.value ?? (source ? "both" : "oboe");
-  const instrument = mixed ? wanted : "both";
+  // Some lists leave English horn up to the player, so ask before including it.
+  const question = real && questionFor(real);
+  const choice = answerTo(question, params.get("choice"));
+  const waiting = !!question && !choice;
+  const from = (real && chosenFrom(real, choice)) ?? own?.pieces.map((key) => pieceOf(key, excerpts)) ?? (source === "practice" ? excerpts.filter((e) => saved.includes(e.id)) : excerpts);
+  const present = PARTS.filter((part) => from.some((p) => p.type === "excerpt" && p.parts.includes(part)));
+  const parts: { value: Instrument; label: string }[] = [
+    { value: "both", label: "Every part" },
+    ...present.map((part) => (part === "Oboe 1" && !present.includes("Oboe 2") ? { value: "oboe" as const, label: "Oboe" } : { value: part.toLowerCase() as Instrument, label: part })),
+  ];
+  const players = source ? parts : CHAIRS;
+  const instrument = players.find((i) => i.value === params.get("instrument"))?.value ?? players[0].value;
   const round = ROUNDS.find((r) => r.value === params.get("round")) ?? ROUNDS[0];
   const seed = Number(params.get("draw")) || 0;
 
@@ -81,7 +92,7 @@ function Generator({ lists, excerpts, music, params }: Props & { params: URLSear
   const shown = long.filter((p) => p.type === "solo" || hasPages(p, music));
   const canLimit = shown.length < long.length && shown.filter((p) => p.type === "excerpt").length >= 3;
   const limited = canLimit && params.get("music") === "here";
-  const short = seed && long.length ? drawRound(limited ? shown : long, round.value, seed) : null;
+  const short = seed && long.length && !waiting ? drawRound(limited ? shown : long, round.value, seed) : null;
   const address = params.toString();
   const missing = short?.asked.filter((p) => !hasPages(p, music)).length ?? 0;
   const heard = played?.address === address ? played.count : 0;
@@ -134,7 +145,7 @@ function Generator({ lists, excerpts, music, params }: Props & { params: URLSear
         <div className="field wide">
           <label>
             Long list
-            <select value={source} onChange={(e) => go({ list: e.target.value, instrument: null, long: null, draw: null })}>
+            <select value={source} onChange={(e) => go({ list: e.target.value, choice: null, instrument: null, long: null, draw: null })}>
               <option value="">Made up from the most requested excerpts</option>
               <option value="practice">My practice list</option>
               {prep.lists.length > 0 && (
@@ -153,9 +164,12 @@ function Generator({ lists, excerpts, music, params }: Props & { params: URLSear
             </select>
           </label>
         </div>
-        {mixed && <Choices legend="Instrument" options={INSTRUMENTS} value={instrument} onChoose={(v) => go({ instrument: v, draw: null })} />}
+        {question && <Choices legend={question.ask} options={question.options} value={choice} onChoose={(v) => go({ choice: v, instrument: null, draw: null })} />}
+        {!waiting && (!source || present.length > 1) && (
+          <Choices legend={source ? "Part" : "Audition for"} options={players} value={instrument} onChoose={(v) => go({ instrument: v, draw: null })} />
+        )}
         <Choices legend="Round" options={ROUNDS} value={round.value} onChoose={(v) => go({ round: v })} />
-        {canLimit && (
+        {canLimit && !waiting && (
           <label className="check">
             <input type="checkbox" checked={limited} onChange={(e) => go({ music: e.target.checked ? "here" : null })} />
             <span>Only ask for excerpts with music on this site<span className="soft">{shown.filter((p) => p.type === "excerpt").length} of the {long.filter((p) => p.type === "excerpt").length} excerpts on this list</span></span>
@@ -169,7 +183,9 @@ function Generator({ lists, excerpts, music, params }: Props & { params: URLSear
         </p>
       )}
 
-      {!!long.length && !short && (
+      {waiting && <p className="soft">Answer the question above, and your long list will show here.</p>}
+
+      {!!long.length && !waiting && !short && (
         <>
           <div className="actions">
             <button type="button" className="play" onClick={() => draw()}>Draw the short list</button>
@@ -243,22 +259,6 @@ function Generator({ lists, excerpts, music, params }: Props & { params: URLSear
         </>
       )}
     </section>
-  );
-}
-
-type ChoiceProps<T extends string> = { legend: string; options: { value: T; label: string }[]; value: T; onChoose: (value: T) => void };
-
-function Choices<T extends string>({ legend, options, value, onChoose }: ChoiceProps<T>) {
-  return (
-    <fieldset className="choices">
-      <legend>{legend}</legend>
-      {options.map((o) => (
-        <label key={o.value}>
-          <input type="radio" name={legend} value={o.value} checked={o.value === value} onChange={() => onChoose(o.value)} />
-          <span>{o.label}</span>
-        </label>
-      ))}
-    </fieldset>
   );
 }
 

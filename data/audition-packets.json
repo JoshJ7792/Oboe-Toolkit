@@ -320,6 +320,7 @@
   "deadlineZone": "America/New_York",
   "checked": "2026-12-27",
   "datesUrl": "https://www.aspenmusicfestival.com/students-welcome/admissions/programs-of-study/orchestra-instrumental/oboe/",
+  "separateLists": true,
   "notes": "The PDF contains only the Beach excerpt. The year comes from the application window, September 2026 to January 2027."
  },
  {
@@ -705,7 +706,10 @@
     "composer": "Johannes Brahms",
     "work": "Symphony No. 2 in D major, Op. 73",
     "detail": "Oboe 2: II, mm. 19-26",
-    "type": "excerpt"
+    "type": "excerpt",
+    "excerptIds": [
+     "brahms-2-adagio"
+    ]
    },
    {
     "composer": "Béla Bartók",
@@ -837,7 +841,10 @@
     "composer": "Johannes Brahms",
     "work": "Symphony No. 2 in D major, Op. 73",
     "detail": "Oboe 2: II, pickup to m. 3 to m. 26",
-    "type": "excerpt"
+    "type": "excerpt",
+    "excerptIds": [
+     "brahms-2-adagio"
+    ]
    },
    {
     "composer": "Hector Berlioz",
@@ -2480,6 +2487,7 @@
   ],
   "checked": "2026-12-27",
   "datesUrl": "https://spoleto.org/orchestra-auditions/",
+  "separateLists": true,
   "notes": "The deadline shown is for recorded auditions; the in-person deadline has passed. Oboe and English horn have separate lists, and each needs the solo."
  },
  {
@@ -2592,7 +2600,10 @@
     "composer": "Johannes Brahms",
     "work": "Symphony No. 2 in D major, Op. 73",
     "detail": "Oboe 2: II, mm. 19-26",
-    "type": "excerpt"
+    "type": "excerpt",
+    "excerptIds": [
+     "brahms-2-adagio"
+    ]
    },
    {
     "composer": "Antonín Dvořák",
