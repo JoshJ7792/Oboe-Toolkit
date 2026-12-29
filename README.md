@@ -33,12 +33,14 @@ Every page is made at build time, so new content appears after the next deploy. 
 
 ## Score library
 
-`/scores` lists complete parts and scores, and the same files appear on their excerpt and repertoire pages. `data/scores.json` describes them. The PDFs, about 640 MB, are too big for this repository, so they live in file storage with a public address.
+`/scores` lists complete parts and scores, and the same files appear on their excerpt and repertoire pages. `data/scores.json` describes them. All the PDFs together, about 640 MB, are too big for this repository. The complete parts, 48 files and 71 MB, are in `public/scores/` and open on the site. The full scores, and the parts of Albinoni’s Op. 7 (130 MB), link to IMSLP until there is file storage with a public address.
 
-- Set `SCORES_URL` on the host to that address, such as `https://scores.example.com`, then redeploy. Until then, the public pages link to IMSLP.
+- Set `SCORES_URL` on the host to that address, such as `https://scores.example.com`, then redeploy. All files then open from there, the parts too, so upload everything.
 - The storage has to let the site read the files, or they only open in a new tab: allow `GET` requests from the site's address with the `Range` header (a CORS rule), and expose `Content-Range`, `Content-Length` and `Accept-Ranges`.
 - On your own computer, `npm run dev` finds the PDFs in `Downloads/IMSLP`, copies them to `public/scores/` (Git ignores it) and opens them from there. Files it can't find link to IMSLP. For another folder, run `node scripts/find-scores.mjs <folder>` first.
 - `node scripts/check-scores.mjs <folder or address>` checks that every file is there and complete. Run it after each upload.
+
+Git ignores PDFs, so that none is published by accident. To add a cleared part, use `git add -f public/scores/<file>`. Files stay in the history of a public repository for good, so keep it to small ones that won’t change.
 
 A file belongs here only when someone has opened it, its edition is known, and it is in the public domain in the United States or its license allows a site that earns money to host it.
 
