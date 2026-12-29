@@ -1,6 +1,7 @@
 import type { Book } from "@/lib/music-stand";
 import type { Music } from "@/lib/types";
 import { ExternalLink } from "./external-link";
+import { HighlightButton } from "./highlight";
 import { Rights } from "./rights";
 import { SheetImage, StandButton } from "./stand-music";
 
@@ -25,6 +26,7 @@ export function PrintedMusic({ book, pages, preload }: { book: Book; pages: Musi
         <div className="with-stand">
           <h3>{title}</h3>
           <StandButton book={id} label={`Full screen: ${title}`}>Full screen</StandButton>
+          {book.player && <HighlightButton player={book.player} className="open-stand" />}
         </div>
         <p className="soft">
           {pages.length === 1 && `${pages[0].label}. `}{source && `${source}. `}<Rights text={rights} /> <ExternalLink href={url}>Where it came from</ExternalLink>

@@ -33,6 +33,14 @@ for (const e of withMusic) for (const m of e.music || []) if (m.image) {
 }
 const sheet = new URL('../public/sheet/', import.meta.url);
 if (existsSync(sheet)) for (const f of readdirSync(sheet)) if (!cleared.has(`sheet/${f}`)) bad.push(`public/sheet/${f}: no entry with confirmed rights`);
+// Where the player's own line is on each full score. A page without marks still shows, so that only gets a note.
+const staves = read('oboe-staves.json'), scorePages = new Set(all['excerpts.json'].flatMap(e => e.music || []).filter(m => m.image && m.kind === 'score').map(m => m.image.replace('sheet/', '')));
+for (const [image, lines] of Object.entries(staves)) {
+  if (!scorePages.has(image)) bad.push(`oboe-staves.json: ${image} is not a full score page of any excerpt`);
+  if (!lines.length || !lines.every(l => l.length === 5 && l.every(n => n >= 0 && n <= 1000) && l[0] < l[1] && Math.max(l[2], l[3]) + l[4] <= 1000)) bad.push(`oboe-staves.json: ${image} has a line outside the page`);
+}
+const unmarked = [...scorePages].filter(image => !staves[image]);
+if (unmarked.length) console.log(`No highlighted line yet: ${unmarked.join(', ')}`);
 // The score library: every file belongs to works on this site, and a modern edition names the license its editor chose.
 const works = new Map([...all['excerpts.json'].map(e => [e.id, `${e.composer}: ${e.work}`]), ...all['repertoire.json'].map(p => [p.id, `${p.composer}: ${p.title}`])]), scores = read('scores.json'), files = new Set();
 console.log('scores.json', scores.length, 'records');
