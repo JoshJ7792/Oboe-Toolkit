@@ -42,7 +42,7 @@ export function HomeSearch({ excerpts, pieces, auditions, children }: Props) {
   return (
     <>
       <section className={found ? "hero band searching" : "hero band"}>
-        <h1>Excerpts, repertoire and audition lists for oboists</h1>
+        <h1>Music and auditions for oboists</h1>
         <form
           role="search"
           onSubmit={(e) => {
