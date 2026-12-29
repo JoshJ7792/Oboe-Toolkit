@@ -9,6 +9,8 @@ import { OpenFromAddress } from "@/components/open-from-address";
 import { RandomPlayer } from "@/components/random-player";
 import { Recordings } from "@/components/recordings";
 import { ScoreFiles } from "@/components/score-files";
+import { StandMusic } from "@/components/stand-music";
+import { booksOfFiles } from "@/lib/books";
 import { capitalize, CATEGORIES, matches, together } from "@/lib/format";
 import { onOpenPiece } from "@/lib/open-piece";
 import { scrollToElement } from "@/lib/scroll";
@@ -98,7 +100,11 @@ function PieceEntry({ piece: p, heading: Heading, show, onShown }: { piece: Piec
           {!!p.recordings?.length && <Recordings recordings={p.recordings} of={trackOf(p)} />}
           <div className="open-facts">
             {p.note && <p>{p.note}</p>}
-            {p.files.length > 0 && <ScoreFiles files={p.files} of={`${p.composer}, ${p.title}`} />}
+            {p.files.length > 0 && (
+              <StandMusic music={{ title: `${p.composer}, ${p.title}`, books: booksOfFiles(p.files), tracks: p.recordings?.map((recording) => ({ ...trackOf(p), recording })) }}>
+                <ScoreFiles files={p.files} of={`${p.composer}, ${p.title}`} />
+              </StandMusic>
+            )}
             <Facts
               rows={[
                 ["Composer", [p.composer, p.dates].filter(Boolean).join(", ")],

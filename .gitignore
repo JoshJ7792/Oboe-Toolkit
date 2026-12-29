@@ -46,3 +46,6 @@ next-env.d.ts
 # Audition packets are not cleared for sharing, and the score library is too big; see README
 *.pdf
 /public/scores/
+
+# Copied from the pdfjs-dist package by scripts/copy-pdfjs.mjs
+/public/pdfjs/

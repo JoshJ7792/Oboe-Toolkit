@@ -89,7 +89,7 @@ The Yamaha and Howarth names and logos are trademarks. The licenses don't cover 
 ## Text, fonts and code
 
 - The screw notes reword Carlos Coelho's guide and Anish Pandit's video, with links to both. Don't copy their wording or diagrams.
-- Newsreader and Figtree are under the SIL Open Font License. Next.js, React and three.js are under the MIT License.
+- Newsreader and Figtree are under the SIL Open Font License. Next.js, React and three.js are under the MIT License. PDF.js, which draws the PDFs in the full-screen reader, is under the Apache License 2.0.
 
 ## Recordings
 
