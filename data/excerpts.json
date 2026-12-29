@@ -3389,7 +3389,15 @@
    "Keep counting through the ties in mm. 22-26, where the notes fall off the beat"
   ],
   "frequency": "common",
-  "recordings": [],
+  "recordings": [
+   {
+    "performers": "Berlin Philharmonic / Karajan",
+    "year": 1987,
+    "spotifyUrl": "https://open.spotify.com/track/4jp6jtjYq13IGRtSuvehzy",
+    "spotifyStart": 0,
+    "spotifyStartFrom": "The excerpt opens the track, or starts within its first few seconds."
+   }
+  ],
   "music": [
    {
     "kind": "part",
