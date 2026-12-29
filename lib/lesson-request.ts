@@ -43,6 +43,8 @@ export type RequestState = {
   errors?: Partial<Record<keyof LessonRequest, string>>;
   /** Where the teacher will reply. */
   replyTo?: string;
+  /** True when it went to the test address in `npm run dev`. */
+  test?: boolean;
   /** The email itself, shown only for a draft teacher, when nothing is sent. */
   email?: { subject: string; text: string };
 };

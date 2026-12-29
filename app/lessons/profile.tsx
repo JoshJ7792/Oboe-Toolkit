@@ -10,14 +10,16 @@ import { Needed, TeacherPhoto } from "./portrait";
 import { RequestForm, RequestFormFromAddress } from "./request-form";
 import "./lessons.css";
 
-export function Profile({ teacher: t, open }: { teacher: Teacher; open: boolean }) {
+export function Profile({ teacher: t, open, testing }: { teacher: Teacher; open: boolean; testing?: boolean }) {
   const name = firstName(t.name);
   const places = [t.online && "Online", ...(t.areas ?? [])].filter(Boolean).join(", ");
   return (
     <>
       <section className="head band teacher-head">
         <div>
-          {t.draft && <p className="draft-note">Draft. Only a preview shows this page, and its form sends nothing.</p>}
+          {testing
+            ? <p className="draft-note">Testing. Requests go to your test address, not to {name}.</p>
+            : t.draft && <p className="draft-note">Draft. Only a preview shows this page, and its form sends nothing.</p>}
           <h1>{t.name}</h1>
           <p className="by">{t.headline ?? <Needed teacher={t}>a one-line introduction</Needed>}</p>
           {t.summary && <p>{t.summary}</p>}
