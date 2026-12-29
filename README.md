@@ -23,6 +23,7 @@ Then open http://localhost:3000. Before you push, run `npm run lint`, `npm run t
 - The random buttons on the excerpts and repertoire pages play anything whose `recordings` include a YouTube video or a Spotify track.
 - `images/oboe.webp` is [Yamaha’s photo of its YOB-831](https://commons.wikimedia.org/wiki/File:Yamaha_Oboe_YOB-831.tif) with the background removed. Photo and cut-out are under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), so keep the credit on the home page.
 - `public/oboe/` is the 3D oboe on the page called The Oboe (`/repair`), a [model by WarderiiK](https://sketchfab.com/3d-models/oboe-howarth-conservatoire-s20c-instrument-bfa1bb7fd7ef4f7c9d3c843f481a38c8) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), so keep the credit on that page. `app/repair/spots.ts` says where each screw sits on it, `app/repair/keys.ts` where each key is, and `app/repair/fingerings.ts` which keys each note uses.
+- `components/stand.tsx` is the full-screen reader for sheet music, with pages that turn by swipe, tap, arrow keys or a page-turn pedal. `lib/stand-layout.ts` decides which scans share a page and whether two pages fit side by side, and keeps them clear of the player. It opens scans from `public/sheet/` and, through [PDF.js](https://mozilla.github.io/pdf.js/) (`lib/pdf.ts`), any PDF this site can reach. `scripts/copy-pdfjs.mjs` copies the files PDF.js needs to `public/pdfjs/`.
 - `data/` holds the content: `excerpts.json`, `repertoire.json` and `audition-packets.json`. `data/SCHEMA.md` lists every field.
 
 Every page is made at build time, so new content appears after the next deploy. `npm run build` checks the data first and stops if something is wrong.
@@ -34,6 +35,7 @@ Every page is made at build time, so new content appears after the next deploy. 
 `/scores` lists complete parts and scores, and the same files appear on their excerpt and repertoire pages. `data/scores.json` describes them. The PDFs, about 640 MB, are too big for this repository, so they live in file storage with a public address.
 
 - Set `SCORES_URL` on the host to that address, such as `https://scores.example.com`, then redeploy. Until then, the public pages link to IMSLP.
+- The storage has to let the site read the files, or they only open in a new tab: allow `GET` requests from the site's address with the `Range` header (a CORS rule), and expose `Content-Range`, `Content-Length` and `Accept-Ranges`.
 - On your own computer, `npm run dev` finds the PDFs in `Downloads/IMSLP`, copies them to `public/scores/` (Git ignores it) and opens them from there. Files it can't find link to IMSLP. For another folder, run `node scripts/find-scores.mjs <folder>` first.
 - `node scripts/check-scores.mjs <folder or address>` checks that every file is there and complete. Run it after each upload.
 

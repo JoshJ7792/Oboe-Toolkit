@@ -80,10 +80,7 @@ summary::after{content:"+";grid-column:3;grid-row:1;width:14px;text-align:center
 .open{padding:2px 0 24px;display:grid;gap:14px}.group{margin-top:36px}.group h2{margin-bottom:12px}
 .open>li>a{display:inline-block;padding-block:3px}.links{display:flex;flex-wrap:wrap;gap:4px 22px}.links a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
 footer{background:var(--stage);color:var(--stage-soft);font-size:15px;border-top:1px solid var(--stage-line)}footer p+p{margin-top:12px}footer a{color:inherit}footer b{color:var(--on-stage);font:400 23px var(--display)}
-dialog{width:96vw;max-width:none;max-height:94vh;border:0;border-radius:2px;background:#fff;color:#1f1315;padding:14px}dialog .scroll img{scroll-margin-top:64px}dialog .scroll img+img{border-top:1px solid #e6dfd6}.close-sheet{position:sticky;top:0;left:0;z-index:1;background:#fff}dialog::backdrop{background:#1a1012d9}
-/* While something plays, the enlarged page leaves the player uncovered. */
-dialog.beside-player{position:fixed;inset:0;z-index:6;width:100%;height:100%;max-height:none;border-radius:0;overflow:auto;padding-bottom:330px}html:has(dialog[open]){overflow:hidden}
-dialog img{min-width:min(1100px,200vw);width:100%;height:auto;margin-top:12px}
+dialog{width:96vw;max-width:none;max-height:94vh;border:0;border-radius:2px;background:#fff;color:#1f1315;padding:14px}dialog::backdrop{background:#1a1012d9}html:has(dialog[open]){overflow:hidden}
 .cal{display:grid;grid-template-columns:minmax(0,1.250fr) minmax(0,1fr);gap:40px clamp(28px,4vw,60px);align-items:start}@media(max-width:940px){.cal{grid-template-columns:minmax(0,1fr)}}@media(min-width:941px) and (min-height:760px){.cal-left{position:sticky;top:80px}}
 .cal h2{margin-bottom:14px}.cal h3 a{color:inherit;text-decoration:none}.cal h3 a:hover{color:var(--brass);text-decoration:underline}
 .feed{background:var(--tint);border-radius:2px;padding:18px 20px;margin-top:22px}.feed code{overflow-wrap:anywhere}
@@ -130,12 +127,11 @@ dialog img{min-width:min(1100px,200vw);width:100%;height:auto;margin-top:12px}
 /* The top corners sit below the menu. */
 .dock.top-left,.dock.top-right{top:76px}.dock.bottom-left,.dock.bottom-right{bottom:16px}.dock.top-left,.dock.bottom-left{left:16px}.dock.top-right,.dock.bottom-right{right:16px}
 @media(max-width:600px){.dock.top-left,.dock.top-right{top:109px}}
-body:has(.dock:is(.top-left,.top-right)) dialog.beside-player{padding-bottom:14px}
 .dock :focus-visible{outline-color:var(--cane)}
 .player{display:block;width:100%;border:0}.player.youtube{height:200px}.player.spotify{height:152px}.player iframe{display:block;width:100%;height:152px;border:0}
 body:has(.dock) footer{padding-bottom:330px}
 @media(max-height:560px){.dock-head .who{display:none}}
-@media(max-width:600px){.dock:not(.small) .who{display:none}.dock:not(.small){left:0;right:0;width:auto;border-width:1px 0;border-radius:0}.dock:not(.small).top-left,.dock:not(.small).top-right{top:93px}.dock:not(.small).bottom-left,.dock:not(.small).bottom-right{bottom:0}.dock:not(.small) .player.youtube{height:max(200px,56.25vw)}html:has(.dock:not(.small):is(.top-left,.top-right)){--under-player:calc(84px + max(200px,56.25vw));scroll-padding-top:calc(112px + var(--under-player))}html:has(.dock.spotify:not(.small):is(.top-left,.top-right)){--under-player:236px}main{padding-top:var(--under-player,0)}dialog.beside-player .scroll{margin-top:calc(var(--under-player,-35px) + 35px)}}
+@media(max-width:600px){.dock:not(.small) .who{display:none}.dock:not(.small){left:0;right:0;width:auto;border-width:1px 0;border-radius:0}.dock:not(.small).top-left,.dock:not(.small).top-right{top:93px}.dock:not(.small).bottom-left,.dock:not(.small).bottom-right{bottom:0}.dock:not(.small) .player.youtube{height:max(200px,56.25vw)}html:has(.dock:not(.small):is(.top-left,.top-right)){--under-player:calc(84px + max(200px,56.25vw));scroll-padding-top:calc(112px + var(--under-player))}html:has(.dock.spotify:not(.small):is(.top-left,.top-right)){--under-player:236px}main{padding-top:var(--under-player,0)}}
 /* Shrunk to the title, the players and the smallest size each service allows: YouTube 200 by 200, Spotify 280 wide. */
 .dock.small{width:264px}.dock.small.spotify{width:300px}.dock.small .extra{display:none}.dock.small .dock-head{padding:6px 6px 6px 10px;gap:8px;font-size:13px}.dock.small .dock-head a{font-size:14px;line-height:1.3;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;white-space:normal}.dock.small .dock-buttons{gap:2px}.dock.small .dock-buttons button{width:30px;height:32px}.dock.small .player.spotify,.dock.small .player iframe{height:80px}
 
@@ -150,6 +146,7 @@ body:has(.dock) footer{padding-bottom:330px}
 /* The music on an excerpt page */
 .pages{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:20px;align-items:start}.pages li>button{display:block;width:100%;padding:12px;margin:6px 0 0;background:#fff;border:1px solid var(--line);cursor:zoom-in}
 .pages li:only-child{max-width:900px}figcaption p{margin:4px 0 16px;max-width:75ch}
+.with-stand{display:flex;flex-wrap:wrap;align-items:center;gap:4px 18px}.open-stand{padding-inline:14px}
 .more-pages{margin-top:20px}.more-pages h4{margin:0;font-size:inherit;font-weight:600}.more-pages .pages{padding:4px 0 24px}
 .head .by{font:400 25px var(--display);color:var(--cane)}.music{padding-bottom:0}.music>h2{margin-bottom:18px}.music>figure+h2{margin-top:44px}
 .editions{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px}

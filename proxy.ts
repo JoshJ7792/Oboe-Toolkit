@@ -6,6 +6,6 @@ import { hasKeys } from "@/lib/accounts";
 export default hasKeys ? clerkMiddleware() : () => NextResponse.next();
 
 export const config = {
-  // Every page, but not Next.js's own files, images, scores or the calendar feed.
-  matcher: ["/((?!_next|[^?]*\\.(?:html?|css|js(?!on)|jpe?g|webp|png|gif|svg|ttf|woff2?|ico|ics|pdf|glb|bin)).*)"],
+  // Every page, but not Next.js’s own files, PDF.js, images, scores or the calendar feed.
+  matcher: ["/((?!_next|pdfjs/|[^?]*\\.(?:html?|css|js(?!on)|jpe?g|webp|png|gif|svg|ttf|woff2?|ico|ics|pdf|glb|bin)).*)"],
 };
