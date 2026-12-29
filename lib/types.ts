@@ -221,3 +221,51 @@ export type Teacher = {
   clipUrl?: string;
   clipTitle?: string;
 };
+
+/** How a festival chooses its players: "open" asks for no audition, "application" for references. */
+export type FestivalEntry = "open" | "application" | "audition";
+
+export type Festival = {
+  id: string;
+  name: string;
+  place: string;
+  entry: FestivalEntry;
+  start?: string;
+  end?: string;
+  datesNote?: string;
+  /** What the festival hasn't posted yet. */
+  missing?: string[];
+  /** One line for lists. */
+  cost: string;
+  costs?: [name: string, amount: string][];
+  costNote?: string;
+  costUrl?: string;
+  tuitionFree?: boolean;
+  ages?: string;
+  under18?: boolean;
+  about?: string;
+  apply?: string;
+  teachers?: { id: string; season?: number; note?: string }[];
+  teachersNote?: string;
+  teachersUrl?: string;
+  /** Records in audition-packets.json that hold its deadlines and repertoire. */
+  auditionIds?: string[];
+  /** Dates of a festival without an audition record. */
+  dates?: AuditionDate[];
+  pageUrl: string;
+  checked: string;
+};
+
+export type FestivalTeacher = { id: string; name: string; role?: string };
+
+/** A festival with its teachers' names and what its audition records say. */
+export type FestivalView = Omit<Festival, "teachers" | "dates" | "auditionIds"> & {
+  year: number;
+  teachers: (FestivalTeacher & { season?: number; note?: string })[];
+  /** Deadlines and audition days, ready for lib/calendar.ts. */
+  dated: Omit<Audition, "repertoire">[];
+  auditions: { id: string; label?: string; notes?: string; repertoire: string[]; packetUrl?: string; pageUrl?: string }[];
+};
+
+/** Someone who teaches at festivals, with the ones they teach at. */
+export type FestivalPerson = FestivalTeacher & { festivals: (Pick<FestivalView, "id" | "name" | "place" | "entry" | "cost" | "start" | "end" | "datesNote" | "under18"> & { season?: number; note?: string })[] };

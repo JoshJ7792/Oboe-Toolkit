@@ -1,5 +1,5 @@
 // Turns audition records into dated events and calendar files. Used by the pages and by /deadlines.ics.
-import { clock, longDate } from "./format";
+import { clock, longDate } from "./format.ts";
 import type { Audition, AuditionDate } from "./types";
 
 type Dated = Omit<Audition, "repertoire">;

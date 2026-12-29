@@ -88,7 +88,7 @@ export default function PrivacyPage() {
 
       <Part title="What stays in your browser">
         <p>
-          Your practice list, and the size and corner you choose for the player, are saved in your own browser and never sent to
+          Your practice list, the festivals you save, and the size and corner you choose for the player, are saved in your own browser and never sent to
           us. Clearing this site’s data in your browser removes them.
         </p>
         <p>

@@ -4265,5 +4265,47 @@
    }
   ],
   "notes": "Applications have closed. The first round is the Mozart and the Brahms."
+ },
+ {
+  "id": "juilliard-summer-music-oboe-2027",
+  "organization": "Juilliard Summer Music",
+  "kind": "festival",
+  "position": "Oboe",
+  "year": 2027,
+  "place": "New York, NY, USA",
+  "deadline": "2027-01-15",
+  "pageUrl": "https://www.juilliard.edu/arm/summer-music/oboe",
+  "datesUrl": "https://www.juilliard.edu/stage-beyond/summer-programs/summer-music/application-process-and-requirements",
+  "repertoire": [],
+  "notes": "For current high school students. Play two contrasting pieces from the standard repertoire and two contrasting orchestral excerpts of your choice. An extra excerpt on English horn is optional.",
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "interlochen-oboe-intensives-2027",
+  "organization": "Interlochen Arts Camp",
+  "kind": "festival",
+  "position": "Oboe Intensive and Advanced Oboe Intensive",
+  "year": 2027,
+  "place": "Interlochen, MI, USA",
+  "deadline": "2027-01-15",
+  "pageUrl": "https://www.interlochen.org/music/camp-programs/music-intensive-audition-requirements",
+  "datesUrl": "https://www.interlochen.org/music/camp-programs/oboe-intensive",
+  "repertoire": [],
+  "notes": "Grades 9 to 12, by video. Oboe Intensive: two contrasting works, one lyrical and one technical. Advanced Oboe Intensive: two contrasting works and one orchestral excerpt of your choice.",
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "domaine-forget-oboe-2027",
+  "organization": "Domaine Forget",
+  "kind": "festival",
+  "position": "Oboe session",
+  "year": 2027,
+  "place": "Saint-Irénée, QC, Canada",
+  "deadline": "2027-02-01",
+  "pageUrl": "https://www.domaineforget.com/en/academy/session-woodwinds-oboe",
+  "datesUrl": "https://www.domaineforget.com/en/academy/session-woodwinds-oboe",
+  "repertoire": [],
+  "notes": "Send two works of contrasting character, style and period as separate videos, at least 15 minutes in all and recorded in the past 12 months. At least one needs live piano. Later applications are read only if there is space.",
+  "checked": "2026-12-29"
  }
 ]

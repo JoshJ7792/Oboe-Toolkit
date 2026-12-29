@@ -21,6 +21,7 @@ const AUDITIONS: Section = {
     { href: "/auditions", label: "Lists" },
     { href: "/calendar", label: "Deadlines" },
     { href: "/auditions/mock", label: "Mock audition" },
+    { href: "/festivals", label: "Festivals" },
   ],
 };
 const PREP: Page = { href: "/auditions/prep", label: "Prep plan" };
