@@ -8,6 +8,7 @@ import { closePdfs, openPdf, type PdfInfo } from "@/lib/pdf";
 import { usePlace } from "@/lib/player-place";
 import { around, GAP, layOut, MARGIN, type Box } from "@/lib/stand-layout";
 import { ExternalLink } from "./external-link";
+import { Highlight, HighlightButton } from "./highlight";
 import { PlayButton } from "./play-button";
 import { Rights } from "./rights";
 import { PdfPage, PdfPageNearby } from "./stand-page";
@@ -110,6 +111,7 @@ export default function Stand({ stand }: { stand: OnStand }) {
           <p className="stand-title">{stand.title}</p>
           <div className="stand-tools">
             {tracks.length > 0 && <button type="button" aria-expanded={listening} onClick={() => setListening(!listening)}>Listen</button>}
+            {book.player && <HighlightButton player={book.player} short />}
             <button type="button" onClick={() => choose(way === "pages" ? "scroll" : "pages")}>{way === "pages" ? "Scroll instead" : "Turn pages"}</button>
             <FullScreen />
           </div>
@@ -156,8 +158,13 @@ function useBook(book: Book): { scans?: Scan[]; failed?: boolean } {
     if (pages) {
       return { scans: pages.map((p) => ({
         ratio: p.height / p.width,
-        // eslint-disable-next-line @next/next/no-img-element -- the untouched scans, loaded only when opened
-        show: (_, scrolling) => <img src={p.src} alt={p.alt} width={p.width} height={p.height} draggable={false} loading={scrolling ? "lazy" : undefined} />,
+        show: (_, scrolling) => (
+          <div className="marked">
+            {/* eslint-disable-next-line @next/next/no-img-element -- the untouched scans, loaded only when opened */}
+            <img src={p.src} alt={p.alt} width={p.width} height={p.height} draggable={false} loading={scrolling ? "lazy" : undefined} />
+            <Highlight staves={p.staves} />
+          </div>
+        ),
       })) };
     }
     if (!pdf || opened?.pdf !== pdf) return {};

@@ -3,6 +3,7 @@
 import Image from "next/image";
 import { createContext, useContext, type ReactNode } from "react";
 import { openStand, type Music } from "@/lib/music-stand";
+import { Highlight } from "./highlight";
 import { prepareStand } from "./music-stand";
 
 const Here = createContext<Music | null>(null);
@@ -29,10 +30,13 @@ export function StandButton({ book, label, children }: Place & { label?: string;
 
 /** One page of sheet music, which opens on the music stand. Images live in public/sheet/. */
 export function SheetImage({ book, page, preload }: { book: string; page: number; preload?: boolean }) {
-  const { src, alt, width, height } = useContext(Here)!.books.find((b) => b.id === book)!.pages![page];
+  const { src, alt, width, height, staves } = useContext(Here)!.books.find((b) => b.id === book)!.pages![page];
   return (
     <button type="button" aria-label={`Open full screen: ${alt}`} {...useOpen({ book, page })}>
-      <Image src={src} alt={alt} width={width} height={height} sizes="(max-width: 960px) 100vw, 600px" preload={preload} />
+      <span className="marked">
+        <Image src={src} alt={alt} width={width} height={height} sizes="(max-width: 960px) 100vw, 600px" preload={preload} />
+        <Highlight staves={staves} />
+      </span>
     </button>
   );
 }

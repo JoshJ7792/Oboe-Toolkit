@@ -12,6 +12,7 @@ body:has(.stand) .dock:is(.top-left,.top-right){top:calc(var(--stand-top,0px) + 
 .stand-title{font:400 20px/1.25 var(--display);overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
 .stand-tools{display:flex;gap:8px}
 .stand-books{grid-column:1/-1;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:3px;margin:-3px}
+.stand-books button{flex:none}
 .stand-listen{position:absolute;top:calc(100% + 1px);right:12px;width:min(420px,calc(100vw - 24px));max-height:60vh;overflow:auto;background:var(--stage);border:1px solid var(--stage-line);box-shadow:0 8px 36px #0006;padding:4px 16px}
 .stand-listen li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:center;padding:10px 0;line-height:1.4}.stand-listen li+li{border-top:1px solid var(--stage-line)}
 .stand-listen .play{background:var(--cane);border-color:var(--cane);color:var(--on-cane)}

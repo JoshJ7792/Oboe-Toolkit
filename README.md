@@ -152,3 +152,7 @@ The times go in `youtubeStart` and `spotifyStart`, with `"confirmed"` as the sta
 The repository is public, so audition packet PDFs stay out, and `.gitignore` blocks them. Pages link to the sites that host them.
 
 A sheet music image can go in `public/sheet/` only once its edition is identified and its rights are confirmed. Its entry in `excerpts.json` then has `"imageCleared": true`. The import script skips every other image, and the build fails if one gets in. An excerpt can have several images: those from the same edition show together, in the order they are listed.
+
+## The highlighted line in full scores
+
+`data/oboe-staves.json` says where the player's own line is on each full score page, by image file name, so that the excerpt pages and the full-screen reader can colour it. Each line of music is `[left, right, top at the left end, top at the right end, height]`, in thousandths of the page's width and height, since many scans lean a little. The marks belong to one exact crop: if an image is cropped again, mark it again. `npm run check-data` lists the score pages that have no marks yet; they show without colour. Piano reductions have no oboe line, so they are left out.

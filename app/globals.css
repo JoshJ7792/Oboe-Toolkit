@@ -153,6 +153,8 @@ body:has(.dock) footer{padding-bottom:330px}
 .pages{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:20px;align-items:start}.pages li>button{display:block;width:100%;padding:12px;margin:6px 0 0;background:#fff;border:1px solid var(--line);cursor:zoom-in}
 .pages li:only-child{max-width:900px}figcaption p{margin:4px 0 16px;max-width:75ch}
 .with-stand{display:flex;flex-wrap:wrap;align-items:center;gap:4px 18px}.open-stand{padding-inline:14px}
+/* The player's own line in a full score, like a highlighter over the print. */
+.marked{display:block;position:relative;isolation:isolate}.own-line{position:absolute;inset:0;width:100%;height:100%;fill:#ffe08f;mix-blend-mode:multiply;pointer-events:none}.open-stand[aria-pressed=true]{background:#ffe08f;border-color:#ffe08f;color:#1f1315}
 .more-pages{margin-top:20px}.more-pages h4{margin:0;font-size:inherit;font-weight:600}.more-pages .pages{padding:4px 0 24px}
 .head .by{font:400 25px var(--display);color:var(--cane)}.music{padding-bottom:0}.music>h2{margin-bottom:18px}.music>figure+h2{margin-top:44px}
 .editions{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px}

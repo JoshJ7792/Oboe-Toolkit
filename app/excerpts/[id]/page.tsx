@@ -10,11 +10,13 @@ import { Recordings } from "@/components/recordings";
 import { ScoreFiles } from "@/components/score-files";
 import { StandMusic } from "@/components/stand-music";
 import { bookOfScans, booksOfFiles } from "@/lib/books";
+import oboeStaves from "@/data/oboe-staves.json";
 import { auditionsAskingFor, excerpts } from "@/lib/data";
 import { capitalize, howOften, lastName, placeOf, together, unique } from "@/lib/format";
 import { partNames, partsOf } from "@/lib/parts";
 import { scoresFor } from "@/lib/scores";
 import { lessonLink } from "@/lib/teachers";
+import type { Stave } from "@/lib/music-stand";
 import type { Audition, Music } from "@/lib/types";
 
 export const ensureStatic = "navigation";
@@ -67,7 +69,7 @@ export default async function ExcerptPage({ params }: PageProps<"/excerpts/[id]"
   // The library already lists its own files.
   const links = music.filter((m) => !m.image && !files.some((s) => Number(s.imslp) === Number(m.imslp)));
   const KINDS = { part: `${capitalize(e.instrument)} part`, score: "Full score", reduction: "Reduced score" };
-  const books = editions.map((pages) => bookOfScans(partOf(pages[0]) || KINDS[pages[0].kind], pages));
+  const books = editions.map((pages) => bookOfScans(partOf(pages[0]) || KINDS[pages[0].kind], pages, e.instrument === "english horn" ? "English horn" : "oboe", oboeStaves as unknown as Record<string, Stave[]>));
   const lesson = lessonLink([`${lastName(e.composer)}, ${e.work}`, e.name || e.movement].filter(Boolean).join(": "));
   const track = { title: `${e.composer}, ${e.work}`, detail: placeOf(e), href: `/excerpts/${id}` };
   const stand = {

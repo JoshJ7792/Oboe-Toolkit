@@ -3,10 +3,12 @@
 import { useSyncExternalStore } from "react";
 import type { Track } from "./now-playing";
 
-export type StandPage = { src: string; alt: string; width: number; height: number };
+/** One line of music on a scan: left, right, top at the left end, top at the right end, height. In thousandths of the page. */
+export type Stave = [number, number, number, number, number];
+export type StandPage = { src: string; alt: string; width: number; height: number; staves?: Stave[] };
 
 /** One edition: either scans of its pages or a PDF. */
-export type Book = { id: string; title: string; source?: string; rights?: string; url?: string; pages?: StandPage[]; pdf?: string };
+export type Book = { id: string; title: string; source?: string; rights?: string; url?: string; pages?: StandPage[]; pdf?: string; /** Whose line `staves` mark: "oboe". */ player?: string };
 
 export type Music = { title: string; books: Book[]; tracks?: Track[] };
 export type OnStand = Music & { book: number; page: number; path: string; opener: Element | null };
