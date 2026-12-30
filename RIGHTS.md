@@ -1,10 +1,10 @@
 # Where everything came from
 
-Checked 2026-12-28. This is a working record, not legal advice. Update it whenever an image, model, font or recording source is added.
+Checked 2026-12-29. This is a working record, not legal advice. Update it whenever an image, model, font or recording source is added.
 
 ## Sheet music shown on the site
 
-The build checks that every image has a line about its rights. All 133 except two come from editions first published in 1930 or earlier, or undated ones that look older, which are in the public domain in the United States as of 2026. Most countries outside it count from the deaths of the composer, editor and arranger instead, and those haven't been checked one by one. The composers here all died in 1949 or earlier. The two exceptions are the La scala di seta oboe part, typeset by Rutger Hofman and shared under CC BY 3.0, with the credit beside it.
+The build checks that every image has a line about its rights. All 146 excerpt images except eight come from editions first published in 1930 or earlier, or undated ones that look older, which are in the public domain in the United States as of 2026. Most countries outside it count from the deaths of the composer, editor and arranger instead, and those haven't been checked one by one. The composers here all died in 1949 or earlier. Two of the exceptions are the La scala di seta oboe part, typeset by Rutger Hofman and shared under CC BY 3.0, with the credit beside it. The other six are its full score: IMSLP lists that score as public domain and its reviewers marked it so for Canada, the US and the EU, but neither IMSLP nor the Dover reprint says when it was first printed or names an editor.
 
 Dates come from the library catalogs, the printed pages and IMSLP. "About" marks a date that a catalog or IMSLP estimates. Where the scan is of a later reprint, only the original music page is shown, without the reprint's added text.
 
@@ -12,6 +12,7 @@ Dates come from the library catalogs, the printed pages and IMSLP. "About" marks
 |---|---|---|---|---|
 | Antonín Dvořák, Cello Concerto in B minor | part | N. Simrock, Berlin, 1896 (later reprint) | 1 | [scan](https://imslp.org/wiki/Cello_Concerto,_Op.104_%28Dvo%C5%99%C3%A1k,_Anton%C3%ADn%29) |
 | Antonín Dvořák, Cello Concerto in B minor | score | N. Simrock, Berlin, 1896 (Dover reprint) | 1 | [scan](https://archive.org/details/imslp-concerto-op104-dvok-antonn) |
+| Antonín Dvořák, Symphony No. 7 in D minor | part | N. Simrock, Berlin, 1885 (Kalmus reprint) | 1 | [scan](https://archive.org/details/imslp-no7-op70-dvok-antonn) |
 | Antonín Dvořák, Symphony No. 9 in E minor | part | N. Simrock, Berlin, 1894 (later reprint) | 1 | [scan](https://imslp.org/wiki/Symphony_No.9,_Op.95_%28Dvo%C5%99%C3%A1k,_Anton%C3%ADn%29) |
 | Antonín Dvořák, Symphony No. 9 in E minor | score | Ernst Eulenburg, Leipzig, 1903 (plate 11892) | 2 | [scan](https://archive.org/details/ausderneuenwelts00dvok) |
 | Camille Saint-Saëns, Bacchanale from Samson et Dalila | part | Durand, Paris, 1877 (Kalmus reprint) | 1 | [scan](https://imslp.org/wiki/Samson_et_Dalila,_Op.47_%28Saint-Sa%C3%ABns,_Camille%29) |
@@ -24,20 +25,23 @@ Dates come from the library catalogs, the printed pages and IMSLP. "About" marks
 | Franz Schubert, Symphony No. 9 in C major | part | Breitkopf & Härtel, Leipzig, about 1890 (later reprint) | 1 | [scan](https://imslp.org/wiki/Symphony_No.9,_D.944_%28Schubert,_Franz%29) |
 | Franz Schubert, Symphony No. 9 in C major | score | Breitkopf & Härtel complete edition, 1885, edited by Brahms (Dover reprint) | 2 | [scan](https://archive.org/details/foursymphoniesin0000fran) |
 | Gioachino Rossini, Overture to La scala di seta | part | Typeset by Rutger Hofman | 2 | [scan](https://imslp.org/wiki/La_scala_di_seta_%28Rossini,_Gioacchino%29) |
-| Gioachino Rossini, Overture to La scala di seta | reduction | Sauer & Leidesdorf, Vienna, early 1800s (plate 641), arranged by M. J. Leidesdorf | 2 | [scan](https://archive.org/details/imslp-scala-di-seta-rossini-gioacchino) |
+| Gioachino Rossini, Overture to La scala di seta | score | Ricordi, Milan (probably), undated (Dover reprint, 1994) | 6 | [scan](https://imslp.org/wiki/La_scala_di_seta_%28Rossini,_Gioacchino%29) |
 | Gioachino Rossini, Overture to William Tell | part | Breitkopf & Härtel, Leipzig, 1899 (later reprint) | 1 | [scan](https://imslp.org/wiki/Guillaume_Tell_%28Rossini,_Gioacchino%29) |
 | Gioachino Rossini, Overture to William Tell | reduction | Boosey, London, about 1870, vocal score edited by Sullivan and Pittman | 3 | [scan](https://archive.org/details/guglielmotellwil00ross_0) |
 | Gustav Mahler, Das Lied von der Erde | part | Universal Edition, Vienna, 1912 (Kalmus reprint) | 1 | [scan](https://archive.org/details/imslp-lied-von-der-erde-mahler-gustav) |
+| Gustav Mahler, Symphony No. 3 | score | Josef Weinberger, Vienna, 1898 (Universal Edition reprint) | 1 | [scan](https://archive.org/details/imslp-no3-mahler-gustav) |
 | Hector Berlioz, Roman Carnival Overture | part | Breitkopf & Härtel, Leipzig, about 1910 (later reprint) | 1 | [scan](https://imslp.org/wiki/Le_carnaval_romain,_H_95_%28Berlioz,_Hector%29) |
 | Hector Berlioz, Roman Carnival Overture | score | Ernst Eulenburg, Leipzig, 1929 (plate E.E. 3720) | 3 | [scan](https://archive.org/details/lacarnavalromainop09unse) |
 | Hector Berlioz, Symphonie fantastique | part | Breitkopf & Härtel, Leipzig, 1900 (later reprint) | 2 | [scan](https://imslp.org/wiki/Symphonie_fantastique,_H_48_%28Berlioz,_Hector%29) |
 | Hector Berlioz, Symphonie fantastique | reduction | F. E. C. Leuckart, Leipzig, second edition (plate F.E.C.L. 2893), arranged by Franz Liszt | 1 | [scan](https://archive.org/details/imslp-fantastique-h-48-berlioz-hector) |
+| Johann Sebastian Bach, Cantata No. 12, Weinen, Klagen, Sorgen, Zagen | score | Bach-Gesellschaft edition, volume 2, 1852 | 3 | [scan](https://archive.org/details/bach-gesellschaft-ausgabe) |
 | Johann Sebastian Bach, Cantata No. 82, Ich habe genug | score | Bach-Gesellschaft edition, volume 20, 1872 | 2 | [scan](https://archive.org/details/bach-gesellschaft-ausgabe) |
+| Johann Sebastian Bach, Easter Oratorio | score | Bach-Gesellschaft edition, volume 21, 1874 | 2 | [scan](https://archive.org/details/bach-gesellschaft-ausgabe) |
 | Johannes Brahms, Symphony No. 1 in C minor | part | Breitkopf & Härtel, Leipzig, about 1927 (later reprint) | 2 | [scan](https://imslp.org/wiki/Symphony_No.1,_Op.68_%28Brahms,_Johannes%29) |
 | Johannes Brahms, Symphony No. 1 in C minor | reduction | C. F. Peters, Leipzig, about 1900 (plate 8900), arranged by Brahms | 6 | [scan](https://archive.org/details/imslp-no1-op68-brahms-johannes) |
-| Johannes Brahms, Symphony No. 2 in D major | part | Breitkopf & Härtel, Leipzig, about 1927 (later reprint) | 1 | [scan](https://imslp.org/wiki/Symphony_No.2,_Op.73_%28Brahms,_Johannes%29) |
+| Johannes Brahms, Symphony No. 2 in D major | part | Breitkopf & Härtel, Leipzig, about 1927 (later reprint) | 2 | [scan](https://imslp.org/wiki/Symphony_No.2,_Op.73_%28Brahms,_Johannes%29) |
 | Johannes Brahms, Symphony No. 2 in D major | reduction | C. F. Peters, Leipzig, 1903 (plate 8900), arranged by Brahms | 4 | [scan](https://archive.org/details/imslp-no2-op73-brahms-johannes) |
-| Johannes Brahms, Variations on a Theme by Haydn | part | Breitkopf & Härtel, Leipzig, about 1927 (later reprint) | 1 | [scan](https://imslp.org/wiki/Variations_on_a_Theme_by_Haydn,_Op.56_%28Brahms,_Johannes%29) |
+| Johannes Brahms, Variations on a Theme by Haydn | part | Breitkopf & Härtel, Leipzig, about 1927 (later reprint) | 2 | [scan](https://imslp.org/wiki/Variations_on_a_Theme_by_Haydn,_Op.56_%28Brahms,_Johannes%29) |
 | Johannes Brahms, Violin Concerto in D major | part | Breitkopf & Härtel, Leipzig, about 1927 (Kalmus reprint) | 1 | [scan](https://imslp.org/wiki/Violin_Concerto,_Op.77_%28Brahms,_Johannes%29) |
 | Johannes Brahms, Violin Concerto in D major | score | N. Simrock, Berlin, 1879 (first edition, plate 8133) | 6 | [scan](https://archive.org/details/concertfrvioline00brah) |
 | Joseph Haydn, Symphony No. 96 in D major | part | Breitkopf & Härtel, Leipzig, undated (Kalmus reprint) | 1 | [scan](https://imslp.org/wiki/Symphony_No.96_in_D_major,_Hob.I:96_%28Haydn,_Joseph%29) |
@@ -61,6 +65,8 @@ Dates come from the library catalogs, the printed pages and IMSLP. "About" marks
 | Wolfgang Amadeus Mozart, Symphony No. 41 in C major | part | Breitkopf & Härtel, Leipzig, undated (Kalmus reprint) | 1 | [scan](https://imslp.org/wiki/Symphony_No.41_in_C_major,_K.551_%28Mozart,_Wolfgang_Amadeus%29) |
 | Wolfgang Amadeus Mozart, Symphony No. 41 in C major | reduction | C. F. Peters, Leipzig, 1920 (plate 10028), arranged by Otto Singer | 2 | [scan](https://archive.org/details/imslp-no41-in-c-major-k551-mozart-wolfgang-amadeus) |
 
+The four images of Mozart's Oboe Concerto, K. 314, are from a modern edition by Notenschreiber, shared under CC BY-SA 3.0.
+
 The Don Juan pages print a 1904 copyright and a 1932 renewal, and the Ravel pages a 1919 copyright. United States copyright on works from those years has ended, renewed or not.
 
 ## Score library
@@ -72,8 +78,9 @@ The Don Juan pages print a 1904 copyright and a 1932 renewal, and the Ravel page
 
 ## Sheet music the site only links to
 
-- Stravinsky's Pulcinella and Sibelius's Swan of Tuonela are public domain in the United States but not where copyright lasts 70 years after death.
+- Stravinsky's Pulcinella and Rite of Spring and Sibelius's Swan of Tuonela are public domain in the United States but not where copyright lasts 70 years after death.
 - Ravel's Piano Concerto in G is under copyright in the United States until January 1, 2028, so its links go to the IMSLP work page, never to a file. Keep it that way until then.
+- Bartók's Concerto for Orchestra, Barber's Violin Concerto and Britten's Four Sea Interludes are under copyright. Their links go to the publishers and to the New York Philharmonic's archive, never to an IMSLP file.
 - The marked scores from the Royal Academy of Music are CC BY-NC-ND. Link only.
 - Audition packets are linked on the organizations' own pages and storage, never copied.
 
