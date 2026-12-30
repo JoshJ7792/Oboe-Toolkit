@@ -1,4 +1,4 @@
-// What a member's audition prep holds, and every change that can be made to it. The browser and the server share this:
+// What a member has saved, and every change that can be made to it. The browser and the server share this:
 // the browser shows a change at once, and the server makes the same change to the saved copy.
 import type { Choice, MockPiece } from "./mock-audition";
 
@@ -9,7 +9,7 @@ export type PlayedRound = { at: string; list: string; round: string; heard: numb
 export type Plan = { list: string; from: string; to: string; perDay: number; shaky: PieceKey[]; done: string[]; /** What the player said about optional excerpts. */ choice?: Choice };
 /** How often a piece came up, and how often it felt shaky. This outlasts the rounds themselves. */
 export type Tally = Record<PieceKey, [played: number, shaky: number]>;
-export type Prep = { lists: OwnList[]; rounds: PlayedRound[]; tally: Tally; plan?: Plan };
+export type Prep = { lists: OwnList[]; rounds: PlayedRound[]; tally: Tally; plan?: Plan; /** The ids of the festivals on their list. */ festivals: string[] };
 
 export type Change =
   | { do: "add round"; round: PlayedRound; played: PieceKey[] }
@@ -18,15 +18,20 @@ export type Change =
   | { do: "delete list"; id: string }
   | { do: "save plan"; plan: Plan }
   | { do: "delete plan" }
-  | { do: "tick day"; day: string; done: boolean };
+  | { do: "tick day"; day: string; done: boolean }
+  | { do: "add festivals"; ids: string[] }
+  | { do: "delete festival"; id: string };
+
+/** Whether a change only takes something away. People can do that with their own things after their membership ends. */
+export const onlyDeletes = (change: Change) => change.do.startsWith("delete") || change.do === "forget rounds";
 
 /** What the server says back, after opening what is saved or changing it. */
 export type Problem = "not signed in" | "not a member" | "full" | "failed" | "offline";
 export type Answer = { member: boolean; prep: Prep } | { problem: Problem };
 
-export const EMPTY: Prep = { lists: [], rounds: [], tally: {} };
+export const EMPTY: Prep = { lists: [], rounds: [], tally: {}, festivals: [] };
 
-export const MOST = { lists: 5, pieces: 30, text: 90, name: 60, note: 200, rounds: 30, tally: 80, days: 183 };
+export const MOST = { lists: 5, pieces: 30, text: 90, name: 60, note: 200, rounds: 30, tally: 80, days: 183, festivals: 50 };
 /** Clerk keeps at most 8 KB for each person, and this leaves a little to spare. */
 const MOST_BYTES = 7500;
 
@@ -37,6 +42,8 @@ const keys = (v: unknown, most = MOST.pieces) =>
   [...new Set(Array.isArray(v) ? v.map((k) => text(k, MOST.text)).filter((k) => k && k !== "=") : [])].slice(0, most);
 const record = (v: unknown) => (v && typeof v === "object" ? v : {}) as Record<string, unknown>;
 
+const isFestival = (v: unknown): v is string => typeof v === "string" && /^[a-z0-9-]{1,60}$/.test(v);
+
 const CHOICES: Choice[] = ["yes", "no", "oboe", "english horn", "both"];
 
 /** Checks a change that came from a browser, and drops anything that doesn't belong in it. */
@@ -45,6 +52,11 @@ export function readChange(input: unknown): Change | undefined {
   if (c.do === "forget rounds" || c.do === "delete plan") return { do: c.do };
   if (c.do === "delete list") return { do: c.do, id: text(c.id, 20) };
   if (c.do === "tick day") return isDay(c.day) ? { do: c.do, day: c.day, done: c.done === true } : undefined;
+  if (c.do === "delete festival") return isFestival(c.id) ? { do: c.do, id: c.id } : undefined;
+  if (c.do === "add festivals") {
+    const ids = [...new Set(Array.isArray(c.ids) ? c.ids.filter(isFestival) : [])].slice(0, MOST.festivals);
+    return ids.length ? { do: c.do, ids } : undefined;
+  }
   if (c.do === "add round") {
     const r = record(c.round);
     const [at, played, note] = [text(r.at, 30), keys(c.played), text(r.note, MOST.note)];
@@ -95,6 +107,9 @@ export function applyChange(prep: Prep, change: Change): Prep {
       const { plan, ...rest } = prep;
       return rest;
     }
+    // The newest stay if someone ever passes the limit, which is above the number of festivals here.
+    case "add festivals": return { ...prep, festivals: [...new Set([...prep.festivals, ...change.ids])].slice(-MOST.festivals) };
+    case "delete festival": return { ...prep, festivals: prep.festivals.filter((id) => id !== change.id) };
     case "tick day": {
       if (!prep.plan) return prep;
       const others = prep.plan.done.filter((d) => d !== change.day);

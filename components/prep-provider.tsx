@@ -84,6 +84,6 @@ function SignedInPrep({ children }: { children: ReactNode }) {
     return saving;
   };
 
-  const cantOpen = mine && "problem" in mine ? (CANT_OPEN[mine.problem] ?? "Something went wrong on our side, so we couldn’t open your prep. Try again in a few minutes.") : undefined;
+  const cantOpen = mine && "problem" in mine ? (CANT_OPEN[mine.problem] ?? "Something went wrong on our side, so we couldn’t open what you saved. Try again in a few minutes.") : undefined;
   return <PrepContext value={{ who, prep: open?.prep ?? EMPTY, change, problem: problem ?? cantOpen }}>{children}</PrepContext>;
 }
