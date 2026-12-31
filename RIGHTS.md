@@ -71,7 +71,7 @@ The Don Juan pages print a 1904 copyright and a 1932 renewal, and the Ravel page
 
 ## Recordings kept on the site
 
-The sound files in `public/follow/` are passages from Musopen's recordings of the Czech National Symphony Orchestra, which its [collection on the Internet Archive](https://archive.org/details/MusopenCollectionAsFlac) offers free of copyright (its items are marked CC0 or Public Domain Mark). They were shortened, made louder and faded at the ends. The music itself is by Beethoven and Brahms.
+The sound files in `public/follow/` are passages from Musopen's recordings of the Czech National Symphony Orchestra, which its [collection on the Internet Archive](https://archive.org/details/MusopenCollectionAsFlac) offers free of copyright (its items are marked CC0 or Public Domain Mark). They were shortened, made louder and faded at the ends. The music itself is by Beethoven, Brahms and Mendelssohn.
 
 ## Score library
 
