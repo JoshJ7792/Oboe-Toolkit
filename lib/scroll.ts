@@ -8,3 +8,8 @@ export function scrollToElement(element: Element | null | undefined, block: Scro
 export function scrollToScrew(screw: Element | null) {
   scrollToElement(screw, window.matchMedia("(max-width: 860px)").matches ? "start" : "center");
 }
+
+/** Pressing Search on a phone leaves its keyboard over the results, because nothing is sent. */
+export function hideKeyboard() {
+  if (window.matchMedia("(pointer: coarse)").matches) (document.activeElement as HTMLElement | null)?.blur();
+}

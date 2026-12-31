@@ -28,6 +28,7 @@ export function PlayerDock() {
 function Dock({ now, player }: { now: Track & { turn: number }; player: Playable }) {
   const { corner, small } = usePlace();
   const { box, handle, moveTo } = useDragToCorner(corner);
+  const spans = () => box.current!.offsetWidth >= document.documentElement.clientWidth;
   const size = small ? "Enlarge the player" : "Shrink the player";
   return (
     <aside ref={box} className={`dock ${corner}${small ? " small" : ""}`} aria-label="Recording">
@@ -39,7 +40,7 @@ function Dock({ now, player }: { now: Track & { turn: number }; player: Playable
           <p className="extra">{startLine(player.start)}</p>
         </div>
         <div className="dock-buttons">
-          <IconButton label="Move the player to the next corner" onClick={() => moveTo(nextCorner(corner))}>
+          <IconButton label="Move the player to the next corner" onClick={() => moveTo(nextCorner(corner, spans()))}>
             <path d="M8 1v14M1 8h14M6 3l2-2 2 2M6 13l2 2 2-2M3 6 1 8l2 2M13 6l2 2-2 2" />
           </IconButton>
           <IconButton label={size} onClick={() => setPlace({ small: !small })}>
