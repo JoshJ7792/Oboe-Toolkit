@@ -16,7 +16,8 @@ export function ListenLinks({ recording: r }: { recording: Recording }) {
           </ExternalLink>
         </div>
       )}
-      {r.spotifyUrl && <div><ExternalLink href={r.spotifyUrl}>Listen on Spotify</ExternalLink></div>}
+      {r.spotifyUrl && <div><ExternalLink href={r.spotifyUrl}>Open in Spotify</ExternalLink></div>}
+      {r.spotifyUrl && <div className="soft">Full tracks need a Spotify account</div>}
       {r.spotifyUrl && track.at !== undefined && (
         <div className="soft">{track.at === 0 ? "Solo opens the Spotify track" : `Solo at ${about(track)} on Spotify`}</div>
       )}

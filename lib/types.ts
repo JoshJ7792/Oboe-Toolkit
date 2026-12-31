@@ -1,4 +1,6 @@
 // The content fields are described in data/SCHEMA.md.
+import type { Track } from "./now-playing";
+
 export type Source = { title: string; url: string };
 
 /** Whether someone heard the solo start there, a source says so, or it was worked out. */
@@ -74,6 +76,8 @@ export type ScoreWork = {
   type: string;
   links: { href: string; label: string }[];
   files: ScoreFile[];
+  /** Recordings to play while the score is open. */
+  tracks: Track[];
 };
 
 export type Pitfall = { point: string; who?: string; sourceTitle?: string; url?: string; time?: string };
