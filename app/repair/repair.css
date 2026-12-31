@@ -25,7 +25,7 @@ svg{display:block;width:100%;height:auto;font:600 17px var(--font-figtree),syste
 .k0 i{background:#1f3fd6}.k1 i{border-style:dashed;background:#fff}.k2 i{border-color:#1f1315;background:#fff}
 .panel button{color:inherit}
 .panel{background:var(--bg);color:var(--ink);border-radius:2px;padding:20px 22px;position:sticky;top:80px}
-.panel .t{display:flex;gap:14px;align-items:center}.panel .t b{flex:none;font:700 46px/1 var(--font-display),Georgia,serif;color:var(--brass)}.panel h2{font-size:22px;font-weight:400}
+.panel .t{display:flex;gap:14px;align-items:center}.panel .t b{flex:none;font:700 46px/1 var(--font-display),Georgia,serif;color:var(--brass)}.panel h2{font-size:25px}
 dl{margin:16px 0 0;display:grid;grid-template-columns:minmax(0,1fr);gap:12px}dt{color:var(--soft);font-size:14px}dd{margin:0;font-weight:400}
 .watch{border:0;padding:0;font-weight:700;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}.points .watch{min-height:32px}
 .side{position:sticky;top:80px;display:grid;gap:16px}.side .panel{position:static}

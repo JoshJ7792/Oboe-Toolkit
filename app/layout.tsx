@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { Figtree, Newsreader } from "next/font/google";
+import { Cormorant_Garamond, Figtree } from "next/font/google";
 import { Accounts } from "@/components/accounts";
 import { ExternalLink } from "@/components/external-link";
 import { MusicStand } from "@/components/music-stand";
@@ -12,7 +12,7 @@ import { showPolicies } from "@/lib/legal";
 import { teachers } from "@/lib/teachers";
 import "./globals.css";
 
-const newsreader = Newsreader({ subsets: ["latin", "latin-ext"], axes: ["opsz"], variable: "--font-display" });
+const cormorant = Cormorant_Garamond({ subsets: ["latin", "latin-ext"], style: ["normal", "italic"], variable: "--font-display" });
 const figtree = Figtree({ subsets: ["latin", "latin-ext"], variable: "--font-figtree" });
 
 export const metadata: Metadata = {
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en" className={`${newsreader.variable} ${figtree.variable}`}>
+    <html lang="en" className={`${cormorant.variable} ${figtree.variable}`}>
       <body>
         <Accounts>
           <SiteNav lessons={teachers.length > 0} accounts={accountsOpen} />
