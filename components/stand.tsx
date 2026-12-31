@@ -205,7 +205,8 @@ function useSpace() {
       root.setProperty("--stand-top", `${top}px`);
       root.setProperty("--stand-bottom", `${innerHeight - bottom}px`);
       // Its offset ignores the movement while it slides to another corner.
-      setSize({ width, height, player: dock ? { x: dock.offsetLeft - left, y: dock.offsetTop - top, width: dock.offsetWidth, height: dock.offsetHeight } : undefined });
+      const next = { width, height, player: dock ? { x: dock.offsetLeft - left, y: dock.offsetTop - top, width: dock.offsetWidth, height: dock.offsetHeight } : undefined };
+      setSize((now) => (JSON.stringify(now) === JSON.stringify(next) ? now : next));
     };
     measure();
     const watcher = new ResizeObserver(measure);
@@ -355,8 +356,9 @@ function PageView({ book, scans, at, setAt, bars, toggleBars }: ViewProps) {
       {bars && (
         <Bottom
           book={book} back={view > 0 ? () => go(view - 1) : undefined} next={view < last ? () => go(view + 1) : undefined}
-          where={pages.length > 1 ? `${to > from ? `Pages ${from} and ${to}` : `Page ${from}`} of ${pages.length}` : ""}
-          slider={last > 3 ? { value: view, last, go, text: `Page ${from}` } : undefined}
+          turns={scans.length > 1} hidden={pages.length < 2}
+          where={`${to > from ? `Pages ${from} and ${to}` : `Page ${from}`} of ${pages.length}`}
+          slider={{ value: view, last, go, text: `Page ${from}` }}
         />
       )}
     </>
@@ -391,8 +393,9 @@ function ScrollView({ book, scans, at, setAt, bars, toggleBars }: ViewProps) {
       {bars && (
         <Bottom
           book={book} back={at > 0 ? () => jump(at - 1) : undefined} next={at < scans.length - 1 ? () => jump(at + 1) : undefined}
-          where={scans.length > 1 ? `Page ${at + 1} of ${scans.length}` : ""}
-          slider={scans.length > 4 ? { value: at, last: scans.length - 1, go: jump, text: `Page ${at + 1}` } : undefined}
+          turns={scans.length > 1}
+          where={`Page ${at + 1} of ${scans.length}`}
+          slider={{ value: at, last: scans.length - 1, go: jump, text: `Page ${at + 1}` }}
         />
       )}
     </>
@@ -403,19 +406,29 @@ type BottomProps = {
   book: Book;
   back?: () => void;
   next?: () => void;
+  /** Whether this music can have pages to turn at all, and whether it has none on this screen. */
+  turns: boolean;
+  hidden?: boolean;
   where: string;
-  slider?: { value: number; last: number; go: (to: number) => void; text: string };
+  slider: { value: number; last: number; go: (to: number) => void; text: string };
 };
 
-function Bottom({ book, back, next, where, slider }: BottomProps) {
+/**
+ * The space for music is what the bars leave, and the layout depends on that space. So this bar has to be as high for
+ * one layout as for another. If it weren't, a new layout would change the space, and the two could go back and forth forever.
+ */
+function Bottom({ book, back, next, turns, hidden, where, slider }: BottomProps) {
   return (
     <div className="stand-bottom">
-      {where && (
-        <div className="stand-turn">
+      {turns && (
+        <div className="stand-turn" style={hidden ? { visibility: "hidden" } : undefined}>
           {/* aria-disabled keeps the focus on a button that has reached the end. */}
           <button type="button" aria-disabled={!back} onClick={back}>Back</button>
           <span role="status">{where}</span>
-          {slider && <input type="range" aria-label="Page" aria-valuetext={slider.text} min={0} max={slider.last} value={slider.value} onChange={(e) => slider.go(Number(e.target.value))} />}
+          <input
+            type="range" aria-label="Page" aria-valuetext={slider.text} min={0} max={slider.last} value={slider.value}
+            style={slider.last > 3 ? undefined : { visibility: "hidden" }} onChange={(e) => slider.go(Number(e.target.value))}
+          />
           <button type="button" aria-disabled={!next} onClick={next}>Next</button>
         </div>
       )}

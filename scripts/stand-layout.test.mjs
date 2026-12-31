@@ -42,9 +42,15 @@ test('the pages of a PDF never share a page', () => {
 test('the music stays clear of the player', () => {
   const player = { x: 780, y: 300, width: 356, height: 300 };
   const areas = around(ipad.wide, player);
-  assert.equal(areas.length, 4);
+  assert.equal(areas.length, 2); // the slivers to its right and below are too narrow for music
   for (const { area } of [layOut([score], areas), layOut([strip], areas)]) {
     assert.ok(area.x + area.width <= player.x || area.y + area.height <= player.y || area.x >= player.x + player.width || area.y >= player.y + player.height);
   }
   assert.deepEqual(around(ipad.wide, { ...player, x: 2000 }), [ipad.wide]);
+});
+
+test('a player that leaves no room does not break the layout', () => {
+  const small = box(366, 150), player = { x: -12, y: -40, width: 390, height: 300 };
+  assert.deepEqual(around(small, player), [small]);
+  assert.equal(layOut([score, score], around(small, player)).pages.length, 2);
 });
