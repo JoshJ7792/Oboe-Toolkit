@@ -5,7 +5,7 @@ import { FollowBar, FollowTimings, type Timings } from "@/components/follow-bar"
 import { moveBy, oddBars, tapAt, tapsOf, timingOf, type Taps } from "@/lib/bar-times";
 import { barAt, placeOf } from "@/lib/follow";
 import { timeNow } from "@/lib/follow-clock";
-import { playerFor } from "@/lib/listen";
+import { playerFor, withLeadIn } from "@/lib/listen";
 import type { Book } from "@/lib/music-stand";
 import { play, useNowPlaying, type Track } from "@/lib/now-playing";
 import { saveTiming, useTimings } from "@/lib/own-timings";
@@ -16,6 +16,8 @@ type Props = { piece: string; books: Book[]; tracks: Track[]; timings: Timings }
 const clock = (seconds: number) => `${Math.floor(seconds / 60)}:${(seconds % 60).toFixed(2).padStart(5, "0")}`;
 /** How long before a bar the recording starts, to get into the beat again. */
 const LEAD = 4;
+/** Solo starts are partly estimates, and the first bar line can come before the oboe, so tapping starts well ahead of them. */
+const LEAD_IN = 12;
 
 export function TapAlong({ piece, books, tracks, timings }: Props) {
   const [choice, setChoice] = useState(0);
@@ -138,7 +140,7 @@ function Tapping({ piece, books, track, source, timings }: Omit<Props, "tracks">
     <div className="tapping">
       <div className="tap-controls">
         <div className="tap-row">
-          {!loaded ? <button type="button" onClick={() => play(track)}>Play the recording</button> : (
+          {!loaded ? <button type="button" onClick={() => play({ ...track, recording: withLeadIn(track.recording, LEAD_IN) })}>Play the recording</button> : (
             <>
               <button type="button" disabled={!here} onClick={() => (here!.playing ? here!.pause() : here!.play())}>{here?.playing ? "Pause" : "Play"}</button>
               <button type="button" disabled={!here} onClick={() => here!.seek(Math.max(0, timeNow(here!) - 5))}>Back 5 seconds</button>

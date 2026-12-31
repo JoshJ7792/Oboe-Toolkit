@@ -33,7 +33,8 @@ export const useStand = () => useSyncExternalStore(subscribe, () => current, () 
 /** Opens the reader, and adds a step to the browser's history so that Back closes it instead of leaving the page. */
 export function openStand(music: Music, book = 0, page = 0) {
   if (current) return;
-  window.history.pushState({ stand: true }, "");
+  // After a reload with the reader open, that step is still there. A second one would make Close go back to the first and do nothing.
+  if (!window.history.state?.stand) window.history.pushState({ stand: true }, "");
   set({ ...music, book, page, path: window.location.pathname, opener: document.activeElement });
 }
 

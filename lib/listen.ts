@@ -31,6 +31,12 @@ export function youtubeStart(r: Recording): Start {
   return { at: r.youtubeStart ?? seconds(r.start) ?? (inLink ? Number(inLink) : undefined), estimated: r.youtubeStartStatus === "estimated" };
 }
 
+/** The same recording from a little earlier, to hear the beat before the solo comes in. */
+export function withLeadIn(r: Recording, by: number): Recording {
+  const { at } = youtubeStart(r);
+  return at ? { ...r, youtubeStart: Math.max(0, at - by), youtubeStartStatus: "estimated" } : r;
+}
+
 export const spotifyStart = (r: Recording): Start => ({ at: r.spotifyStart, estimated: r.spotifyStartStatus === "estimated" });
 
 /** Adds a start time to a YouTube link that doesn't have one. */

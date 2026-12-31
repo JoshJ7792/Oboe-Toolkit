@@ -16,6 +16,10 @@ body:has(.stand) .dock:is(.top-left,.top-right){top:calc(var(--stand-top,0px) + 
 .stand-listen{position:absolute;top:calc(100% + 1px);right:12px;width:min(420px,calc(100vw - 24px));max-height:60vh;overflow:auto;background:var(--stage);border:1px solid var(--stage-line);box-shadow:0 8px 36px #0006;padding:4px 16px}
 .stand-listen li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:center;padding:10px 0;line-height:1.4}.stand-listen li+li{border-top:1px solid var(--stage-line)}
 .stand-listen .play{background:var(--cane);border-color:var(--cane);color:var(--on-cane)}
+/* The player stays above everything, so the list goes beside or below it. On a phone held sideways the player has its own column. */
+@media(min-height:561px){body:has(.dock) .stand-listen{max-height:min(60vh,calc(100dvh - var(--stand-top,0px) - var(--stand-bottom,0px) - var(--player-height,0px) - 36px))}}
+@media(min-width:601px) and (min-height:561px){body:has(.dock:is(.top-left,.top-right)) .stand-listen{width:min(420px,calc(100vw - 396px));max-height:60vh}body:has(.dock.top-right) .stand-listen{right:384px}}
+@media(max-width:600px) and (min-height:561px){body:has(.dock:is(.top-left,.top-right)) .stand-listen{top:calc(100% + var(--player-height,0px) + 24px)}}
 .stand-bottom{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 24px;border-top:1px solid var(--stage-line);font-size:14px;color:var(--stage-soft)}
 .stand-bottom>p{flex:1 1 260px;font-size:13px;line-height:1.4}.stand-turn+p{text-align:end}
 .stand-turn{display:flex;align-items:center;gap:14px;font-size:15px;color:var(--on-stage)}.stand-turn button{flex:none}.stand-turn span{white-space:nowrap;min-width:11.5em;font-variant-numeric:tabular-nums}.stand-turn input{width:clamp(110px,24vw,340px);min-height:44px;accent-color:var(--cane);order:1}
