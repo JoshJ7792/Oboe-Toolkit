@@ -35,9 +35,9 @@ export default function PrivacyPage() {
           account, from the account button at the top of any page: choose “Manage account”, then “Security” to delete it.
         </p>
         <p>
-          If you are a member, Clerk also stores what you save here for us: your own lists, your plan, and your mock rounds with
-          which pieces felt shaky and your notes. You can delete each of these on the audition prep page, and deleting your
-          account deletes them all.
+          If you are a member, Clerk also stores what you save here for us: your own lists, your plan, your mock rounds with
+          which pieces felt shaky and your notes, and the festivals on your list. You can delete each of these on the audition prep
+          and festival list pages, and deleting your account deletes them all.
         </p>
         <p>
           Membership is paid through <ExternalLink href="https://stripe.com/privacy">Stripe</ExternalLink>, which gets your card
@@ -103,7 +103,7 @@ export default function PrivacyPage() {
 
       <Part title="What stays in your browser">
         <p>
-          Your practice list, the festivals you save, and the size and corner you choose for the player, are saved in your own browser and never sent to
+          Your practice list, and the size and corner you choose for the player, are saved in your own browser and never sent to
           us. Clearing this site’s data in your browser removes them.
         </p>
         <p>
