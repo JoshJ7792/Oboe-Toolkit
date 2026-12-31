@@ -22,6 +22,20 @@ for (const f of ['excerpts.json', 'repertoire.json']) for (const e of all[f]) fo
   if (at !== undefined && !(Number.isInteger(at) && at >= 0)) bad.push(`${e.id}: ${site}Start must be whole seconds: ${at}`);
   if (status !== undefined && (at === undefined || !['confirmed', 'published', 'estimated'].includes(status))) bad.push(`${e.id}: ${site}StartStatus "${status}" is unknown or has no time`);
 }
+// Exercises and advice always name a person and link to where they said it.
+for (const e of all['excerpts.json']) for (const field of ['strategies', 'pitfalls']) {
+  const seen = new Set(), people = [];
+  for (const a of e[field] || []) {
+    const at = `${e.id}: ${field} "${a.point?.slice(0, 40)}"`;
+    for (const k of ['point', 'who', 'sourceTitle']) if (!a[k]) bad.push(`${at}: missing ${k}`);
+    if (!/^https:\/\//.test(a.url || '')) bad.push(`${at}: url must start with https`);
+    const [min, sec] = (a.time || '').split(':').map(Number);
+    if (a.time && !(/^\d+:[0-5]\d$/.test(a.time) && a.url?.endsWith(`&t=${min * 60 + sec}s`))) bad.push(`${at}: the link does not start at ${a.time}`);
+    if (seen.has(a.point)) bad.push(`${at}: listed twice`); seen.add(a.point);
+    const person = `${a.who}, ${a.sourceTitle}`;
+    if (people.at(-1) !== person) { if (field === 'pitfalls' && people.includes(person)) bad.push(`${at}: keep the points from ${a.who} together`); people.push(person); }
+  }
+}
 const withMusic = [...all['excerpts.json'], ...all['repertoire.json']];
 const x = new Set(all['excerpts.json'].map(e => e.id));
 for (const e of withMusic) for (const m of e.music || []) if (m.image && !existsSync(new URL('../public/' + m.image, root))) bad.push(`${e.id}: image not found ${m.image}`);
