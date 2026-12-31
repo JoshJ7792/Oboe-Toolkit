@@ -407,18 +407,38 @@ function ScrollView({ book, scans, at, setAt, bars, toggleBars, timings }: ViewP
     const calm = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     space.current!.scrollBy({ top: by * space.current!.clientHeight * 0.85, behavior: calm ? "instant" : "smooth" });
   });
+  const slide = (by: { top?: number; left: number }) => {
+    const calm = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    space.current!.scrollBy({ ...by, behavior: calm ? "instant" : "smooth" });
+  };
+  /** How far from the left edge of the screen a place on a page is. */
+  const across = (scan: number, x: number) => {
+    const box = list()[scan].querySelector(".marked")!.getBoundingClientRect();
+    return box.left + (box.width * x) / 1000 - space.current!.getBoundingClientRect().left;
+  };
   useFollowedLine(scans, timings, (scan, line, before, lineBefore) => {
     const own = space.current!, view = own.getBoundingClientRect();
     const place = (n: number, l: Line) => {
-      const box = list()[n].getBoundingClientRect();
+      const box = list()[n].querySelector(".marked")!.getBoundingClientRect();
       return { top: box.top + (box.height * l.top) / 1000 - view.top, bottom: box.top + (box.height * l.bottom) / 1000 - view.top };
     };
     const inView = ({ top, bottom }: { top: number; bottom: number }) => bottom > 0 && top < view.height;
     // Someone who has scrolled away wants to stay there.
     if (before !== undefined && lineBefore && !inView(place(before, lineBefore))) return;
     const { top, bottom } = place(scan, line);
-    const calm = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    own.scrollBy({ top: top - Math.max(24, (view.height - (bottom - top)) / 3), behavior: calm ? "instant" : "smooth" });
+    slide({ top: top - Math.max(24, (view.height - (bottom - top)) / 3), left: across(scan, line.bars[0][0]) - view.width * 0.15 });
+  });
+  // On a phone a line is wider than the screen, so the music also moves sideways, a stretch at a time.
+  const reached = useRef(false);
+  useFollowing(size && scans.some((s) => s.lines) ? timings : undefined, (bar) => {
+    const own = space.current!;
+    if (bar === undefined || own.scrollWidth <= own.clientWidth) return;
+    const scan = scans.findIndex((s) => placeOf(s.lines, bar));
+    if (scan < 0) return;
+    const x = across(scan, placeOf(scans[scan].lines, bar)!.x) / own.clientWidth;
+    const edge = x > 0.75 && x < 1;
+    if (edge && !reached.current) slide({ left: (x - 0.25) * own.clientWidth });
+    reached.current = edge;
   });
   const look = () => {
     const middle = space.current!.scrollTop + space.current!.clientHeight / 2;
