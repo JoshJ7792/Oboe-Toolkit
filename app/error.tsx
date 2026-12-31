@@ -8,7 +8,7 @@ export default function PageError() {
   return (
     <>
       <PageHead title="This page didn’t load">
-        Something went wrong on our side, or your connection dropped. Your practice list and saved festivals are still here.
+        Something went wrong on our side, or your connection dropped. Your practice list is still here.
       </PageHead>
       <section className="band">
         <div className="count">
