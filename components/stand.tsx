@@ -124,7 +124,8 @@ export default function Stand({ stand }: { stand: OnStand }) {
             </div>
           )}
           {listening && (
-            <ul className="stand-listen">
+            // Picking a recording puts the list away, so that it isn't left over the music.
+            <ul className="stand-listen" onClick={(e) => (e.target as Element).closest("button") && setListening(false)}>
               {tracks.map((track, i) => (
                 <li key={i}><div>{several && track.detail && <span>{track.detail.split(", ")[0]}: </span>}{track.recording.performers}{track.recording.year && <span>, {track.recording.year}</span>}</div><PlayButton track={track} /></li>
               ))}
@@ -207,6 +208,7 @@ function useSpace() {
       // Keeps the player off the bars, so that their buttons stay in reach.
       root.setProperty("--stand-top", `${top}px`);
       root.setProperty("--stand-bottom", `${innerHeight - bottom}px`);
+      root.setProperty("--player-height", `${dock?.offsetHeight ?? 0}px`);
       // Its offset ignores the movement while it slides to another corner.
       const next = { width, height, player: dock ? { x: dock.offsetLeft - left, y: dock.offsetTop - top, width: dock.offsetWidth, height: dock.offsetHeight } : undefined };
       setSize((now) => (JSON.stringify(now) === JSON.stringify(next) ? now : next));
