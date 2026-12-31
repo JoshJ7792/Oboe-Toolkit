@@ -2,9 +2,9 @@
 
 import Link from "next/link";
 import { useRef, useState, type ReactNode } from "react";
-import { CATEGORIES, matches, together } from "@/lib/format";
+import { CATEGORIES, closest, lastName, matches, together, unique } from "@/lib/format";
 import { partsOf } from "@/lib/parts";
-import { scrollToElement } from "@/lib/scroll";
+import { hideKeyboard, scrollToElement } from "@/lib/scroll";
 import type { Audition, ExcerptSummary, Piece } from "@/lib/types";
 import { ExcerptRow } from "./excerpt-row";
 
@@ -44,6 +44,7 @@ export function HomeSearch({ excerpts, pieces, auditions, teachers, children }: 
     : null;
   const total = found ? found.excerpts.length + found.pieces.length + found.auditions.length + found.teachers.length + found.pages.length : 0;
   const nothing = found && !total;
+  const meant = nothing && closest(query, unique([...excerpts, ...pieces].map((p) => lastName(p.composer)).concat(teachers.map((t) => lastName(t.name)))));
 
   return (
     <>
@@ -53,6 +54,7 @@ export function HomeSearch({ excerpts, pieces, auditions, teachers, children }: 
           role="search"
           onSubmit={(e) => {
             e.preventDefault();
+            hideKeyboard();
             scrollToElement(results.current);
           }}
         >
@@ -66,7 +68,13 @@ export function HomeSearch({ excerpts, pieces, auditions, teachers, children }: 
         <p className="hidden" role="status">{found && !nothing && `${total} ${total === 1 ? "result" : "results"}`}</p>
       </section>
       <section className="band" ref={results} hidden={!found}>
-        {nothing && <p role="status">Nothing matches “{query}”. Try a composer’s last name.</p>}
+        {nothing && (
+          <p role="status">
+            Nothing matches “{query}”. {meant
+              ? <>Did you mean <button type="button" className="text" onClick={() => setText(meant)}>{meant}</button>?</>
+              : "Try a composer’s last name."}
+          </p>
+        )}
         {found && !nothing && (
           <div className="cols">
             {found.excerpts.length > 0 && (
