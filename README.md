@@ -18,12 +18,14 @@ Then open http://localhost:3000. Before you push, run `npm run lint`, `npm run t
 - `app/` has one folder per section. `app/deadlines.ics/` is the calendar feed people subscribe to, made from the audition data at build time.
 - `components/` has the pieces that several pages share.
 - `lib/` loads the data (`data.ts`), handles dates and calendar files (`calendar.ts`) and keeps the practice list (`practice-list.ts`).
+- `app/festivals/` lists summer festivals and camps, the oboists who teach at them (`/festivals/teachers`) and a member's saved list (`/festivals/plan`). `lib/festival-plan.ts` sets the saved list out as one document, which people paste into Google Docs or download for Word. `data/festivals.json` holds teachers, dates and costs, and `data/festival-teachers.json` the teachers' names. Deadlines and repertoire stay in `audition-packets.json`, so they are kept in one place.
 - `lib/logo.ts` has the logo and the site's name. The header, footer, home screen icon and shared-link picture are drawn from it; `app/icon.svg` is the browser tab's icon.
 - `components/player-dock.tsx` is the player in the corner. It keeps going between pages, and starts at the solo when the recording has a start time. Visitors can shrink it and drag it to another corner (`lib/player-place.ts`, `lib/use-drag-to-corner.ts`). YouTube requires it to stay visible, uncovered and at least 200 by 200 pixels, and Spotify's player can't be covered either, so the small version still shows them.
-- `app/auditions/mock/` is the mock audition. `lib/mock-audition.ts` makes the long list, draws each round from it and decides where the panel stops the player. The address holds the list and the draw, so the same address gives the same audition. The sheet music comes from the cleared images in `excerpts.json`: an oboe part if there is one, then a full score, then a reduction. A new part image shows up here by itself.
+- `app/auditions/mock/` is the mock audition. `lib/mock-audition.ts` makes the long list, draws each round from it and decides where the panel stops the player. The address holds the list and the draw, so the same address gives the same audition. The sheet music comes from the cleared images in `excerpts.json`: an oboe part if there is one, then a full score, then a reduction. A new part image shows up here by itself. Start its label with "Oboe 1 part", "Oboe 2 part" or "English horn part", so each player gets their own page. `part` in `excerpts.json` decides which list an excerpt is in. When a list leaves English horn up to the player, the page asks first.
 - The random buttons on the excerpts and repertoire pages play anything whose `recordings` include a YouTube video or a Spotify track.
 - `images/oboe.webp` is [Yamaha’s photo of its YOB-831](https://commons.wikimedia.org/wiki/File:Yamaha_Oboe_YOB-831.tif) with the background removed. Photo and cut-out are under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), so keep the credit on the home page.
 - `public/oboe/` is the 3D oboe on the page called The Oboe (`/repair`), a [model by WarderiiK](https://sketchfab.com/3d-models/oboe-howarth-conservatoire-s20c-instrument-bfa1bb7fd7ef4f7c9d3c843f481a38c8) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), so keep the credit on that page. `app/repair/spots.ts` says where each screw sits on it, `app/repair/keys.ts` where each key is, and `app/repair/fingerings.ts` which keys each note uses.
+- `components/stand.tsx` is the full-screen reader for sheet music, with pages that turn by swipe, tap, arrow keys or a page-turn pedal. `lib/stand-layout.ts` decides which scans share a page and whether two pages fit side by side, and keeps them clear of the player. It opens scans from `public/sheet/` and, through [PDF.js](https://mozilla.github.io/pdf.js/) (`lib/pdf.ts`), any PDF this site can reach. `scripts/copy-pdfjs.mjs` copies the files PDF.js needs to `public/pdfjs/`.
 - `data/` holds the content: `excerpts.json`, `repertoire.json` and `audition-packets.json`. `data/SCHEMA.md` lists every field.
 
 Every page is made at build time, so new content appears after the next deploy. `npm run build` checks the data first and stops if something is wrong.
@@ -32,11 +34,14 @@ Every page is made at build time, so new content appears after the next deploy. 
 
 ## Score library
 
-`/scores` lists complete parts and scores, and the same files appear on their excerpt and repertoire pages. `data/scores.json` describes them. The PDFs, about 640 MB, are too big for this repository, so they live in file storage with a public address.
+`/scores` lists complete parts and scores, and the same files appear on their excerpt and repertoire pages. `data/scores.json` describes them. All the PDFs together, about 640 MB, are too big for this repository. The complete parts, 48 files and 71 MB, are in `public/scores/` and open on the site. The full scores, and the parts of Albinoni’s Op. 7 (130 MB), link to IMSLP until there is file storage with a public address.
 
-- Set `SCORES_URL` on the host to that address, such as `https://scores.example.com`, then redeploy. Until then, the public pages link to IMSLP.
+- Set `SCORES_URL` on the host to that address, such as `https://scores.example.com`, then redeploy. All files then open from there, the parts too, so upload everything.
+- The storage has to let the site read the files, or they only open in a new tab: allow `GET` requests from the site's address with the `Range` header (a CORS rule), and expose `Content-Range`, `Content-Length` and `Accept-Ranges`.
 - On your own computer, `npm run dev` finds the PDFs in `Downloads/IMSLP`, copies them to `public/scores/` (Git ignores it) and opens them from there. Files it can't find link to IMSLP. For another folder, run `node scripts/find-scores.mjs <folder>` first.
 - `node scripts/check-scores.mjs <folder or address>` checks that every file is there and complete. Run it after each upload.
+
+Git ignores PDFs, so that none is published by accident. To add a cleared part, use `git add -f public/scores/<file>`. Files stay in the history of a public repository for good, so keep it to small ones that won’t change.
 
 A file belongs here only when someone has opened it, its edition is known, and it is in the public domain in the United States or its license allows a site that earns money to host it.
 
@@ -51,6 +56,15 @@ The form emails the teacher through [Resend](https://resend.com), and the reply 
 - `LESSONS_TO_` and the teacher's id in capitals with underscores, such as `LESSONS_TO_KYLE_CHO`: where that teacher's requests go
 
 Until all three are set, and the privacy page and terms are public, a published teacher's page says requests aren't open yet.
+
+To try real sending before any of that, use a free Resend account of your own. Add these lines to `.env.local` in this folder, which Git ignores, then run `npm run dev` and send a request from http://localhost:3000/lessons:
+
+```
+RESEND_API_KEY=your key
+LESSONS_TEST_TO=the address you signed up to Resend with
+```
+
+While they are set, every request goes to that address and none goes to a teacher. This works only in `npm run dev`; a built site ignores `LESSONS_TEST_TO`. If a test fails, the terminal shows Resend's reason.
 
 Each visitor can send 3 requests an hour, and each teacher gets at most 20 an hour (`lib/request-limit.ts`). The counts are kept in the server's memory, so they are looser on a host that runs several copies of the site. Before the form opens, also add a rate limit rule for `POST` requests to `/lessons/` in the host's firewall. If the host isn't Vercel, check that it sets `x-real-ip` or `x-forwarded-for` itself, or a visitor can fake an address.
 
@@ -79,7 +93,7 @@ Before real people sign up:
 
 ## Membership
 
-`/membership` says what members get, and `/auditions/prep` holds it: a day-by-day plan, their own lists and a record of their mock rounds. Mock auditions, scores, parts and recordings stay free. YouTube and Spotify don't allow charging for recordings.
+`/membership` says what members get, and `/auditions/prep` holds it: a day-by-day plan, their own lists and a record of their mock rounds. `/festivals/plan` holds their festival list and its document. Until accounts are open, the festival pages show no list. Mock auditions, the festival pages, scores, parts and recordings stay free. YouTube and Spotify don't allow charging for recordings.
 
 - `lib/membership.ts` has the plan's key (`member`), its price and the length of its free trial. Clerk's dashboard decides what people pay, so change both together.
 - `lib/prep.ts` has every change a member can make, and `app/auditions/prep/saved/route.ts` checks on the server that the person is a member before saving one. `lib/prep-plan.ts` sets out the days.
@@ -139,3 +153,7 @@ The times go in `youtubeStart` and `spotifyStart`, with `"confirmed"` as the sta
 The repository is public, so audition packet PDFs stay out, and `.gitignore` blocks them. Pages link to the sites that host them.
 
 A sheet music image can go in `public/sheet/` only once its edition is identified and its rights are confirmed. Its entry in `excerpts.json` then has `"imageCleared": true`. The import script skips every other image, and the build fails if one gets in. An excerpt can have several images: those from the same edition show together, in the order they are listed.
+
+## The highlighted line in full scores
+
+`data/oboe-staves.json` says where the player's own line is on each full score page, by image file name, so that the excerpt pages and the full-screen reader can colour it. Each line of music is `[left, right, top at the left end, top at the right end, height]`, in thousandths of the page's width and height, since many scans lean a little. The marks belong to one exact crop: if an image is cropped again, mark it again. `npm run check-data` lists the score pages that have no marks yet; they show without colour. Piano reductions have no oboe line, so they are left out.

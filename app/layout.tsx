@@ -4,6 +4,7 @@ import { Figtree, Newsreader } from "next/font/google";
 import { Accounts } from "@/components/accounts";
 import { ExternalLink } from "@/components/external-link";
 import { Logo } from "@/components/logo";
+import { MusicStand } from "@/components/music-stand";
 import { OldLinks } from "@/components/old-links";
 import { PlayerDock } from "@/components/player-dock";
 import { SiteNav } from "@/components/site-nav";
@@ -46,6 +47,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
               <ExternalLink href="https://www.spotify.com/legal/privacy-policy/">Spotify’s</ExternalLink> privacy policies.
             </p>
           </footer>
+          <MusicStand />
           <PlayerDock />
           <OldLinks />
         </Accounts>

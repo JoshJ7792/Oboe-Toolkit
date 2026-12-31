@@ -343,7 +343,8 @@
   "kind": "score",
   "label": "Full score",
   "for": [
-   "brahms-2-allegretto"
+   "brahms-2-allegretto",
+   "brahms-2-adagio"
   ],
   "edition": "N. Simrock, 1878",
   "url": "https://imslp.org/wiki/Symphony_No.2,_Op.73_(Brahms,_Johannes)",
@@ -356,7 +357,8 @@
   "kind": "part",
   "label": "Oboe 1 and 2",
   "for": [
-   "brahms-2-allegretto"
+   "brahms-2-allegretto",
+   "brahms-2-adagio"
   ],
   "edition": "Breitkopf & Härtel, about 1927",
   "url": "https://imslp.org/wiki/Symphony_No.2,_Op.73_(Brahms,_Johannes)",

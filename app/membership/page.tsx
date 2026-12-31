@@ -12,7 +12,7 @@ export const ensureStatic = "navigation";
 
 export const metadata: Metadata = {
   title: "Membership",
-  description: "A plan for every day up to your audition, your own lists, and a record of every mock round.",
+  description: "A plan for every day up to your audition, your own lists, a record of every mock round, and your festival choices in one document.",
 };
 
 export default function MembershipPage() {
@@ -27,6 +27,7 @@ export default function MembershipPage() {
             <li><b>A prep plan.</b> Pick a list and a date, and each day up to the audition has its excerpts, mock rounds and rest. <Link href="/auditions/prep">See a sample plan</Link></li>
             <li><b>Your own lists.</b> Type in any audition’s list and use it for mock rounds and plans.</li>
             <li><b>A record of your mock rounds.</b> Mark what felt shaky. Those excerpts come back more often in your next plan.</li>
+            <li><b>A festival list to take with you.</b> Save the summer festivals you’re considering, then copy them into a Google Doc or download them for Word, with dates, teachers, costs and repertoire. <Link href="/festivals/plan">See a sample</Link></li>
           </ul>
         </div>
         <div>
@@ -34,6 +35,7 @@ export default function MembershipPage() {
           <ul className="points">
             <li>Mock auditions from real lists, with every round, the panel and the music</li>
             <li>All excerpts, scores, parts and recordings</li>
+            <li>Every summer festival and camp, and the search by teacher</li>
             <li>Audition lists, the deadline calendar and the 3D oboe</li>
           </ul>
         </div>

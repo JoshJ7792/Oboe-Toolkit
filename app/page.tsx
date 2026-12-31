@@ -1,37 +1,40 @@
 import Link from "next/link";
-import { ExcerptRow } from "@/components/excerpt-row";
 import { HomeSearch } from "@/components/home-search";
 import { OboePhoto } from "@/components/oboe-photo";
 import { Page } from "@/components/page";
 import { UpcomingDeadlines } from "@/components/upcoming-deadlines";
 import { auditions, excerptSummaries, pieces } from "@/lib/data";
-import { byImportance, CATEGORIES } from "@/lib/format";
+import { festivalPeople } from "@/lib/festivals";
+import { AllExcerpts } from "./excerpts/all-excerpts";
+import "./home.css";
 
 export const ensureStatic = "navigation";
+
+const MORE = [
+  { href: "/repertoire", title: "Solo repertoire", about: `${pieces.length} concertos, sonatas and other pieces` },
+  { href: "/scores", title: "Scores and parts", about: "Complete music for excerpts and solos" },
+  { href: "/auditions/mock", title: "Mock audition", about: "A real list, one excerpt at a time" },
+  { href: "/repair", title: "The Oboe", about: "Every fingering and adjustment screw in 3D" },
+];
 
 export default function Home() {
   return (
     <Page>
-      <HomeSearch
-        excerpts={excerptSummaries}
-        pieces={pieces.map(({ id, composer, title, category }) => ({ id, composer, title, category }))}
-        auditions={auditions.map(({ id, organization, position, place, year, repertoire }) => ({
-          id, organization, position, place, year,
-          works: (repertoire ?? []).map((r) => `${r.composer ?? ""} ${r.work}`),
-        }))}
-      >
-        <OboePhoto />
-      </HomeSearch>
-      <section className="band cols">
-        <div>
-          <h2>Excerpts to know first</h2>
-          <ul className="rows">{excerptSummaries.toSorted(byImportance).slice(0, 6).map((e) => <ExcerptRow key={e.id} excerpt={e} />)}</ul>
-          <div className="links">
-            <Link href="/excerpts">See all excerpts</Link>
-            <Link href="/auditions/mock">Run a mock audition</Link>
-          </div>
-        </div>
-        <div>
+      <div className="home">
+        <HomeSearch
+          excerpts={excerptSummaries}
+          teachers={festivalPeople.map((p) => ({ id: p.id, name: p.name, festivals: p.festivals.map((f) => f.name).join(", ") }))}
+          pieces={pieces.map(({ id, composer, title, category }) => ({ id, composer, title, category }))}
+          auditions={auditions.map(({ id, organization, position, place, year, repertoire }) => ({
+            id, organization, position, place, year,
+            works: (repertoire ?? []).map((r) => `${r.composer ?? ""} ${r.work}`),
+          }))}
+        >
+          <OboePhoto />
+        </HomeSearch>
+        <AllExcerpts />
+        <section className="band dates">
+          <h2>Next deadlines</h2>
           <UpcomingDeadlines
             auditions={auditions
               .filter((a) => a.deadline)
@@ -39,19 +42,16 @@ export default function Home() {
                 id, organization, kind, year, position, deadline, deadlineTime, deadlineZone,
               }))}
           />
-        </div>
-      </section>
-      <section className="band wood">
-        <h2>Solo repertoire</h2>
-        <div className="kinds">
-          {Object.entries(CATEGORIES).map(([category, label]) => (
-            <Link key={category} href={`/repertoire?category=${encodeURIComponent(category)}`}>
-              <b>{pieces.filter((p) => p.category === category).length}</b>
-              <span>{label}</span>
-            </Link>
-          ))}
-        </div>
-      </section>
+          <Link className="more" href="/calendar">See every deadline</Link>
+        </section>
+        <nav className="band also" aria-label="More on this site">
+          <ul>
+            {MORE.map((m) => (
+              <li key={m.href}><Link href={m.href}><span>{m.title}</span><span>{m.about}</span></Link></li>
+            ))}
+          </ul>
+        </nav>
+      </div>
     </Page>
   );
 }

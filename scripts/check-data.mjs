@@ -3,7 +3,7 @@ import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { PERIODS } from './repertoire-list.mjs';
 const root = new URL('../data/', import.meta.url), bad = [];
 const read = f => JSON.parse(readFileSync(new URL(f, root), 'utf8'));
-const need = { 'excerpts.json': ['id', 'composer', 'work', 'instrument'], 'repertoire.json': ['id', 'composer', 'title', 'category', 'period'], 'audition-packets.json': ['id', 'organization', 'kind', 'year'], 'teachers.json': ['id', 'name'] };
+const need = { 'excerpts.json': ['id', 'composer', 'work', 'instrument'], 'repertoire.json': ['id', 'composer', 'title', 'category', 'period'], 'audition-packets.json': ['id', 'organization', 'kind', 'year'], 'teachers.json': ['id', 'name'], 'festivals.json': ['id', 'name', 'place', 'entry', 'cost', 'pageUrl', 'checked'] };
 const all = {};
 for (const [f, keys] of Object.entries(need)) {
   const rows = all[f] = read(f), ids = new Set();
@@ -33,6 +33,14 @@ for (const e of withMusic) for (const m of e.music || []) if (m.image) {
 }
 const sheet = new URL('../public/sheet/', import.meta.url);
 if (existsSync(sheet)) for (const f of readdirSync(sheet)) if (!cleared.has(`sheet/${f}`)) bad.push(`public/sheet/${f}: no entry with confirmed rights`);
+// Where the player's own line is on each full score. A page without marks still shows, so that only gets a note.
+const staves = read('oboe-staves.json'), scorePages = new Set(all['excerpts.json'].flatMap(e => e.music || []).filter(m => m.image && m.kind === 'score').map(m => m.image.replace('sheet/', '')));
+for (const [image, lines] of Object.entries(staves)) {
+  if (!scorePages.has(image)) console.log(`oboe-staves.json: ${image} is not a full score page of any excerpt yet`);
+  if (!lines.length || !lines.every(l => l.length === 5 && l.every(n => n >= 0 && n <= 1000) && l[0] < l[1] && Math.max(l[2], l[3]) + l[4] <= 1000)) bad.push(`oboe-staves.json: ${image} has a line outside the page`);
+}
+const unmarked = [...scorePages].filter(image => !staves[image]);
+if (unmarked.length) console.log(`No highlighted line yet: ${unmarked.join(', ')}`);
 // The score library: every file belongs to works on this site, and a modern edition names the license its editor chose.
 const works = new Map([...all['excerpts.json'].map(e => [e.id, `${e.composer}: ${e.work}`]), ...all['repertoire.json'].map(p => [p.id, `${p.composer}: ${p.title}`])]), scores = read('scores.json'), files = new Set();
 console.log('scores.json', scores.length, 'records');
@@ -54,4 +62,21 @@ for (const t of all['teachers.json']) {
   if (t.photo && !existsSync(new URL('../public/' + t.photo, root))) bad.push(`${t.id}: photo not found ${t.photo}`);
   if (/[^\s@"]+@[^\s@"]+\.\w|\+?\d[\d\s().-]{8,}\d/.test(JSON.stringify({ ...t, clipUrl: undefined }))) bad.push(`${t.id}: looks like it has an email address or phone number, which must stay out of the repository`);
 }
+// Festivals: links to audition records and teachers resolve, and every date is a real day in the festival's year.
+const people = read('festival-teachers.json'), person = new Set(people.map(p => p.id)), records = new Set(all['audition-packets.json'].map(a => a.id)), taught = new Set();
+const day = d => /^\d{4}-\d\d-\d\d$/.test(d) && new Date(`${d}T00:00Z`).toISOString().startsWith(d);
+for (const p of people) if (!p.name) bad.push(`festival-teachers.json ${p.id}: missing name`);
+if (person.size !== people.length) bad.push('festival-teachers.json: duplicate id');
+for (const f of all['festivals.json']) {
+  if (!/-20\d\d$/.test(f.id)) bad.push(`${f.id}: a festival's id ends with its year`);
+  if (!['open', 'application', 'audition'].includes(f.entry)) bad.push(`${f.id}: unknown entry ${f.entry}`);
+  for (const d of [f.start, f.end, f.checked, ...(f.dates || []).map(d => d.date)]) if (d && !day(d)) bad.push(`${f.id}: not a date: ${d}`);
+  if (f.start && f.end && f.end < f.start) bad.push(`${f.id}: ends before it starts`);
+  if (!(f.start && f.end) && !f.datesNote && !f.missing) bad.push(`${f.id}: needs dates, datesNote or missing`);
+  if (f.entry === 'audition' && !f.auditionIds?.length && !f.apply) bad.push(`${f.id}: needs auditionIds or apply`);
+  for (const k of ['pageUrl', 'costUrl', 'teachersUrl']) if (f[k] && !/^https:\/\//.test(f[k])) bad.push(`${f.id}: ${k} must start with https`);
+  for (const id of f.auditionIds || []) if (!records.has(id)) bad.push(`${f.id}: unknown audition ${id}`);
+  for (const t of f.teachers || []) { taught.add(t.id); if (!person.has(t.id)) bad.push(`${f.id}: unknown teacher ${t.id}`); }
+}
+for (const id of person) if (!taught.has(id)) bad.push(`festival-teachers.json ${id}: teaches at no festival`);
 if (bad.length) { console.error(bad.join('\n')); process.exit(1); }

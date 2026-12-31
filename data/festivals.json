@@ -1,0 +1,1376 @@
+[
+ {
+  "id": "john-mack-oboe-camp-2027",
+  "name": "John Mack Oboe Camp",
+  "place": "Little Switzerland, NC, USA",
+  "entry": "open",
+  "start": "2027-06-11",
+  "end": "2027-06-18",
+  "ages": "15 and older, with a limited number of advanced high school players",
+  "under18": true,
+  "apply": "Applications open February 1 and are taken until the camp is full. Your place is held once the deposit arrives.",
+  "costs": [
+   [
+    "Participant",
+    "$780"
+   ],
+   [
+    "Auditor",
+    "$680"
+   ],
+   [
+    "Deposit, part of the total",
+    "$200, not refunded after May 1"
+   ],
+   [
+    "Balance due",
+    "April 15"
+   ]
+  ],
+  "costNote": "Includes a shared room, all meals and more than 35 hours of classes. Work-study scholarships are available.",
+  "about": "Participants play twice in masterclasses, each time for a different teacher. Auditors have one 30-minute private lesson instead. Classes cover Barret and Ferling, excerpts, reeds and repair.",
+  "teachersNote": "The camp’s staff page gives no year, so check who is teaching before you pay.",
+  "pageUrl": "https://www.johnmackoboecamp.org/application-info",
+  "teachersUrl": "https://www.johnmackoboecamp.org/personnel",
+  "costUrl": "https://www.johnmackoboecamp.org/tuition",
+  "cost": "$780 with room and meals",
+  "teachers": [
+   {
+    "id": "frank-rosenwein"
+   },
+   {
+    "id": "titus-underwood"
+   },
+   {
+    "id": "danna-sundet",
+    "note": "Camp director"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "hidden-valley-douvas-2027",
+  "name": "Hidden Valley: Elaine Douvas Oboe Master Class",
+  "place": "Carmel Valley, CA, USA",
+  "entry": "application",
+  "start": "2027-06-15",
+  "end": "2027-06-20",
+  "ages": "Advanced players, including some high school students",
+  "under18": true,
+  "apply": "Send two letters of recommendation. A recording is asked for only in some cases. Applications are read as they arrive.",
+  "costs": [
+   [
+    "Participant, with room and meals",
+    "$1,275"
+   ],
+   [
+    "Auditor, with room and meals",
+    "$1,025"
+   ],
+   [
+    "Auditor, one class",
+    "$90"
+   ],
+   [
+    "Application fee",
+    "$35"
+   ],
+   [
+    "Deposit, part of the total",
+    "$300"
+   ]
+  ],
+  "about": "Each participant plays three times: a solo, an orchestral excerpt and a Barret or Ferling étude. There are also reed classes.",
+  "pageUrl": "https://www.hiddenvalleymusic.org/event-oboe-master-class-with-elaine-douvas_881.htm",
+  "cost": "$1,275 with room and meals",
+  "teachers": [
+   {
+    "id": "elaine-douvas",
+    "season": 2027
+   },
+   {
+    "id": "nicholas-stovall",
+    "season": 2027,
+    "note": "Additional faculty"
+   },
+   {
+    "id": "jj-silvey",
+    "season": 2027,
+    "note": "Additional faculty"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "hidden-valley-walters-2027",
+  "name": "Hidden Valley: Robert Walters English Horn Master Class",
+  "place": "Carmel Valley, CA, USA",
+  "entry": "application",
+  "start": "2027-05-30",
+  "end": "2027-06-04",
+  "apply": "Send two letters of recommendation. A recording is asked for only in some cases. Applications are read as they arrive.",
+  "costs": [
+   [
+    "Participant, with room and meals",
+    "$1,275"
+   ],
+   [
+    "Auditor, with room and meals",
+    "$1,025"
+   ],
+   [
+    "Auditor, one class",
+    "$90"
+   ],
+   [
+    "Application fee",
+    "$35"
+   ],
+   [
+    "Deposit, part of the total",
+    "$300"
+   ]
+  ],
+  "pageUrl": "https://www.hiddenvalleymusic.org/event-english-horn-master-class-with-robert-walters_880.htm",
+  "cost": "$1,275 with room and meals",
+  "teachers": [
+   {
+    "id": "robert-walters",
+    "season": 2027
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "southern-oboe-intensive-2027",
+  "name": "Southern Oboe Intensive",
+  "place": "Birmingham, AL, USA",
+  "entry": "open",
+  "start": "2027-07-06",
+  "end": "2027-07-10",
+  "ages": "Any age or level",
+  "under18": true,
+  "apply": "Sign up with the form on its website.",
+  "costNote": "Scholarships are available through Envision Oboe. Supervised campus housing is offered to players under 18.",
+  "pageUrl": "https://www.southernoboeintensive.com/",
+  "teachersUrl": "https://www.southernoboeintensive.com/meet-us.html",
+  "cost": "Not on its website yet",
+  "teachers": [
+   {
+    "id": "james-sullivan",
+    "season": 2027
+   },
+   {
+    "id": "philip-ross",
+    "season": 2027
+   },
+   {
+    "id": "matthew-lengas",
+    "season": 2027
+   },
+   {
+    "id": "julie-grasso",
+    "season": 2027
+   },
+   {
+    "id": "kelly-newport",
+    "season": 2027
+   },
+   {
+    "id": "siobhan-ciulla",
+    "season": 2027
+   },
+   {
+    "id": "machiko-ogawa-schlaffer",
+    "season": 2027
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "osu-double-reed-camp-2027",
+  "name": "Ohio State Double Reed Camp",
+  "place": "Columbus, OH, USA",
+  "entry": "open",
+  "start": "2027-06-16",
+  "end": "2027-06-19",
+  "ages": "Entering grades 9 to 12, or graduating in 2027, with a year of experience",
+  "under18": true,
+  "dates": [
+   {
+    "type": "deadline",
+    "date": "2027-05-25",
+    "label": "Registration closes"
+   },
+   {
+    "type": "recording",
+    "date": "2027-06-11",
+    "label": "Audition videos due"
+   }
+  ],
+  "apply": "Registration opens February 2. An audition video is due after you register.",
+  "costs": [
+   [
+    "Staying on campus",
+    "$550"
+   ],
+   [
+    "Commuting",
+    "$450"
+   ]
+  ],
+  "pageUrl": "https://music.osu.edu/outreach/ysmp/double-reed-camp",
+  "cost": "$550 with room and meals, or $450 without a room",
+  "teachers": [
+   {
+    "id": "abby-yeakle-held",
+    "season": 2027
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "cranbrook-oboe-seminar-2027",
+  "name": "Cranbrook Summer Oboe Seminar",
+  "place": "Bloomfield Hills, MI, USA",
+  "entry": "open",
+  "missing": [
+   "Dates"
+  ],
+  "ages": "Entering grades 5 to 12",
+  "under18": true,
+  "apply": "The page asks for no audition. Places are limited to 15.",
+  "costNote": "Includes supplies for a reed case.",
+  "about": "Afternoon sessions on playing and reed making, with a final performance.",
+  "pageUrl": "https://schools.cranbrook.edu/camps--cranbrook/day-camps/summer-oboe-seminar",
+  "cost": "$275",
+  "teachers": [
+   {
+    "id": "ann-lemke",
+    "season": 2027
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "summerkeys-oboe-2027",
+  "name": "SummerKeys Oboe Workshop",
+  "place": "Lubec, ME, USA",
+  "entry": "open",
+  "start": "2027-08-02",
+  "end": "2027-08-13",
+  "datesNote": "Two separate weeks: August 2 to 6 and August 9 to 13. The page gives no year, but those weekdays fall in 2027.",
+  "ages": "Any level, complete beginners included",
+  "costs": [
+   [
+    "Tuition, one week",
+    "$920"
+   ],
+   [
+    "Ensemble option, one week",
+    "$250"
+   ]
+  ],
+  "pageUrl": "https://summerkeys.com/course/oboe/",
+  "cost": "$920 a week",
+  "teachers": [
+   {
+    "id": "setsuko-otake"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "interlochen-oboe-intensives-2027",
+  "name": "Interlochen Oboe Intensive and Advanced Oboe Intensive",
+  "place": "Interlochen, MI, USA",
+  "entry": "audition",
+  "start": "2027-06-19",
+  "end": "2027-06-25",
+  "ages": "Grades 9 to 12",
+  "under18": true,
+  "auditionIds": [
+   "interlochen-oboe-intensives-2027"
+  ],
+  "costs": [
+   [
+    "Tuition, either program",
+    "$2,125"
+   ]
+  ],
+  "teachersNote": "Interlochen says its list may show earlier teachers. Recent guests were Nathan Hughes and Elizabeth Koch Tiscione.",
+  "pageUrl": "https://www.interlochen.org/music/camp-programs/oboe-intensive",
+  "cost": "$2,125",
+  "teachers": [
+   {
+    "id": "jaren-atherholt"
+   },
+   {
+    "id": "monica-fosnaugh"
+   },
+   {
+    "id": "daniel-gurevich"
+   },
+   {
+    "id": "jj-silvey"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "juilliard-summer-music-oboe-2027",
+  "name": "Juilliard Summer Music: Oboe",
+  "place": "New York, NY, USA",
+  "entry": "audition",
+  "start": "2027-07-11",
+  "end": "2027-08-01",
+  "ages": "Current high school students, including seniors",
+  "under18": true,
+  "auditionIds": [
+   "juilliard-summer-music-oboe-2027"
+  ],
+  "costs": [
+   [
+    "Tuition",
+    "$5,300"
+   ],
+   [
+    "Room and board, required",
+    "$2,300"
+   ],
+   [
+    "Total",
+    "$7,600"
+   ]
+  ],
+  "costNote": "You can apply for financial aid.",
+  "teachersNote": "More teachers and guests are still to be announced.",
+  "pageUrl": "https://www.juilliard.edu/arm/summer-music/oboe",
+  "teachersUrl": "https://www.juilliard.edu/stage-beyond/summer-programs/summer-music/2027-faculty",
+  "costUrl": "https://www.juilliard.edu/stage-beyond/summer-programs/summer-music/tuition-fees-financial-aid",
+  "cost": "$7,600 with room and meals",
+  "teachers": [
+   {
+    "id": "elaine-douvas",
+    "season": 2027
+   },
+   {
+    "id": "titus-underwood",
+    "season": 2027
+   },
+   {
+    "id": "yousun-chung",
+    "season": 2027
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "buti-oboe-workshop-2027",
+  "name": "BUTI Oboe Workshop",
+  "place": "Lenox, MA, USA",
+  "entry": "audition",
+  "start": "2027-06-18",
+  "end": "2027-06-30",
+  "ages": "14 to 20",
+  "under18": true,
+  "auditionIds": [
+   "buti-2027"
+  ],
+  "costs": [
+   [
+    "Tuition",
+    "$2,310"
+   ],
+   [
+    "Room and board",
+    "$1,460"
+   ],
+   [
+    "Required fees",
+    "$500"
+   ],
+   [
+    "Total",
+    "$4,270"
+   ]
+  ],
+  "costNote": "The university may still change these amounts.",
+  "teachersNote": "The workshop’s 2027 page names these teachers. The general faculty list still shows its two directors under 2026.",
+  "pageUrl": "https://www.bu.edu/cfa/tanglewood/program/oboe-workshop/",
+  "costUrl": "https://www.bu.edu/cfa/tanglewood/admissions/tuition-fees/",
+  "cost": "$4,270 with room and meals",
+  "teachers": [
+   {
+    "id": "john-ferrillo",
+    "season": 2027,
+    "note": "Co-director"
+   },
+   {
+    "id": "robert-sheena",
+    "season": 2027,
+    "note": "Co-director"
+   },
+   {
+    "id": "mark-mcewen",
+    "season": 2027,
+    "note": "Guest"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "buti-young-artists-2027",
+  "name": "BUTI Young Artists Orchestra and Wind Ensemble",
+  "place": "Lenox, MA, USA",
+  "entry": "audition",
+  "start": "2027-07-04",
+  "end": "2027-08-14",
+  "ages": "14 to 19 for the orchestra",
+  "under18": true,
+  "auditionIds": [
+   "buti-2027"
+  ],
+  "costs": [
+   [
+    "Tuition, six weeks",
+    "$4,890"
+   ],
+   [
+    "Room and board",
+    "$3,815"
+   ],
+   [
+    "Required fees",
+    "$650"
+   ],
+   [
+    "Total",
+    "$9,355"
+   ]
+  ],
+  "costNote": "The university may still change these amounts.",
+  "teachersNote": "More woodwind teachers are still to be announced.",
+  "pageUrl": "https://www.bu.edu/cfa/tanglewood/program/yao",
+  "teachersUrl": "https://www.bu.edu/cfa/tanglewood/faculty-artists/faculty",
+  "costUrl": "https://www.bu.edu/cfa/tanglewood/admissions/tuition-fees/",
+  "cost": "$9,355 with room and meals for six weeks",
+  "teachers": [
+   {
+    "id": "elizabeth-england",
+    "season": 2027
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "aspen-2027",
+  "name": "Aspen Music Festival and School",
+  "place": "Aspen, CO, USA",
+  "entry": "audition",
+  "missing": [
+   "Dates"
+  ],
+  "under18": true,
+  "ages": "Students under 18 have lessons and chamber music but don’t play in orchestra",
+  "auditionIds": [
+   "aspen-music-festival-2027"
+  ],
+  "costs": [
+   [
+    "Tuition",
+    "$6,590 full session, $4,190 half"
+   ],
+   [
+    "Room and board",
+    "$6,995 full, $4,595 half"
+   ],
+   [
+    "Fees and refundable deposit",
+    "$395 full, $280 half"
+   ],
+   [
+    "Application fee until January 5",
+    "$110"
+   ]
+  ],
+  "costNote": "Fellowships and scholarships are for full-session students.",
+  "teachersNote": "Teachers come for different weeks, so ask who is there during yours.",
+  "pageUrl": "https://www.aspenmusicfestival.com/students-welcome/admissions/programs-of-study/orchestra-instrumental/oboe/",
+  "costUrl": "https://www.aspenmusicfestival.com/students-welcome/admissions/costs-payment-and-refund-policy",
+  "cost": "$13,980 full session or $9,065 half, with room and meals",
+  "teachers": [
+   {
+    "id": "elaine-douvas",
+    "season": 2027
+   },
+   {
+    "id": "frank-rosenwein",
+    "season": 2027
+   },
+   {
+    "id": "titus-underwood",
+    "season": 2027
+   },
+   {
+    "id": "nicholas-stovall",
+    "season": 2027
+   },
+   {
+    "id": "mingjia-liu",
+    "season": 2027
+   },
+   {
+    "id": "ryan-roberts",
+    "season": 2027
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "brevard-2027",
+  "name": "Brevard Music Center: College and High School Orchestral Institutes",
+  "place": "Brevard, NC, USA",
+  "entry": "audition",
+  "start": "2027-06-19",
+  "end": "2027-08-01",
+  "datesNote": "The high school program starts June 20.",
+  "ages": "14 to 18 for the high school program",
+  "under18": true,
+  "auditionIds": [
+   "brevard-music-center-2027"
+  ],
+  "costs": [
+   [
+    "Six weeks, everything included",
+    "$9,800"
+   ],
+   [
+    "Enrollment fee, within 10 days of acceptance",
+    "$950, not refunded"
+   ],
+   [
+    "Application fee",
+    "$65"
+   ]
+  ],
+  "costNote": "Less any scholarship you receive.",
+  "pageUrl": "https://www.brevardmusic.org/institute/college-orchestral-studies/",
+  "teachersUrl": "https://www.brevardmusic.org/institute/faculty",
+  "cost": "$9,800 with room and meals",
+  "teachers": [
+   {
+    "id": "eric-ohlsson",
+    "season": 2027
+   },
+   {
+    "id": "jonathan-fischer",
+    "season": 2027
+   },
+   {
+    "id": "elizabeth-koch-tiscione",
+    "season": 2027
+   },
+   {
+    "id": "emily-brebach",
+    "season": 2027
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "eastern-2027",
+  "name": "Eastern Festival of Music",
+  "place": "Greensboro, NC, USA",
+  "entry": "audition",
+  "start": "2027-06-26",
+  "end": "2027-08-01",
+  "ages": "14 to 24, or 22 to 33 for fellowships",
+  "under18": true,
+  "auditionIds": [
+   "eastern-festival-of-music-2027"
+  ],
+  "costs": [
+   [
+    "Tuition",
+    "$2,995"
+   ],
+   [
+    "Room and board",
+    "$3,080"
+   ],
+   [
+    "Fees",
+    "$400"
+   ],
+   [
+    "Total",
+    "$6,475"
+   ]
+  ],
+  "teachersNote": "The faculty page gives no year.",
+  "pageUrl": "https://www.easternfestivalofmusic.org/apply",
+  "teachersUrl": "https://www.easternfestivalofmusic.org/faculty",
+  "cost": "$6,475 with room and meals",
+  "teachers": [
+   {
+    "id": "randall-ellis"
+   },
+   {
+    "id": "karen-birch-blundell"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "sarasota-2027",
+  "name": "Sarasota Music Festival",
+  "place": "Sarasota, FL, USA",
+  "entry": "audition",
+  "start": "2027-06-06",
+  "end": "2027-06-20",
+  "ages": "18 and older by May 30, 2027",
+  "tuitionFree": true,
+  "auditionIds": [
+   "sarasota-music-festival-2027"
+  ],
+  "costs": [
+   [
+    "Tuition",
+    "Covered"
+   ],
+   [
+    "Registration",
+    "$200"
+   ],
+   [
+    "Housing deposit",
+    "$300"
+   ],
+   [
+    "Meals",
+    "$300"
+   ],
+   [
+    "Application fee",
+    "$100"
+   ]
+  ],
+  "costNote": "The fellowship covers most of the $1,000 room cost.",
+  "pageUrl": "https://www.sarasotaorchestra.org/festival/about/applications",
+  "teachersUrl": "https://sarasotaorchestra.org/festival/faculty",
+  "cost": "No tuition; $800 for registration, housing deposit and meals",
+  "teachers": [
+   {
+    "id": "erin-hannigan",
+    "season": 2027
+   },
+   {
+    "id": "nancy-ambrose-king",
+    "season": 2027
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "colorado-college-2027",
+  "name": "Colorado College Summer Music Festival",
+  "place": "Colorado Springs, CO, USA",
+  "entry": "audition",
+  "start": "2027-06-05",
+  "end": "2027-06-25",
+  "ages": "18 and older by June 5, 2027",
+  "tuitionFree": true,
+  "auditionIds": [
+   "colorado-college-summer-music-festival-2027"
+  ],
+  "costs": [
+   [
+    "Tuition, room, lunch and dinner",
+    "Covered"
+   ],
+   [
+    "Registration",
+    "$200, of which $25 comes back"
+   ],
+   [
+    "Application fee",
+    "$80, or $90 after February 15"
+   ]
+  ],
+  "costNote": "You pay your own travel. The page also gives $75 and $85 for the application fee.",
+  "teachersNote": "The faculty page gives no year.",
+  "pageUrl": "https://www.coloradocollege.edu/other/summermusicfestival/fellows/apply.html",
+  "teachersUrl": "https://www.coloradocollege.edu/other/summermusicfestival/who-we-are/festival-faculty.html",
+  "cost": "Free, after $200 to register",
+  "teachers": [
+   {
+    "id": "jonathan-fischer"
+   },
+   {
+    "id": "laura-griffiths"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "noi-2027",
+  "name": "National Orchestral Institute + Festival",
+  "place": "College Park, MD, USA",
+  "entry": "audition",
+  "start": "2027-06-01",
+  "end": "2027-07-03",
+  "ages": "Usually 18 to 30",
+  "tuitionFree": true,
+  "auditionIds": [
+   "national-orchestral-institute-2027"
+  ],
+  "costs": [
+   [
+    "Tuition",
+    "Covered"
+   ],
+   [
+    "Program fee",
+    "$525"
+   ],
+   [
+    "Room with meals, if you want it (2026 price)",
+    "$1,830 shared, $2,030 single"
+   ],
+   [
+    "Application fee",
+    "$75"
+   ]
+  ],
+  "costNote": "More than half of those accepted get further aid toward the fee and housing.",
+  "teachersNote": "More teachers are still to be announced.",
+  "pageUrl": "https://theclarice.umd.edu/events/festivals/noi/apply-noif/orchestral-fellowship",
+  "teachersUrl": "https://theclarice.umd.edu/events/festivals/noi/apply-noif/noif-faculty",
+  "cost": "No tuition; $525 program fee, plus housing",
+  "teachers": [
+   {
+    "id": "erik-behr",
+    "season": 2027
+   },
+   {
+    "id": "erin-hannigan",
+    "season": 2027
+   },
+   {
+    "id": "marion-kuszyk",
+    "season": 2027
+   },
+   {
+    "id": "william-welter",
+    "season": 2027
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "nro-2027",
+  "name": "National Repertory Orchestra",
+  "place": "Breckenridge, CO, USA",
+  "entry": "audition",
+  "start": "2027-06-26",
+  "end": "2027-08-14",
+  "ages": "18 to 29, with a year of college finished",
+  "tuitionFree": true,
+  "auditionIds": [
+   "national-repertory-orchestra-oboe-2027",
+   "national-repertory-orchestra-english-horn-2027"
+  ],
+  "costs": [
+   [
+    "Tuition and housing",
+    "Covered"
+   ],
+   [
+    "Enrollment",
+    "$375, of which $100 comes back"
+   ],
+   [
+    "Application fee",
+    "$100, or $125 from January 21"
+   ]
+  ],
+  "costNote": "You receive at least $85 a week for groceries and part of your travel.",
+  "pageUrl": "https://www.nromusic.org/how-to-apply/",
+  "cost": "Free, after $375 to enroll",
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "texas-2027",
+  "name": "Texas Music Festival",
+  "place": "Houston, TX, USA",
+  "entry": "audition",
+  "start": "2027-06-04",
+  "end": "2027-07-03",
+  "ages": "College students and young professionals",
+  "auditionIds": [
+   "texas-music-festival-2027"
+  ],
+  "costs": [
+   [
+    "Tuition",
+    "$4,000"
+   ],
+   [
+    "Room and board",
+    "$2,200"
+   ],
+   [
+    "Registration",
+    "$400"
+   ],
+   [
+    "Application fee",
+    "$75"
+   ]
+  ],
+  "costNote": "Accepted players receive scholarships based on the audition, up to full tuition.",
+  "pageUrl": "https://www.uh.edu/kgmca/msm/texas-music-festival/orchestral-institute.php",
+  "cost": "$6,600 with room and meals, before scholarships",
+  "teachers": [
+   {
+    "id": "jonathan-fischer",
+    "season": 2027
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "tanglewood-2027",
+  "name": "Tanglewood Music Center",
+  "place": "Lenox, MA, USA",
+  "entry": "audition",
+  "start": "2027-06-25",
+  "end": "2027-08-17",
+  "ages": "18 and older by June 25, 2027",
+  "tuitionFree": true,
+  "auditionIds": [
+   "tanglewood-music-center-2027"
+  ],
+  "costs": [
+   [
+    "Tuition",
+    "None"
+   ],
+   [
+    "Registration (2026 figure)",
+    "$250"
+   ],
+   [
+    "Application fee",
+    "$75"
+   ]
+  ],
+  "costNote": "The fee page still covers 2026. You pay your own travel.",
+  "teachersNote": "The faculty page gives no year.",
+  "pageUrl": "https://www.bso.org/tmc/instrumental-program-application-requirements",
+  "teachersUrl": "https://www.bso.org/tmc/instrumental-faculty",
+  "costUrl": "https://www.bso.org/tmc/program-fees-and-requirements",
+  "cost": "No tuition; $250 registration (2026 figure)",
+  "teachers": [
+   {
+    "id": "mark-mcewen"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "music-academy-of-the-west-2027",
+  "name": "Music Academy of the West: Fellowship Institute",
+  "place": "Santa Barbara, CA, USA",
+  "entry": "audition",
+  "start": "2027-06-26",
+  "end": "2027-08-08",
+  "ages": "18 to 34",
+  "tuitionFree": true,
+  "auditionIds": [
+   "music-academy-of-the-west-2027"
+  ],
+  "teachersNote": "The festival’s page gives no year. Musical America’s 2027 guide names Xiomara Mass and Ryan Roberts instead, so ask before you apply.",
+  "pageUrl": "https://musicacademy.org/admissions/instrumental/",
+  "teachersUrl": "https://musicacademy.org/fellowship-institute-teaching-artists/",
+  "cost": "Full scholarship",
+  "teachers": [
+   {
+    "id": "nathan-hughes",
+    "note": "Four weeks"
+   },
+   {
+    "id": "robert-walters",
+    "note": "Two weeks"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "spoleto-2027",
+  "name": "Spoleto Festival USA Orchestra",
+  "place": "Charleston, SC, USA",
+  "entry": "audition",
+  "end": "2027-06-13",
+  "datesNote": "Mid-May to June 13 at the latest.",
+  "tuitionFree": true,
+  "auditionIds": [
+   "spoleto-festival-usa-oboe-2027"
+  ],
+  "costs": [
+   [
+    "Pay",
+    "$600 a week, or $650 for returning fellows"
+   ],
+   [
+    "Housing",
+    "Free, or $40 a working day instead"
+   ],
+   [
+    "Travel",
+    "$150 to $350, by distance"
+   ],
+   [
+    "Application fee",
+    "None"
+   ]
+  ],
+  "pageUrl": "https://spoleto.org/orchestra-auditions/",
+  "cost": "Paid: $600 a week, with free housing",
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "nyo-usa-2027",
+  "name": "NYO-USA (Carnegie Hall)",
+  "place": "College Park, MD, USA",
+  "entry": "audition",
+  "datesNote": "Early July to early August.",
+  "missing": [
+   "Exact dates"
+  ],
+  "ages": "16 to 19 on July 1, 2027, and in high school this year",
+  "under18": true,
+  "auditionIds": [
+   "nyo-usa-2027"
+  ],
+  "costs": [
+   [
+    "Tour flights and transport",
+    "Covered"
+   ],
+   [
+    "Travel to and from the residency",
+    "You pay, with help available"
+   ],
+   [
+    "Application fee",
+    "$30"
+   ]
+  ],
+  "pageUrl": "https://www.carnegiehall.org/Education/Programs/National-Youth-Ensembles/NYO-USA/Apply/Orchestra",
+  "cost": "$30 to apply; tour travel covered",
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "imani-winds-2027",
+  "name": "Imani Winds Chamber Music Festival",
+  "place": "New York, NY, USA",
+  "entry": "audition",
+  "start": "2027-06-21",
+  "end": "2027-06-30",
+  "ages": "18 and older",
+  "dates": [
+   {
+    "type": "deadline",
+    "date": "2027-03-07",
+    "label": "Final deadline, with a $60 fee"
+   },
+   {
+    "type": "deadline",
+    "date": "2027-02-21",
+    "label": "Early deadline, no fee"
+   }
+  ],
+  "apply": "Send two short contrasting pieces. They can be unaccompanied. People who apply early come first for scholarships.",
+  "costs": [
+   [
+    "Fellowship, tuition only",
+    "$1,460"
+   ],
+   [
+    "Fellowship with housing",
+    "$2,810"
+   ],
+   [
+    "Auditor, all ten days",
+    "$635"
+   ]
+  ],
+  "costNote": "Meals are not included. Auditors don’t audition.",
+  "pageUrl": "https://www.imaniwindsfestival.com/",
+  "costUrl": "https://www.imaniwindsfestival.com/programs-fees",
+  "cost": "$1,460, or $2,810 with housing",
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "domaine-forget-oboe-2027",
+  "name": "Domaine Forget: Oboe Session",
+  "place": "Saint-Irénée, QC, Canada",
+  "entry": "audition",
+  "start": "2027-06-13",
+  "end": "2027-06-26",
+  "ages": "16 and older",
+  "under18": true,
+  "auditionIds": [
+   "domaine-forget-oboe-2027"
+  ],
+  "costs": [
+   [
+    "Session, room and meals",
+    "CAD $2,786"
+   ],
+   [
+    "Registration fee",
+    "CAD $95, not refunded"
+   ]
+  ],
+  "pageUrl": "https://www.domaineforget.com/en/academy/session-woodwinds-oboe",
+  "cost": "CAD $2,786 with room and meals",
+  "teachers": [
+   {
+    "id": "helene-devilleneuve",
+    "season": 2027,
+    "note": "June 14 to 19"
+   },
+   {
+    "id": "sasha-calin",
+    "season": 2027,
+    "note": "June 21 to 25"
+   },
+   {
+    "id": "vincent-boilard",
+    "season": 2027,
+    "note": "Private lessons, June 14 to 25"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "prisma-2027",
+  "name": "PRISMA Festival & Academy",
+  "place": "Powell River, BC, Canada",
+  "entry": "audition",
+  "start": "2027-06-12",
+  "end": "2027-06-27",
+  "ages": "Usually 18 to 32",
+  "auditionIds": [
+   "prisma-2027"
+  ],
+  "costs": [
+   [
+    "Tuition",
+    "CAD $1,685"
+   ],
+   [
+    "Room and meals",
+    "CAD $1,795"
+   ],
+   [
+    "Application fee",
+    "US$85 from January 1"
+   ]
+  ],
+  "costNote": "Scholarship requests are due with the application.",
+  "teachersNote": "The 2027 guests aren’t posted yet.",
+  "pageUrl": "https://academy.prismafestival.com/admissions/",
+  "teachersUrl": "https://academy.prismafestival.com/people/guest-artists/",
+  "cost": "CAD $3,480 with room and meals",
+  "teachers": [
+   {
+    "id": "pauline-oostenrijk",
+    "season": 2026
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "nyo-canada-2027",
+  "name": "National Youth Orchestra of Canada",
+  "place": "Waterloo, ON, Canada",
+  "entry": "audition",
+  "datesNote": "Mid-June to early August.",
+  "missing": [
+   "Exact dates"
+  ],
+  "ages": "16 to 28",
+  "under18": true,
+  "tuitionFree": true,
+  "auditionIds": [
+   "nyo-canada-2027"
+  ],
+  "costs": [
+   [
+    "Tuition, room and board",
+    "Covered"
+   ],
+   [
+    "Honorarium to you",
+    "CAD $1,500"
+   ],
+   [
+    "Food on tour",
+    "About CAD $75 a day"
+   ],
+   [
+    "Application fee",
+    "CAD $100"
+   ]
+  ],
+  "costNote": "You pay your travel to Waterloo and home from the tour.",
+  "teachersNote": "The faculty page gives no year.",
+  "pageUrl": "https://nyoc.org/auditions/2027-preview/",
+  "teachersUrl": "https://nyoc.org/orchestra/faculty/",
+  "costUrl": "https://nyoc.org/auditions/faq/",
+  "cost": "Covered by a scholarship, with CAD $1,500 paid to you",
+  "teachers": [
+   {
+    "id": "sarah-jeffrey"
+   },
+   {
+    "id": "charles-hamann"
+   },
+   {
+    "id": "anna-petersen"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "national-academy-orchestra-2027",
+  "name": "National Academy Orchestra (Brott Music Festival)",
+  "place": "Hamilton, ON, Canada",
+  "entry": "audition",
+  "start": "2027-06-21",
+  "end": "2027-08-13",
+  "ages": "18 to 30, able to work in Canada",
+  "tuitionFree": true,
+  "auditionIds": [
+   "national-academy-orchestra-2027"
+  ],
+  "costs": [
+   [
+    "Pay",
+    "CAD $500 a week"
+   ],
+   [
+    "Application fee",
+    "CAD $60, or CAD $75 from January 7"
+   ]
+  ],
+  "pageUrl": "https://brottmusic.com/nao/",
+  "cost": "Paid: CAD $500 a week",
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "naco-mentorship-2027",
+  "name": "National Arts Centre Orchestra Mentorship Program",
+  "place": "Ottawa, ON, Canada",
+  "entry": "audition",
+  "start": "2027-06-08",
+  "end": "2027-06-24",
+  "ages": "18 and older",
+  "tuitionFree": true,
+  "auditionIds": [
+   "nac-orchestra-mentorship-2027"
+  ],
+  "costs": [
+   [
+    "Tuition and housing",
+    "Covered"
+   ],
+   [
+    "Meals",
+    "Allowance"
+   ],
+   [
+    "Travel",
+    "Partly covered"
+   ],
+   [
+    "Application fee",
+    "CAD $70"
+   ]
+  ],
+  "pageUrl": "https://nac-cna.ca/nacomentorship",
+  "cost": "Free, with housing and an honorarium",
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "tmaf-2027",
+  "name": "Taipei Music Academy & Festival",
+  "place": "Taipei, Taiwan",
+  "entry": "audition",
+  "start": "2027-07-27",
+  "end": "2027-08-09",
+  "ages": "16 to 28 on August 1, 2027",
+  "under18": true,
+  "auditionIds": [
+   "tmaf-2027"
+  ],
+  "costs": [
+   [
+    "Tuition",
+    "US$2,000"
+   ],
+   [
+    "Room and meals",
+    "US$500"
+   ],
+   [
+    "Application fee",
+    "US$100"
+   ]
+  ],
+  "pageUrl": "https://www.taipeimaf.com/tmaf-2027-application-information/",
+  "teachersUrl": "https://www.taipeimaf.com/faculty-2027/",
+  "cost": "US$2,500 with room and meals",
+  "teachers": [
+   {
+    "id": "eugene-izotov",
+    "season": 2027
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "pmf-2027",
+  "name": "Pacific Music Festival",
+  "place": "Sapporo, Japan",
+  "entry": "audition",
+  "start": "2027-07-03",
+  "end": "2027-07-28",
+  "ages": "18 to 29 on July 1, 2027",
+  "tuitionFree": true,
+  "auditionIds": [
+   "pacific-music-festival-2027"
+  ],
+  "costs": [
+   [
+    "Tuition, flights and shared room",
+    "Covered"
+   ],
+   [
+    "Meals",
+    "Meals or a stipend"
+   ],
+   [
+    "Application fee",
+    "US$35"
+   ]
+  ],
+  "pageUrl": "https://www.pmf.or.jp/en/audition/",
+  "teachersUrl": "https://www.pmf.or.jp/en/artist/pmfo_faculty",
+  "cost": "Free, with flights and housing",
+  "teachers": [
+   {
+    "id": "jonathan-kelly",
+    "season": 2027
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "verbier-orchestra-2027",
+  "name": "Verbier Festival Orchestra",
+  "place": "Verbier, Switzerland",
+  "entry": "audition",
+  "start": "2027-06-28",
+  "end": "2027-08-02",
+  "ages": "18 to 28 on July 1, 2027",
+  "tuitionFree": true,
+  "auditionIds": [
+   "verbier-festival-orchestra-2027"
+  ],
+  "costs": [
+   [
+    "Training, housing, lunch and dinner",
+    "Covered"
+   ],
+   [
+    "Travel",
+    "Partly covered, depending on where you live"
+   ]
+  ],
+  "pageUrl": "https://verbierfestival.com/en/orchestras/vfo/",
+  "cost": "Free, with housing, lunch and dinner",
+  "teachers": [
+   {
+    "id": "cristina-gomez-godoy",
+    "season": 2027
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "verbier-junior-2027",
+  "name": "Verbier Festival Junior Orchestra",
+  "place": "Verbier, Switzerland",
+  "entry": "audition",
+  "start": "2027-07-11",
+  "end": "2027-08-02",
+  "ages": "15 to 18 on July 1, 2027",
+  "under18": true,
+  "tuitionFree": true,
+  "auditionIds": [
+   "verbier-festival-junior-orchestra-2027"
+  ],
+  "costs": [
+   [
+    "Training and housing",
+    "Covered"
+   ],
+   [
+    "Meals and supervision",
+    "CHF 1,500"
+   ]
+  ],
+  "pageUrl": "https://verbierfestival.com/en/orchestras/vfjo/",
+  "cost": "CHF 1,500 for meals and supervision",
+  "teachers": [
+   {
+    "id": "nora-cismondi",
+    "season": 2027
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "lucerne-academy-2027",
+  "name": "Lucerne Festival Academy",
+  "place": "Lucerne, Switzerland",
+  "entry": "audition",
+  "start": "2027-08-13",
+  "end": "2027-09-06",
+  "ages": "Up to 30 on August 1, 2027, for a first visit",
+  "tuitionFree": true,
+  "auditionIds": [
+   "lucerne-festival-academy-2027"
+  ],
+  "costs": [
+   [
+    "Travel, housing and meals",
+    "Covered"
+   ],
+   [
+    "Application fee",
+    "None"
+   ]
+  ],
+  "teachersNote": "The 2027 coaches aren’t posted yet.",
+  "pageUrl": "https://www.lucernefestival.ch/en/lucerne-festival-academy/apply",
+  "costUrl": "https://www.lucernefestival.ch/en/lucerne-festival-academy/faq",
+  "cost": "Free, with travel, housing and meals",
+  "checked": "2026-12-29"
+ }
+]

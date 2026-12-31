@@ -32,6 +32,7 @@ if (existsSync(join(from, 'score-library.json'))) {
   const files = read(join(from, 'score-library.json')).filter(s => s.received && ['host', 'host-with-credit'].includes(s.hosting));
   save('scores.json', files.map(s => ({ imslp: String(s.imslp), file: s.file, kind: s.kind, label: s.label, for: s.workId, edition: s.edition, license: s.licenseUrl, url: s.page, pages: s.pages, bytes: s.bytes })));
 }
+for (const f of ['festivals.json', 'festival-teachers.json']) if (existsSync(join(from, f))) save(f, read(join(from, f)));
 if (existsSync(join(from, 'SCHEMA.md'))) cpSync(join(from, 'SCHEMA.md'), join(to, 'SCHEMA.md'));
 if (existsSync(join(from, 'audition-packets.json'))) {
   const norm = s => String(s || '').normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();

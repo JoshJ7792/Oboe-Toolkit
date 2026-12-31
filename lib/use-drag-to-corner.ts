@@ -47,7 +47,10 @@ export function useDragToCorner(corner: Corner) {
   const handle = {
     onPointerDown: (e: PointerEvent) => {
       dragged.current = false;
-      if (e.button === 0 && e.isPrimary) press.current = { id: e.pointerId, x: e.clientX, y: e.clientY };
+      if (e.button !== 0 || !e.isPrimary) return;
+      press.current = { id: e.pointerId, x: e.clientX, y: e.clientY };
+      // A quick flick can leave the handle before its first move. A link or button would lose its click, so those wait.
+      if (!(e.target as Element).closest("a, button")) e.currentTarget.setPointerCapture(e.pointerId);
     },
     onPointerMove: (e: PointerEvent) => {
       const start = press.current;

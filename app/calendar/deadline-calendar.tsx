@@ -20,7 +20,8 @@ function saveCalendarFile(events: CalendarEvent[], name: string) {
   const url = URL.createObjectURL(new Blob([calendarFile(events)], { type: "text/calendar" }));
   const link = Object.assign(document.createElement("a"), { href: url, download: name });
   link.click();
-  setTimeout(() => URL.revokeObjectURL(url), 1000);
+  // An iPad asks before it downloads, and the file has to be there until the visitor answers.
+  setTimeout(() => URL.revokeObjectURL(url), 60_000);
 }
 
 export function DeadlineCalendar({ auditions }: { auditions: Audition[] }) {
@@ -72,7 +73,7 @@ function Calendar({ auditions, now }: { auditions: Audition[]; now: Date }) {
           <label>
             From
             <select value={kind} onChange={(e) => setKind(e.target.value)}>
-              <option value="">Orchestras and festivals</option>
+              <option value="">All kinds</option>
               {unique(coming.map((e) => e.audition.kind)).sort().map((k) => (
                 <option key={k} value={k}>{capitalize(k)}s only</option>
               ))}

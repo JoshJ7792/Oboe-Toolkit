@@ -41,7 +41,10 @@
     "work": "Easter Oratorio, BWV 249",
     "type": "excerpt",
     "composer": "Johann Sebastian Bach",
-    "detail": "Adagio"
+    "detail": "Adagio",
+    "excerptIds": [
+     "bach-easter-oratorio-adagio"
+    ]
    },
    {
     "work": "Symphony No. 3 in E-flat major, Op. 55",
@@ -162,7 +165,10 @@
     "work": "Symphony No. 3",
     "type": "excerpt",
     "composer": "Gustav Mahler",
-    "detail": "II"
+    "detail": "II",
+    "excerptIds": [
+     "mahler-3-tempo-di-menuetto"
+    ]
    },
    {
     "work": "Symphony No. 4",
@@ -249,7 +255,10 @@
     "composer": "Béla Bartók",
     "work": "Concerto for Orchestra",
     "detail": "Oboe 2: II, mm. 25-45 and 181-197",
-    "type": "excerpt"
+    "type": "excerpt",
+    "excerptIds": [
+     "bartok-concerto-for-orchestra-giuoco-delle-coppie"
+    ]
    }
   ],
   "checked": "2026-12-27",
@@ -320,6 +329,7 @@
   "deadlineZone": "America/New_York",
   "checked": "2026-12-27",
   "datesUrl": "https://www.aspenmusicfestival.com/students-welcome/admissions/programs-of-study/orchestra-instrumental/oboe/",
+  "separateLists": true,
   "notes": "The PDF contains only the Beach excerpt. The year comes from the application window, September 2026 to January 2027."
  },
  {
@@ -650,7 +660,10 @@
     "work": "Four Sea Interludes from Peter Grimes",
     "type": "excerpt",
     "composer": "Benjamin Britten",
-    "detail": "Interlude 2, reh. 58 to 59"
+    "detail": "Interlude 2, reh. 58 to 59",
+    "excerptIds": [
+     "britten-sea-interludes-storm"
+    ]
    }
   ],
   "notes": "A recorded audition: sound only, unaccompanied, in the listed order, due with the application. Results by April 1, 2027. The Britten music is sent to confirmed candidates only."
@@ -705,13 +718,19 @@
     "composer": "Johannes Brahms",
     "work": "Symphony No. 2 in D major, Op. 73",
     "detail": "Oboe 2: II, mm. 19-26",
-    "type": "excerpt"
+    "type": "excerpt",
+    "excerptIds": [
+     "brahms-2-adagio"
+    ]
    },
    {
     "composer": "Béla Bartók",
     "work": "Concerto for Orchestra",
     "detail": "Oboe 2: II, mm. 25-44",
-    "type": "excerpt"
+    "type": "excerpt",
+    "excerptIds": [
+     "bartok-concerto-for-orchestra-giuoco-delle-coppie"
+    ]
    }
   ],
   "datesUrl": "https://www.easternfestivalofmusic.org/apply",
@@ -831,13 +850,19 @@
     "composer": "Béla Bartók",
     "work": "Concerto for Orchestra",
     "detail": "Oboe 2: II, pickup to m. 181 to m. 197",
-    "type": "excerpt"
+    "type": "excerpt",
+    "excerptIds": [
+     "bartok-concerto-for-orchestra-giuoco-delle-coppie"
+    ]
    },
    {
     "composer": "Johannes Brahms",
     "work": "Symphony No. 2 in D major, Op. 73",
     "detail": "Oboe 2: II, pickup to m. 3 to m. 26",
-    "type": "excerpt"
+    "type": "excerpt",
+    "excerptIds": [
+     "brahms-2-adagio"
+    ]
    },
    {
     "composer": "Hector Berlioz",
@@ -907,7 +932,10 @@
     "composer": "Johann Sebastian Bach",
     "work": "Cantata No. 12, Weinen, Klagen, Sorgen, Zagen, BWV 12",
     "detail": "Oboe 1: Sinfonia, mm. 1-9",
-    "type": "excerpt"
+    "type": "excerpt",
+    "excerptIds": [
+     "bach-weinen-klagen-sinfonia"
+    ]
    },
    {
     "composer": "Ludwig van Beethoven",
@@ -956,7 +984,10 @@
     "composer": "Béla Bartók",
     "work": "Concerto for Orchestra",
     "detail": "Oboe 2: II, passage starting at m. 25",
-    "type": "excerpt"
+    "type": "excerpt",
+    "excerptIds": [
+     "bartok-concerto-for-orchestra-giuoco-delle-coppie"
+    ]
    },
    {
     "composer": "Johannes Brahms",
@@ -1811,7 +1842,10 @@
     "work": "Concerto for Orchestra",
     "type": "excerpt",
     "composer": "Béla Bartók",
-    "detail": "II, mm. 25-44 and 180-197, second oboe"
+    "detail": "II, mm. 25-44 and 180-197, second oboe",
+    "excerptIds": [
+     "bartok-concerto-for-orchestra-giuoco-delle-coppie"
+    ]
    },
    {
     "work": "Symphony No. 3 in E-flat major, Op. 55",
@@ -2112,7 +2146,10 @@
     "composer": "Johann Sebastian Bach",
     "work": "Cantata No. 12, Weinen, Klagen, Sorgen, Zagen, BWV 12",
     "detail": "Oboe 1: Sinfonia, mm. 1-9",
-    "type": "excerpt"
+    "type": "excerpt",
+    "excerptIds": [
+     "bach-weinen-klagen-sinfonia"
+    ]
    },
    {
     "composer": "Ludwig van Beethoven",
@@ -2155,7 +2192,10 @@
     "composer": "Béla Bartók",
     "work": "Concerto for Orchestra",
     "detail": "Oboe 2: II, mm. 25-44 and 181-197",
-    "type": "excerpt"
+    "type": "excerpt",
+    "excerptIds": [
+     "bartok-concerto-for-orchestra-giuoco-delle-coppie"
+    ]
    },
    {
     "composer": "Johannes Brahms",
@@ -2170,7 +2210,10 @@
     "composer": "Antonín Dvořák",
     "work": "Symphony No. 7 in D minor, Op. 70",
     "detail": "Oboe 2: II, mm. 1-8",
-    "type": "excerpt"
+    "type": "excerpt",
+    "excerptIds": [
+     "dvorak-7-poco-adagio"
+    ]
    },
    {
     "composer": "Sergei Prokofiev",
@@ -2292,7 +2335,10 @@
     "work": "The Rite of Spring",
     "type": "excerpt",
     "composer": "Igor Stravinsky",
-    "detail": "English horn: the beginning, and Lento"
+    "detail": "English horn: the beginning, and Lento",
+    "excerptIds": [
+     "stravinsky-rite-of-spring-introduction"
+    ]
    },
    {
     "work": "William Tell: Overture",
@@ -2480,6 +2526,7 @@
   ],
   "checked": "2026-12-27",
   "datesUrl": "https://spoleto.org/orchestra-auditions/",
+  "separateLists": true,
   "notes": "The deadline shown is for recorded auditions; the in-person deadline has passed. Oboe and English horn have separate lists, and each needs the solo."
  },
  {
@@ -2586,19 +2633,28 @@
     "composer": "Béla Bartók",
     "work": "Concerto for Orchestra",
     "detail": "Oboe 2: II, mm. 25-45 and 181-197",
-    "type": "excerpt"
+    "type": "excerpt",
+    "excerptIds": [
+     "bartok-concerto-for-orchestra-giuoco-delle-coppie"
+    ]
    },
    {
     "composer": "Johannes Brahms",
     "work": "Symphony No. 2 in D major, Op. 73",
     "detail": "Oboe 2: II, mm. 19-26",
-    "type": "excerpt"
+    "type": "excerpt",
+    "excerptIds": [
+     "brahms-2-adagio"
+    ]
    },
    {
     "composer": "Antonín Dvořák",
     "work": "Symphony No. 7 in D minor, Op. 70",
     "detail": "Oboe 2: II, mm. 1-8",
-    "type": "excerpt"
+    "type": "excerpt",
+    "excerptIds": [
+     "dvorak-7-poco-adagio"
+    ]
    },
    {
     "composer": "Richard Wagner",
@@ -2749,7 +2805,10 @@
     "composer": "Johann Sebastian Bach",
     "work": "Easter Oratorio, BWV 249",
     "detail": "Adagio, mm. 236-251",
-    "type": "excerpt"
+    "type": "excerpt",
+    "excerptIds": [
+     "bach-easter-oratorio-adagio"
+    ]
    },
    {
     "composer": "Béla Bartók",
@@ -2761,7 +2820,10 @@
     "composer": "Benjamin Britten",
     "work": "Four Sea Interludes from Peter Grimes",
     "detail": "IV, reh. 7 to reh. 8",
-    "type": "excerpt"
+    "type": "excerpt",
+    "excerptIds": [
+     "britten-sea-interludes-storm"
+    ]
    },
    {
     "composer": "Claude Debussy",
@@ -2948,7 +3010,10 @@
     "work": "Concerto for Orchestra",
     "type": "excerpt",
     "composer": "Béla Bartók",
-    "detail": "II, mm. 25-44"
+    "detail": "II, mm. 25-44",
+    "excerptIds": [
+     "bartok-concerto-for-orchestra-giuoco-delle-coppie"
+    ]
    },
    {
     "work": "Symphony No. 3 in E-flat major, Op. 55",
@@ -3246,7 +3311,10 @@
     "composer": "Gustav Mahler",
     "work": "Symphony No. 3",
     "detail": "II, opening to m. 9",
-    "type": "excerpt"
+    "type": "excerpt",
+    "excerptIds": [
+     "mahler-3-tempo-di-menuetto"
+    ]
    },
    {
     "composer": "Felix Mendelssohn",
@@ -4024,7 +4092,10 @@
     "composer": "Béla Bartók",
     "work": "Concerto for Orchestra",
     "detail": "II, mm. 25-44 and 180-197",
-    "type": "excerpt"
+    "type": "excerpt",
+    "excerptIds": [
+     "bartok-concerto-for-orchestra-giuoco-delle-coppie"
+    ]
    }
   ],
   "notes": "By invitation. The posting calls the audition date planned. The first round is either concerto. The page is in Hungarian."
@@ -4078,7 +4149,10 @@
     "composer": "Béla Bartók",
     "work": "Concerto for Orchestra",
     "detail": "Second oboe: II, mm. 25-44 and 180-197",
-    "type": "excerpt"
+    "type": "excerpt",
+    "excerptIds": [
+     "bartok-concerto-for-orchestra-giuoco-delle-coppie"
+    ]
    },
    {
     "composer": "Johannes Brahms",
@@ -4254,5 +4328,47 @@
    }
   ],
   "notes": "Applications have closed. The first round is the Mozart and the Brahms."
+ },
+ {
+  "id": "juilliard-summer-music-oboe-2027",
+  "organization": "Juilliard Summer Music",
+  "kind": "festival",
+  "position": "Oboe",
+  "year": 2027,
+  "place": "New York, NY, USA",
+  "deadline": "2027-01-15",
+  "pageUrl": "https://www.juilliard.edu/arm/summer-music/oboe",
+  "datesUrl": "https://www.juilliard.edu/stage-beyond/summer-programs/summer-music/application-process-and-requirements",
+  "repertoire": [],
+  "checked": "2026-12-29",
+  "notes": "For current high school students. Play two contrasting pieces from the standard repertoire and two contrasting orchestral excerpts of your choice. An extra excerpt on English horn is optional."
+ },
+ {
+  "id": "interlochen-oboe-intensives-2027",
+  "organization": "Interlochen Arts Camp",
+  "kind": "festival",
+  "position": "Oboe Intensive and Advanced Oboe Intensive",
+  "year": 2027,
+  "place": "Interlochen, MI, USA",
+  "deadline": "2027-01-15",
+  "pageUrl": "https://www.interlochen.org/music/camp-programs/music-intensive-audition-requirements",
+  "datesUrl": "https://www.interlochen.org/music/camp-programs/oboe-intensive",
+  "repertoire": [],
+  "checked": "2026-12-29",
+  "notes": "Grades 9 to 12, by video. Oboe Intensive: two contrasting works, one lyrical and one technical. Advanced Oboe Intensive: two contrasting works and one orchestral excerpt of your choice."
+ },
+ {
+  "id": "domaine-forget-oboe-2027",
+  "organization": "Domaine Forget",
+  "kind": "festival",
+  "position": "Oboe session",
+  "year": 2027,
+  "place": "Saint-Irénée, QC, Canada",
+  "deadline": "2027-02-01",
+  "pageUrl": "https://www.domaineforget.com/en/academy/session-woodwinds-oboe",
+  "datesUrl": "https://www.domaineforget.com/en/academy/session-woodwinds-oboe",
+  "repertoire": [],
+  "checked": "2026-12-29",
+  "notes": "Send two works of contrasting character, style and period as separate videos, at least 15 minutes in all and recorded in the past 12 months. At least one needs live piano. Later applications are read only if there is space."
  }
 ]

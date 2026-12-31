@@ -67,4 +67,23 @@ Every URL should be one you opened. Links go to the page that hosts the file (fo
 - missingDates: array of strings for dates not posted yet ("Audition date"); datesUrl: page where the dates were read
 - place ("Victoria, BC, Canada"), pageUrl, packetUrl (the PDF), 
 - repertoire: array of {composer, work*, detail ("II, opening to m. 32"), type: "solo" | "excerpt", (excerptIds, relatedIds and repertoireId are added by site/scripts/import-content.mjs)}
+- separateLists: true when the oboe and the English horn are separate auditions with their own lists. A piece counts as optional when its detail says "(optional)" or "Optional". The site asks before it includes either.
+- a detail starts with the part when the list names one: "Oboe 1: ", "Oboe 2: ", "English horn: " or "English horn (optional): "
 - notes, checked ("2026-12-27")
+
+## festivals.json  (one record per summer festival or camp per year)
+- id*, name*, place*, pageUrl*, checked*
+- entry*: "open" (no audition) | "application" (references or an application, a recording only if asked) | "audition"
+- start, end ("2027-06-11"): the days it runs. datesNote: anything those two can't say, such as "Mid-May to June 13"
+- missing: array of strings for what isn't posted yet ("Dates"), so the site can say so
+- cost*: one short line for lists. Say what it includes ("$780 with room and meals"), and never carry over an older year without saying which
+- costs: array of [name, amount], costNote, costUrl
+- tuitionFree: true only when the festival says tuition is covered or none is charged
+- ages, under18 (true if it takes players under 18), about
+- teachers: array of {id* (from festival-teachers.json), season (the year their page names, left out if it gives none), note ("Co-director")}
+- teachersNote, teachersUrl: where the teachers are listed
+- auditionIds: records in audition-packets.json that hold its deadlines and repertoire. Dates and lists live there, never here as well
+- dates (same shape as moreDates), apply (how to get in): for festivals without an audition record
+
+## festival-teachers.json  (one record per person who teaches at a festival)
+- id*, name*, role ("Principal Oboe, The Cleveland Orchestra"): only as a page you opened gives it. Not the same people as teachers.json, who give lessons through this site

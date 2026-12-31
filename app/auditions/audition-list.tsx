@@ -91,7 +91,7 @@ function AuditionEntry({ audition: a }: { audition: AuditionView }) {
         ) : (
           <p className="soft">No repertoire list on file for this one.</p>
         )}
-        {a.excerptIds.length > 0 && <PracticeAll ids={a.excerptIds} of={[a.organization, a.position, a.year].filter(Boolean).join(", ")} />}
+        {a.excerptIds.length + a.extraIds.length > 0 && <PracticeAll ids={a.excerptIds} extra={a.extraIds} of={[a.organization, a.position, a.year].filter(Boolean).join(", ")} />}
         {a.mock && <p><Link className="more" href={`/auditions/mock?list=${a.id}`}>Run a mock audition from this list</Link></p>}
         {a.notes && <p>{a.notes}</p>}
         <div className="links">

@@ -4,6 +4,8 @@ import Link from "next/link";
 import { Browse } from "@/components/browse";
 import { ComposerIndex } from "@/components/composer-index";
 import { ScoreFiles } from "@/components/score-files";
+import { StandMusic } from "@/components/stand-music";
+import { booksOfFiles } from "@/lib/books";
 import { CATEGORIES, matches, together } from "@/lib/format";
 import type { ScoreWork } from "@/lib/types";
 
@@ -29,7 +31,9 @@ export function ScoreLibrary({ works }: { works: ScoreWork[] }) {
             .map((w) => (
               <article key={w.id} className="score-work">
                 <h3>{together(w.title)}</h3>
-                <ScoreFiles files={w.files} of={`${w.composer}, ${w.title}`} />
+                <StandMusic music={{ title: `${w.composer}, ${w.title}`, books: booksOfFiles(w.files) }}>
+                  <ScoreFiles files={w.files} of={`${w.composer}, ${w.title}`} />
+                </StandMusic>
                 <div className="links">{w.links.map((l) => <Link key={l.href} href={l.href}>{l.label}</Link>)}</div>
               </article>
             ))}

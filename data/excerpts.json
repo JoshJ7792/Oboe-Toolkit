@@ -616,33 +616,51 @@
    },
    {
     "kind": "score",
+    "label": "Full score (mm. 1-10)",
+    "image": "sheet/rossini-scala-di-seta-andantino-score-1.png",
+    "imageAlt": "Full score: Gioachino Rossini, Overture to La scala di seta, mm. 1-10",
+    "imageCleared": true,
+    "source": "Ricordi, Milan (probably), undated, from a Dover reprint",
+    "rights": "Public domain (IMSLP listing). Rossini died in 1868. The reprint does not say when this score was first printed.",
+    "url": "https://imslp.org/wiki/La_scala_di_seta_(Rossini,_Gioacchino)",
+    "imslp": "402056",
+    "imageWidth": 1900,
+    "imageHeight": 2391
+   },
+   {
+    "kind": "score",
+    "label": "Full score (mm. 11-20)",
+    "image": "sheet/rossini-scala-di-seta-andantino-score-2.png",
+    "imageAlt": "Full score: Gioachino Rossini, Overture to La scala di seta, mm. 11-20",
+    "imageCleared": true,
+    "source": "Ricordi, Milan (probably), undated, from a Dover reprint",
+    "rights": "Public domain (IMSLP listing). Rossini died in 1868. The reprint does not say when this score was first printed.",
+    "url": "https://imslp.org/wiki/La_scala_di_seta_(Rossini,_Gioacchino)",
+    "imslp": "402056",
+    "imageWidth": 1900,
+    "imageHeight": 2593
+   },
+   {
+    "kind": "score",
+    "label": "Full score (mm. 21-27, where the solo ends and the Allegro begins)",
+    "image": "sheet/rossini-scala-di-seta-andantino-score-3.png",
+    "imageAlt": "Full score: Gioachino Rossini, Overture to La scala di seta, mm. 21-27, where the solo ends and the Allegro begins",
+    "imageCleared": true,
+    "source": "Ricordi, Milan (probably), undated, from a Dover reprint",
+    "rights": "Public domain (IMSLP listing). Rossini died in 1868. The reprint does not say when this score was first printed.",
+    "url": "https://imslp.org/wiki/La_scala_di_seta_(Rossini,_Gioacchino)",
+    "imslp": "402056",
+    "imageWidth": 1900,
+    "imageHeight": 1368
+   },
+   {
+    "kind": "score",
     "label": "Full score of the overture",
     "url": "https://imslp.org/wiki/La_scala_di_seta_(Rossini,_Gioacchino)",
     "imslp": "402056",
     "source": "Dover reprint of an earlier edition, probably Ricordi",
     "rights": "Public domain (IMSLP listing)",
     "fileUrl": "https://imslp.org/images/9/9c/PMLP48518-Gioacchino_Rossini%2C_La_scala_di_seta_%281812%29.pdf"
-   },
-   {
-    "kind": "reduction",
-    "label": "Piano reduction (the whole slow introduction)",
-    "image": "sheet/rossini-scala-di-seta-andantino-reduction-1.png",
-    "imageAlt": "Piano reduction: Gioachino Rossini, Overture to La scala di seta, Overture, the whole slow introduction",
-    "imageCleared": true,
-    "source": "Sauer & Leidesdorf, Vienna, early 1800s (plate 641), arranged by M. J. Leidesdorf",
-    "rights": "Public domain in the United States. Published in the early 1800s; composer died 1868, arranger 1840.",
-    "url": "https://archive.org/details/imslp-scala-di-seta-rossini-gioacchino",
-    "imageWidth": 1900,
-    "imageHeight": 1131
-   },
-   {
-    "kind": "reduction",
-    "label": "Piano reduction of the overture",
-    "url": "https://imslp.org/wiki/La_scala_di_seta_(Rossini,_Gioacchino)",
-    "imslp": "439182",
-    "source": "Ricordi, reprinted by Kalmus",
-    "rights": "Public domain (IMSLP listing)",
-    "fileUrl": "https://imslp.org/images/b/b0/PMLP48518-Rossini-_La_scala_di_seta.pdf"
    }
   ],
   "pitfalls": [],
@@ -696,8 +714,10 @@
     "url": "http://orchestraexcerpts.com/oboe/"
    }
   ],
-  "unverified": [],
-  "checked": "2026-12-27"
+  "unverified": [
+   "when the full score was first printed"
+  ],
+  "checked": "2026-12-29"
  },
  {
   "id": "rossini-scala-di-seta-allegro",
@@ -764,33 +784,51 @@
    },
    {
     "kind": "score",
+    "label": "Full score (mm. 21-33)",
+    "image": "sheet/rossini-scala-di-seta-allegro-score-1.png",
+    "imageAlt": "Full score: Gioachino Rossini, Overture to La scala di seta, mm. 21-33",
+    "imageCleared": true,
+    "source": "Ricordi, Milan (probably), undated, from a Dover reprint",
+    "rights": "Public domain (IMSLP listing). Rossini died in 1868. The reprint does not say when this score was first printed.",
+    "url": "https://imslp.org/wiki/La_scala_di_seta_(Rossini,_Gioacchino)",
+    "imslp": "402056",
+    "imageWidth": 1900,
+    "imageHeight": 2590
+   },
+   {
+    "kind": "score",
+    "label": "Full score (mm. 34-45, where the oboe solo begins)",
+    "image": "sheet/rossini-scala-di-seta-allegro-score-2.png",
+    "imageAlt": "Full score: Gioachino Rossini, Overture to La scala di seta, mm. 34-45, where the oboe solo begins",
+    "imageCleared": true,
+    "source": "Ricordi, Milan (probably), undated, from a Dover reprint",
+    "rights": "Public domain (IMSLP listing). Rossini died in 1868. The reprint does not say when this score was first printed.",
+    "url": "https://imslp.org/wiki/La_scala_di_seta_(Rossini,_Gioacchino)",
+    "imslp": "402056",
+    "imageWidth": 1900,
+    "imageHeight": 2603
+   },
+   {
+    "kind": "score",
+    "label": "Full score (mm. 46-58)",
+    "image": "sheet/rossini-scala-di-seta-allegro-score-3.png",
+    "imageAlt": "Full score: Gioachino Rossini, Overture to La scala di seta, mm. 46-58",
+    "imageCleared": true,
+    "source": "Ricordi, Milan (probably), undated, from a Dover reprint",
+    "rights": "Public domain (IMSLP listing). Rossini died in 1868. The reprint does not say when this score was first printed.",
+    "url": "https://imslp.org/wiki/La_scala_di_seta_(Rossini,_Gioacchino)",
+    "imslp": "402056",
+    "imageWidth": 1900,
+    "imageHeight": 2603
+   },
+   {
+    "kind": "score",
     "label": "Full score of the overture",
     "url": "https://imslp.org/wiki/La_scala_di_seta_(Rossini,_Gioacchino)",
     "imslp": "402056",
     "source": "Dover reprint of an earlier edition, probably Ricordi",
     "rights": "Public domain (IMSLP listing)",
     "fileUrl": "https://imslp.org/images/9/9c/PMLP48518-Gioacchino_Rossini%2C_La_scala_di_seta_%281812%29.pdf"
-   },
-   {
-    "kind": "reduction",
-    "label": "Piano reduction (from the start of the Allegro)",
-    "image": "sheet/rossini-scala-di-seta-allegro-reduction-1.png",
-    "imageAlt": "Piano reduction: Gioachino Rossini, Overture to La scala di seta, Overture, from the start of the Allegro",
-    "imageCleared": true,
-    "source": "Sauer & Leidesdorf, Vienna, early 1800s (plate 641), arranged by M. J. Leidesdorf",
-    "rights": "Public domain in the United States. Published in the early 1800s; composer died 1868, arranger 1840.",
-    "url": "https://archive.org/details/imslp-scala-di-seta-rossini-gioacchino",
-    "imageWidth": 1900,
-    "imageHeight": 805
-   },
-   {
-    "kind": "reduction",
-    "label": "Piano reduction of the overture",
-    "url": "https://imslp.org/wiki/La_scala_di_seta_(Rossini,_Gioacchino)",
-    "imslp": "439182",
-    "source": "Ricordi, reprinted by Kalmus",
-    "rights": "Public domain (IMSLP listing)",
-    "fileUrl": "https://imslp.org/images/b/b0/PMLP48518-Rossini-_La_scala_di_seta.pdf"
    }
   ],
   "pitfalls": [],
@@ -844,8 +882,10 @@
     "url": "http://orchestraexcerpts.com/oboe/"
    }
   ],
-  "unverified": [],
-  "checked": "2026-12-27"
+  "unverified": [
+   "when the full score was first printed"
+  ],
+  "checked": "2026-12-29"
  },
  {
   "id": "beethoven-3-funeral-march",
@@ -2607,7 +2647,7 @@
   "year": 1905,
   "instrument": "oboe",
   "movement": "II. Jeux de vagues",
-  "part": "Oboe 1",
+  "part": "Oboe 1 and Oboe 2",
   "location": "Rehearsal 17 to 18; rehearsal 25 to 5 bars after 25",
   "skills": [
    "colour",
@@ -3366,6 +3406,91 @@
   "unverified": []
  },
  {
+  "id": "brahms-2-adagio",
+  "composer": "Johannes Brahms",
+  "work": "Symphony No. 2 in D major, Op. 73",
+  "year": 1877,
+  "instrument": "oboe",
+  "movement": "II. Adagio non troppo",
+  "part": "Oboe 2",
+  "location": "mm. 3-26",
+  "tempo": "Adagio non troppo",
+  "key": "B major",
+  "meter": "4/4",
+  "skills": [
+   "low register",
+   "soft dynamics",
+   "rhythm"
+  ],
+  "context": "The second oboe slips in very quietly under the opening cello tune. At m. 19 it enters on its own line, imitating the horn from two bars earlier, and stays exposed until m. 26.",
+  "focus": [
+   "Start the first F-sharp at pp, without an accent",
+   "Know the horn entrance in m. 17, because you imitate it in m. 19",
+   "Keep counting through the ties in mm. 22-26, where the notes fall off the beat"
+  ],
+  "frequency": "common",
+  "recordings": [
+   {
+    "performers": "Berlin Philharmonic / Karajan",
+    "year": 1987,
+    "spotifyUrl": "https://open.spotify.com/track/4jp6jtjYq13IGRtSuvehzy",
+    "spotifyStart": 0,
+    "spotifyStartFrom": "The excerpt opens the track, or starts within its first few seconds."
+   }
+  ],
+  "music": [
+   {
+    "kind": "part",
+    "label": "Oboe 2 part (mm. 1-28, with the excerpt in mm. 3-26)",
+    "image": "sheet/brahms-2-adagio-oboe-2-part-1.png",
+    "imageAlt": "Oboe 2 part: Johannes Brahms, Symphony No. 2 in D major, Op. 73, II. Adagio non troppo, mm. 1-28, with the excerpt in mm. 3-26",
+    "imageCleared": true,
+    "source": "Breitkopf & Härtel, Leipzig, about 1927 (later reprint)",
+    "rights": "Public domain in the United States. Published about 1927; Brahms died in 1897. IMSLP lists this part as public domain.",
+    "url": "https://imslp.org/wiki/Symphony_No.2,_Op.73_(Brahms,_Johannes)",
+    "imslp": "37959",
+    "fileUrl": "https://imslp.org/images/2/22/PMLP01697-Brahms-Op073.Oboe.pdf",
+    "imageWidth": 1900,
+    "imageHeight": 876
+   },
+   {
+    "kind": "part",
+    "label": "Oboe 1 and 2 part",
+    "url": "https://imslp.org/wiki/Symphony_No.2,_Op.73_(Brahms,_Johannes)",
+    "imslp": "37959",
+    "source": "Breitkopf & Härtel, ca. 1927, reprinted by Kalmus",
+    "rights": "Public domain (IMSLP listing)",
+    "fileUrl": "https://imslp.org/images/2/22/PMLP01697-Brahms-Op073.Oboe.pdf"
+   },
+   {
+    "kind": "score",
+    "label": "Full score",
+    "url": "https://imslp.org/wiki/Symphony_No.2,_Op.73_(Brahms,_Johannes)",
+    "imslp": "23103",
+    "source": "First edition, Simrock, 1878",
+    "rights": "Public domain (IMSLP listing)",
+    "fileUrl": "https://imslp.org/images/3/3c/PMLP01697-BraWV%2C_S._311.pdf"
+   }
+  ],
+  "pitfalls": [],
+  "sources": [
+   {
+    "title": "Hamilton Philharmonic Orchestra, Second Oboe, 2027",
+    "url": "https://www.hpo.org/wp-content/uploads/2026/10/HPO-2nd-Oboe-Audition-Repertoire.pdf"
+   },
+   {
+    "title": "Eastern Festival of Music, Oboe (Orchestra Program), 2027",
+    "url": "https://www.easternfestivalofmusic.org/auditions/oboe"
+   },
+   {
+    "title": "Symphony San Jose, Second Oboe / English Horn, 2027",
+    "url": "https://www.symphonysanjose.org/wp-content/uploads/2026/12/Second-Oboe-Audition-Repertoire.pdf"
+   }
+  ],
+  "checked": "2026-12-28",
+  "unverified": []
+ },
+ {
   "id": "brahms-2-allegretto",
   "composer": "Johannes Brahms",
   "work": "Symphony No. 2 in D major, Op. 73",
@@ -3572,6 +3697,20 @@
     "fileUrl": "https://imslp.org/wiki/File:PMLP03585-Brahms-Op056a.Oboe.pdf",
     "imageWidth": 1822,
     "imageHeight": 604
+   },
+   {
+    "kind": "part",
+    "label": "Oboe 2 part (the complete theme, mm. 1-29)",
+    "image": "sheet/brahms-haydn-variations-theme-oboe-2-part-1.png",
+    "imageAlt": "Oboe 2 part: Johannes Brahms, Variations on a Theme by Haydn, Op. 56a, Theme: Chorale St. Antoni, the complete theme, mm. 1-29",
+    "imageCleared": true,
+    "source": "Breitkopf & Härtel, Leipzig, about 1927 (later reprint)",
+    "rights": "Public domain in the United States. Published about 1927; Brahms died in 1897. IMSLP lists this part as public domain.",
+    "url": "https://imslp.org/wiki/Variations_on_a_Theme_by_Haydn,_Op.56_(Brahms,_Johannes)",
+    "imslp": "44922",
+    "fileUrl": "https://imslp.org/wiki/File:PMLP03585-Brahms-Op056a.Oboe.pdf",
+    "imageWidth": 1900,
+    "imageHeight": 770
    },
    {
     "kind": "part",
@@ -5173,5 +5312,753 @@
    "rights status of the English horn part"
   ],
   "checked": "2026-12-27"
+ },
+ {
+  "id": "bartok-concerto-for-orchestra-giuoco-delle-coppie",
+  "composer": "Béla Bartók",
+  "work": "Concerto for Orchestra",
+  "year": 1943,
+  "instrument": "oboe",
+  "movement": "II. Giuoco delle coppie",
+  "part": "Oboe 1 and Oboe 2",
+  "location": "mm. 25-44 and 181-197",
+  "tempo": "Allegretto scherzando",
+  "skills": [
+   "articulation",
+   "rhythm",
+   "intonation"
+  ],
+  "context": "The movement presents pairs of instruments in turn, each pair moving in step at its own fixed interval. The oboes follow the bassoons at m. 25, and their music comes back changed at m. 181. Second oboe auditions ask for it most often.",
+  "focus": [
+   "Learn both parts, because the pair has to sound like one player",
+   "Practise with a colleague or a recording of the other line, and tune the interval before adding speed",
+   "Keep the short notes light and the pulse steady"
+  ],
+  "recordings": [
+   {
+    "performers": "Chicago Symphony Orchestra / Reiner",
+    "url": "https://www.youtube.com/watch?v=AM6_EU2CDP8",
+    "year": 1955,
+    "spotifyUrl": "https://open.spotify.com/track/0FviqjCz89ZFLfyND6Pi7H",
+    "youtubeStart": 29,
+    "youtubeStartFrom": "Estimated from the bar number of the oboe entrance (m. 25 of 263) and the length of the track, set a few seconds early.",
+    "youtubeStartStatus": "estimated",
+    "spotifyStart": 29,
+    "spotifyStartFrom": "Estimated from the bar number of the oboe entrance (m. 25 of 263) and the length of the track, set a few seconds early.",
+    "spotifyStartStatus": "estimated"
+   }
+  ],
+  "frequency": "common",
+  "music": [
+   {
+    "kind": "score",
+    "label": "Full score at Boosey & Hawkes (for sale)",
+    "url": "https://www.boosey.com/publications/sheet-music/Bela-Bartok-Concerto-for-Orchestra-Full-score-Masterworks/3894",
+    "source": "Boosey & Hawkes",
+    "rights": "Under copyright. This site links to it and does not show it."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Atlanta Symphony, second oboe, 2024",
+    "url": "https://aso.org/assets/doc/ASO-Second-Oboe-Audition-Repertoire-July2024-v2-f89d5156b9.pdf"
+   },
+   {
+    "title": "Louisville Orchestra, second oboe, 2023",
+    "url": "https://louisvilleorchestra.org/wp-content/uploads/2023/08/FINAL-LO-Second-Oboe-Audition-Repertoire-2023.pdf"
+   },
+   {
+    "title": "St. Louis Symphony, oboe finals, 2023-24",
+    "url": "https://slso.org/wp-content/uploads/2023/10/02-oboe-finals-23-24.pdf"
+   },
+   {
+    "title": "Dallas Symphony, fellowship list, oboe, 2023",
+    "url": "https://www.dallassymphony.org/wp-content/uploads/2023/05/Combined-LIVE-FELLOWSHIP-MASTER-LIST-Oboe.pdf"
+   },
+   {
+    "title": "Fort Worth Symphony, second oboe / English horn, 2021",
+    "url": "https://fwsymphony.org/media/3233/replist-sec-ob-eh-sept-2021-updated.pdf"
+   },
+   {
+    "title": "Oslo Philharmonic, English horn, 2022",
+    "url": "https://ofo.no/uploads/documents/Principal-English-horn-with-oboe-duty-orchestra-excerpts.pdf"
+   },
+   {
+    "title": "Past American audition repertoire, collected by Oboe Insight",
+    "url": "https://www.oboeinsight.com/past-audition-repertoire-for-american-orchestras/"
+   }
+  ],
+  "pitfalls": [],
+  "unverified": [],
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "bach-easter-oratorio-adagio",
+  "composer": "Johann Sebastian Bach",
+  "work": "Easter Oratorio, BWV 249",
+  "year": 1725,
+  "instrument": "oboe",
+  "movement": "II. Adagio",
+  "part": "Oboe 1",
+  "location": "mm. 5-20 (numbered 236-251 when the count runs on from the Sinfonia)",
+  "tempo": "Adagio",
+  "key": "B minor",
+  "meter": "3/4",
+  "skills": [
+   "long phrases",
+   "breath control",
+   "ornaments"
+  ],
+  "context": "A slow movement for solo oboe over a steady dotted figure in the strings. The oboe enters in the fifth bar on a held high B that lasts two bars before the line starts to move.",
+  "focus": [
+   "Give the opening B a direction, so it leads into the run that follows",
+   "Feel the dotted string rhythm under the long notes",
+   "Plan breaths around the ties, not in the middle of a run"
+  ],
+  "recordings": [
+   {
+    "performers": "Amsterdam Baroque Orchestra / Koopman",
+    "url": "https://www.youtube.com/watch?v=s-_BbQt-QuA",
+    "year": 1998,
+    "spotifyUrl": "https://open.spotify.com/track/1bu0uooR4ORQtM5lABTK9v",
+    "youtubeStart": 0,
+    "youtubeStartFrom": "The excerpt opens the track, or starts within its first few seconds.",
+    "spotifyStart": 0,
+    "spotifyStartFrom": "The excerpt opens the track, or starts within its first few seconds."
+   },
+   {
+    "performers": "Salzburg Orchester Solisten",
+    "url": "https://www.youtube.com/watch?v=kFfpvLbia-8",
+    "oboist": "Kai Rapsch",
+    "youtubeStart": 0,
+    "youtubeStartFrom": "The excerpt opens the track, or starts within its first few seconds."
+   },
+   {
+    "performers": "Moscow Virtuosi / Spivakov",
+    "url": "https://www.youtube.com/watch?v=MYWJvEGovrg",
+    "year": 2022,
+    "oboist": "Emil Miroslavsky",
+    "youtubeStart": 0,
+    "youtubeStartFrom": "The excerpt opens the track, or starts within its first few seconds."
+   }
+  ],
+  "frequency": "common",
+  "music": [
+   {
+    "kind": "score",
+    "label": "Full score (mm. 1-29)",
+    "image": "sheet/bach-easter-oratorio-adagio-score-1.png",
+    "imageAlt": "Full score: Johann Sebastian Bach, Easter Oratorio, BWV 249, II. Adagio, mm. 1-29",
+    "imageCleared": true,
+    "source": "Bach-Gesellschaft edition, volume 21, 1874",
+    "rights": "Public domain in the United States. Published 1874.",
+    "url": "https://archive.org/details/bach-gesellschaft-ausgabe",
+    "imageWidth": 1900,
+    "imageHeight": 2548
+   },
+   {
+    "kind": "score",
+    "label": "Full score (m. 30 to the end)",
+    "image": "sheet/bach-easter-oratorio-adagio-score-2.png",
+    "imageAlt": "Full score: Johann Sebastian Bach, Easter Oratorio, BWV 249, II. Adagio, m. 30 to the end",
+    "imageCleared": true,
+    "source": "Bach-Gesellschaft edition, volume 21, 1874",
+    "rights": "Public domain in the United States. Published 1874.",
+    "url": "https://archive.org/details/bach-gesellschaft-ausgabe",
+    "imageWidth": 1900,
+    "imageHeight": 2518
+   },
+   {
+    "kind": "score",
+    "label": "Full score of the oratorio",
+    "url": "https://imslp.org/wiki/Oster-Oratorium,_BWV_249_(Bach,_Johann_Sebastian)",
+    "imslp": "02307",
+    "source": "Bach-Gesellschaft edition, 1874",
+    "rights": "Public domain (IMSLP listing)"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Boston Symphony, associate principal oboe, 2026",
+    "url": "https://cdn.bso.org/uploads/000-Associate-Principal-Oboe-FINAL_2026-02-04-205229_vqcj.pdf"
+   },
+   {
+    "title": "Past American audition repertoire, collected by Oboe Insight",
+    "url": "https://www.oboeinsight.com/past-audition-repertoire-for-american-orchestras/"
+   }
+  ],
+  "pitfalls": [],
+  "unverified": [],
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "bach-weinen-klagen-sinfonia",
+  "composer": "Johann Sebastian Bach",
+  "work": "Cantata No. 12, Weinen, Klagen, Sorgen, Zagen, BWV 12",
+  "year": 1714,
+  "instrument": "oboe",
+  "movement": "I. Sinfonia",
+  "part": "Oboe",
+  "location": "mm. 1-9",
+  "tempo": "Adagio assai",
+  "key": "F minor",
+  "meter": "4/4",
+  "skills": [
+   "long phrases",
+   "ornaments",
+   "rhythm"
+  ],
+  "context": "The cantata, whose title means weeping, lamenting, worrying and fearing, opens with this short movement for solo oboe and strings. The oboe spins long, decorated lines above slow, regular chords.",
+  "focus": [
+   "Find the plain melody first, then add the fast notes as decoration",
+   "Count in eighth notes until the small values are exact",
+   "Let the bass line, not the ornaments, set the pace"
+  ],
+  "recordings": [
+   {
+    "performers": "Accademia Bizantina / Dantone",
+    "url": "https://www.youtube.com/watch?v=QklWxR4gyMs",
+    "year": 2011,
+    "youtubeStart": 0,
+    "youtubeStartFrom": "The excerpt opens the track, or starts within its first few seconds."
+   },
+   {
+    "performers": "Ironwood",
+    "year": 2010,
+    "oboist": "Diana Doherty",
+    "spotifyUrl": "https://open.spotify.com/track/3VKkVCNj5J1Y2LaKTgEm9t",
+    "spotifyStart": 0,
+    "spotifyStartFrom": "The excerpt opens the track, or starts within its first few seconds."
+   },
+   {
+    "performers": "Collegium Vocale Gent / Herreweghe",
+    "spotifyUrl": "https://open.spotify.com/track/3sUzYIAjccuVvijHURtKEW",
+    "spotifyStart": 0,
+    "spotifyStartFrom": "The excerpt opens the track, or starts within its first few seconds."
+   }
+  ],
+  "frequency": "common",
+  "music": [
+   {
+    "kind": "score",
+    "label": "Full score (mm. 1-4)",
+    "image": "sheet/bach-weinen-klagen-sinfonia-score-1.png",
+    "imageAlt": "Full score: Johann Sebastian Bach, Cantata No. 12, Weinen, Klagen, Sorgen, Zagen, BWV 12, I. Sinfonia, mm. 1-4",
+    "imageCleared": true,
+    "source": "Bach-Gesellschaft edition, volume 2, 1852",
+    "rights": "Public domain in the United States. Published 1852.",
+    "url": "https://archive.org/details/bach-gesellschaft-ausgabe",
+    "imageWidth": 1900,
+    "imageHeight": 2207
+   },
+   {
+    "kind": "score",
+    "label": "Full score (mm. 5-10)",
+    "image": "sheet/bach-weinen-klagen-sinfonia-score-2.png",
+    "imageAlt": "Full score: Johann Sebastian Bach, Cantata No. 12, Weinen, Klagen, Sorgen, Zagen, BWV 12, I. Sinfonia, mm. 5-10",
+    "imageCleared": true,
+    "source": "Bach-Gesellschaft edition, volume 2, 1852",
+    "rights": "Public domain in the United States. Published 1852.",
+    "url": "https://archive.org/details/bach-gesellschaft-ausgabe",
+    "imageWidth": 1900,
+    "imageHeight": 2427
+   },
+   {
+    "kind": "score",
+    "label": "Full score (mm. 11-16)",
+    "image": "sheet/bach-weinen-klagen-sinfonia-score-3.png",
+    "imageAlt": "Full score: Johann Sebastian Bach, Cantata No. 12, Weinen, Klagen, Sorgen, Zagen, BWV 12, I. Sinfonia, mm. 11-16",
+    "imageCleared": true,
+    "source": "Bach-Gesellschaft edition, volume 2, 1852",
+    "rights": "Public domain in the United States. Published 1852.",
+    "url": "https://archive.org/details/bach-gesellschaft-ausgabe",
+    "imageWidth": 1900,
+    "imageHeight": 2429
+   },
+   {
+    "kind": "part",
+    "label": "Oboe part",
+    "url": "https://imslp.org/wiki/Weinen,_Klagen,_Sorgen,_Zagen,_BWV_12_(Bach,_Johann_Sebastian)",
+    "imslp": "701392",
+    "source": "IMSLP listing",
+    "rights": "Public domain (IMSLP listing)"
+   },
+   {
+    "kind": "score",
+    "label": "Full score of the cantata",
+    "url": "https://imslp.org/wiki/Weinen,_Klagen,_Sorgen,_Zagen,_BWV_12_(Bach,_Johann_Sebastian)",
+    "imslp": "701391",
+    "source": "Bach-Gesellschaft edition, 1852",
+    "rights": "Public domain (IMSLP listing)"
+   },
+   {
+    "kind": "score",
+    "label": "Bach’s own handwritten score",
+    "url": "https://archive.org/details/imslp-klagen-sorgen-zagen-bwv-12-bach-johann-sebastian",
+    "source": "Bach’s manuscript, 1714",
+    "rights": "Public domain"
+   }
+  ],
+  "sources": [
+   {
+    "title": "North Carolina Symphony, second oboe, 2024",
+    "url": "https://ncsymphony.org/wp-content/uploads/NCS-2nd-Oboe-rep-list.pdf"
+   },
+   {
+    "title": "Past American audition repertoire, collected by Oboe Insight",
+    "url": "https://www.oboeinsight.com/past-audition-repertoire-for-american-orchestras/"
+   }
+  ],
+  "pitfalls": [],
+  "unverified": [],
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "barber-violin-concerto-andante",
+  "composer": "Samuel Barber",
+  "work": "Violin Concerto, Op. 14",
+  "year": 1939,
+  "instrument": "oboe",
+  "movement": "II. Andante",
+  "part": "Oboe 1",
+  "location": "m. 3 to rehearsal 1",
+  "tempo": "Andante",
+  "skills": [
+   "long phrases",
+   "legato line",
+   "breath control",
+   "colour"
+  ],
+  "context": "The slow movement opens with a long oboe solo that gives out the whole main tune. The solo violin waits, then answers with freer music of its own.",
+  "focus": [
+   "Decide where the whole melody is heading before choosing breaths",
+   "Match the end of each note to the start of the next, so the line never sags",
+   "Sing it first, and keep that ease when you play"
+  ],
+  "recordings": [
+   {
+    "performers": "Gil Shaham, London Symphony Orchestra / Previn",
+    "url": "https://www.youtube.com/watch?v=nuETejnmkX4",
+    "year": 1994,
+    "spotifyUrl": "https://open.spotify.com/track/6O61AMOWnbeFZZ2ZozbpMe",
+    "youtubeStart": 0,
+    "youtubeStartFrom": "The excerpt opens the track, or starts within its first few seconds.",
+    "spotifyStart": 0,
+    "spotifyStartFrom": "The excerpt opens the track, or starts within its first few seconds."
+   },
+   {
+    "performers": "Hilary Hahn, Saint Paul Chamber Orchestra / Wolff",
+    "url": "https://www.youtube.com/watch?v=W2aRB-_W_0o",
+    "year": 2000,
+    "youtubeStart": 0,
+    "youtubeStartFrom": "The excerpt opens the track, or starts within its first few seconds."
+   }
+  ],
+  "frequency": "occasional",
+  "music": [
+   {
+    "kind": "part",
+    "label": "Oboe part (New York Philharmonic archive)",
+    "url": "https://archives.nyphil.org/index.php/artifact/114ed50a-d203-4d23-bd02-76862a2e60a3-0.1/fullview",
+    "source": "G. Schirmer",
+    "rights": "Under copyright. This site links to it and does not show it."
+   },
+   {
+    "kind": "score",
+    "label": "Full score (publisher’s preview)",
+    "url": "https://www.wisemusicclassical.com/work/26024/",
+    "source": "G. Schirmer, Wise Music Classical",
+    "rights": "Under copyright. This site links to it and does not show it."
+   }
+  ],
+  "sources": [
+   {
+    "title": "St. Louis Symphony, oboe finals, 2023-24",
+    "url": "https://slso.org/wp-content/uploads/2023/10/02-oboe-finals-23-24.pdf"
+   },
+   {
+    "title": "Past American audition repertoire, collected by Oboe Insight",
+    "url": "https://www.oboeinsight.com/past-audition-repertoire-for-american-orchestras/"
+   }
+  ],
+  "pitfalls": [],
+  "unverified": [],
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "britten-sea-interludes-storm",
+  "composer": "Benjamin Britten",
+  "work": "Four Sea Interludes from Peter Grimes",
+  "year": 1945,
+  "instrument": "oboe",
+  "movement": "IV. Storm",
+  "part": "Oboe 1",
+  "location": "rehearsal 7 to 8 (rehearsal 58 to 59 in the opera)",
+  "tempo": "Presto con fuoco",
+  "skills": [
+   "articulation",
+   "finger technique",
+   "rhythm"
+  ],
+  "context": "The last of the four interludes is the storm that breaks over the village in the first act of the opera. Some lists number the passage from the concert version and others from the opera.",
+  "focus": [
+   "Check which score your list uses, because the rehearsal numbers differ",
+   "Set a tempo you can hold to the end of the passage",
+   "Practise it in small groups, landing on each main beat"
+  ],
+  "recordings": [
+   {
+    "performers": "London Symphony Orchestra / Previn",
+    "url": "https://www.youtube.com/watch?v=fITApcFkj6Q",
+    "year": 1976,
+    "spotifyUrl": "https://open.spotify.com/track/4Rr11upaWPAMlpdI1S0XZ0"
+   }
+  ],
+  "frequency": "common",
+  "music": [
+   {
+    "kind": "score",
+    "label": "Score and parts (New York Philharmonic archive)",
+    "url": "https://archives.nyphil.org/index.php/artifact/7f0799a6-138d-46c4-9edd-7bf3e50cb342-0.1/fullview",
+    "source": "Boosey & Hawkes",
+    "rights": "Under copyright. This site links to it and does not show it."
+   },
+   {
+    "kind": "score",
+    "label": "Full score at the publisher (free sign-in)",
+    "url": "https://www.boosey.com/cr/perusals/score?id=1193",
+    "source": "Boosey & Hawkes",
+    "rights": "Under copyright. This site links to it and does not show it."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Louisville Orchestra, second oboe, 2023",
+    "url": "https://louisvilleorchestra.org/wp-content/uploads/2023/08/FINAL-LO-Second-Oboe-Audition-Repertoire-2023.pdf"
+   },
+   {
+    "title": "Minnesota Orchestra, associate principal oboe, 2023",
+    "url": "https://res.cloudinary.com/minnesota-orchestral/image/upload/v1675091728/Uploads/PDF/assoc-oboe-repertoire-2023.pdf"
+   }
+  ],
+  "unverified": [
+   "that rehearsal 7 to 8 in the interludes and 58 to 59 in the opera are the same passage",
+   "where the passage starts in the recording"
+  ],
+  "pitfalls": [],
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "dvorak-7-poco-adagio",
+  "composer": "Antonín Dvořák",
+  "work": "Symphony No. 7 in D minor, Op. 70",
+  "year": 1885,
+  "instrument": "oboe",
+  "movement": "II. Poco adagio",
+  "part": "Oboe 2",
+  "location": "mm. 1-8",
+  "tempo": "Poco adagio",
+  "key": "F major",
+  "meter": "4/4",
+  "skills": [
+   "low register",
+   "soft dynamics",
+   "legato line"
+  ],
+  "context": "The slow movement opens with a quiet chorale in the winds, and the second oboe holds an inner line low in its range. It drops to C below the staff three times in eight bars.",
+  "focus": [
+   "Start the low C at p without a bump, and test the reed for it first",
+   "Blend into the wind sound around you, with no edge",
+   "Make the swell in mm. 5-6 small, then come right back down"
+  ],
+  "recordings": [
+   {
+    "performers": "Berlin Philharmonic / Kubelík",
+    "url": "https://www.youtube.com/watch?v=dngFMQLm_Jg",
+    "year": 1971,
+    "spotifyUrl": "https://open.spotify.com/track/6SibgUI4NCVJrqX9K5wMRn",
+    "youtubeStart": 0,
+    "youtubeStartFrom": "The excerpt opens the track, or starts within its first few seconds.",
+    "spotifyStart": 0,
+    "spotifyStartFrom": "The excerpt opens the track, or starts within its first few seconds."
+   },
+   {
+    "performers": "Cleveland Orchestra / Szell",
+    "url": "https://www.youtube.com/watch?v=ZEIhKLBBXKI",
+    "year": 1960,
+    "spotifyUrl": "https://open.spotify.com/track/41fmBGTQlNByvDKOKuZoJ8",
+    "youtubeStart": 612,
+    "youtubeStartFrom": "The video’s description gives 10:12 for the second movement.",
+    "spotifyStart": 0,
+    "spotifyStartFrom": "The excerpt opens the track, or starts within its first few seconds.",
+    "youtubeStartStatus": "published"
+   },
+   {
+    "performers": "Royal Concertgebouw Orchestra / C. Davis",
+    "spotifyUrl": "https://open.spotify.com/track/01nDgvFw2cNjy6MFUqSJQ3",
+    "spotifyStart": 0,
+    "spotifyStartFrom": "The excerpt opens the track, or starts within its first few seconds."
+   }
+  ],
+  "frequency": "common",
+  "music": [
+   {
+    "kind": "part",
+    "label": "Oboe 2 part (mm. 1-9, with the solo in mm. 1-8)",
+    "image": "sheet/dvorak-7-poco-adagio-oboe-2-part-1.png",
+    "imageAlt": "Oboe 2 part: Antonín Dvořák, Symphony No. 7 in D minor, Op. 70, II. Poco adagio, mm. 1-9, with the solo in mm. 1-8",
+    "imageCleared": true,
+    "source": "N. Simrock, Berlin, 1885 (Kalmus reprint)",
+    "rights": "Public domain in the United States. Published 1885; Dvořák died in 1904.",
+    "url": "https://archive.org/details/imslp-no7-op70-dvok-antonn",
+    "imslp": "41139",
+    "imageWidth": 1900,
+    "imageHeight": 204
+   },
+   {
+    "kind": "part",
+    "label": "Oboe 1 and 2 part",
+    "url": "https://imslp.org/wiki/Symphony_No.7,_Op.70_(Dvo%C5%99%C3%A1k,_Anton%C3%ADn)",
+    "imslp": "41139",
+    "source": "N. Simrock, Berlin, 1885, reprinted by Kalmus",
+    "rights": "Public domain (IMSLP listing)"
+   },
+   {
+    "kind": "score",
+    "label": "Full score",
+    "url": "https://imslp.org/wiki/Symphony_No.7,_Op.70_(Dvo%C5%99%C3%A1k,_Anton%C3%ADn)",
+    "imslp": "1014715",
+    "source": "N. Simrock, Berlin, 1885, reprinted by Dover",
+    "rights": "Public domain (IMSLP listing)"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Atlanta Symphony, second oboe, 2024",
+    "url": "https://aso.org/assets/doc/ASO-Second-Oboe-Audition-Repertoire-July2024-v2-f89d5156b9.pdf"
+   },
+   {
+    "title": "Louisville Orchestra, second oboe, 2023",
+    "url": "https://louisvilleorchestra.org/wp-content/uploads/2023/08/FINAL-LO-Second-Oboe-Audition-Repertoire-2023.pdf"
+   },
+   {
+    "title": "North Carolina Symphony, second oboe, 2024",
+    "url": "https://ncsymphony.org/wp-content/uploads/NCS-2nd-Oboe-rep-list.pdf"
+   },
+   {
+    "title": "Milwaukee Symphony, substitute auditions, 2026-27",
+    "url": "https://www.mso.org/app/uploads/2026/08/26.27_Sub-Auditions_Rep.pdf"
+   },
+   {
+    "title": "Dallas Symphony, fellowship list, oboe, 2023",
+    "url": "https://www.dallassymphony.org/wp-content/uploads/2023/05/Combined-LIVE-FELLOWSHIP-MASTER-LIST-Oboe.pdf"
+   },
+   {
+    "title": "Charleston Symphony, second oboe / English horn, 2024",
+    "url": "https://content.charlestonsymphony.org/wp-content/uploads/2024/03/Oboe2_EH-FullList-02_13_2024.pdf"
+   },
+   {
+    "title": "Past American audition repertoire, collected by Oboe Insight",
+    "url": "https://www.oboeinsight.com/past-audition-repertoire-for-american-orchestras/"
+   },
+   {
+    "title": "orchestraexcerpts.com oboe list",
+    "url": "http://orchestraexcerpts.com/oboe/"
+   }
+  ],
+  "pitfalls": [],
+  "unverified": [],
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "stravinsky-rite-of-spring-introduction",
+  "composer": "Igor Stravinsky",
+  "work": "The Rite of Spring",
+  "year": 1913,
+  "instrument": "english horn",
+  "movement": "Part I, Introduction",
+  "part": "English horn",
+  "location": "rehearsal 2 to 4 and 6 to 7",
+  "tempo": "Lento, tempo rubato",
+  "skills": [
+   "rhythm",
+   "colour",
+   "breath control"
+  ],
+  "context": "After the famous high bassoon opening, the English horn is among the first winds to join in, and the page slowly fills with overlapping solo lines. Some lists go on to rehearsal 8 or add a passage from Part II.",
+  "focus": [
+   "Know the bassoon line, because yours answers it",
+   "Work out the exact rhythm first, then make it sound improvised",
+   "Check your list for the rehearsal numbers, since they vary"
+  ],
+  "recordings": [
+   {
+    "performers": "Cleveland Orchestra / Boulez",
+    "url": "https://www.youtube.com/watch?v=Rwg5NHwaFDk",
+    "year": 1969,
+    "spotifyUrl": "https://open.spotify.com/track/3oCvl0Dy4QcQRpmTvJObom",
+    "youtubeStart": 0,
+    "youtubeStartFrom": "The excerpt opens the track, or starts within its first few seconds.",
+    "spotifyStart": 0,
+    "spotifyStartFrom": "The excerpt opens the track, or starts within its first few seconds."
+   }
+  ],
+  "frequency": "common",
+  "music": [
+   {
+    "kind": "part",
+    "label": "English horn part",
+    "url": "https://imslp.org/wiki/The_Rite_of_Spring,_K015_(Stravinsky,_Igor)",
+    "imslp": "966627",
+    "source": "IMSLP listing",
+    "rights": "Public domain in the United States; still under copyright in the EU and other countries that count 70 years from the composer’s death in 1971."
+   },
+   {
+    "kind": "score",
+    "label": "Full score, 1921",
+    "url": "https://archive.org/details/lesacreduprintem00stra_0",
+    "source": "Édition Russe de Musique, 1921",
+    "rights": "Public domain in the United States; still under copyright in the EU and other countries that count 70 years from the composer’s death in 1971."
+   },
+   {
+    "kind": "score",
+    "label": "Full score",
+    "url": "https://imslp.org/wiki/The_Rite_of_Spring,_K015_(Stravinsky,_Igor)",
+    "imslp": "858822",
+    "source": "IMSLP listing",
+    "rights": "Public domain in the United States; still under copyright in the EU and other countries that count 70 years from the composer’s death in 1971."
+   }
+  ],
+  "sources": [
+   {
+    "title": "Charleston Symphony, second oboe / English horn, 2024",
+    "url": "https://content.charlestonsymphony.org/wp-content/uploads/2024/03/Oboe2_EH-FullList-02_13_2024.pdf"
+   },
+   {
+    "title": "Fort Worth Symphony, second oboe / English horn, 2021",
+    "url": "https://fwsymphony.org/media/3233/replist-sec-ob-eh-sept-2021-updated.pdf"
+   },
+   {
+    "title": "Oslo Philharmonic, English horn, 2022",
+    "url": "https://ofo.no/uploads/documents/Principal-English-horn-with-oboe-duty-orchestra-excerpts.pdf"
+   },
+   {
+    "title": "Singapore Symphony, associate principal oboe, 2026",
+    "url": "https://web-assets.sso.org.sg/documents/Auditions/2026-Associate-Principal-Oboe-Audition-Repertoire-List-Live-Round.pdf"
+   },
+   {
+    "title": "Past American audition repertoire, collected by Oboe Insight",
+    "url": "https://www.oboeinsight.com/past-audition-repertoire-for-american-orchestras/"
+   }
+  ],
+  "pitfalls": [],
+  "unverified": [],
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "mahler-3-tempo-di-menuetto",
+  "composer": "Gustav Mahler",
+  "work": "Symphony No. 3",
+  "year": 1896,
+  "instrument": "oboe",
+  "movement": "II. Tempo di Menuetto",
+  "part": "Oboe 1",
+  "location": "opening to m. 9",
+  "tempo": "Tempo di Menuetto. Sehr mässig",
+  "key": "A major",
+  "meter": "3/4",
+  "skills": [
+   "phrasing",
+   "soft dynamics",
+   "colour"
+  ],
+  "context": "The first oboe begins the movement alone with the minuet tune, over plucked strings. Mahler asks for a very moderate tempo and adds a warning not to hurry. Some lists go on to rehearsal 1 or 2.",
+  "focus": [
+   "Keep the opening pp but still warm and singing",
+   "Make the dotted figures and the triplets clearly different",
+   "Save the only real give for the poco rit. in m. 8, then return to tempo"
+  ],
+  "recordings": [
+   {
+    "performers": "Berlin Philharmonic / Abbado",
+    "url": "https://www.youtube.com/watch?v=9bgzsozHFpM",
+    "year": 1999,
+    "note": "Live",
+    "spotifyUrl": "https://open.spotify.com/track/6Ujp7Y5cTdzhLgUlWP7TRm",
+    "youtubeStart": 0,
+    "youtubeStartFrom": "The excerpt opens the track, or starts within its first few seconds.",
+    "spotifyStart": 0,
+    "spotifyStartFrom": "The excerpt opens the track, or starts within its first few seconds."
+   }
+  ],
+  "frequency": "common",
+  "music": [
+   {
+    "kind": "score",
+    "label": "Full score (mm. 1-25, with the solo in mm. 1-9)",
+    "image": "sheet/mahler-3-tempo-di-menuetto-score-1.png",
+    "imageAlt": "Full score: Gustav Mahler, Symphony No. 3, II. Tempo di Menuetto, mm. 1-25, with the solo in mm. 1-9",
+    "imageCleared": true,
+    "source": "Josef Weinberger, Vienna, 1898 (Universal Edition reprint)",
+    "rights": "Public domain in the United States. Published 1898; Mahler died in 1911.",
+    "url": "https://archive.org/details/imslp-no3-mahler-gustav",
+    "imslp": "514286",
+    "imageWidth": 1900,
+    "imageHeight": 2391
+   },
+   {
+    "kind": "part",
+    "label": "Oboe 1 part",
+    "url": "https://imslp.org/wiki/Symphony_No.3,_GMW_31_(Mahler,_Gustav)",
+    "imslp": "960747",
+    "source": "IMSLP listing",
+    "rights": "Public domain (IMSLP listing)"
+   },
+   {
+    "kind": "score",
+    "label": "Full score of the symphony",
+    "url": "https://imslp.org/wiki/Symphony_No.3,_GMW_31_(Mahler,_Gustav)",
+    "imslp": "514286",
+    "source": "Universal Edition reprint of the 1898 score",
+    "rights": "Public domain (IMSLP listing)"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Atlanta Symphony, second oboe, 2024",
+    "url": "https://aso.org/assets/doc/ASO-Second-Oboe-Audition-Repertoire-July2024-v2-f89d5156b9.pdf"
+   },
+   {
+    "title": "Louisville Orchestra, second oboe, 2023",
+    "url": "https://louisvilleorchestra.org/wp-content/uploads/2023/08/FINAL-LO-Second-Oboe-Audition-Repertoire-2023.pdf"
+   },
+   {
+    "title": "North Carolina Symphony, second oboe, 2024",
+    "url": "https://ncsymphony.org/wp-content/uploads/NCS-2nd-Oboe-rep-list.pdf"
+   },
+   {
+    "title": "Minnesota Orchestra, associate principal oboe, 2023",
+    "url": "https://res.cloudinary.com/minnesota-orchestral/image/upload/v1675091728/Uploads/PDF/assoc-oboe-repertoire-2023.pdf"
+   },
+   {
+    "title": "Dallas Symphony, fellowship list, oboe, 2023",
+    "url": "https://www.dallassymphony.org/wp-content/uploads/2023/05/Combined-LIVE-FELLOWSHIP-MASTER-LIST-Oboe.pdf"
+   },
+   {
+    "title": "San Francisco Symphony, principal oboe",
+    "url": "https://www.sfsymphony.org/SanFranciscoSymphony/media/Library/PDFs/PRINCIPAL-OBOE-Complete-Repertoire-List.pdf"
+   },
+   {
+    "title": "Past American audition repertoire, collected by Oboe Insight",
+    "url": "https://www.oboeinsight.com/past-audition-repertoire-for-american-orchestras/"
+   },
+   {
+    "title": "orchestraexcerpts.com oboe list",
+    "url": "http://orchestraexcerpts.com/oboe/"
+   }
+  ],
+  "pitfalls": [],
+  "unverified": [],
+  "checked": "2026-12-29"
  }
 ]
