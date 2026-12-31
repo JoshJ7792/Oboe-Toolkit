@@ -129,7 +129,7 @@ export default function Stand({ stand }: { stand: OnStand }) {
             {listening && (
               <ul className="stand-listen">
                 {tracks.map((track, i) => (
-                  <li key={i}><div>{several && <span>{track.detail}: </span>}{track.recording.performers}{track.recording.year && <span>, {track.recording.year}</span>}</div><PlayButton track={track} /></li>
+                  <li key={i}><div>{several && track.detail && <span>{track.detail.split(", ")[0]}: </span>}{track.recording.performers}{track.recording.year && <span>, {track.recording.year}</span>}{track.recording.passage && <span>, {track.recording.passage}</span>}</div><PlayButton track={track} /></li>
                 ))}
               </ul>
             )}

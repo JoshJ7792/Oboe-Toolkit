@@ -1810,6 +1810,14 @@
   ],
   "recordings": [
    {
+    "performers": "Berlin Philharmonic",
+    "url": "https://www.youtube.com/watch?v=5axRYtN-PPI",
+    "unconfirmed": true,
+    "youtubeStart": 54,
+    "youtubeStartStatus": "estimated",
+    "youtubeStartFrom": "Estimated: about 18% of the way through, as in the other recording of this movement, set several seconds early."
+   },
+   {
     "performers": "Cleveland Orchestra / Dohnányi",
     "url": "https://www.youtube.com/watch?v=mBNyyR8WU4c",
     "year": 1987,
@@ -1819,7 +1827,8 @@
     "youtubeStartStatus": "estimated",
     "spotifyStart": 48,
     "spotifyStartFrom": "Estimated by timing the same bar in score videos of other recordings on YouTube (uOtpSOSVTi0): about 18% of the way through, set several seconds early.",
-    "spotifyStartStatus": "estimated"
+    "spotifyStartStatus": "estimated",
+    "linkOnly": true
    }
   ],
   "frequency": "common",
@@ -2318,7 +2327,8 @@
     "spotifyStart": 0,
     "youtubeStart": 0,
     "youtubeStartFrom": "The excerpt opens the track, or starts within its first few seconds.",
-    "spotifyStartFrom": "The excerpt opens the track, or starts within its first few seconds."
+    "spotifyStartFrom": "The excerpt opens the track, or starts within its first few seconds.",
+    "linkOnly": true
    },
    {
     "performers": "Suisse Romande Orchestra / Ansermet",
@@ -3326,7 +3336,8 @@
     "note": "Concert video, so you can watch the players hand over",
     "youtubeStart": 528,
     "youtubeStartFrom": "The video's chapter list starts this movement at 8:31; the solo is estimated about 20 s later from orchestraexcerpts.com.",
-    "youtubeStartStatus": "estimated"
+    "youtubeStartStatus": "estimated",
+    "linkOnly": true
    }
   ],
   "frequency": "common",
@@ -4135,7 +4146,10 @@
     "year": 1987,
     "spotifyUrl": "https://open.spotify.com/track/4jp6jtjYq13IGRtSuvehzy",
     "spotifyStart": 0,
-    "spotifyStartFrom": "The excerpt opens the track, or starts within its first few seconds."
+    "spotifyStartFrom": "The excerpt opens the track, or starts within its first few seconds.",
+    "url": "https://www.youtube.com/watch?v=79KnfeLQir4",
+    "youtubeStart": 0,
+    "youtubeStartFrom": "The excerpt opens the track, or starts within its first few seconds."
    }
   ],
   "music": [
@@ -6260,7 +6274,10 @@
     "performers": "Collegium Vocale Gent / Herreweghe",
     "spotifyUrl": "https://open.spotify.com/track/3sUzYIAjccuVvijHURtKEW",
     "spotifyStart": 0,
-    "spotifyStartFrom": "The excerpt opens the track, or starts within its first few seconds."
+    "spotifyStartFrom": "The excerpt opens the track, or starts within its first few seconds.",
+    "url": "https://www.youtube.com/watch?v=yn0Di3EHvu4",
+    "youtubeStart": 0,
+    "youtubeStartFrom": "The excerpt opens the track, or starts within its first few seconds."
    }
   ],
   "frequency": "common",

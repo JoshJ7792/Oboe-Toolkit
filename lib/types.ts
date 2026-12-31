@@ -27,6 +27,8 @@ export type Recording = {
   spotifyStartStatus?: StartStatus;
   spotifyStartFrom?: string;
   spotifyUnconfirmed?: boolean;
+  /** True when YouTube's player refuses the video outside YouTube, so it can only be a link. */
+  linkOnly?: boolean;
   /** True when the piece or players could not be checked. */
   unconfirmed?: boolean;
 };
