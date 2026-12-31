@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import Link from "next/link";
 import { Figtree, Newsreader } from "next/font/google";
 import { Accounts } from "@/components/accounts";
@@ -24,6 +24,9 @@ export const metadata: Metadata = {
   appleWebApp: { title: SITE_NAME, capable: false },
   description: "Orchestral excerpts, solo repertoire, audition lists and deadlines for oboists.",
 };
+
+/** The header's color, which is dark in light and dark mode alike. Browsers tint their own bars with it. */
+export const viewport: Viewport = { themeColor: "#17100f" };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
