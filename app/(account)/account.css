@@ -3,3 +3,4 @@
 .age input{width:100%;min-height:48px;padding:8px 14px;border:1px solid color-mix(in srgb,var(--ink) 45%,transparent);border-radius:2px;background:var(--bg)}
 .age .play{justify-self:start}.age .soft{font-size:15px}
 #year-error:empty{display:none}
+.age .ask-newsletter{display:flex;align-items:start;gap:12px;font-weight:400}.age .ask-newsletter input{flex:none;width:22px;min-height:22px;height:22px;margin:1px 0 0;padding:0;accent-color:var(--ink)}

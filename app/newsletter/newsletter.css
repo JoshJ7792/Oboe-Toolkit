@@ -1,0 +1,4 @@
+.newsletter{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));align-items:start;gap:40px clamp(32px,5vw,72px)}
+.newsletter h2{margin-bottom:8px}.newsletter .soft{margin-top:16px;font-size:15px}
+.newsletter-choice{background:var(--tint);padding:clamp(22px,3vw,36px);overflow-wrap:anywhere}
+.newsletter-choice [aria-live]{min-height:150px}.newsletter-choice :is(button,.play){margin-top:18px}.newsletter-choice a.play{display:inline-flex;align-items:center;min-height:48px;text-decoration:none}

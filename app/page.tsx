@@ -3,6 +3,7 @@ import { HomeSearch } from "@/components/home-search";
 import { OboePhoto } from "@/components/oboe-photo";
 import { Page } from "@/components/page";
 import { UpcomingDeadlines } from "@/components/upcoming-deadlines";
+import { accountsOpen } from "@/lib/accounts";
 import { auditions, excerptSummaries, pieces } from "@/lib/data";
 import { festivalPeople } from "@/lib/festivals";
 import { AllExcerpts } from "./excerpts/all-excerpts";
@@ -15,6 +16,7 @@ const MORE = [
   { href: "/scores", title: "Scores and parts", about: "Complete music for excerpts and solos" },
   { href: "/auditions/mock", title: "Mock audition", about: "A real list, one excerpt at a time" },
   { href: "/repair", title: "The Oboe", about: "Every fingering and adjustment screw in 3D" },
+  ...(accountsOpen ? [{ href: "/newsletter", title: "Newsletter", about: "New auditions and deadlines, by email" }] : []),
 ];
 
 export default function Home() {

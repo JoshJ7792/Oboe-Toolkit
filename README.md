@@ -107,6 +107,20 @@ To try paying with test cards, Clerk needs an account that owns the test app:
 
 Real payments also need a Stripe account in the owner's legal name, a refund rule in the terms, and the steps under Accounts.
 
+## Newsletter
+
+`/newsletter` has one button to get the newsletter and to stop it, and the sign-up page has a box for it that starts empty. Both need accounts, so the page is hidden until those are open. **Nothing sends it yet.** The site only records who asked.
+
+- The choice is kept with each account at Clerk, as `newsletter` in the person's unsafe metadata: the time they asked, or nothing. `lib/newsletter.ts` reads and writes it. "Unsafe" means people can change their own from the browser.
+- To make the mailing list, go through the app's users with Clerk's backend API and keep those for whom `wantsNewsletter(user.unsafeMetadata)` is true and whose main address is verified. Make it afresh for each issue, so nobody who left gets one.
+
+Before the first issue:
+
+1. Verify a domain you own with the company that sends it, such as Resend, and name that company on the privacy page.
+2. Put a link in every issue that stops it in one step without signing in, and have it clear `newsletter` at Clerk too. The privacy page promises this, and [US law](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business) requires a working way out.
+3. Put a postal address in every issue, which the same law requires. A PO box counts.
+4. Turn off tracking of opens and clicks, or describe it on the privacy page.
+
 ## Privacy page and terms
 
 `/privacy` and `/terms` are drafts, so only `npm run dev` or a build made with `SHOW_DRAFTS=1` shows them. YouTube and Spotify both require them of a site that uses their players, so finish them before the site goes public:

@@ -29,7 +29,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           <main id="main" tabIndex={-1}>{children}</main>
           <footer className="band">
             <p><b>Oboe toolkit</b></p>
-            {accountsOpen && <p><Link href="/membership">Membership</Link></p>}
+            {accountsOpen && <p><Link href="/membership">Membership</Link> and <Link href="/newsletter">newsletter</Link></p>}
             {showPolicies && <p><Link href="/privacy">Privacy</Link> and <Link href="/terms">terms</Link></p>}
             <p>
               Sheet music links go to the sites that host it. Check that a score is in the public domain where you live

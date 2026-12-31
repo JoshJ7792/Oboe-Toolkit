@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { ExternalLink } from "@/components/external-link";
 import { MIN_AGE } from "@/lib/age";
 import { Contact, LegalPage, legalMetadata, Owner, Part } from "../parts";
@@ -11,6 +12,7 @@ export default function PrivacyPage() {
         <ul className="points">
           <li>You can use everything except the lesson form without an account and without telling us who you are.</li>
           <li>If you make an account, a company called Clerk keeps your sign-in details for us.</li>
+          <li>We email you a newsletter only if you ask for it, and you can stop it at any time.</li>
           <li>What you write in the lesson form is emailed to the teacher you chose.</li>
           <li>We have no ads and no visitor statistics, and we don’t sell personal details.</li>
           <li>YouTube and Spotify load only when you play something, and then they follow their own policies.</li>
@@ -29,7 +31,7 @@ export default function PrivacyPage() {
           <li><b>When you sign in:</b> the time, your IP address, the rough location it suggests, and your browser and device.</li>
         </ul>
         <p>
-          We can see these details and use them only to run your account and keep it safe. You can change them, or delete the
+          We can see these details and use them only to run your account, keep it safe and, if you ask for it, send you the newsletter. You can change them, or delete the
           account, from the account button at the top of any page: choose “Manage account”, then “Security” to delete it.
         </p>
         <p>
@@ -45,6 +47,19 @@ export default function PrivacyPage() {
           So that the site knows whether you are signed in, every page loads Clerk’s code. Clerk therefore sees the IP address and
           browser of all visitors, whether or not they have an account.
         </p>
+      </Part>
+
+      <Part title="If you ask for the newsletter">
+        <p>
+          You need an account to get it, and it is off unless you turn it on, either while making your account or on
+          the <Link href="/newsletter">newsletter page</Link>. Clerk then stores the time you asked with your account. We send it to
+          your account’s main email address and use that choice for nothing else.
+        </p>
+        <p>
+          To stop it, press “Stop the newsletter” on the same page. That erases the record that you asked, and so does deleting your
+          account. Every issue will also have a link that stops it without signing in.
+        </p>
+        <p>We haven’t sent an issue yet. Before we do, this page will name the company that delivers it.</p>
       </Part>
 
       <Part title="When you ask for a lesson">
