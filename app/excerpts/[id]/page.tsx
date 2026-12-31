@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { Exercises, TeacherAdvice } from "@/components/advice";
 import { ExternalLink } from "@/components/external-link";
 import { Facts } from "@/components/facts";
 import { Page } from "@/components/page";
@@ -141,17 +142,16 @@ export default async function ExcerptPage({ params }: PageProps<"/excerpts/[id]"
                 <ul className="points">{e.focus.map((f) => <li key={f}>{f}</li>)}</ul>
               </div>
             )}
+            {!!e.strategies?.length && (
+              <div className="block">
+                <h2>How to practice it</h2>
+                <Exercises exercises={e.strategies} />
+              </div>
+            )}
             {!!e.pitfalls?.length && (
               <div className="block">
-                <h2>Common pitfalls</h2>
-                <ul className="points">
-                  {e.pitfalls.map((p, i) => (
-                    <li key={i}>
-                      {p.point} <span className="soft">{[p.who, p.sourceTitle].filter(Boolean).join(", ")}</span>{" "}
-                      <ExternalLink href={p.url}>{p.time ? `Watch at ${p.time}` : "Source"}</ExternalLink>
-                    </li>
-                  ))}
-                </ul>
+                <h2>Advice from teachers</h2>
+                <TeacherAdvice advice={e.pitfalls} />
               </div>
             )}
           </div>
