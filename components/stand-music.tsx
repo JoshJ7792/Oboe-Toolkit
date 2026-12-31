@@ -2,8 +2,8 @@
 
 import Image from "next/image";
 import { createContext, useContext, type ReactNode } from "react";
-import { playerFor } from "@/lib/listen";
-import { play } from "@/lib/now-playing";
+import { firstPlace } from "@/lib/follow";
+import { play, type Track } from "@/lib/now-playing";
 import { openStand, type Music } from "@/lib/music-stand";
 import { FollowBar, FollowTimings } from "./follow-bar";
 import { Highlight } from "./highlight";
@@ -31,17 +31,25 @@ export function StandButton({ book, label, children }: Place & { label?: string;
   return <button type="button" className="open-stand" aria-label={label} {...useOpen({ book })}>{children}</button>;
 }
 
-/** Opens the music and plays a recording with it, when there is one whose bars are timed. */
-export function FollowButton({ book }: { book: string }) {
+/** Opens the music and plays with it each recording of ours whose bars are timed. Any other timed recording follows too, from its own Play button. */
+export function FollowButtons({ book }: { book: string }) {
   const music = useContext(Here)!;
-  const track = music.tracks?.find(({ recording }) => music.timings?.[playerFor(recording)?.id ?? ""]);
-  const open = useOpen({ book });
-  if (!track || !music.books.find((b) => b.id === book)?.pages?.some((p) => p.lines)) return null;
+  const pages = music.books.find((b) => b.id === book)?.pages;
+  const tracks = music.tracks?.flatMap((track) => {
+    const timing = track.recording.audio && music.timings?.[track.recording.audio];
+    const page = timing ? pages?.findIndex((p) => firstPlace(timing, p.lines)) ?? -1 : -1;
+    return page < 0 ? [] : [{ track, page }];
+  }) ?? [];
+  return tracks.map(({ track, page }) => <FollowButton key={track.recording.audio} track={track} book={book} page={page} name={tracks.length > 1 ? track.recording.passage : undefined} />);
+}
+
+function FollowButton({ track, name, ...place }: Place & { track: Track; name?: string }) {
+  const open = useOpen(place);
   const follow = () => {
     play(track);
     open.onClick();
   };
-  return <button type="button" className="open-stand" {...open} onClick={follow}>Play and follow</button>;
+  return <button type="button" className="open-stand" {...open} onClick={follow}>Play and follow{name && ` ${name}`}</button>;
 }
 
 /** One page of sheet music, which opens on the music stand. Images live in public/sheet/. */

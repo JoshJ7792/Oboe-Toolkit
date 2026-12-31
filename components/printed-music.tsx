@@ -3,7 +3,7 @@ import type { Music } from "@/lib/types";
 import { ExternalLink } from "./external-link";
 import { HighlightButton } from "./highlight";
 import { Rights } from "./rights";
-import { FollowButton, SheetImage, StandButton } from "./stand-music";
+import { FollowButtons, SheetImage, StandButton } from "./stand-music";
 
 const AT_FIRST = 2;
 
@@ -26,7 +26,7 @@ export function PrintedMusic({ book, pages, preload }: { book: Book; pages: Musi
         <div className="with-stand">
           <h3>{title}</h3>
           <StandButton book={id} label={`Full screen: ${title}`}>Full screen</StandButton>
-          <FollowButton book={id} />
+          <FollowButtons book={id} />
           {book.player && <HighlightButton player={book.player} className="open-stand" />}
         </div>
         <p className="soft">

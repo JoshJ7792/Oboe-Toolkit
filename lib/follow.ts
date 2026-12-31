@@ -60,3 +60,12 @@ export function placeOf(lines: Line[] | undefined, bar: number) {
   const k = knots(line);
   return { line, x: between(k.bar, k.at, bar)! };
 }
+
+/** The place of the first bar of a recording that these lines hold. */
+export function firstPlace(timing: Timing, lines: Line[] | undefined) {
+  for (const { from, bars } of timing) for (const i of bars.keys()) {
+    const place = placeOf(lines, from + i);
+    if (place) return place;
+  }
+  return undefined;
+}
