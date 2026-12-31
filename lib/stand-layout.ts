@@ -33,19 +33,25 @@ function pack(ratios: number[], limit: number) {
   return pages;
 }
 
-/** The free areas beside, above and below something that must not be covered. */
+const SMALLEST = 60;
+
+/**
+ * The free areas beside, above and below something that must not be covered.
+ * When it leaves no room at all, as the player can on a phone, the whole area counts, and the visitor can move the player.
+ */
 export function around(area: Box, hole?: Box, gap = 12): Box[] {
   if (!hole) return [area];
   const right = area.x + area.width, bottom = area.y + area.height;
   const apart = hole.x >= right || hole.y >= bottom || hole.x + hole.width <= area.x || hole.y + hole.height <= area.y;
   if (apart) return [area];
   const afterX = hole.x + hole.width + gap, afterY = hole.y + hole.height + gap;
-  return [
+  const free = [
     { ...area, width: hole.x - gap - area.x },
     { ...area, x: afterX, width: right - afterX },
     { ...area, height: hole.y - gap - area.y },
     { ...area, y: afterY, height: bottom - afterY },
-  ].filter((a) => a.width > 0 && a.height > 0);
+  ].filter((a) => a.width >= SMALLEST && a.height >= SMALLEST);
+  return free.length ? free : [area];
 }
 
 /** `whole` pages, such as those of a PDF, never share a page. */

@@ -74,6 +74,7 @@ dl:not(:where([class^=cl-])){margin:0;display:grid;grid-template-columns:fit-con
 figure{margin:0 0 32px}figure img{display:block;width:100%;height:auto}
 .asked-by{margin-top:44px}.auditions-asking{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:0 clamp(24px,4vw,56px)}.auditions-asking li{border-top:1px solid var(--line)}.auditions-asking .row{grid-template-columns:minmax(0,1fr) auto;height:100%;padding:12px 0}.auditions-asking .side{text-align:end}
 .points li{padding:10px 0 10px 26px;position:relative;max-width:68ch}.points li::before{content:"";position:absolute;left:2px;top:19px;width:11px;height:7px;border-radius:50%;background:var(--brass);transform:rotate(-20deg)}
+.said-by{color:var(--soft);font-size:15px}.points span.said-by{white-space:nowrap}.points div.said-by{margin-top:4px}.teacher-advice+.teacher-advice{margin-top:28px}.teacher-advice .points{margin-top:6px}
 .empty{background:var(--tint);padding:18px 20px;border-radius:2px}
 .pager{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 32px;border-top:1px solid var(--line);padding-top:20px;margin-top:48px}
 details{border-top:1px solid var(--line)}details:last-of-type{border-bottom:1px solid var(--line)}
