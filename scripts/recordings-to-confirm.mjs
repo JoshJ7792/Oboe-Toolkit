@@ -14,7 +14,7 @@ export function recordingsToConfirm(excerpts, repertoire) {
     for (const r of piece.recordings || []) {
       const video = youtubeId(r.url), site = video ? 'youtube' : 'spotify', id = video || spotifyId(r.spotifyUrl) || spotifyId(r.url);
       const key = `${piece.id} ${site} ${id}`, guess = r[`${site}Start`], status = r[`${site}StartStatus`];
-      if (!id || seen.has(key) || status === 'confirmed' || (guess === 0 && !status)) continue;
+      if (r.linkOnly || !id || seen.has(key) || status === 'confirmed' || (guess === 0 && !status)) continue;
       seen.add(key);
       rows.push({
         key, piece: piece.id, site, id, title: `${piece.composer}, ${piece.work || piece.title}`, detail,
