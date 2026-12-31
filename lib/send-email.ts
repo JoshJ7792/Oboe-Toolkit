@@ -26,7 +26,7 @@ export async function emailTeacher(teacherId: string, email: Email) {
 /** Sends the same email to the test address instead. Resend's own sender needs no domain, but only reaches the account's owner. */
 export async function emailTest(email: Email) {
   if (!testing) throw new Error("Test requests aren't set up");
-  await send(process.env.LESSONS_FROM ?? "Oboe toolkit <onboarding@resend.dev>", testAddress!, { ...email, subject: `[Test] ${email.subject}` });
+  await send(process.env.LESSONS_FROM ?? "BeyondOboe <onboarding@resend.dev>", testAddress!, { ...email, subject: `[Test] ${email.subject}` });
 }
 
 async function send(from: string, to: string, { replyTo, subject, text }: Email) {

@@ -2,7 +2,7 @@ import { ExternalLink } from "@/components/external-link";
 import { MIN_AGE } from "@/lib/age";
 import { Contact, LegalPage, legalMetadata, Owner, Part } from "../parts";
 
-export const metadata = legalMetadata("Privacy", "What the Oboe toolkit collects, who sees it and how to have it deleted.");
+export const metadata = legalMetadata("Privacy", "What BeyondOboe collects, who sees it and how to have it deleted.");
 
 export default function PrivacyPage() {
   return (
@@ -13,9 +13,9 @@ export default function PrivacyPage() {
           <li>If you make an account, a company called Clerk keeps your sign-in details for us.</li>
           <li>What you write in the lesson form is emailed to the teacher you chose.</li>
           <li>We have no ads and no visitor statistics, and we don’t sell personal details.</li>
-          <li>YouTube and Spotify load only when you play something, and then they follow their own policies.</li>
+          <li>YouTube loads only when you play something, and then it follows its own policy.</li>
         </ul>
-        <p>The Oboe toolkit is run by <Owner />, called “we” here. Write to <Contact /> about anything on this page.</p>
+        <p>BeyondOboe is run by <Owner />, called “we” here. Write to <Contact /> about anything on this page.</p>
       </Part>
 
       <Part title="When you make an account">
@@ -97,16 +97,14 @@ export default function PrivacyPage() {
         </p>
       </Part>
 
-      <Part title="YouTube and Spotify">
+      <Part title="YouTube">
         <p>
-          Recordings play through YouTube API Services and Spotify’s embedded player. Neither loads until you press play. After
-          that, the company can see your IP address and what you play, and it can set cookies and use them to recognize you on
+          Recordings play through YouTube API Services. Nothing loads from YouTube until you press play. After that, YouTube can see your IP address and what you play, and it can set cookies and use them to recognize you on
           other sites. You can block or clear cookies in your browser’s settings, though a player may then stop working.
         </p>
         <p>
-          Their own policies apply: <ExternalLink href="https://policies.google.com/privacy">Google’s privacy policy</ExternalLink>, which
-          covers YouTube, and <ExternalLink href="https://www.spotify.com/legal/privacy-policy/">Spotify’s privacy policy</ExternalLink>. We
-          don’t receive your account details or listening history from either one.
+          <ExternalLink href="https://policies.google.com/privacy">Google’s privacy policy</ExternalLink> covers YouTube. We don’t receive your account details or
+          listening history from it. Some recordings also have a link to Spotify, which loads nothing here.
         </p>
       </Part>
 
@@ -125,7 +123,7 @@ export default function PrivacyPage() {
         </p>
         <p>
           We don’t follow you across other websites, so a “Do Not Track” or Global Privacy Control signal changes nothing here.
-          YouTube and Spotify may track you once you play something.
+          YouTube may track you once you play something.
         </p>
       </Part>
 

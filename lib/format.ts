@@ -35,6 +35,29 @@ export function matches(query: string, fields: unknown[]) {
     .every((word) => text.includes(word) || joined.includes(word.replace(/^([a-z]{1,3})\.(?=\d)/, "$1")));
 }
 
+/** How many letters to add, drop, change or swap to get from one word to the other. */
+function slips(a: string, b: string) {
+  const rows = [Array.from({ length: b.length + 1 }, (_, j) => j)];
+  for (let i = 1; i <= a.length; i++) {
+    rows.push([i]);
+    for (let j = 1; j <= b.length; j++) {
+      const same = a[i - 1] === b[j - 1];
+      let least = Math.min(rows[i - 1][j] + 1, rows[i][j - 1] + 1, rows[i - 1][j - 1] + (same ? 0 : 1));
+      if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) least = Math.min(least, rows[i - 2][j - 2] + 1);
+      rows[i].push(least);
+    }
+  }
+  return rows[a.length][b.length];
+}
+
+/** The name someone probably meant by a misspelled one, if any is close: "Mozrt" is Mozart, "Tchaikovski" is Tchaikovsky. */
+export function closest(query: string, names: string[]) {
+  const word = plain(query).trim();
+  const allowed = word.length < 4 ? 0 : word.length < 7 ? 1 : 2;
+  const near = names.map((name) => ({ name, off: slips(word, plain(name)) })).sort((a, b) => a.off - b.off)[0];
+  return near && near.off <= allowed ? near.name : undefined;
+}
+
 // Dates are written the same way on the server and in the browser, so pages don't change as they load.
 export function longDate(day: string) {
   return new Date(`${day}T12:00:00Z`).toLocaleDateString("en-US", { dateStyle: "long", timeZone: "UTC" });

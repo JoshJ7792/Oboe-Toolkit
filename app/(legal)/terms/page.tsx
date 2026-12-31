@@ -3,14 +3,14 @@ import { ExternalLink } from "@/components/external-link";
 import { MIN_AGE } from "@/lib/age";
 import { Contact, LegalPage, legalMetadata, Needed, Owner, Part, State } from "../parts";
 
-export const metadata = legalMetadata("Terms", "The terms for using the Oboe toolkit and asking for lessons through it.");
+export const metadata = legalMetadata("Terms", "The terms for using BeyondOboe and asking for lessons through it.");
 
 export default function TermsPage() {
   return (
     <LegalPage title="Terms">
       <Part title="Using this site">
         <p>
-          The Oboe toolkit is run by <Owner />, called “we” here. By using it you agree to these terms. The{" "}
+          BeyondOboe is run by <Owner />, called “we” here. By using it you agree to these terms. The{" "}
           <Link href="/privacy">privacy page</Link> says how personal details are handled.
         </p>
         <p>
@@ -59,9 +59,9 @@ export default function TermsPage() {
 
       <Part title="Recordings">
         <p>
-          Recordings are played by YouTube and Spotify, not hosted by us. By playing a YouTube video here you agree to be bound by{" "}
-          <ExternalLink href="https://www.youtube.com/t/terms">YouTube’s Terms of Service</ExternalLink>. Spotify’s player comes under{" "}
-          <ExternalLink href="https://www.spotify.com/legal/end-user-agreement/">Spotify’s Terms of Use</ExternalLink>.
+          Recordings are played by YouTube, not hosted by us. By playing a YouTube video here you agree to be bound by{" "}
+          <ExternalLink href="https://www.youtube.com/t/terms">YouTube’s Terms of Service</ExternalLink>.
+          Links to Spotify open Spotify’s own site or app.
         </p>
       </Part>
 

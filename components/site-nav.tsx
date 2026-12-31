@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { AccountButton } from "./account-button";
+import { Logo } from "./logo";
 
 type Page = { href: string; label: string };
 type Section = { label: string; pages: Page[] };
@@ -55,7 +56,7 @@ export function SiteNav({ lessons, accounts }: { lessons: boolean; accounts: boo
         >
           Skip to content
         </a>
-        <Link className="brand" href="/">Oboe toolkit</Link>
+        <Link className="brand" href="/"><Logo /></Link>
         <nav aria-label="Main">
           {sections.map((s) => (
             <Link key={s.label} href={s.pages[0].href} aria-current={s === section ? (pathname === s.pages[0].href ? "page" : "true") : undefined}>

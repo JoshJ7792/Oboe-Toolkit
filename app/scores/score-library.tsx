@@ -31,7 +31,7 @@ export function ScoreLibrary({ works }: { works: ScoreWork[] }) {
             .map((w) => (
               <article key={w.id} className="score-work">
                 <h3>{together(w.title)}</h3>
-                <StandMusic music={{ title: `${w.composer}, ${w.title}`, books: booksOfFiles(w.files) }}>
+                <StandMusic music={{ title: `${w.composer}, ${w.title}`, books: booksOfFiles(w.files), tracks: w.tracks }}>
                   <ScoreFiles files={w.files} of={`${w.composer}, ${w.title}`} />
                 </StandMusic>
                 <div className="links">{w.links.map((l) => <Link key={l.href} href={l.href}>{l.label}</Link>)}</div>

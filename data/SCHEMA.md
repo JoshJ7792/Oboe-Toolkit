@@ -12,18 +12,23 @@ Every URL should be one you opened. Links go to the page that hosts the file (fo
 - location: "mm. 3-32" or "Rehearsal A to B"
 - tempo: "Adagio, eighth = 72", key: "F major", meter: "2/4"
 - frequency: "core" | "common" | "occasional"
-- skills: short lowercase tags, reused across records: "legato line", "long phrases", "articulation", "low register", "high register", "intonation", "rhythm", "finger technique", "soft dynamics", "endurance", "colour"
+- skills: short lowercase tags, reused across records: "legato line", "long phrases", "articulation", "low register", "high register", "intonation", "rhythm", "finger technique", "soft dynamics", "endurance", "color"
 - context: 1-3 sentences: what is happening in the music and the orchestra around the solo
-- focus: array of short strings, what a panel listens for or how to practise it
+- focus: array of short strings, what a panel listens for or how to practice it
 - music: array of {kind*: "part" | "score" | "reduction", label*, url, image, imageAlt, source, rights}
     image = path of a PNG/JPEG/WebP under content/, e.g. "sheet/brahms-violin-concerto.png". Public domain scans only; say so in `rights`.
     imageCleared = true only once the edition is identified and its rights are confirmed. The public site leaves out every other image.
 - recordings: array of {performers* ("Berlin Philharmonic / Karajan"), oboist, year, url, start ("9:14"), note (why it is worth hearing),
-    spotifyUrl (open.spotify.com track), spotifyUnconfirmed (true if it may be another edition)}
+    spotifyUrl (open.spotify.com track or album, shown as a link only), spotifyUnconfirmed (true if it may be another edition),
+    linkOnly (true if YouTube's player refuses the video outside YouTube, so the site links to it)}
+    The site plays YouTube only. Every excerpt and piece needs a video that holds the whole movement or piece where there is one.
+    Check its length and that it plays on other sites in YouTube's own player before adding it.
     youtubeStart, spotifyStart: whole seconds where the solo starts, or the first passage if there are several. 0 is valid. Leave out if unknown.
     youtubeStartStatus, spotifyStartStatus: "confirmed" (someone heard it), "published" (a source states it) or "estimated" (the site says so)
     youtubeStartFrom, spotifyStartFrom: a short sentence on where the time came from, shown only in the confirming tool. `start` is the older form of youtubeStart.
-- pitfalls: array of {point*, who, sourceTitle, url, time}   <- masterclass findings; may be empty for now
+- strategies: array of {point*, who*, sourceTitle*, url*, time or page}   <- exercises from published sources, shown as "How to practice it"
+- pitfalls: same fields   <- teachers' advice, shown as "Advice from teachers", grouped by person, so keep each person's points together
+    time is a moment in a video ("9:07"), page is printed page numbers ("p. 33"). Every point needs a real, named source: never Claude's own ideas.
 - listCount: number of the 16 surveyed audition lists that ask for it
 - unverified: array of short notes on details not confirmed; checked: date
 - music items may also have fileUrl (direct PDF) and imslp (file number)

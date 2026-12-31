@@ -142,6 +142,7 @@ export function calendarFile(events: CalendarEvent[]) {
     const { checked, place } = e.audition;
     return [
       "BEGIN:VEVENT",
+      // Keep the old name here: with a new one, subscribed calendars would show every deadline twice.
       `UID:${e.uid}@oboe-toolkit`,
       `DTSTAMP:${compact(isDay(checked) ? checked : e.day)}T000000Z`,
       `DTSTART${kind}:${from}`,
@@ -157,7 +158,7 @@ export function calendarFile(events: CalendarEvent[]) {
     ];
   });
   return [
-    "BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Oboe toolkit//Deadlines//EN", "CALSCALE:GREGORIAN", "X-WR-CALNAME:Oboe deadlines",
+    "BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//BeyondOboe//Deadlines//EN", "CALSCALE:GREGORIAN", "X-WR-CALNAME:Oboe deadlines",
     ...lines,
     "END:VCALENDAR",
   ].map(foldLine).join("\r\n") + "\r\n";

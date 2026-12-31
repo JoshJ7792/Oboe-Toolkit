@@ -1,4 +1,4 @@
-# Oboe toolkit
+# BeyondOboe
 
 A reference site for oboists: orchestral excerpts, solo repertoire, audition lists, a deadline calendar and a 3D oboe with fingerings and adjustment screws. Built with [Next.js](https://nextjs.org) and TypeScript.
 
@@ -19,9 +19,10 @@ Then open http://localhost:3000. Before you push, run `npm run lint`, `npm run t
 - `components/` has the pieces that several pages share.
 - `lib/` loads the data (`data.ts`), handles dates and calendar files (`calendar.ts`) and keeps the practice list (`practice-list.ts`).
 - `app/festivals/` lists summer festivals and camps, the oboists who teach at them (`/festivals/teachers`) and a member's saved list (`/festivals/plan`). `lib/festival-plan.ts` sets the saved list out as one document, which people paste into Google Docs or download for Word. `data/festivals.json` holds teachers, dates and costs, and `data/festival-teachers.json` the teachers' names. Deadlines and repertoire stay in `audition-packets.json`, so they are kept in one place.
-- `components/player-dock.tsx` is the player in the corner. It keeps going between pages, and starts at the solo when the recording has a start time. Visitors can shrink it and drag it to another corner (`lib/player-place.ts`, `lib/use-drag-to-corner.ts`). YouTube requires it to stay visible, uncovered and at least 200 by 200 pixels, and Spotify's player can't be covered either, so the small version still shows them.
+- `lib/logo.ts` has the logo and the site's name. The header, footer, home screen icon and shared-link picture are drawn from it; `app/icon.svg` is the browser tab's icon.
+- `components/player-dock.tsx` is the player in the corner. It keeps going between pages, and starts at the solo when the recording has a start time. Visitors can shrink it and drag it to another corner (`lib/player-place.ts`, `lib/use-drag-to-corner.ts`). It plays YouTube only (`lib/youtube.ts`), which requires it to stay visible, uncovered and at least 200 by 200 pixels, so the small version still shows the video. Spotify gives short clips to anyone who isn't signed in to it, so Spotify recordings are links. `lib/playback.ts` tells the rest of the page what is playing and at what time.
 - `app/auditions/mock/` is the mock audition. `lib/mock-audition.ts` makes the long list, draws each round from it and decides where the panel stops the player. The address holds the list and the draw, so the same address gives the same audition. The sheet music comes from the cleared images in `excerpts.json`: an oboe part if there is one, then a full score, then a reduction. A new part image shows up here by itself. Start its label with "Oboe 1 part", "Oboe 2 part" or "English horn part", so each player gets their own page. `part` in `excerpts.json` decides which list an excerpt is in. When a list leaves English horn up to the player, the page asks first.
-- The random buttons on the excerpts and repertoire pages play anything whose `recordings` include a YouTube video or a Spotify track.
+- The random buttons on the excerpts and repertoire pages play anything whose `recordings` include a YouTube video.
 - `images/oboe.webp` is [Yamaha’s photo of its YOB-831](https://commons.wikimedia.org/wiki/File:Yamaha_Oboe_YOB-831.tif) with the background removed. Photo and cut-out are under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), so keep the credit on the home page.
 - `public/oboe/` is the 3D oboe on the page called The Oboe (`/repair`), a [model by WarderiiK](https://sketchfab.com/3d-models/oboe-howarth-conservatoire-s20c-instrument-bfa1bb7fd7ef4f7c9d3c843f481a38c8) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), so keep the credit on that page. `app/repair/spots.ts` says where each screw sits on it, `app/repair/keys.ts` where each key is, and `app/repair/fingerings.ts` which keys each note uses.
 - `components/stand.tsx` is the full-screen reader for sheet music, with pages that turn by swipe, tap, arrow keys or a page-turn pedal. `lib/stand-layout.ts` decides which scans share a page and whether two pages fit side by side, and keeps them clear of the player. It opens scans from `public/sheet/` and, through [PDF.js](https://mozilla.github.io/pdf.js/) (`lib/pdf.ts`), any PDF this site can reach. `scripts/copy-pdfjs.mjs` copies the files PDF.js needs to `public/pdfjs/`.
@@ -51,7 +52,7 @@ A file belongs here only when someone has opened it, its edition is known, and i
 The form emails the teacher through [Resend](https://resend.com), and the reply goes straight to the person who asked. The site doesn't store requests. Set these on the host, never in the repository, then redeploy:
 
 - `RESEND_API_KEY`
-- `LESSONS_FROM`, an address on a domain verified in Resend, such as `Oboe toolkit <lessons@example.com>`
+- `LESSONS_FROM`, an address on a domain verified in Resend, such as `BeyondOboe <lessons@example.com>`
 - `LESSONS_TO_` and the teacher's id in capitals with underscores, such as `LESSONS_TO_KYLE_CHO`: where that teacher's requests go
 
 Until all three are set, and the privacy page and terms are public, a published teacher's page says requests aren't open yet.
