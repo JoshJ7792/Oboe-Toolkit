@@ -24,7 +24,7 @@ const PAGES = [
   { href: "/repair", title: "The Oboe", about: "Fingerings for every note, and the adjustment screws", words: "fingering chart notes flat sharp keys 3d repair adjusting" },
   { href: "/auditions/mock", title: "Mock audition", about: "Draws a short list and stops you like a real panel", words: "practice round excerpts" },
   { href: "/scores", title: "Score library", about: "Complete parts and scores", words: "sheet music pdf imslp download" },
-  { href: "/festivals", title: "Summer festivals and camps", about: "Who teaches there, dates, costs and how you get in", words: "summer program camp masterclass tuition no audition wishlist" },
+  { href: "/festivals", title: "Summer festivals and camps", about: "Who teaches there, dates, costs and how you get in", words: "summer program camp masterclass tuition no audition" },
   { href: "/festivals/teachers", title: "Find a teacher", about: "See which festivals and camps an oboist teaches at", words: "festival professor faculty study with" },
   { href: "/calendar", title: "Deadline calendar", about: "Application deadlines and audition dates", words: "due apply festivals" },
 ];

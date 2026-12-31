@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { applyChange, EMPTY, MOST, readChange, readPrep, writePrep } from "../lib/prep.ts";
+import { applyChange, EMPTY, MOST, onlyDeletes, readChange, readPrep, writePrep } from "../lib/prep.ts";
 import { addDays, planDays } from "../lib/prep-plan.ts";
 
 const round = (extra = {}) => ({ at: "2026-12-28T03:00:00Z", list: "A list", round: "First round", heard: 3, asked: 4, shaky: [], ...extra });
@@ -76,4 +76,19 @@ test("a plan covers every day, keeps the last one light, and brings every piece 
 test("a plan copes with fewer pieces than a day holds, and with none", () => {
   assert.deepEqual(planDays({ from: "2027-01-01", to: "2027-01-03", perDay: 4, shaky: [] }, ["a"])[0].pieces, ["a"]);
   assert.deepEqual(planDays({ from: "2027-01-01", to: "2027-01-03", perDay: 4, shaky: [] }, [])[0].pieces, []);
+});
+
+test("festivals are added once, taken off, and kept in what people saved before", () => {
+  let prep = make(readPrep('{"lists":[],"rounds":[],"tally":{}}'), { do: "add festivals", ids: ["a-2027", "b-2027", "a-2027", "../x", 7] });
+  prep = make(prep, { do: "add festivals", ids: ["a-2027"] });
+  assert.deepEqual(prep.festivals, ["a-2027", "b-2027"]);
+  assert.deepEqual(make(prep, { do: "forget rounds" }).festivals, ["a-2027", "b-2027"]);
+  assert.deepEqual(readPrep(writePrep(make(prep, { do: "delete festival", id: "a-2027" }))).festivals, ["b-2027"]);
+  assert.equal(readChange({ do: "add festivals", ids: ["No good"] }), undefined);
+});
+
+test("without a membership people can only take things away", () => {
+  assert.equal(onlyDeletes({ do: "add festivals", ids: ["a-2027"] }), false);
+  assert.equal(onlyDeletes({ do: "delete festival", id: "a-2027" }), true);
+  assert.equal(onlyDeletes({ do: "forget rounds" }), true);
 });

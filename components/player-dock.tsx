@@ -6,17 +6,18 @@ import { together } from "@/lib/format";
 import { playerFor, startLine, type Playable } from "@/lib/listen";
 import { stop, useNowPlaying, type Track } from "@/lib/now-playing";
 import { openPiece } from "@/lib/open-piece";
+import { register } from "@/lib/playback";
 import { nextCorner, setPlace, usePlace } from "@/lib/player-place";
-import { loadSpotify, type SpotifyController } from "@/lib/spotify";
 import { useDragToCorner } from "@/lib/use-drag-to-corner";
+import { BUFFERING, loadYouTube, PLAYING, problem } from "@/lib/youtube";
+import { ExternalLink } from "./external-link";
 
 /**
  * The player in the corner. It sits in the layout, so a recording goes on while the visitor moves between pages.
  * It can be shrunk, and dragged to another corner by its title.
  * YouTube's rules shape it: at least 200 by 200 pixels, always in view while it plays, and nothing on top of it.
- * Spotify's player may not be covered up either, so the small version still shows both.
+ * Spotify has no player here: it gives short clips to anyone who isn't signed in to it, so it stays a link.
  * https://developers.google.com/youtube/terms/required-minimum-functionality
- * https://developer.spotify.com/documentation/embeds/terms
  */
 export function PlayerDock() {
   const now = useNowPlaying();
@@ -27,9 +28,10 @@ export function PlayerDock() {
 function Dock({ now, player }: { now: Track & { turn: number }; player: Playable }) {
   const { corner, small } = usePlace();
   const { box, handle, moveTo } = useDragToCorner(corner);
+  const spans = () => box.current!.offsetWidth >= document.documentElement.clientWidth;
   const size = small ? "Enlarge the player" : "Shrink the player";
   return (
-    <aside ref={box} className={`dock ${corner} ${player.kind}${small ? " small" : ""}`} aria-label="Recording">
+    <aside ref={box} className={`dock ${corner}${small ? " small" : ""}`} aria-label="Recording">
       <div className="dock-head" {...handle}>
         <div>
           <Link href={now.href} draggable={false} onClick={(e) => openPiece(now.href) && e.preventDefault()}>{together(now.title)}</Link>
@@ -38,7 +40,7 @@ function Dock({ now, player }: { now: Track & { turn: number }; player: Playable
           <p className="extra">{startLine(player.start)}</p>
         </div>
         <div className="dock-buttons">
-          <IconButton label="Move the player to the next corner" onClick={() => moveTo(nextCorner(corner))}>
+          <IconButton label="Move the player to the next corner" onClick={() => moveTo(nextCorner(corner, spans()))}>
             <path d="M8 1v14M1 8h14M6 3l2-2 2 2M6 13l2 2 2-2M3 6 1 8l2 2M13 6l2 2-2 2" />
           </IconButton>
           <IconButton label={size} onClick={() => setPlace({ small: !small })}>
@@ -47,9 +49,7 @@ function Dock({ now, player }: { now: Track & { turn: number }; player: Playable
           <IconButton label="Close the player" onClick={stop}><path d="m3 3 10 10M13 3 3 13" /></IconButton>
         </div>
       </div>
-      {player.kind === "youtube"
-        ? <YouTube key={now.turn} player={player} title={now.title} />
-        : <Spotify key={now.turn} player={player} title={now.title} />}
+      <YouTube key={now.turn} player={player} title={now.title} />
     </aside>
   );
 }
@@ -64,75 +64,65 @@ function IconButton({ label, onClick, children }: { label: string; onClick: () =
 
 type Props = { player: Playable; title: string };
 
+/**
+ * The frame plays by itself, even if YouTube's script is blocked. The script adds what other parts of the page need:
+ * the time, jumping around, and a word when a video can't play.
+ */
 function YouTube({ player: { id, start }, title }: Props) {
-  return (
-    <iframe
-      className="player youtube"
-      title={`Recording of ${title}`}
-      src={`https://www.youtube-nocookie.com/embed/${id}?autoplay=1&playsinline=1${start.at ? `&start=${start.at}` : ""}`}
-      allow="autoplay; encrypted-media; fullscreen; picture-in-picture"
-      referrerPolicy="strict-origin-when-cross-origin"
-    />
-  );
-}
-
-const CLIP = 35 * 1000; // visitors who aren't signed in to Spotify get a clip of about 30 seconds
-const PATIENCE = 8 * 1000;
-
-function Spotify({ player: { id, start }, title }: Props) {
   const box = useRef<HTMLDivElement>(null);
-  const [note, setNote] = useState("");
+  const [trouble, setTrouble] = useState("");
   const at = start.at ?? 0;
   useEffect(() => {
-    let controller: SpotifyController | undefined;
     let left = false;
-    let started = false;
-    const place = document.createElement("div");
-    box.current!.replaceChildren(place);
+    let source: ReturnType<typeof register> | undefined;
+    const frame = document.createElement("iframe");
+    frame.title = `Recording of ${title}`;
+    frame.allow = "autoplay; encrypted-media; fullscreen; picture-in-picture";
+    frame.allowFullscreen = true;
+    frame.referrerPolicy = "strict-origin-when-cross-origin"; // YouTube refuses to play without knowing the site
+    const settings = new URLSearchParams({ autoplay: "1", playsinline: "1", rel: "0", enablejsapi: "1", origin: window.location.origin });
+    if (at) settings.set("start", String(at));
+    frame.src = `https://www.youtube-nocookie.com/embed/${id}?${settings}`;
+    box.current!.replaceChildren(frame);
 
-    // Without Spotify's script the track still plays, from its beginning.
-    const playPlainly = () => {
-      if (left || controller) return;
-      left = true;
-      const frame = document.createElement("iframe");
-      frame.title = `Recording of ${title}`;
-      frame.allow = "autoplay; encrypted-media; fullscreen; picture-in-picture";
-      frame.src = `https://open.spotify.com/embed/${id}`;
-      box.current?.replaceChildren(frame);
-      if (at) setNote("Spotify’s player loaded without its controls, so this one starts from the beginning.");
-    };
-    const timer = setTimeout(playPlainly, PATIENCE);
-
-    loadSpotify().then((api) => {
+    loadYouTube().then((api) => {
       if (left) return;
-      const options = { uri: `spotify:${id.replace("/", ":")}`, width: "100%", height: "152", startAt: at };
-      api.createController(place, options, (made) => {
-        clearTimeout(timer);
-        if (left) return made.destroy();
-        controller = made;
-        made.addListener("ready", () => made.play());
-        made.addListener("playback_update", ({ data }) => {
-          if (started || data.isPaused || !data.duration) return;
-          started = true;
-          if (data.duration < CLIP) {
-            setNote("Spotify is playing a short clip. Sign in to Spotify in this browser to hear the whole recording.");
-          } else if (data.position < (at - 3) * 1000) {
-            made.seek(at); // Spotify has been known to ignore the start time
-          }
-        });
+      const video = new api.Player(frame, {
+        events: {
+          onReady: () => {
+            if (left) return;
+            source = register({
+              id,
+              getTime: () => video.getCurrentTime(),
+              seek: (seconds) => video.seekTo(seconds, true),
+              play: () => video.playVideo(),
+              pause: () => video.pauseVideo(),
+            });
+          },
+          onStateChange: ({ data }) => {
+            if (left) return;
+            if (data === PLAYING) setTrouble("");
+            source?.setPlaying(data === PLAYING || data === BUFFERING);
+          },
+          onError: ({ data }) => !left && setTrouble(problem(data)),
+        },
       });
-    }).catch(playPlainly);
+    }).catch(() => {}); // it still plays, only without the extras
 
     return () => {
       left = true;
-      clearTimeout(timer);
-      controller?.destroy();
+      source?.unregister();
+      frame.remove();
     };
   }, [id, at, title]);
   return (
     <>
-      <div ref={box} className="player spotify" />
-      {note && <p className="dock-note" role="status">{note}</p>}
+      <div ref={box} className="player youtube" />
+      {trouble && (
+        <p className="dock-note" role="status">
+          {trouble} <ExternalLink href={`https://www.youtube.com/watch?v=${id}${at ? `&t=${at}s` : ""}`}>Watch it on YouTube</ExternalLink>
+        </p>
+      )}
     </>
   );
 }

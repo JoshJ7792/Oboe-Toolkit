@@ -36,10 +36,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
               before you download it, and always confirm an audition list with the organization itself.
             </p>
             <p>
-              Recordings play through YouTube and Spotify, which can set cookies and collect data once you press play. By
+              Recordings play through YouTube, which can set cookies and collect data once you press play. By
               playing a YouTube video here you agree to <ExternalLink href="https://www.youtube.com/t/terms">YouTube’s Terms of Service</ExternalLink>.
-              See also <ExternalLink href="https://policies.google.com/privacy">Google’s</ExternalLink> and{" "}
-              <ExternalLink href="https://www.spotify.com/legal/privacy-policy/">Spotify’s</ExternalLink> privacy policies.
+              See also <ExternalLink href="https://policies.google.com/privacy">Google’s privacy policy</ExternalLink>.
             </p>
           </footer>
           <MusicStand />
