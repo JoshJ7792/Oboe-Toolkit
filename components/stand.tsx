@@ -2,6 +2,7 @@
 
 import { usePathname } from "next/navigation";
 import { useCallback, useEffect, useEffectEvent, useLayoutEffect, useMemo, useRef, useState, type CSSProperties, type MouseEvent, type PointerEvent, type ReactNode } from "react";
+import { playerFor } from "@/lib/listen";
 import { useNowPlaying } from "@/lib/now-playing";
 import { closeStand, standLeft, type Book, type OnStand } from "@/lib/music-stand";
 import { closePdfs, openPdf, type PdfInfo } from "@/lib/pdf";
@@ -102,7 +103,9 @@ export default function Stand({ stand }: { stand: OnStand }) {
 
   const music = useBook(book);
   const shared = { book, at, setAt, bars, toggleBars: () => (listening ? setListening(false) : setBars(!bars)) };
-  const tracks = stand.tracks ?? [];
+  const tracks = (stand.tracks ?? []).filter((t) => playerFor(t.recording));
+  // The score of a whole symphony can hold several excerpts, each with recordings of its own.
+  const several = new Set(tracks.map((t) => t.detail)).size > 1;
   return (
     <div ref={reader} className="stand" role="dialog" aria-label={`Sheet music: ${stand.title}`} tabIndex={-1} onClick={letGo}>
       {bars && (
@@ -123,7 +126,7 @@ export default function Stand({ stand }: { stand: OnStand }) {
           {listening && (
             <ul className="stand-listen">
               {tracks.map((track, i) => (
-                <li key={i}><div>{track.recording.performers}{track.recording.year && <span>, {track.recording.year}</span>}</div><PlayButton track={track} /></li>
+                <li key={i}><div>{several && track.detail && <span>{track.detail.split(", ")[0]}: </span>}{track.recording.performers}{track.recording.year && <span>, {track.recording.year}</span>}</div><PlayButton track={track} /></li>
               ))}
             </ul>
           )}

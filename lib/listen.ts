@@ -39,19 +39,17 @@ export function startingAt(url: string, at?: number) {
   return `${url}${url.includes("?") ? "&" : "?"}t=${at}s`;
 }
 
-/** What it takes to play a recording on our own page: a YouTube video's id, or "track/…" for Spotify. */
-export type Playable = { kind: "youtube" | "spotify"; id: string; start: Start };
+/** What it takes to play a recording on our own page: a YouTube video's id. */
+export type Playable = { id: string; start: Start };
 
+/** Spotify recordings stay links, because Spotify plays only short clips to anyone who isn't signed in to it. */
 export function playerFor(r: Recording): Playable | null {
-  const video = isYouTube(r.url) && /(?:[?&]v=|youtu\.be\/)([\w-]{11})(?![\w-])/.exec(r.url!)?.[1];
-  if (video) return { kind: "youtube", id: video, start: youtubeStart(r) };
-  const track = (SPOTIFY.exec(r.spotifyUrl ?? "") ?? SPOTIFY.exec(r.url ?? ""))?.[1];
-  // An album would start with some other piece, so it stays a link.
-  return track?.startsWith("track/") ? { kind: "spotify", id: track, start: spotifyStart(r) } : null;
+  const id = !r.linkOnly && isYouTube(r.url) && /(?:[?&]v=|youtu\.be\/)([\w-]{11})(?![\w-])/.exec(r.url!)?.[1];
+  return id ? { id, start: youtubeStart(r) } : null;
 }
 
 export function startLine({ at, estimated }: Start) {
-  if (at === undefined) return "From the beginning, solo not timed yet";
+  if (at === undefined) return "From the beginning";
   if (estimated) return `From about ${minutes(at)} (estimate)`;
   return at === 0 ? "The solo opens this recording" : `From the solo at ${minutes(at)}`;
 }

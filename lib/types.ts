@@ -1,4 +1,6 @@
 // The content fields are described in data/SCHEMA.md.
+import type { Track } from "./now-playing";
+
 export type Source = { title: string; url: string };
 
 /** Whether someone heard the solo start there, a source says so, or it was worked out. */
@@ -21,6 +23,8 @@ export type Recording = {
   spotifyStartStatus?: StartStatus;
   spotifyStartFrom?: string;
   spotifyUnconfirmed?: boolean;
+  /** True when YouTube's player refuses the video outside YouTube, so it can only be a link. */
+  linkOnly?: boolean;
   /** True when the piece or players could not be checked. */
   unconfirmed?: boolean;
 };
@@ -74,6 +78,8 @@ export type ScoreWork = {
   type: string;
   links: { href: string; label: string }[];
   files: ScoreFile[];
+  /** Recordings to play while the score is open. */
+  tracks: Track[];
 };
 
 /** Something a named person published or said. `time` is a moment in a video, `page` the printed page. */

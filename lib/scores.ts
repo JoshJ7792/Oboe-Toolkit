@@ -31,7 +31,8 @@ export const scoreWorks: ScoreWork[] = unique(files.map((s) => s.for[0])).map((i
   const own = scoresFor(id);
   const piece = pieces.find((p) => p.id === id);
   if (piece) {
-    return { id, composer: piece.composer, title: piece.title, type: piece.category, links: [{ href: `/repertoire#r-${id}`, label: "About this piece" }], files: own };
+    return { id, composer: piece.composer, title: piece.title, type: piece.category, links: [{ href: `/repertoire#r-${id}`, label: "About this piece" }], files: own,
+      tracks: (piece.recordings ?? []).map((recording) => ({ title: `${piece.composer}, ${piece.title}`, href: `/repertoire#r-${id}`, recording })) };
   }
   const from = excerpts.filter((e) => own.some((s) => s.for.includes(e.id)));
   return {
@@ -41,5 +42,6 @@ export const scoreWorks: ScoreWork[] = unique(files.map((s) => s.for[0])).map((i
     type: "excerpt",
     links: from.map((e) => ({ href: `/excerpts/${e.id}`, label: from.length > 1 ? `Excerpt: ${e.name || e.movement || placeOf(e)}` : "Study the excerpt" })),
     files: own,
+    tracks: from.flatMap((e) => (e.recordings ?? []).map((recording) => ({ title: `${e.composer}, ${e.work}`, detail: placeOf(e), href: `/excerpts/${e.id}`, recording }))),
   };
 });

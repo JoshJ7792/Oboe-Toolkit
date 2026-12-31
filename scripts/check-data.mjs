@@ -22,6 +22,9 @@ for (const f of ['excerpts.json', 'repertoire.json']) for (const e of all[f]) fo
   if (at !== undefined && !(Number.isInteger(at) && at >= 0)) bad.push(`${e.id}: ${site}Start must be whole seconds: ${at}`);
   if (status !== undefined && (at === undefined || !['confirmed', 'published', 'estimated'].includes(status))) bad.push(`${e.id}: ${site}StartStatus "${status}" is unknown or has no time`);
 }
+// Spotify gives most visitors short clips, so a piece without a video can't be heard here.
+const silent = [...all['excerpts.json'], ...all['repertoire.json']].filter(e => !e.recordings?.some(r => !r.linkOnly && /youtu\.?be/.test(r.url || '')));
+if (silent.length) console.log(`No YouTube recording that plays here: ${silent.map(e => e.id).join(', ')}`);
 // Exercises and advice always name a person and link to where they said it.
 for (const e of all['excerpts.json']) for (const field of ['strategies', 'pitfalls']) {
   const seen = new Set(), people = [];
