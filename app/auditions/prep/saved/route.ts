@@ -1,7 +1,7 @@
 import { auth, clerkClient } from "@clerk/nextjs/server";
 import { accountsOpen } from "@/lib/accounts";
 import { PLAN } from "@/lib/membership";
-import { applyChange, readChange, readPrep, writePrep, type Answer } from "@/lib/prep";
+import { applyChange, onlyDeletes, readChange, readPrep, writePrep, type Answer } from "@/lib/prep";
 
 const answer = (body: Answer, status = 200) => Response.json(body, { status, headers: { "cache-control": "no-store" } });
 
@@ -15,7 +15,7 @@ async function whoIsThis() {
 }
 
 const failed = (error: unknown) => {
-  console.error("A member's prep could not be reached:", error instanceof Error ? error.message : "unknown error");
+  console.error("What a member saved could not be reached:", error instanceof Error ? error.message : "unknown error");
   return answer({ problem: "failed" }, 500);
 };
 
@@ -38,8 +38,7 @@ export async function POST(request: Request) {
   try {
     const person = await whoIsThis();
     if (!person) return answer({ problem: "not signed in" }, 401);
-    const deleting = change.do.startsWith("delete") || change.do === "forget rounds";
-    if (!person.member && !deleting) return answer({ problem: "not a member" }, 403);
+    if (!person.member && !onlyDeletes(change)) return answer({ problem: "not a member" }, 403);
     const saved = writePrep(applyChange(person.prep, change));
     if (!saved) return answer({ problem: "full" }, 409);
     await person.users.updateUserMetadata(person.userId, { privateMetadata: { prep: saved } });

@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
+import { notFound } from "next/navigation";
 import { Page } from "@/components/page";
 import { PageHead } from "@/components/page-head";
+import { accountsOpen } from "@/lib/accounts";
 import { festivalViews } from "@/lib/festivals";
 import { FestivalViews } from "../views";
 import { FestivalPlan } from "./festival-plan";
@@ -13,10 +15,11 @@ export const metadata: Metadata = {
 };
 
 export default function FestivalPlanPage() {
+  if (!accountsOpen) notFound();
   return (
     <Page>
       <PageHead title="My list">
-        The festivals you saved, with their dates, teachers, costs and repertoire. The list stays in this browser.
+        The festivals you’re considering, with their dates, teachers, costs and repertoire in one document.
       </PageHead>
       <FestivalViews />
       <FestivalPlan festivals={festivalViews} />
