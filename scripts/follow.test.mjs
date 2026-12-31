@@ -53,8 +53,8 @@ test('every timed bar is printed somewhere, except a bar of lead-in', () => {
 
 test('no bar in a recording lasts less than half or more than twice as long as its neighbours', () => {
   for (const { timings } of Object.values(excerpts)) for (const [source, timing] of Object.entries(timings)) for (const s of timing) {
-    // A pickup is shorter, and the last bar can be cut or held.
-    const starts = s.bars.map(b => b[0]).slice(s.from === 0 ? 1 : 0), long = starts.slice(1).map((t, i) => t - starts[i]);
+    // An upbeat has fewer beats, and the last bar can be cut or held.
+    const starts = s.bars.map(b => b[0]).slice(s.bars[0].length < s.bars[1].length ? 1 : 0), long = starts.slice(1).map((t, i) => t - starts[i]);
     long.slice(1).forEach((l, i) => assert.ok(l / long[i] > 0.5 && l / long[i] < 2, `${source}: bar ${s.from + i + 1}`));
   }
 });
