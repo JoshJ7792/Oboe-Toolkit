@@ -76,7 +76,8 @@ export type ScoreWork = {
   files: ScoreFile[];
 };
 
-export type Pitfall = { point: string; who?: string; sourceTitle?: string; url?: string; time?: string };
+/** Something a named person published or said. `time` is a moment in a video, `page` the printed page. */
+export type Advice = { point: string; who: string; sourceTitle: string; url: string; time?: string; page?: string };
 
 export type Excerpt = {
   id: string;
@@ -98,7 +99,10 @@ export type Excerpt = {
   focus?: string[];
   music?: Music[];
   recordings?: Recording[];
-  pitfalls?: Pitfall[];
+  /** Exercises for this excerpt. */
+  strategies?: Advice[];
+  /** Teachers' advice, with each person's points together. */
+  pitfalls?: Advice[];
   sources?: Source[];
   unverified?: string[];
 };

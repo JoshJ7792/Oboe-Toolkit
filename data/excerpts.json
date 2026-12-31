@@ -157,7 +157,111 @@
     "fileUrl": "https://imslp.org/images/e/e7/Brahms_Violin_Concerto_op.77_2hands.pdf"
    }
   ],
-  "pitfalls": [],
+  "pitfalls": [
+   {
+    "point": "Playing alone, it is easy to drag and get stuck inside the notes. Keep it calm but moving.",
+    "who": "Diana Doherty, Sydney Symphony",
+    "sourceTitle": "Sydney Symphony masterclass",
+    "url": "https://www.youtube.com/watch?v=o7J9WHty_n4&t=547s",
+    "time": "9:07"
+   },
+   {
+    "point": "The first A can seem to come from nowhere. Imagine the low F that leads into it.",
+    "who": "Diana Doherty, Sydney Symphony",
+    "sourceTitle": "Sydney Symphony masterclass",
+    "url": "https://www.youtube.com/watch?v=o7J9WHty_n4&t=597s",
+    "time": "9:57"
+   },
+   {
+    "point": "That A is the major third of the chord, so don't let it sit too sharp. Practice it over a held F.",
+    "who": "Diana Doherty, Sydney Symphony",
+    "sourceTitle": "Sydney Symphony masterclass",
+    "url": "https://www.youtube.com/watch?v=o7J9WHty_n4&t=651s",
+    "time": "10:51"
+   },
+   {
+    "point": "Shape the long A in bar 21 toward the third eighth note, where the harmony rubs against it.",
+    "who": "Diana Doherty, Sydney Symphony",
+    "sourceTitle": "Sydney Symphony masterclass",
+    "url": "https://www.youtube.com/watch?v=o7J9WHty_n4&t=762s",
+    "time": "12:42"
+   },
+   {
+    "point": "If you breathe while holding the pulse too rigidly, you risk coming back in with an accent.",
+    "who": "Diana Doherty, Sydney Symphony",
+    "sourceTitle": "Sydney Symphony masterclass",
+    "url": "https://www.youtube.com/watch?v=o7J9WHty_n4&t=989s",
+    "time": "16:29"
+   },
+   {
+    "point": "Don't exaggerate the piano in bar 30. The line runs to the last F.",
+    "who": "Diana Doherty, Sydney Symphony",
+    "sourceTitle": "Sydney Symphony masterclass",
+    "url": "https://www.youtube.com/watch?v=o7J9WHty_n4&t=1056s",
+    "time": "17:36"
+   },
+   {
+    "point": "Keep the air and support going between the short notes at the end.",
+    "who": "Diana Doherty, Sydney Symphony",
+    "sourceTitle": "Sydney Symphony masterclass",
+    "url": "https://www.youtube.com/watch?v=o7J9WHty_n4&t=1079s",
+    "time": "17:59"
+   },
+   {
+    "point": "Middle C can sag, or go sharp if you pinch or bite the reed.",
+    "who": "Mary Lynch, Seattle Symphony",
+    "sourceTitle": "Jana Zilova's excerpt guide, LSU, 2022",
+    "url": "https://repository.lsu.edu/gradschool_dissertations/6010/",
+    "page": "p. 39"
+   },
+   {
+    "point": "Don't stop the sound just because a slur ends at a bar line.",
+    "who": "Mary Lynch, Seattle Symphony",
+    "sourceTitle": "Jana Zilova's excerpt guide, LSU, 2022",
+    "url": "https://repository.lsu.edu/gradschool_dissertations/6010/",
+    "page": "p. 40"
+   },
+   {
+    "point": "Hold back the diminuendo until after the B-flat in m. 18, which is the arrival.",
+    "who": "Mary Lynch, Seattle Symphony",
+    "sourceTitle": "Jana Zilova's excerpt guide, LSU, 2022",
+    "url": "https://repository.lsu.edu/gradschool_dissertations/6010/",
+    "page": "p. 40"
+   },
+   {
+    "point": "Don't take the printed piano literally. Matt Lengas says the same.",
+    "who": "Mary Lynch, Seattle Symphony",
+    "sourceTitle": "Jana Zilova's excerpt guide, LSU, 2022",
+    "url": "https://repository.lsu.edu/gradschool_dissertations/6010/",
+    "page": "p. 41"
+   },
+   {
+    "point": "Avoid a forked F on the last note in an audition, because the change of color is noticeable.",
+    "who": "Mary Lynch, Seattle Symphony",
+    "sourceTitle": "Jana Zilova's excerpt guide, LSU, 2022",
+    "url": "https://repository.lsu.edu/gradschool_dissertations/6010/",
+    "page": "p. 84"
+   },
+   {
+    "point": "Don't cut the dotted quarter in m. 13 short when you are tired.",
+    "who": "Matt Lengas, Kansas City Symphony",
+    "sourceTitle": "Jana Zilova's excerpt guide, LSU, 2022",
+    "url": "https://repository.lsu.edu/gradschool_dissertations/6010/",
+    "page": "p. 94"
+   },
+   {
+    "point": "The solo is marked piano, but it has to sing over a thick orchestration.",
+    "who": "Peter Cooper, Colorado Symphony",
+    "sourceTitle": "Audition article, 2007",
+    "url": "https://www.colorado.edu/music/sites/default/files/attached-files/audition_paper_some_thoughts.pdf"
+   },
+   {
+    "point": "The first few notes are hard to match, and it helps very much to practice with an accompaniment.",
+    "who": "Ray Still",
+    "sourceTitle": "Auditioning, raystill.com",
+    "url": "https://raystill.com/playing-the-oboe-part-3/auditioning"
+   }
+  ],
   "sources": [
    {
     "title": "Victoria Symphony, principal oboe, 2023",
@@ -221,6 +325,29 @@
    }
   ],
   "checked": "2026-12-27",
+  "strategies": [
+   {
+    "point": "Play the whole solo over a drone on F, then again over a drone on C to check the middle Cs.",
+    "who": "Jana Zilova",
+    "sourceTitle": "excerpt guide, LSU, 2022",
+    "url": "https://repository.lsu.edu/gradschool_dissertations/6010/",
+    "page": "pp. 38-39"
+   },
+   {
+    "point": "For the entrance, count one bar of rest, breathe on beat 4 and play only to the next downbeat. Do it three times.",
+    "who": "Jana Zilova",
+    "sourceTitle": "excerpt guide, LSU, 2022",
+    "url": "https://repository.lsu.edu/gradschool_dissertations/6010/",
+    "page": "p. 38"
+   },
+   {
+    "point": "To stop it dragging, set the metronome to click once a bar.",
+    "who": "Elliot Adam Eernisse",
+    "sourceTitle": "doctoral paper, University of Iowa, 2016",
+    "url": "https://iro.uiowa.edu/esploro/outputs/doctoral/Overcoming-technical-and-musical-challenges-for/9983776982002771",
+    "page": "p. 32"
+   }
+  ],
   "unverified": []
  },
  {
@@ -366,7 +493,89 @@
     "fileUrl": "https://imslp.org/images/e/e9/SIBLEY1802.18420.c794-39087009320351score.pdf"
    }
   ],
-  "pitfalls": [],
+  "pitfalls": [
+   {
+    "point": "The printed 92 is way too fast, though conductors often want it faster.",
+    "who": "Albrecht Mayer, Berlin Philharmonic",
+    "sourceTitle": "Carnegie Hall master class",
+    "url": "https://www.youtube.com/watch?v=i7qR9WTN328&t=91s",
+    "time": "1:31"
+   },
+   {
+    "point": "Evenness is the hardest part. Give yourself the upbeat, because most conductors show only the downbeat.",
+    "who": "Albrecht Mayer, Berlin Philharmonic",
+    "sourceTitle": "Carnegie Hall master class",
+    "url": "https://www.youtube.com/watch?v=i7qR9WTN328&t=111s",
+    "time": "1:51"
+   },
+   {
+    "point": "Don't start too softly. Sound determined.",
+    "who": "Albrecht Mayer, Berlin Philharmonic",
+    "sourceTitle": "Carnegie Hall master class",
+    "url": "https://www.youtube.com/watch?v=i7qR9WTN328&t=167s",
+    "time": "2:47"
+   },
+   {
+    "point": "Don't stop between the short groups. They belong to one long phrase.",
+    "who": "Albrecht Mayer, Berlin Philharmonic",
+    "sourceTitle": "Carnegie Hall master class",
+    "url": "https://www.youtube.com/watch?v=i7qR9WTN328&t=229s",
+    "time": "3:49"
+   },
+   {
+    "point": "Put the energy on the downbeat, then let it fall away.",
+    "who": "Albrecht Mayer, Berlin Philharmonic",
+    "sourceTitle": "Carnegie Hall master class",
+    "url": "https://www.youtube.com/watch?v=i7qR9WTN328&t=283s",
+    "time": "4:43"
+   },
+   {
+    "point": "A beautiful sound isn't enough: use about twice the air.",
+    "who": "Albrecht Mayer, Berlin Philharmonic",
+    "sourceTitle": "Carnegie Hall master class",
+    "url": "https://www.youtube.com/watch?v=i7qR9WTN328&t=390s",
+    "time": "6:30"
+   },
+   {
+    "point": "Don't let the second or third note of each group come too fast.",
+    "who": "Albrecht Mayer, Berlin Philharmonic",
+    "sourceTitle": "Carnegie Hall master class",
+    "url": "https://www.youtube.com/watch?v=i7qR9WTN328&t=546s",
+    "time": "9:06"
+   },
+   {
+    "point": "Don't take the marked 92 at an audition unless the conductor asks for it.",
+    "who": "Mary Lynch, Seattle Symphony",
+    "sourceTitle": "Jana Zilova's excerpt guide, LSU, 2022",
+    "url": "https://repository.lsu.edu/gradschool_dissertations/6010/",
+    "page": "p. 27"
+   },
+   {
+    "point": "Don't play the grace notes as a turn.",
+    "who": "Mary Lynch, Seattle Symphony",
+    "sourceTitle": "Jana Zilova's excerpt guide, LSU, 2022",
+    "url": "https://repository.lsu.edu/gradschool_dissertations/6010/",
+    "page": "p. 29"
+   },
+   {
+    "point": "Put the grace notes on the beat, and quicker than most people expect.",
+    "who": "Ray Still",
+    "sourceTitle": "Auditioning, raystill.com",
+    "url": "https://raystill.com/playing-the-oboe-part-3/auditioning"
+   },
+   {
+    "point": "The triplets down to low B trouble most players. The oboe has to be in perfect adjustment.",
+    "who": "Ray Still",
+    "sourceTitle": "Auditioning, raystill.com",
+    "url": "https://raystill.com/playing-the-oboe-part-3/auditioning"
+   },
+   {
+    "point": "Find the tempo where you can play the opening perfectly and calmly.",
+    "who": "Peter Cooper, Colorado Symphony",
+    "sourceTitle": "Audition article, 2007",
+    "url": "https://www.colorado.edu/music/sites/default/files/attached-files/audition_paper_some_thoughts.pdf"
+   }
+  ],
   "sources": [
    {
     "title": "Victoria Symphony, principal oboe, 2023",
@@ -426,6 +635,50 @@
    }
   ],
   "checked": "2026-12-27",
+  "strategies": [
+   {
+    "point": "For the bars with grace notes, leave the grace notes out and re-tongue the A. Put them back once the bar is steady.",
+    "who": "John Mack",
+    "sourceTitle": "reported in Jana Zilova's excerpt guide, LSU, 2022",
+    "url": "https://repository.lsu.edu/gradschool_dissertations/6010/",
+    "page": "p. 29"
+   },
+   {
+    "point": "Play the sixteenths in dotted rhythms, then reversed. Then regroup each bar as three groups of two instead of two groups of three.",
+    "who": "Matt Lengas, Kansas City Symphony",
+    "sourceTitle": "Jana Zilova's excerpt guide, LSU, 2022",
+    "url": "https://repository.lsu.edu/gradschool_dissertations/6010/",
+    "page": "p. 27"
+   },
+   {
+    "point": "Play the sixteenths in dotted rhythms with less finger pressure, then soften the dots a little each time until they are even.",
+    "who": "Albrecht Mayer, Berlin Philharmonic",
+    "sourceTitle": "Carnegie Hall master class",
+    "url": "https://www.youtube.com/watch?v=i7qR9WTN328&t=463s",
+    "time": "7:43"
+   },
+   {
+    "point": "Alternate the first bar with the bar before rehearsal 2 until both sound equally even.",
+    "who": "Mary Lynch, Seattle Symphony",
+    "sourceTitle": "Jana Zilova's excerpt guide, LSU, 2022",
+    "url": "https://repository.lsu.edu/gradschool_dissertations/6010/",
+    "page": "p. 28"
+   },
+   {
+    "point": "In the two bars after rehearsal 1, hold the first sixteenth of each beat as a dotted eighth. This steadies a spot many players rush.",
+    "who": "Mary Lynch, Seattle Symphony",
+    "sourceTitle": "Jana Zilova's excerpt guide, LSU, 2022",
+    "url": "https://repository.lsu.edu/gradschool_dissertations/6010/",
+    "page": "pp. 28, 80"
+   },
+   {
+    "point": "As a final test, set the metronome to click only on downbeats, then only every other bar.",
+    "who": "Jana Zilova",
+    "sourceTitle": "excerpt guide, LSU, 2022",
+    "url": "https://repository.lsu.edu/gradschool_dissertations/6010/",
+    "page": "p. 30"
+   }
+  ],
   "unverified": []
  },
  {
@@ -549,6 +802,15 @@
    }
   ],
   "checked": "2026-12-27",
+  "strategies": [
+   {
+    "point": "Practice long tones on the notes that end phrases (G in m. 4, F in m. 8, D in m. 24). Taper each one while keeping its full length.",
+    "who": "Elliot Adam Eernisse",
+    "sourceTitle": "doctoral paper, University of Iowa, 2016",
+    "url": "https://iro.uiowa.edu/esploro/outputs/doctoral/Overcoming-technical-and-musical-challenges-for/9983776982002771",
+    "page": "p. 78"
+   }
+  ],
   "unverified": []
  },
  {
@@ -663,7 +925,50 @@
     "fileUrl": "https://imslp.org/images/9/9c/PMLP48518-Gioacchino_Rossini%2C_La_scala_di_seta_%281812%29.pdf"
    }
   ],
-  "pitfalls": [],
+  "pitfalls": [
+   {
+    "point": "Stretch the time once in a phrase, not three times.",
+    "who": "Albrecht Mayer, Berlin Philharmonic",
+    "sourceTitle": "Carnegie Hall master class",
+    "url": "https://www.youtube.com/watch?v=inbz7sL_St8&t=56s",
+    "time": "0:56"
+   },
+   {
+    "point": "Settle on one speed. Too many small ideas don't make it better.",
+    "who": "Albrecht Mayer, Berlin Philharmonic",
+    "sourceTitle": "Carnegie Hall master class",
+    "url": "https://www.youtube.com/watch?v=inbz7sL_St8&t=197s",
+    "time": "3:17"
+   },
+   {
+    "point": "Keep it very simple.",
+    "who": "Albrecht Mayer, Berlin Philharmonic",
+    "sourceTitle": "Carnegie Hall master class",
+    "url": "https://www.youtube.com/watch?v=inbz7sL_St8&t=252s",
+    "time": "4:12"
+   },
+   {
+    "point": "Don't play the Andantino shyly.",
+    "who": "Mary Lynch, Seattle Symphony",
+    "sourceTitle": "Jana Zilova's excerpt guide, LSU, 2022",
+    "url": "https://repository.lsu.edu/gradschool_dissertations/6010/",
+    "page": "p. 18"
+   },
+   {
+    "point": "In the turns, players often reach beat three early.",
+    "who": "Mary Lynch, Seattle Symphony",
+    "sourceTitle": "Jana Zilova's excerpt guide, LSU, 2022",
+    "url": "https://repository.lsu.edu/gradschool_dissertations/6010/",
+    "page": "p. 76"
+   },
+   {
+    "point": "The E in the opening C–E third tends to be sharp.",
+    "who": "Matt Lengas, Kansas City Symphony",
+    "sourceTitle": "Jana Zilova's excerpt guide, LSU, 2022",
+    "url": "https://repository.lsu.edu/gradschool_dissertations/6010/",
+    "page": "p. 89"
+   }
+  ],
   "sources": [
    {
     "title": "Victoria Symphony, principal oboe, 2023",
@@ -717,7 +1022,16 @@
   "unverified": [
    "when the full score was first printed"
   ],
-  "checked": "2026-12-29"
+  "checked": "2026-12-29",
+  "strategies": [
+   {
+    "point": "Play it while hearing the other parts in your head: bassoons and clarinets moving under your half notes, the flute in mm. 10-11, and the horns under the held G.",
+    "who": "Mary Lynch, Seattle Symphony",
+    "sourceTitle": "Jana Zilova's excerpt guide, LSU, 2022",
+    "url": "https://repository.lsu.edu/gradschool_dissertations/6010/",
+    "page": "p. 76"
+   }
+  ]
  },
  {
   "id": "rossini-scala-di-seta-allegro",
@@ -831,7 +1145,47 @@
     "fileUrl": "https://imslp.org/images/9/9c/PMLP48518-Gioacchino_Rossini%2C_La_scala_di_seta_%281812%29.pdf"
    }
   ],
-  "pitfalls": [],
+  "pitfalls": [
+   {
+    "point": "Play it without the slurs some editions add. In Europe, Mayer says, nobody would dare to use them.",
+    "who": "Albrecht Mayer, Berlin Philharmonic",
+    "sourceTitle": "Carnegie Hall master class",
+    "url": "https://www.youtube.com/watch?v=inbz7sL_St8&t=335s",
+    "time": "5:35"
+   },
+   {
+    "point": "Clean and even matters more than fast.",
+    "who": "Mary Lynch, Seattle Symphony",
+    "sourceTitle": "Jana Zilova's excerpt guide, LSU, 2022",
+    "url": "https://repository.lsu.edu/gradschool_dissertations/6010/",
+    "page": "pp. 21, 77"
+   },
+   {
+    "point": "If you add slurs, avoid them in the bar before rehearsal 3.",
+    "who": "Mary Lynch, Seattle Symphony",
+    "sourceTitle": "Jana Zilova's excerpt guide, LSU, 2022",
+    "url": "https://repository.lsu.edu/gradschool_dissertations/6010/",
+    "page": "pp. 21, 78"
+   },
+   {
+    "point": "Above about 138 to the half note, it usually sounds frantic.",
+    "who": "Ray Still",
+    "sourceTitle": "Auditioning, raystill.com",
+    "url": "https://raystill.com/playing-the-oboe-part-3/auditioning"
+   },
+   {
+    "point": "Players usually slip on the scale in thirds from the low G in the seventh bar. Practice the bars on either side of it too.",
+    "who": "Ray Still",
+    "sourceTitle": "Auditioning, raystill.com",
+    "url": "https://raystill.com/playing-the-oboe-part-3/auditioning"
+   },
+   {
+    "point": "In a Rossini overture, keep the notes short, crisp and bright.",
+    "who": "Peter Cooper, Colorado Symphony",
+    "sourceTitle": "Audition article, 2007",
+    "url": "https://www.colorado.edu/music/sites/default/files/attached-files/audition_paper_some_thoughts.pdf"
+   }
+  ],
   "sources": [
    {
     "title": "Victoria Symphony, principal oboe, 2023",
@@ -885,7 +1239,36 @@
   "unverified": [
    "when the full score was first printed"
   ],
-  "checked": "2026-12-29"
+  "checked": "2026-12-29",
+  "strategies": [
+   {
+    "point": "Slur everything first, so only the fingers are working. Use dotted rhythms, then reversed ones, before the tongue comes back.",
+    "who": "Shen Wang",
+    "sourceTitle": "doctoral paper, University of Miami, 2009",
+    "url": "https://scholarship.miami.edu/esploro/outputs/doctoral/Basic-Preparation-for-Oboe-Auditionsby-Using/991031447680402976",
+    "page": "pp. 19-20"
+   },
+   {
+    "point": "In a bar that keeps failing, play its first two notes, then restart and add one more note each time.",
+    "who": "Shen Wang",
+    "sourceTitle": "doctoral paper, University of Miami, 2009",
+    "url": "https://scholarship.miami.edu/esploro/outputs/doctoral/Basic-Preparation-for-Oboe-Auditionsby-Using/991031447680402976",
+    "page": "p. 20"
+   },
+   {
+    "point": "Start around half note = 50. Move up only after three clean, spirited times in a row.",
+    "who": "Ray Still",
+    "sourceTitle": "Auditioning, raystill.com",
+    "url": "https://raystill.com/playing-the-oboe-part-3/auditioning"
+   },
+   {
+    "point": "Sing the last bars of the violin tutti in your head before you start, so the first notes are already in tempo.",
+    "who": "Shen Wang",
+    "sourceTitle": "doctoral paper, University of Miami, 2009",
+    "url": "https://scholarship.miami.edu/esploro/outputs/doctoral/Basic-Preparation-for-Oboe-Auditionsby-Using/991031447680402976",
+    "page": "p. 57"
+   }
+  ]
  },
  {
   "id": "beethoven-3-funeral-march",
@@ -1078,7 +1461,29 @@
     "source": "IMSLP work page"
    }
   ],
-  "pitfalls": [],
+  "pitfalls": [
+   {
+    "point": "Playing beat by beat turns it into drudgery. Shape longer phrases.",
+    "who": "Mary Lynch, Seattle Symphony",
+    "sourceTitle": "Jana Zilova's excerpt guide, LSU, 2022",
+    "url": "https://repository.lsu.edu/gradschool_dissertations/6010/",
+    "page": "p. 74"
+   },
+   {
+    "point": "Keep the dotted rhythms consistent, and the grief restrained.",
+    "who": "Mary Lynch, Seattle Symphony",
+    "sourceTitle": "Jana Zilova's excerpt guide, LSU, 2022",
+    "url": "https://repository.lsu.edu/gradschool_dissertations/6010/",
+    "page": "p. 74"
+   },
+   {
+    "point": "The low G tends to sag and the middle C tends to go sharp, so check that interval.",
+    "who": "Matt Lengas, Kansas City Symphony",
+    "sourceTitle": "Jana Zilova's excerpt guide, LSU, 2022",
+    "url": "https://repository.lsu.edu/gradschool_dissertations/6010/",
+    "page": "p. 87"
+   }
+  ],
   "sources": [
    {
     "title": "Victoria Symphony, principal oboe, 2023",
@@ -1112,7 +1517,16 @@
   "unverified": [
    "music: the page was opened, but its list of scores and parts could not be read, so no specific edition or rights status is confirmed"
   ],
-  "checked": "2026-12-27"
+  "checked": "2026-12-27",
+  "strategies": [
+   {
+    "point": "Tongue every thirty-second note inside the dotted sixteenths. Then go back and forth between that version and the written rhythm.",
+    "who": "Jana Zilova",
+    "sourceTitle": "excerpt guide, LSU, 2022",
+    "url": "https://repository.lsu.edu/gradschool_dissertations/6010/",
+    "page": "p. 10"
+   }
+  ]
  },
  {
   "id": "beethoven-3-scherzo",
@@ -1205,7 +1619,22 @@
     "source": "IMSLP work page"
    }
   ],
-  "pitfalls": [],
+  "pitfalls": [
+   {
+    "point": "Many players start the eighth notes late, then rush.",
+    "who": "Mary Lynch, Seattle Symphony",
+    "sourceTitle": "Jana Zilova's excerpt guide, LSU, 2022",
+    "url": "https://repository.lsu.edu/gradschool_dissertations/6010/",
+    "page": "p. 75"
+   },
+   {
+    "point": "The usual cause of late eighth notes is holding the downbeat before them too long.",
+    "who": "Matt Lengas, Kansas City Symphony",
+    "sourceTitle": "Jana Zilova's excerpt guide, LSU, 2022",
+    "url": "https://repository.lsu.edu/gradschool_dissertations/6010/",
+    "page": "p. 89"
+   }
+  ],
   "sources": [
    {
     "title": "Victoria Symphony, principal oboe, 2023",
@@ -1227,7 +1656,16 @@
   "unverified": [
    "music: the page was opened, but its list of scores and parts could not be read, so no specific edition or rights status is confirmed"
   ],
-  "checked": "2026-12-27"
+  "checked": "2026-12-27",
+  "strategies": [
+   {
+    "point": "Slowly, play the third bar of the solo as plain quarter notes (B-flat, C, A) into the F. Alternate with the written rhythm, and listen for the C and A to land in the same place.",
+    "who": "Mary Lynch, Seattle Symphony",
+    "sourceTitle": "Jana Zilova's excerpt guide, LSU, 2022",
+    "url": "https://repository.lsu.edu/gradschool_dissertations/6010/",
+    "page": "p. 76"
+   }
+  ]
  },
  {
   "id": "beethoven-3-finale",
@@ -1336,7 +1774,16 @@
   "unverified": [
    "music: the page was opened, but its list of scores and parts could not be read, so no specific edition or rights status is confirmed"
   ],
-  "checked": "2026-12-27"
+  "checked": "2026-12-27",
+  "strategies": [
+   {
+    "point": "At quarter = 60, grow from pp to ff over six tongued counts on one note, then come back down. Repeat as an unbroken long tone. Use the same pacing for the crescendo to the downbeat of m. 356.",
+    "who": "Elliot Adam Eernisse",
+    "sourceTitle": "doctoral paper, University of Iowa, 2016",
+    "url": "https://iro.uiowa.edu/esploro/outputs/doctoral/Overcoming-technical-and-musical-challenges-for/9983776982002771",
+    "page": "pp. 24, 27"
+   }
+  ]
  },
  {
   "id": "beethoven-6-scherzo",
@@ -1568,7 +2015,16 @@
   "unverified": [
    "music: the page was opened, but its list of scores and parts could not be read, so no specific edition or rights status is confirmed"
   ],
-  "checked": "2026-12-27"
+  "checked": "2026-12-27",
+  "strategies": [
+   {
+    "point": "Practice only the forte-pianos in mm. 1, 3, 5 and 7. Accent with fast air, then drop suddenly without letting the pitch rise.",
+    "who": "Elliot Adam Eernisse",
+    "sourceTitle": "doctoral paper, University of Iowa, 2016",
+    "url": "https://iro.uiowa.edu/esploro/outputs/doctoral/Overcoming-technical-and-musical-challenges-for/9983776982002771",
+    "page": "p. 13"
+   }
+  ]
  },
  {
   "id": "tchaikovsky-4-andantino",
@@ -1651,7 +2107,36 @@
     "rights": "Public domain (IMSLP listing)"
    }
   ],
-  "pitfalls": [],
+  "pitfalls": [
+   {
+    "point": "The marking asks for a simple song, so keep it simple.",
+    "who": "Albrecht Mayer, Berlin Philharmonic",
+    "sourceTitle": "Carnegie Hall master class",
+    "url": "https://www.youtube.com/watch?v=Ftap_CMYlfc&t=57s",
+    "time": "0:57"
+   },
+   {
+    "point": "Don't play it at chamber-music size. It has to carry in a big hall.",
+    "who": "Albrecht Mayer, Berlin Philharmonic",
+    "sourceTitle": "Carnegie Hall master class",
+    "url": "https://www.youtube.com/watch?v=Ftap_CMYlfc&t=70s",
+    "time": "1:10"
+   },
+   {
+    "point": "Take in far more air than feels normal. Mayer tells the student that the first breath was about a twentieth of what is possible.",
+    "who": "Albrecht Mayer, Berlin Philharmonic",
+    "sourceTitle": "Carnegie Hall master class",
+    "url": "https://www.youtube.com/watch?v=Ftap_CMYlfc&t=250s",
+    "time": "4:10"
+   },
+   {
+    "point": "Play it very straight, like a song from Naples.",
+    "who": "Albrecht Mayer, Berlin Philharmonic",
+    "sourceTitle": "Carnegie Hall master class",
+    "url": "https://www.youtube.com/watch?v=Ftap_CMYlfc&t=319s",
+    "time": "5:19"
+   }
+  ],
   "sources": [
    {
     "title": "Victoria Symphony, principal oboe, 2023",
@@ -1691,7 +2176,23 @@
    }
   ],
   "unverified": [],
-  "checked": "2026-12-27"
+  "checked": "2026-12-27",
+  "strategies": [
+   {
+    "point": "At home, breathe out the used air, fill up like a singer, and try the solo in one breath.",
+    "who": "Albrecht Mayer, Berlin Philharmonic",
+    "sourceTitle": "Carnegie Hall master class",
+    "url": "https://www.youtube.com/watch?v=Ftap_CMYlfc&t=137s",
+    "time": "2:17"
+   },
+   {
+    "point": "In mm. 15 and 19-20, drill the silent switch from right to left E-flat. It frees the right little finger for the D-flat.",
+    "who": "Elliot Adam Eernisse",
+    "sourceTitle": "doctoral paper, University of Iowa, 2016",
+    "url": "https://iro.uiowa.edu/esploro/outputs/doctoral/Overcoming-technical-and-musical-challenges-for/9983776982002771",
+    "page": "p. 38"
+   }
+  ]
  },
  {
   "id": "tchaikovsky-4-scherzo",
@@ -1853,7 +2354,29 @@
     "fileUrl": "https://imslp.org/wiki/Special:ImagefromIndex/757751"
    }
   ],
-  "pitfalls": [],
+  "pitfalls": [
+   {
+    "point": "Don't play it beat by beat.",
+    "who": "Mary Lynch, Seattle Symphony",
+    "sourceTitle": "Jana Zilova's excerpt guide, LSU, 2022",
+    "url": "https://repository.lsu.edu/gradschool_dissertations/6010/",
+    "page": "p. 85"
+   },
+   {
+    "point": "Give the dotted rhythm a siciliana lilt.",
+    "who": "Mary Lynch, Seattle Symphony",
+    "sourceTitle": "Jana Zilova's excerpt guide, LSU, 2022",
+    "url": "https://repository.lsu.edu/gradschool_dissertations/6010/",
+    "page": "p. 54"
+   },
+   {
+    "point": "The first and third eighth notes of the pattern must be on time, even if the sixteenth moves.",
+    "who": "Matt Lengas, Kansas City Symphony",
+    "sourceTitle": "Jana Zilova's excerpt guide, LSU, 2022",
+    "url": "https://repository.lsu.edu/gradschool_dissertations/6010/",
+    "page": "p. 97"
+   }
+  ],
   "sources": [
    {
     "title": "Victoria Symphony, principal oboe, 2023",
@@ -1889,6 +2412,22 @@
    }
   ],
   "checked": "2026-12-27",
+  "strategies": [
+   {
+    "point": "Sing the dotted rhythm first to find its lilt. Then tune the low, middle and high Cs slowly over a low C drone.",
+    "who": "Jana Zilova",
+    "sourceTitle": "excerpt guide, LSU, 2022",
+    "url": "https://repository.lsu.edu/gradschool_dissertations/6010/",
+    "page": "p. 54"
+   },
+   {
+    "point": "For the drops to low C, think “teee-yah” so the mouth opens as you go down.",
+    "who": "Jay Light",
+    "sourceTitle": "quoted in Shen Wang's doctoral paper, University of Miami, 2009",
+    "url": "https://scholarship.miami.edu/esploro/outputs/doctoral/Basic-Preparation-for-Oboe-Auditionsby-Using/991031447680402976",
+    "page": "p. 49"
+   }
+  ],
   "unverified": []
  },
  {
@@ -1951,7 +2490,29 @@
     "fileUrl": "https://imslp.org/wiki/Special:ImagefromIndex/757751"
    }
   ],
-  "pitfalls": [],
+  "pitfalls": [
+   {
+    "point": "Think in four-bar phrases.",
+    "who": "Mary Lynch, Seattle Symphony",
+    "sourceTitle": "Jana Zilova's excerpt guide, LSU, 2022",
+    "url": "https://repository.lsu.edu/gradschool_dissertations/6010/",
+    "page": "p. 56"
+   },
+   {
+    "point": "In the first variation, on some oboes the Ds come out too loud and the As too soft.",
+    "who": "Mary Lynch, Seattle Symphony",
+    "sourceTitle": "Jana Zilova's excerpt guide, LSU, 2022",
+    "url": "https://repository.lsu.edu/gradschool_dissertations/6010/",
+    "page": "p. 58"
+   },
+   {
+    "point": "The first variation is easy to rush.",
+    "who": "Matt Lengas, Kansas City Symphony",
+    "sourceTitle": "Jana Zilova's excerpt guide, LSU, 2022",
+    "url": "https://repository.lsu.edu/gradschool_dissertations/6010/",
+    "page": "p. 98"
+   }
+  ],
   "sources": [
    {
     "title": "Victoria Symphony, principal oboe, 2023",
@@ -1991,6 +2552,15 @@
    }
   ],
   "checked": "2026-12-27",
+  "strategies": [
+   {
+    "point": "In the first variation, practice the trills well under tempo with exactly two alternations. Speed that up, instead of moving the finger as fast as possible.",
+    "who": "Mary Lynch, Seattle Symphony",
+    "sourceTitle": "Jana Zilova's excerpt guide, LSU, 2022",
+    "url": "https://repository.lsu.edu/gradschool_dissertations/6010/",
+    "page": "p. 86"
+   }
+  ],
   "unverified": []
  },
  {
@@ -2200,7 +2770,14 @@
     "fileUrl": "https://imslp.org/images/f/f7/PMLP18973-Mendelssohn_-_Symphony_No.3_in_A_minor%2C_Op.56%3B_MWV_N_18%2C_%27Scottish%27.pdf"
    }
   ],
-  "pitfalls": [],
+  "pitfalls": [
+   {
+    "point": "Auditions usually ask for the passage with the D minor scale from low A to high A. The staccato arpeggios from high C are also hard to play alone.",
+    "who": "Ray Still",
+    "sourceTitle": "Auditioning, raystill.com",
+    "url": "https://raystill.com/playing-the-oboe-part-3/auditioning"
+   }
+  ],
   "sources": [
    {
     "title": "Victoria Symphony, principal oboe, 2023",
@@ -2228,7 +2805,22 @@
    }
   ],
   "unverified": [],
-  "checked": "2026-12-27"
+  "checked": "2026-12-27",
+  "strategies": [
+   {
+    "point": "In mm. 34-64, count sixteenths inside every dotted eighth, so the dotted rhythms don't rush and the long notes last.",
+    "who": "Elliot Adam Eernisse",
+    "sourceTitle": "doctoral paper, University of Iowa, 2016",
+    "url": "https://iro.uiowa.edu/esploro/outputs/doctoral/Overcoming-technical-and-musical-challenges-for/9983776982002771",
+    "page": "p. 96"
+   },
+   {
+    "point": "Start slowly, then break the fast passage into different groupings chosen around your own weak spots.",
+    "who": "Ray Still",
+    "sourceTitle": "Auditioning, raystill.com",
+    "url": "https://raystill.com/playing-the-oboe-part-3/auditioning"
+   }
+  ]
  },
  {
   "id": "strauss-don-juan-opening",
@@ -2467,7 +3059,23 @@
    }
   ],
   "unverified": [],
-  "checked": "2026-12-27"
+  "checked": "2026-12-27",
+  "strategies": [
+   {
+    "point": "Work each run of triplets slowly with a metronome in changed rhythms: long-short-short, then short-short-long.",
+    "who": "Shen Wang",
+    "sourceTitle": "doctoral paper, University of Miami, 2009",
+    "url": "https://scholarship.miami.edu/esploro/outputs/doctoral/Basic-Preparation-for-Oboe-Auditionsby-Using/991031447680402976",
+    "page": "pp. 24-26"
+   },
+   {
+    "point": "Feel each dotted eighth as three sixteenths with a tiny crescendo, so the long note keeps its length.",
+    "who": "Shen Wang",
+    "sourceTitle": "doctoral paper, University of Miami, 2009",
+    "url": "https://scholarship.miami.edu/esploro/outputs/doctoral/Basic-Preparation-for-Oboe-Auditionsby-Using/991031447680402976",
+    "page": "p. 65"
+   }
+  ]
  },
  {
   "id": "strauss-don-juan-solo",
@@ -2622,7 +3230,29 @@
     "fileUrl": "https://imslp.org/images/b/b6/PMLP12183-Strauss_-_Don_Juan_%28trans._Singer_-_piano%29.pdf"
    }
   ],
-  "pitfalls": [],
+  "pitfalls": [
+   {
+    "point": "The low D doesn't have to be piano. Mezzo-forte can also help the octave's intonation.",
+    "who": "Mary Lynch, Seattle Symphony",
+    "sourceTitle": "Jana Zilova's excerpt guide, LSU, 2022",
+    "url": "https://repository.lsu.edu/gradschool_dissertations/6010/",
+    "page": "p. 47"
+   },
+   {
+    "point": "Be ready to play the grace notes both before and on the beat.",
+    "who": "Mary Lynch, Seattle Symphony",
+    "sourceTitle": "Jana Zilova's excerpt guide, LSU, 2022",
+    "url": "https://repository.lsu.edu/gradschool_dissertations/6010/",
+    "page": "p. 48"
+   },
+   {
+    "point": "In the build to the high B, don't get loud too soon.",
+    "who": "Matt Lengas, Kansas City Symphony",
+    "sourceTitle": "Jana Zilova's excerpt guide, LSU, 2022",
+    "url": "https://repository.lsu.edu/gradschool_dissertations/6010/",
+    "page": "p. 96"
+   }
+  ],
   "sources": [
    {
     "title": "Victoria Symphony, principal oboe, 2023",
@@ -2638,7 +3268,23 @@
    }
   ],
   "unverified": [],
-  "checked": "2026-12-27"
+  "checked": "2026-12-27",
+  "strategies": [
+   {
+    "point": "Play the solo three times over a drone: on D, then G, then B.",
+    "who": "Mary Lynch, Seattle Symphony",
+    "sourceTitle": "Jana Zilova's excerpt guide, LSU, 2022",
+    "url": "https://repository.lsu.edu/gradschool_dissertations/6010/",
+    "page": "pp. 48, 84"
+   },
+   {
+    "point": "Before the leap to the high B, practice F-sharp, D, high B as a chord. Keep the D low enough and the B high enough.",
+    "who": "Matt Lengas, Kansas City Symphony",
+    "sourceTitle": "Jana Zilova's excerpt guide, LSU, 2022",
+    "url": "https://repository.lsu.edu/gradschool_dissertations/6010/",
+    "page": "p. 48"
+   }
+  ]
  },
  {
   "id": "debussy-la-mer-jeux-de-vagues",
@@ -2771,7 +3417,16 @@
    }
   ],
   "unverified": [],
-  "checked": "2026-12-27"
+  "checked": "2026-12-27",
+  "strategies": [
+   {
+    "point": "Learn the passage after rehearsal 17 without its two grace notes. Then add them, strong and on the beat, and lean on the C-sharp that follows each one.",
+    "who": "John Mack",
+    "sourceTitle": "quoted in Elliot Adam Eernisse's doctoral paper, University of Iowa, 2016",
+    "url": "https://iro.uiowa.edu/esploro/outputs/doctoral/Overcoming-technical-and-musical-challenges-for/9983776982002771",
+    "page": "pp. 69-70"
+   }
+  ]
  },
  {
   "id": "rimsky-korsakov-scheherazade-kalendar-prince",
@@ -2894,6 +3549,15 @@
    }
   ],
   "checked": "2026-12-27",
+  "strategies": [
+   {
+    "point": "Set the metronome to click once every two bars. Stretch and catch up freely, but meet every click.",
+    "who": "Elliot Adam Eernisse",
+    "sourceTitle": "doctoral paper, University of Iowa, 2016",
+    "url": "https://iro.uiowa.edu/esploro/outputs/doctoral/Overcoming-technical-and-musical-challenges-for/9983776982002771",
+    "page": "p. 87"
+   }
+  ],
   "unverified": []
  },
  {
@@ -2992,7 +3656,16 @@
   "unverified": [
    "rights status of the oboe part"
   ],
-  "checked": "2026-12-27"
+  "checked": "2026-12-27",
+  "strategies": [
+   {
+    "point": "Play the wide downward slurs in front of a mirror. Keep the fingers close to the keys, and don't leave a dotted note until the next finger is ready.",
+    "who": "Elliot Adam Eernisse",
+    "sourceTitle": "doctoral paper, University of Iowa, 2016",
+    "url": "https://iro.uiowa.edu/esploro/outputs/doctoral/Overcoming-technical-and-musical-challenges-for/9983776982002771",
+    "page": "p. 57"
+   }
+  ]
  },
  {
   "id": "bach-ich-habe-genug",
@@ -3107,7 +3780,16 @@
    }
   ],
   "unverified": [],
-  "checked": "2026-12-27"
+  "checked": "2026-12-27",
+  "strategies": [
+   {
+    "point": "Rehearse the breaths as a plan, with some spots only for breathing out. Try in at m. 7, out on the downbeat of m. 15, and in on the downbeat of m. 19. In m. 24, breathe out on the first rest and in on the second.",
+    "who": "Elliot Adam Eernisse",
+    "sourceTitle": "doctoral paper, University of Iowa, 2016",
+    "url": "https://iro.uiowa.edu/esploro/outputs/doctoral/Overcoming-technical-and-musical-challenges-for/9983776982002771",
+    "page": "p. 33"
+   }
+  ]
  },
  {
   "id": "brahms-1-andante",
@@ -3269,6 +3951,15 @@
    }
   ],
   "checked": "2026-12-27",
+  "strategies": [
+   {
+    "point": "Slowly work the half-hole notes. Move the left index finger a fraction before the other fingers, and listen that no sixteenth sticks out.",
+    "who": "Elliot Adam Eernisse",
+    "sourceTitle": "doctoral paper, University of Iowa, 2016",
+    "url": "https://iro.uiowa.edu/esploro/outputs/doctoral/Overcoming-technical-and-musical-challenges-for/9983776982002771",
+    "page": "p. 18"
+   }
+  ],
   "unverified": []
  },
  {
@@ -3403,6 +4094,15 @@
    }
   ],
   "checked": "2026-12-27",
+  "strategies": [
+   {
+    "point": "On the reed alone with a tuner, move through A-flat, B-flat, C and D-flat by changing how much reed is in the mouth, without biting. Bring that flexibility to the widening leaps.",
+    "who": "Elliot Adam Eernisse",
+    "sourceTitle": "doctoral paper, University of Iowa, 2016",
+    "url": "https://iro.uiowa.edu/esploro/outputs/doctoral/Overcoming-technical-and-musical-challenges-for/9983776982002771",
+    "page": "pp. 42-43"
+   }
+  ],
   "unverified": []
  },
  {
@@ -4086,7 +4786,16 @@
    }
   ],
   "unverified": [],
-  "checked": "2026-12-27"
+  "checked": "2026-12-27",
+  "strategies": [
+   {
+    "point": "Warm up with C-sharp minor scales and arpeggios. Then play mm. 103-108 slowly and legato, leaning slightly on the first thirty-second note of each bar.",
+    "who": "Elliot Adam Eernisse",
+    "sourceTitle": "doctoral paper, University of Iowa, 2016",
+    "url": "https://iro.uiowa.edu/esploro/outputs/doctoral/Overcoming-technical-and-musical-challenges-for/9983776982002771",
+    "page": "p. 84"
+   }
+  ]
  },
  {
   "id": "schubert-9-andante",
@@ -4205,7 +4914,16 @@
    }
   ],
   "unverified": [],
-  "checked": "2026-12-27"
+  "checked": "2026-12-27",
+  "strategies": [
+   {
+    "point": "Without the grace notes, and well under tempo, tongue three thirty-seconds for each dotted sixteenth. Speed up, then add the grace notes.",
+    "who": "Elliot Adam Eernisse",
+    "sourceTitle": "doctoral paper, University of Iowa, 2016",
+    "url": "https://iro.uiowa.edu/esploro/outputs/doctoral/Overcoming-technical-and-musical-challenges-for/9983776982002771",
+    "page": "p. 97"
+   }
+  ]
  },
  {
   "id": "schumann-2-adagio",
@@ -4793,7 +5511,15 @@
    }
   ],
   "unverified": [],
-  "checked": "2026-12-27"
+  "checked": "2026-12-27",
+  "strategies": [
+   {
+    "point": "Go bar by bar and decide what each bar needs technically. Repeat until that is automatic, so you can think about the bigger picture when you perform.",
+    "who": "Scott Hostetler, Chicago Symphony",
+    "sourceTitle": "Orchestral Excerpt Insights",
+    "url": "https://chicagosymphony.org/inside-the-music/video/3540/orchestral-excerpt-insights-scott-hostetler-o"
+   }
+  ]
  },
  {
   "id": "rossini-william-tell",
@@ -5683,7 +6409,16 @@
   ],
   "pitfalls": [],
   "unverified": [],
-  "checked": "2026-12-29"
+  "checked": "2026-12-29",
+  "strategies": [
+   {
+    "point": "Take the F-sharp in m. 10 alone. Diminuendo without letting it go sharp, by gently pressing the reed toward the upper lip and keeping the embouchure open. Then add the B that follows.",
+    "who": "Elliot Adam Eernisse",
+    "sourceTitle": "doctoral paper, University of Iowa, 2016",
+    "url": "https://iro.uiowa.edu/esploro/outputs/doctoral/Overcoming-technical-and-musical-challenges-for/9983776982002771",
+    "page": "pp. 12-13"
+   }
+  ]
  },
  {
   "id": "britten-sea-interludes-storm",
@@ -6059,6 +6794,14 @@
   ],
   "pitfalls": [],
   "unverified": [],
-  "checked": "2026-12-29"
+  "checked": "2026-12-29",
+  "strategies": [
+   {
+    "point": "Practice with an accompaniment, or at least with the dominant sounding as a drone.",
+    "who": "Ray Still",
+    "sourceTitle": "Auditioning, raystill.com",
+    "url": "https://raystill.com/playing-the-oboe-part-3/auditioning"
+   }
+  ]
  }
 ]
