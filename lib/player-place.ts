@@ -35,7 +35,13 @@ export function setPlace(change: Partial<Place>) {
   listeners.forEach((listener) => listener());
 }
 
-export const nextCorner = (corner: Corner) => CLOCKWISE[(CLOCKWISE.indexOf(corner) + 1) % CLOCKWISE.length];
+const ACROSS: Record<Corner, Corner> = {
+  "top-left": "bottom-left", "bottom-left": "top-left", "top-right": "bottom-right", "bottom-right": "top-right",
+};
+
+/** On a phone the full-size player spans the screen, so left and right look the same: it only goes up and down. */
+export const nextCorner = (corner: Corner, spans: boolean) =>
+  spans ? ACROSS[corner] : CLOCKWISE[(CLOCKWISE.indexOf(corner) + 1) % CLOCKWISE.length];
 
 function subscribe(listener: () => void) {
   listeners.add(listener);
