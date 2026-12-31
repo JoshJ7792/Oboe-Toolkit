@@ -12,9 +12,9 @@ Every URL should be one you opened. Links go to the page that hosts the file (fo
 - location: "mm. 3-32" or "Rehearsal A to B"
 - tempo: "Adagio, eighth = 72", key: "F major", meter: "2/4"
 - frequency: "core" | "common" | "occasional"
-- skills: short lowercase tags, reused across records: "legato line", "long phrases", "articulation", "low register", "high register", "intonation", "rhythm", "finger technique", "soft dynamics", "endurance", "colour"
+- skills: short lowercase tags, reused across records: "legato line", "long phrases", "articulation", "low register", "high register", "intonation", "rhythm", "finger technique", "soft dynamics", "endurance", "color"
 - context: 1-3 sentences: what is happening in the music and the orchestra around the solo
-- focus: array of short strings, what a panel listens for or how to practise it
+- focus: array of short strings, what a panel listens for or how to practice it
 - music: array of {kind*: "part" | "score" | "reduction", label*, url, image, imageAlt, source, rights}
     image = path of a PNG/JPEG/WebP under content/, e.g. "sheet/brahms-violin-concerto.png". Public domain scans only; say so in `rights`.
     imageCleared = true only once the edition is identified and its rights are confirmed. The public site leaves out every other image.

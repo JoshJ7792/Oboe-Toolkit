@@ -2,6 +2,7 @@
 
 import { useSearchParams } from "next/navigation";
 import { Suspense, useEffect, useRef, type ReactNode } from "react";
+import { hideKeyboard } from "@/lib/scroll";
 
 export type Filter<T> = {
   name: string;
@@ -85,7 +86,7 @@ function BrowseList<T>({ items, filters, sort, search, children, params }: Props
 
   return (
     <>
-      <form className="tools" ref={form} role="search" onChange={update} onSubmit={(e) => e.preventDefault()}>
+      <form className="tools" ref={form} role="search" onChange={update} onSubmit={(e) => { e.preventDefault(); hideKeyboard(); }}>
         <div className="field wide">
           <label>Search<input type="search" name="q" defaultValue={query} autoComplete="off" /></label>
         </div>
