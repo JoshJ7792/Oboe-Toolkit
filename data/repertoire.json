@@ -24,6 +24,12 @@
   ],
   "recordings": [
    {
+    "performers": "Performers not confirmed",
+    "url": "https://www.youtube.com/watch?v=ZgFLAEdJoFs",
+    "note": "The whole concerto.",
+    "unconfirmed": true
+   },
+   {
     "performers": "Heinz Holliger, Hans Elhorst, Camerata Bern / van Wijnkoop",
     "oboist": "Heinz Holliger",
     "spotifyUrl": "https://open.spotify.com/track/4runPvr45dsBOoHPMDYhQa",
@@ -58,10 +64,14 @@
     "performers": "Heinz Holliger, I Musici",
     "oboist": "Heinz Holliger",
     "spotifyUrl": "https://open.spotify.com/track/5tCfJsYwGKtZJ7tDnh5KJ4",
-    "note": "First movement.",
+    "note": "The whole concerto on YouTube, the first movement on Spotify.",
     "spotifyStart": 24,
     "spotifyStartFrom": "Estimated from where the oboe enters in a score video of another recording (YouTube 7ZYqDAEddng): about 29 s; the two recordings of the concerto are close in length. Set a few seconds early.",
-    "spotifyStartStatus": "estimated"
+    "spotifyStartStatus": "estimated",
+    "url": "https://www.youtube.com/watch?v=OjXJFlDXU3o",
+    "youtubeStart": 24,
+    "youtubeStartStatus": "estimated",
+    "youtubeStartFrom": "Estimated from where the oboe enters in a score video of another recording (YouTube 7ZYqDAEddng): about 29 s; the two recordings of the concerto are close in length. Set a few seconds early."
    }
   ]
  },
@@ -97,6 +107,12 @@
    }
   ],
   "recordings": [
+   {
+    "performers": "Ramón Ortega, Zagreb Soloists",
+    "oboist": "Ramón Ortega",
+    "url": "https://www.youtube.com/watch?v=drwRcDyfyhQ",
+    "note": "The whole concerto."
+   },
    {
     "performers": "Heinz Holliger, I Musici",
     "oboist": "Heinz Holliger",
@@ -134,10 +150,14 @@
     "performers": "Marcel Ponseele, Amsterdam Baroque Orchestra / Koopman",
     "oboist": "Marcel Ponseele",
     "spotifyUrl": "https://open.spotify.com/track/2QFN7nM7SE23XZWnAa905m",
-    "note": "First movement, on period instruments.",
+    "note": "On period instruments. The whole concerto on YouTube, the first movement on Spotify.",
     "spotifyStart": 35,
     "spotifyStartFrom": "Estimated from where the oboe enters in a score video of another recording (YouTube Ow9oxCVTnBs): after 12 bars, about 34 s into the music, scaled to this length. Set a few seconds early.",
-    "spotifyStartStatus": "estimated"
+    "spotifyStartStatus": "estimated",
+    "url": "https://www.youtube.com/watch?v=KtWbTJyaxzE",
+    "youtubeStart": 35,
+    "youtubeStartStatus": "estimated",
+    "youtubeStartFrom": "Estimated from where the oboe enters in a score video of another recording (YouTube Ow9oxCVTnBs): after 12 bars, about 34 s into the music, scaled to this length. Set a few seconds early."
    }
   ]
  },
@@ -166,6 +186,13 @@
    }
   ],
   "recordings": [
+   {
+    "performers": "Hansjörg Schellenberger",
+    "oboist": "Hansjörg Schellenberger",
+    "year": 1992,
+    "url": "https://www.youtube.com/watch?v=XJ1V0u47RfE",
+    "note": "The whole concerto."
+   },
    {
     "performers": "Albrecht Mayer, New Seasons Ensemble",
     "oboist": "Albrecht Mayer",
@@ -202,6 +229,12 @@
    }
   ],
   "recordings": [
+   {
+    "performers": "Alfredo Bernardini, Altberg Ensemble",
+    "oboist": "Alfredo Bernardini",
+    "url": "https://www.youtube.com/watch?v=-hLnapr8xLY",
+    "note": "The whole concerto, live."
+   },
    {
     "performers": "Xenia Löffler, Batzdorfer Hofkapelle",
     "oboist": "Xenia Löffler",
@@ -241,6 +274,12 @@
   ],
   "recordings": [
    {
+    "performers": "Emma Black, Shunske Sato, Netherlands Bach Society",
+    "oboist": "Emma Black",
+    "url": "https://www.youtube.com/watch?v=ZIaiB9X2LGs",
+    "note": "The whole concerto."
+   },
+   {
     "performers": "Itzhak Perlman, Ray Still, Israel Philharmonic",
     "oboist": "Ray Still",
     "spotifyUrl": "https://open.spotify.com/track/5yRFJhJEo7nLKhaakdAhbz",
@@ -267,6 +306,12 @@
    }
   ],
   "recordings": [
+   {
+    "performers": "Neil Black, Academy of St Martin in the Fields",
+    "oboist": "Neil Black",
+    "url": "https://www.youtube.com/watch?v=NDcAT7jb4Hw",
+    "note": "The whole concerto, with the score on screen."
+   },
    {
     "performers": "Ingo Goritzki, Bach-Collegium Stuttgart / Rilling",
     "oboist": "Ingo Goritzki",
@@ -305,6 +350,12 @@
    "year"
   ],
   "recordings": [
+   {
+    "performers": "Nicolas Cock-Vassiliou, Frankfurt Radio Symphony / Biondi",
+    "oboist": "Nicolas Cock-Vassiliou",
+    "url": "https://www.youtube.com/watch?v=1Of6KlYqodo",
+    "note": "The whole concerto. Sammartini wrote more than one concerto, so check that this is the D major concerto you are studying."
+   },
    {
     "performers": "Alfredo Bernardini, Zefiro",
     "oboist": "Alfredo Bernardini",
@@ -348,6 +399,12 @@
   ],
   "recordings": [
    {
+    "performers": "Thomas Indermühle",
+    "oboist": "Thomas Indermühle",
+    "url": "https://www.youtube.com/watch?v=AwZB4mIIvyE",
+    "note": "The whole concerto."
+   },
+   {
     "performers": "József Kiss, Budapest Ferenc Erkel Chamber Orchestra",
     "oboist": "József Kiss",
     "spotifyUrl": "https://open.spotify.com/track/62QNXiT7OuSkFQmPvjRT9O",
@@ -386,6 +443,12 @@
    }
   ],
   "recordings": [
+   {
+    "performers": "François Leleux, Frankfurt Radio Symphony / Orozco-Estrada",
+    "oboist": "François Leleux",
+    "url": "https://www.youtube.com/watch?v=eDrVtXPpuRI",
+    "note": "The whole concerto."
+   },
    {
     "performers": "Albrecht Mayer, Mahler Chamber Orchestra / Abbado",
     "oboist": "Albrecht Mayer",
@@ -483,6 +546,12 @@
   ],
   "recordings": [
    {
+    "performers": "Simon Dent",
+    "oboist": "Simon Dent",
+    "url": "https://www.youtube.com/watch?v=It1IgyopBK0",
+    "note": "The whole concerto."
+   },
+   {
     "performers": "Evelyn Rothwell, Hallé / Barbirolli",
     "oboist": "Evelyn Rothwell",
     "spotifyUrl": "https://open.spotify.com/track/0Gbv9RZNvSiXIK7H6dMoDL",
@@ -514,6 +583,11 @@
    }
   ],
   "recordings": [
+   {
+    "performers": "Jakarta Sinfonietta",
+    "url": "https://www.youtube.com/watch?v=vPIT7nC_fqg",
+    "note": "The whole concerto."
+   },
    {
     "performers": "Bart Schneemann, Radio Chamber Orchestra / de Vriend",
     "oboist": "Bart Schneemann",
@@ -553,9 +627,10 @@
     "performers": "Heinz Holliger, English Chamber Orchestra",
     "oboist": "Heinz Holliger",
     "spotifyUrl": "https://open.spotify.com/track/7e8Dk7eHPjJ3czL9KkqtY3",
-    "note": "Finale.",
+    "note": "The whole concerto on YouTube, the finale on Spotify.",
     "spotifyStart": 0,
-    "spotifyStartFrom": "The oboe or English horn opens the track, or enters within its first few seconds (read from a score video, YouTube Hl85ikqv6vE)."
+    "spotifyStartFrom": "The oboe or English horn opens the track, or enters within its first few seconds (read from a score video, YouTube Hl85ikqv6vE).",
+    "url": "https://www.youtube.com/watch?v=WLGi4iqDFUc"
    }
   ]
  },
@@ -584,6 +659,13 @@
    }
   ],
   "recordings": [
+   {
+    "performers": "Pierre Pierlot, Paillard Chamber Orchestra / Paillard",
+    "oboist": "Pierre Pierlot",
+    "year": 1962,
+    "url": "https://www.youtube.com/watch?v=5bifVG-nZyM",
+    "note": "The whole concerto."
+   },
    {
     "performers": "Hansjörg Schellenberger, Berlin Philharmonic / Levine",
     "oboist": "Hansjörg Schellenberger",
@@ -619,6 +701,12 @@
    }
   ],
   "recordings": [
+   {
+    "performers": "Diana Doherty",
+    "oboist": "Diana Doherty",
+    "url": "https://www.youtube.com/watch?v=Avg_Ho_nsAc",
+    "note": "The whole piece."
+   },
    {
     "performers": "Lajos Lencsés, Stuttgart Radio Symphony / Marriner",
     "oboist": "Lajos Lencsés",
@@ -660,6 +748,12 @@
   ],
   "recordings": [
    {
+    "performers": "Thomas Indermühle",
+    "oboist": "Thomas Indermühle",
+    "url": "https://www.youtube.com/watch?v=r7nGKOuRmpw",
+    "note": "The whole concertino."
+   },
+   {
     "performers": "Burkhard Glaetzner, Deutsches Symphonie-Orchester Berlin / Flor",
     "oboist": "Burkhard Glaetzner",
     "spotifyUrl": "https://open.spotify.com/track/1YkicVrRHIgZUZ2vJ6jMyp",
@@ -695,6 +789,12 @@
   ],
   "recordings": [
    {
+    "performers": "Marta Meštrović",
+    "oboist": "Marta Meštrović",
+    "url": "https://www.youtube.com/watch?v=Raxsamgj46U",
+    "note": "The whole piece."
+   },
+   {
     "performers": "François Leleux, Munich Chamber Orchestra",
     "oboist": "François Leleux",
     "spotifyUrl": "https://open.spotify.com/track/1DrC2CWs5mK5kgbHZ6iePA",
@@ -726,6 +826,13 @@
    }
   ],
   "recordings": [
+   {
+    "performers": "Léon Goossens",
+    "oboist": "Léon Goossens",
+    "year": 1948,
+    "url": "https://www.youtube.com/watch?v=wJCbRH2g344",
+    "note": "The whole concerto, played by the oboist it was written for."
+   },
    {
     "performers": "Léon Goossens, Philharmonia / Susskind",
     "oboist": "Léon Goossens",
@@ -759,6 +866,12 @@
    }
   ],
   "recordings": [
+   {
+    "performers": "François Leleux, City Chamber Orchestra of Hong Kong",
+    "oboist": "François Leleux",
+    "url": "https://www.youtube.com/watch?v=elN81gwyBUg",
+    "note": "The whole concerto."
+   },
    {
     "performers": "Heinz Holliger, Bamberg Symphony / Maag",
     "oboist": "Heinz Holliger",
@@ -801,6 +914,12 @@
   ],
   "recordings": [
    {
+    "performers": "Katherine Needleman",
+    "oboist": "Katherine Needleman",
+    "url": "https://www.youtube.com/watch?v=0kWq_8TDgAg",
+    "note": "The whole concerto."
+   },
+   {
     "performers": "Juliana Koch, BBC Philharmonic / Gamba",
     "oboist": "Juliana Koch",
     "spotifyUrl": "https://open.spotify.com/track/6JwvZpaZpF8ZGCc067RPPO",
@@ -837,9 +956,12 @@
     "performers": "Evelyn Rothwell, London Symphony / Barbirolli",
     "oboist": "Evelyn Rothwell",
     "spotifyUrl": "https://open.spotify.com/track/5frK18BtdonptrsyoyDrCm",
-    "note": "First movement.",
+    "note": "The whole concerto on YouTube, the first movement on Spotify.",
     "spotifyStart": 0,
-    "spotifyStartFrom": "The oboe or English horn opens the track, or enters within its first few seconds (read from a score video, YouTube jLnQJqktpqY)."
+    "spotifyStartFrom": "The oboe or English horn opens the track, or enters within its first few seconds (read from a score video, YouTube jLnQJqktpqY).",
+    "url": "https://www.youtube.com/watch?v=fI8VVUFqMQU",
+    "youtubeStart": 0,
+    "youtubeStartFrom": "The oboe or English horn opens the track, or enters within its first few seconds (read from a score video, YouTube jLnQJqktpqY)."
    }
   ]
  },
@@ -871,6 +993,12 @@
    }
   ],
   "recordings": [
+   {
+    "performers": "Washington Barella",
+    "oboist": "Washington Barella",
+    "url": "https://www.youtube.com/watch?v=L5FVQWFM60c",
+    "note": "The whole concerto."
+   },
    {
     "performers": "Lothar Koch, Berlin Philharmonic / Karajan",
     "oboist": "Lothar Koch",
@@ -909,13 +1037,23 @@
   ],
   "recordings": [
    {
+    "performers": "Performers not confirmed",
+    "url": "https://www.youtube.com/watch?v=jadJT5aMCoY",
+    "note": "The whole piece.",
+    "unconfirmed": true
+   },
+   {
     "performers": "John de Lancie, London Symphony / Previn",
     "oboist": "John de Lancie",
     "spotifyUrl": "https://open.spotify.com/track/6nM4EnT20UM8pbptjZA2W6",
     "note": "First movement.",
     "spotifyStart": 42,
     "spotifyStartFrom": "Estimated from a score video that appears to use this same recording (YouTube jadJT5aMCoY), where the solo at rehearsal 3 falls at about 46 s. Set a few seconds early.",
-    "spotifyStartStatus": "estimated"
+    "spotifyStartStatus": "estimated",
+    "url": "https://www.youtube.com/watch?v=P1MpwSWqBgw",
+    "youtubeStart": 42,
+    "youtubeStartStatus": "estimated",
+    "youtubeStartFrom": "Estimated from a score video that appears to use this same recording (YouTube jadJT5aMCoY), where the solo at rehearsal 3 falls at about 46 s. Set a few seconds early."
    }
   ]
  },
@@ -945,10 +1083,14 @@
     "performers": "Gordon Hunt, Bournemouth Sinfonietta / Del Mar",
     "oboist": "Gordon Hunt",
     "spotifyUrl": "https://open.spotify.com/track/35z1dOgkDqOvIvT5h7Fpt5",
-    "note": "First movement.",
+    "note": "The whole concerto on YouTube, the first movement on Spotify.",
     "spotifyStart": 0,
     "spotifyStartFrom": "Estimated by watching when the soloist starts to play in a concert video (YouTube D9E1oTa5kF4): the soloist plays almost from the start. Less exact than the times read from a score.",
-    "spotifyStartStatus": "estimated"
+    "spotifyStartStatus": "estimated",
+    "url": "https://www.youtube.com/watch?v=WIl99Z2Vc6I",
+    "youtubeStart": 0,
+    "youtubeStartStatus": "estimated",
+    "youtubeStartFrom": "Estimated by watching when the soloist starts to play in a concert video (YouTube D9E1oTa5kF4): the soloist plays almost from the start. Less exact than the times read from a score."
    }
   ]
  },
@@ -975,6 +1117,12 @@
    }
   ],
   "recordings": [
+   {
+    "performers": "Heinz Holliger / Marriner",
+    "oboist": "Heinz Holliger",
+    "url": "https://www.youtube.com/watch?v=_fXwPr-V_Ng",
+    "note": "The whole concerto."
+   },
    {
     "performers": "Alex Klein, Czech National Symphony / Freeman",
     "oboist": "Alex Klein",
@@ -1023,7 +1171,11 @@
     "note": "The whole piece, played by the oboist who commissioned it.",
     "spotifyStart": 28,
     "spotifyStartFrom": "Estimated from the solo part shown in a video that appears to use this same recording (YouTube 97ENww2uDJU): 8 bars of rest at the printed tempo, about 32 s. Set a few seconds early.",
-    "spotifyStartStatus": "estimated"
+    "spotifyStartStatus": "estimated",
+    "url": "https://www.youtube.com/watch?v=gzJJ9gFfB3I",
+    "youtubeStart": 28,
+    "youtubeStartStatus": "estimated",
+    "youtubeStartFrom": "Estimated from the solo part shown in a video that appears to use this same recording (YouTube 97ENww2uDJU): 8 bars of rest at the printed tempo, about 32 s. Set a few seconds early."
    }
   ]
  },
@@ -1076,6 +1228,12 @@
   ],
   "recordings": [
    {
+    "performers": "Performers not confirmed",
+    "url": "https://www.youtube.com/watch?v=sOiAW2OK9jc",
+    "note": "The whole concerto.",
+    "unconfirmed": true
+   },
+   {
     "performers": "Bert Lucarelli / Akiyama",
     "oboist": "Bert Lucarelli",
     "spotifyUrl": "https://open.spotify.com/track/4wwWl9wfW0GynJzOWGgm9H",
@@ -1108,6 +1266,12 @@
    }
   ],
   "recordings": [
+   {
+    "performers": "Heinz Holliger, Lenaerts (harp), Kremerata Baltica / Altstaedt",
+    "oboist": "Heinz Holliger",
+    "url": "https://www.youtube.com/watch?v=w-f7UsBpjf8",
+    "note": "The whole concerto."
+   },
    {
     "performers": "Nicholas Daniel, Lucy Wakeford (harp), NFM Wrocław Philharmonic",
     "oboist": "Nicholas Daniel",
@@ -1176,8 +1340,9 @@
    {
     "performers": "William Bennett, San Francisco Symphony / Blomstedt",
     "oboist": "William Bennett",
-    "url": "https://open.spotify.com/album/2plA1fCFjuHCB94kKeTlXQ",
-    "note": "Album: the concerto is tracks 1 to 3, played by the oboist who commissioned it."
+    "url": "https://www.youtube.com/watch?v=JL3S7Eiw6Ak",
+    "note": "Played by the oboist who commissioned it. The first movement on YouTube; on Spotify the concerto is tracks 1 to 3 of the album.",
+    "spotifyUrl": "https://open.spotify.com/album/2plA1fCFjuHCB94kKeTlXQ"
    }
   ]
  },
@@ -1202,6 +1367,12 @@
    }
   ],
   "recordings": [
+   {
+    "performers": "Liang Wang",
+    "oboist": "Liang Wang",
+    "url": "https://www.youtube.com/watch?v=Snnsk3OJQGw",
+    "note": "The whole concerto."
+   },
    {
     "performers": "Katherine Needleman, Albany Symphony / Miller",
     "oboist": "Katherine Needleman",
@@ -1236,6 +1407,12 @@
    }
   ],
   "recordings": [
+   {
+    "performers": "Performers not confirmed",
+    "url": "https://www.youtube.com/watch?v=EHm7nggPk0g",
+    "note": "The whole sonata.",
+    "unconfirmed": true
+   },
    {
     "performers": "Marcel Ponseele, Ewald Demeyere, Richte van der Meer",
     "oboist": "Marcel Ponseele",
@@ -1273,6 +1450,11 @@
   ],
   "recordings": [
    {
+    "performers": "Musica Gloria",
+    "url": "https://www.youtube.com/watch?v=txPII70PMSg",
+    "note": "The whole sonata."
+   },
+   {
     "performers": "Paul Goodwin, John Toll, Susan Sheppard",
     "oboist": "Paul Goodwin",
     "spotifyUrl": "https://open.spotify.com/track/3B9Gc7iw3KGUZppGngrP29",
@@ -1298,6 +1480,11 @@
    }
   ],
   "recordings": [
+   {
+    "performers": "Olmos Ensemble",
+    "url": "https://www.youtube.com/watch?v=rXbXPbvSfU0",
+    "note": "The whole sonata."
+   },
    {
     "performers": "Paul Dombrecht, Robert Kohnen, Wieland Kuijken",
     "oboist": "Paul Dombrecht",
@@ -1340,6 +1527,12 @@
   ],
   "recordings": [
    {
+    "performers": "Ingo Goritzki, Jörg Ewald Dähler",
+    "oboist": "Ingo Goritzki",
+    "url": "https://www.youtube.com/watch?v=h3gTgq1K_ZQ",
+    "note": "The whole sonata, with harpsichord."
+   },
+   {
     "performers": "Gail Hennessy, Nicholas Parle",
     "oboist": "Gail Hennessy",
     "spotifyUrl": "https://open.spotify.com/track/5J0Cvof5AZZxZGIRBOwAVC",
@@ -1376,6 +1569,12 @@
    }
   ],
   "recordings": [
+   {
+    "performers": "Olivier Stankiewicz",
+    "oboist": "Olivier Stankiewicz",
+    "url": "https://www.youtube.com/watch?v=0VmEtGeq3Ck",
+    "note": "The whole sonata."
+   },
    {
     "performers": "Heinz Holliger, Ursula Holliger (harp), Rama Jucker (cello)",
     "oboist": "Heinz Holliger",
@@ -1415,6 +1614,12 @@
   ],
   "recordings": [
    {
+    "performers": "Ray Still, Tom Still",
+    "oboist": "Ray Still",
+    "url": "https://www.youtube.com/watch?v=I8m6HPyC-zM",
+    "note": "The whole sonata."
+   },
+   {
     "performers": "Han de Vries, Rudolf Jansen",
     "oboist": "Han de Vries",
     "spotifyUrl": "https://open.spotify.com/track/7ivKrnPu5As4gC5rM24T9R",
@@ -1443,6 +1648,12 @@
    }
   ],
   "recordings": [
+   {
+    "performers": "Kate Bruns, Samuel Leung",
+    "oboist": "Kate Bruns",
+    "url": "https://www.youtube.com/watch?v=sfgt4WNsuhE",
+    "note": "The whole sonata."
+   },
    {
     "performers": "Alex Klein, Phillip Bush",
     "oboist": "Alex Klein",
@@ -1506,6 +1717,12 @@
   ],
   "recordings": [
    {
+    "performers": "Ronald Roseman, Gilbert Kalish",
+    "oboist": "Ronald Roseman",
+    "url": "https://www.youtube.com/watch?v=Xm_2fCw-RNM",
+    "note": "The whole sonata."
+   },
+   {
     "performers": "Thomas Indermühle, Kalle Randalu",
     "oboist": "Thomas Indermühle",
     "spotifyUrl": "https://open.spotify.com/track/4epuXLHpxrVpsk9rQdIUDC",
@@ -1539,6 +1756,12 @@
    }
   ],
   "recordings": [
+   {
+    "performers": "Tohru Kihara, Yuki Akatsuka",
+    "oboist": "Tohru Kihara",
+    "url": "https://www.youtube.com/watch?v=uhiI70rS77s",
+    "note": "The whole sonata."
+   },
    {
     "performers": "François Leleux, Emmanuel Strosser",
     "oboist": "François Leleux",
@@ -1576,6 +1799,12 @@
   ],
   "recordings": [
    {
+    "performers": "François Leleux",
+    "oboist": "François Leleux",
+    "url": "https://www.youtube.com/watch?v=9oMOBhBHB0E",
+    "note": "The whole sonata."
+   },
+   {
     "performers": "Nicholas Daniel, Julius Drake",
     "oboist": "Nicholas Daniel",
     "spotifyUrl": "https://open.spotify.com/track/2QZhusPoFdl9PuEN4mzCq3",
@@ -1611,6 +1840,12 @@
   ],
   "recordings": [
    {
+    "performers": "Gianfranco Bortolato",
+    "oboist": "Gianfranco Bortolato",
+    "url": "https://www.youtube.com/watch?v=KFhX6Gx-sJA",
+    "note": "For oboe alone."
+   },
+   {
     "performers": "Robin Canter, Anthony Pleeth, Melvyn Tan",
     "oboist": "Robin Canter",
     "spotifyUrl": "https://open.spotify.com/track/2oMoF75c2intJoWWqdMT1G",
@@ -1639,6 +1874,13 @@
    }
   ],
   "recordings": [
+   {
+    "performers": "Juan Manuel García-Cano",
+    "oboist": "Juan Manuel García-Cano",
+    "year": 2021,
+    "url": "https://www.youtube.com/watch?v=8Ddl2F9hE4M",
+    "note": "All 12 fantasias."
+   },
    {
     "performers": "Heinz Holliger",
     "oboist": "Heinz Holliger",
@@ -1695,6 +1937,12 @@
   ],
   "recordings": [
    {
+    "performers": "Ann Lemke",
+    "oboist": "Ann Lemke",
+    "url": "https://www.youtube.com/watch?v=DrqYuDW8EF0",
+    "note": "The whole piece."
+   },
+   {
     "performers": "Juliana Koch",
     "oboist": "Juliana Koch",
     "url": "https://open.spotify.com/album/07NggK3e9YG4vSGI6SPX8C",
@@ -1734,6 +1982,12 @@
   ],
   "recordings": [
    {
+    "performers": "Heinz Holliger",
+    "oboist": "Heinz Holliger",
+    "url": "https://www.youtube.com/watch?v=93xeYkAUt9Q",
+    "note": "All six."
+   },
+   {
     "performers": "Gordon Hunt",
     "oboist": "Gordon Hunt",
     "spotifyUrl": "https://open.spotify.com/track/3ZCUc77PknXb3aTxIQ56EX",
@@ -1765,6 +2019,12 @@
   ],
   "recordings": [
    {
+    "performers": "Eric Speller",
+    "oboist": "Eric Speller",
+    "url": "https://www.youtube.com/watch?v=k_LtxpN35t4",
+    "note": "The whole sonata."
+   },
+   {
     "performers": "Enrico Calcagni",
     "oboist": "Enrico Calcagni",
     "spotifyUrl": "https://open.spotify.com/track/3fIlV0AO0XQmRENwypNKF3",
@@ -1794,7 +2054,8 @@
     "performers": "László Hadady",
     "oboist": "László Hadady",
     "spotifyUrl": "https://open.spotify.com/track/6n6lfflWuWKCH9ep3DdIDx",
-    "note": "The whole piece."
+    "note": "The whole piece.",
+    "url": "https://www.youtube.com/watch?v=yqqZw_NIhLc"
    }
   ]
  },
@@ -1816,6 +2077,12 @@
    }
   ],
   "recordings": [
+   {
+    "performers": "Thomas Indermühle",
+    "oboist": "Thomas Indermühle",
+    "url": "https://www.youtube.com/watch?v=fAsprfA3Vc8",
+    "note": "The whole piece."
+   },
    {
     "performers": "Heinz Holliger",
     "oboist": "Heinz Holliger",
@@ -1883,6 +2150,12 @@
   ],
   "recordings": [
    {
+    "performers": "Eric Speller",
+    "oboist": "Eric Speller",
+    "url": "https://www.youtube.com/watch?v=Hw05cJAzgow",
+    "note": "All five."
+   },
+   {
     "performers": "Diana Doherty",
     "oboist": "Diana Doherty",
     "spotifyUrl": "https://open.spotify.com/track/26w6G638zYmt3ryLls7mTs",
@@ -1921,6 +2194,12 @@
   ],
   "recordings": [
    {
+    "performers": "Trevor Mowry",
+    "oboist": "Trevor Mowry",
+    "url": "https://www.youtube.com/watch?v=aH-yh5nbWSI",
+    "note": "All six."
+   },
+   {
     "performers": "Thomas Indermühle",
     "oboist": "Thomas Indermühle",
     "spotifyUrl": "https://open.spotify.com/track/0GNEkTJt0yOeaGKdW3fQuY",
@@ -1958,6 +2237,12 @@
   ],
   "recordings": [
    {
+    "performers": "Emily Pailthorpe",
+    "oboist": "Emily Pailthorpe",
+    "url": "https://www.youtube.com/watch?v=7Q7mbcf3TIU",
+    "note": "All three."
+   },
+   {
     "performers": "François Leleux, Eric Le Sage",
     "oboist": "François Leleux",
     "spotifyUrl": "https://open.spotify.com/track/0OWsdGO5tye9JM9MwffJfr",
@@ -1989,6 +2274,12 @@
    }
   ],
   "recordings": [
+   {
+    "performers": "Eugene Izotov",
+    "oboist": "Eugene Izotov",
+    "url": "https://www.youtube.com/watch?v=o6q5q7nDHZU",
+    "note": "The whole piece."
+   },
    {
     "performers": "Eugene Izotov, Christopher Brown",
     "oboist": "Eugene Izotov",
@@ -2024,6 +2315,12 @@
   ],
   "recordings": [
    {
+    "performers": "So Jeong Kim",
+    "oboist": "So Jeong Kim",
+    "url": "https://www.youtube.com/watch?v=8mLCYx40kEc",
+    "note": "Both pieces."
+   },
+   {
     "performers": "Albrecht Mayer, Markus Becker",
     "oboist": "Albrecht Mayer",
     "spotifyUrl": "https://open.spotify.com/track/4sZBLkCBMLaOswveAqHKHk",
@@ -2050,6 +2347,12 @@
   ],
   "recordings": [
    {
+    "performers": "Armand Djikoloum",
+    "oboist": "Armand Djikoloum",
+    "url": "https://www.youtube.com/watch?v=rIstSxhV_D0",
+    "note": "The whole piece."
+   },
+   {
     "performers": "Heinz Holliger, András Schiff",
     "oboist": "Heinz Holliger",
     "spotifyUrl": "https://open.spotify.com/track/0KvVqYop9RgZym8v72ZNX9",
@@ -2074,6 +2377,13 @@
    }
   ],
   "recordings": [
+   {
+    "performers": "Hansjörg Schellenberger",
+    "oboist": "Hansjörg Schellenberger",
+    "year": 1988,
+    "url": "https://www.youtube.com/watch?v=dlD1-vc7ivg",
+    "note": "The whole piece."
+   },
    {
     "performers": "Hansjörg Schellenberger, Rolf Koenen",
     "oboist": "Hansjörg Schellenberger",
@@ -2102,6 +2412,12 @@
    }
   ],
   "recordings": [
+   {
+    "performers": "Katherine Needleman, Hanchien Lee",
+    "oboist": "Katherine Needleman",
+    "url": "https://www.youtube.com/watch?v=_tplFoIdf5A",
+    "note": "The whole piece."
+   },
    {
     "performers": "Joseph Robinson, Pedja Muzijevic",
     "oboist": "Joseph Robinson",
@@ -2137,6 +2453,12 @@
   ],
   "recordings": [
    {
+    "performers": "Kyeong Ham",
+    "oboist": "Kyeong Ham",
+    "url": "https://www.youtube.com/watch?v=IqzBSZhPkjY",
+    "note": "All four."
+   },
+   {
     "performers": "Michele Fiala, Donald Speer",
     "oboist": "Michele Fiala",
     "spotifyUrl": "https://open.spotify.com/track/2A1iICOhTeB793X0urBO0e",
@@ -2169,6 +2491,13 @@
    }
   ],
   "recordings": [
+   {
+    "performers": "Lothar Koch",
+    "oboist": "Lothar Koch",
+    "year": 1965,
+    "url": "https://www.youtube.com/watch?v=x8FWeoraN4g",
+    "note": "The whole quartet."
+   },
    {
     "performers": "Marcel Tabuteau, Aurea Pernel, Karen Tuttle, Paul Tortelier",
     "oboist": "Marcel Tabuteau",
@@ -2208,6 +2537,12 @@
   ],
   "recordings": [
    {
+    "performers": "Albrecht Mayer, Christoph Eß, Rubinova",
+    "oboist": "Albrecht Mayer",
+    "url": "https://www.youtube.com/watch?v=rsdHPin9Ck4",
+    "note": "The whole trio."
+   },
+   {
     "performers": "Luc Van Marcke, Fabrice Mélinon, Luc Devos",
     "oboist": "Fabrice Mélinon",
     "spotifyUrl": "https://open.spotify.com/track/7EuDqu8DFQONgGZNGQ2qKi",
@@ -2243,6 +2578,11 @@
   ],
   "recordings": [
    {
+    "performers": "Gomberg, Katims, Mitropoulos",
+    "url": "https://www.youtube.com/watch?v=nfuMSArNglo",
+    "note": "Both rhapsodies, a historic recording."
+   },
+   {
     "performers": "Magdalena Swatowska, Jadwiga Stanek, Marek Swatowski, Zenon Kitowski",
     "spotifyUrl": "https://open.spotify.com/track/2rsEtgywf44y0fohqixDBR",
     "note": "Second rhapsody, La cornemuse."
@@ -2271,6 +2611,11 @@
    }
   ],
   "recordings": [
+   {
+    "performers": "Camerata Pacifica",
+    "url": "https://www.youtube.com/watch?v=P3unP7LDOpI",
+    "note": "The whole quintet."
+   },
    {
     "performers": "Nicholas Daniel, Doric String Quartet",
     "oboist": "Nicholas Daniel",
@@ -2303,6 +2648,13 @@
   ],
   "recordings": [
    {
+    "performers": "Pierre Pierlot, Maurice Allard, Francis Poulenc",
+    "oboist": "Pierre Pierlot",
+    "year": 1957,
+    "url": "https://www.youtube.com/watch?v=Tn1UishWODc",
+    "note": "The whole trio, with the composer at the piano."
+   },
+   {
     "performers": "Olivier Doise, Laurent Lefèvre, Alexandre Tharaud",
     "oboist": "Olivier Doise",
     "spotifyUrl": "https://open.spotify.com/track/4PgBCkMIvZom7hheKSgvNd",
@@ -2333,6 +2685,11 @@
   ],
   "recordings": [
    {
+    "performers": "Players of NYO Canada",
+    "url": "https://www.youtube.com/watch?v=9hsN1IQNQrs",
+    "note": "The whole quintet."
+   },
+   {
     "performers": "Gordon Hunt, Tale Quartet",
     "oboist": "Gordon Hunt",
     "spotifyUrl": "https://open.spotify.com/track/4JfBikUdVHpqKu6NmuAoQb",
@@ -2357,6 +2714,11 @@
    }
   ],
   "recordings": [
+   {
+    "performers": "Camerata Pacifica",
+    "url": "https://www.youtube.com/watch?v=9F-RJ-Dm790",
+    "note": "The whole piece."
+   },
    {
     "performers": "Gregor Zubicky, Terje Tønnesen, Lars Anders Tomter, Truls Mørk",
     "oboist": "Gregor Zubicky",
@@ -2391,7 +2753,8 @@
     "performers": "Ruth Bolister, Finzi Quartet",
     "oboist": "Ruth Bolister",
     "spotifyUrl": "https://open.spotify.com/track/4L463aJ81QcSRHjy3TylqV",
-    "note": "The whole piece."
+    "note": "The whole piece.",
+    "url": "https://www.youtube.com/watch?v=XYxijNYMFW8"
    }
   ]
  },
@@ -2416,6 +2779,11 @@
    }
   ],
   "recordings": [
+   {
+    "performers": "Divertimento Ensemble",
+    "url": "https://www.youtube.com/watch?v=jxiJAZ_bh1k",
+    "note": "The whole piece."
+   },
    {
     "performers": "Jacqueline Leclair, Steven Schick",
     "oboist": "Jacqueline Leclair",
@@ -2448,7 +2816,8 @@
    {
     "performers": "I Fiamminghi / Werthen",
     "spotifyUrl": "https://open.spotify.com/track/6XDF1ZZfW1bW9h5gOVEBQS",
-    "note": "The whole piece. Spotify does not name the oboist."
+    "note": "The whole piece. Spotify does not name the oboist.",
+    "url": "https://www.youtube.com/watch?v=XSgXD31Dhlc"
    }
   ]
  },
@@ -2476,6 +2845,12 @@
    }
   ],
   "recordings": [
+   {
+    "performers": "Casey Kearney",
+    "oboist": "Casey Kearney",
+    "url": "https://www.youtube.com/watch?v=JilLOcgIuWQ",
+    "note": "The whole concertino."
+   },
    {
     "performers": "André Lardrot, I Solisti di Zagreb / Janigro",
     "oboist": "André Lardrot",
@@ -2513,6 +2888,12 @@
   ],
   "recordings": [
    {
+    "performers": "Casey Kearney",
+    "oboist": "Casey Kearney",
+    "url": "https://www.youtube.com/watch?v=i6YcoyshCWs",
+    "note": "The whole sonata."
+   },
+   {
     "performers": "Thomas Indermühle, Kalle Randalu",
     "oboist": "Thomas Indermühle",
     "spotifyUrl": "https://open.spotify.com/track/1mcjonbugVqkLy40z3LDKu",
@@ -2542,6 +2923,12 @@
    }
   ],
   "recordings": [
+   {
+    "performers": "Omar Zoboli",
+    "oboist": "Omar Zoboli",
+    "url": "https://www.youtube.com/watch?v=-1hqhJMi7nQ",
+    "note": "The whole concertino."
+   },
    {
     "performers": "Diego Dini Ciacci, Orchestra di Padova e del Veneto / Hamar",
     "oboist": "Diego Dini Ciacci",
@@ -2609,7 +2996,8 @@
     "performers": "Thomas Stacy, Rochester Philharmonic / Palmer",
     "oboist": "Thomas Stacy",
     "spotifyUrl": "https://open.spotify.com/track/719IgPhZaCAGlOHveCNtQt",
-    "note": "First movement."
+    "note": "First movement.",
+    "url": "https://www.youtube.com/watch?v=t1ywyQuI34U"
    }
   ]
  }

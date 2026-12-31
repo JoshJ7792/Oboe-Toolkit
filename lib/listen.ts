@@ -44,7 +44,7 @@ export type Playable = { id: string; start: Start };
 
 /** Spotify recordings stay links, because Spotify plays only short clips to anyone who isn't signed in to it. */
 export function playerFor(r: Recording): Playable | null {
-  const id = isYouTube(r.url) && /(?:[?&]v=|youtu\.be\/)([\w-]{11})(?![\w-])/.exec(r.url!)?.[1];
+  const id = !r.linkOnly && isYouTube(r.url) && /(?:[?&]v=|youtu\.be\/)([\w-]{11})(?![\w-])/.exec(r.url!)?.[1];
   return id ? { id, start: youtubeStart(r) } : null;
 }
 
