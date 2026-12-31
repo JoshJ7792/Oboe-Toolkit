@@ -14,7 +14,7 @@ const appearance = {
 };
 
 /** Clerk would otherwise use the name its own dashboard has for the site. */
-const localization = { signIn: { start: { title: "Welcome back", subtitle: "Sign in to your Oboe toolkit account" } } };
+const localization = { signIn: { start: { title: "Welcome back", subtitle: "Sign in to your BeyondOboe account" } } };
 
 /** Makes sign-in available to the pages inside. Without Clerk's keys it does nothing. */
 export function Accounts({ children }: { children: ReactNode }) {
