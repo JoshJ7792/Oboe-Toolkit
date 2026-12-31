@@ -3,14 +3,15 @@
 import { createContext, useContext, useEffect, useEffectEvent, useRef, type ReactNode } from "react";
 import { barAt, placeOf, type Line, type Timing } from "@/lib/follow";
 import { timeNow } from "@/lib/follow-clock";
+import { useTimings } from "@/lib/own-timings";
 import { usePlayback } from "@/lib/playback";
 
 /** When each bar is heard, by recording. */
 export type Timings = Record<string, Timing>;
 const Here = createContext<Timings | undefined>(undefined);
 
-export function FollowTimings({ timings, children }: { timings?: Timings; children: ReactNode }) {
-  return <Here value={timings}>{children}</Here>;
+export function FollowTimings({ timings, piece, children }: { timings?: Timings; piece?: string; children: ReactNode }) {
+  return <Here value={useTimings(piece, timings)}>{children}</Here>;
 }
 
 /** Calls back for every frame with the bar that is sounding, or undefined when this recording isn't timed there. */

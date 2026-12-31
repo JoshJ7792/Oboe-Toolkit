@@ -11,7 +11,7 @@ export type StandPage = { src: string; alt: string; width: number; height: numbe
 /** One edition: either scans of its pages or a PDF. */
 export type Book = { id: string; title: string; source?: string; rights?: string; url?: string; pages?: StandPage[]; pdf?: string; /** Whose line `staves` mark: "oboe". */ player?: string };
 
-export type Music = { title: string; books: Book[]; tracks?: Track[]; /** When each bar is heard, by recording. */ timings?: Record<string, Timing> };
+export type Music = { title: string; books: Book[]; tracks?: Track[]; /** When each bar is heard, by recording. */ timings?: Record<string, Timing>; /** The excerpt's id, to find times that were tapped in this browser. */ piece?: string };
 export type OnStand = Music & { book: number; page: number; path: string; opener: Element | null };
 
 // One reader for the whole site. It sits in the layout beside the player, so both can be used at once.

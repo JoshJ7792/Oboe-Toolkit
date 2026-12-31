@@ -10,6 +10,7 @@ import { usePlace } from "@/lib/player-place";
 import { placeOf, type Line } from "@/lib/follow";
 import { around, GAP, layOut, MARGIN, type Box } from "@/lib/stand-layout";
 import { ExternalLink } from "./external-link";
+import { useTimings } from "@/lib/own-timings";
 import { FollowBar, FollowTimings, useFollowing, type Timings } from "./follow-bar";
 import { Highlight, HighlightButton } from "./highlight";
 import { PlayButton } from "./play-button";
@@ -104,12 +105,13 @@ export default function Stand({ stand }: { stand: OnStand }) {
   };
 
   const music = useBook(book);
-  const shared = { book, at, setAt, bars, timings: stand.timings, toggleBars: () => (listening ? setListening(false) : setBars(!bars)) };
+  const timings = useTimings(stand.piece, stand.timings);
+  const shared = { book, at, setAt, bars, timings, toggleBars: () => (listening ? setListening(false) : setBars(!bars)) };
   const tracks = (stand.tracks ?? []).filter((t) => playerFor(t.recording));
   // The score of a whole symphony can hold several excerpts, each with recordings of its own.
   const several = new Set(tracks.map((t) => t.detail)).size > 1;
   return (
-    <FollowTimings timings={stand.timings}>
+    <FollowTimings timings={stand.timings} piece={stand.piece}>
       <div ref={reader} className="stand" role="dialog" aria-label={`Sheet music: ${stand.title}`} tabIndex={-1} onClick={letGo}>
         {bars && (
           <div className="stand-top">
