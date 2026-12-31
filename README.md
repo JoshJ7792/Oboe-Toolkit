@@ -1,4 +1,4 @@
-# Oboe toolkit
+# BeyondOboe
 
 A reference site for oboists: orchestral excerpts, solo repertoire, audition lists, a deadline calendar and a 3D oboe with fingerings and adjustment screws. Built with [Next.js](https://nextjs.org) and TypeScript.
 
@@ -18,6 +18,7 @@ Then open http://localhost:3000. Before you push, run `npm run lint`, `npm run t
 - `app/` has one folder per section. `app/deadlines.ics/` is the calendar feed people subscribe to, made from the audition data at build time.
 - `components/` has the pieces that several pages share.
 - `lib/` loads the data (`data.ts`), handles dates and calendar files (`calendar.ts`) and keeps the practice list (`practice-list.ts`).
+- `lib/logo.ts` has the logo and the site's name. The header, footer, home screen icon and shared-link picture are drawn from it; `app/icon.svg` is the browser tab's icon.
 - `components/player-dock.tsx` is the player in the corner. It keeps going between pages, and starts at the solo when the recording has a start time. Visitors can shrink it and drag it to another corner (`lib/player-place.ts`, `lib/use-drag-to-corner.ts`). YouTube requires it to stay visible, uncovered and at least 200 by 200 pixels, and Spotify's player can't be covered either, so the small version still shows them.
 - `app/auditions/mock/` is the mock audition. `lib/mock-audition.ts` makes the long list, draws each round from it and decides where the panel stops the player. The address holds the list and the draw, so the same address gives the same audition. The sheet music comes from the cleared images in `excerpts.json`: an oboe part if there is one, then a full score, then a reduction. A new part image shows up here by itself.
 - The random buttons on the excerpts and repertoire pages play anything whose `recordings` include a YouTube video or a Spotify track.
@@ -46,7 +47,7 @@ A file belongs here only when someone has opened it, its edition is known, and i
 The form emails the teacher through [Resend](https://resend.com), and the reply goes straight to the person who asked. The site doesn't store requests. Set these on the host, never in the repository, then redeploy:
 
 - `RESEND_API_KEY`
-- `LESSONS_FROM`, an address on a domain verified in Resend, such as `Oboe toolkit <lessons@example.com>`
+- `LESSONS_FROM`, an address on a domain verified in Resend, such as `BeyondOboe <lessons@example.com>`
 - `LESSONS_TO_` and the teacher's id in capitals with underscores, such as `LESSONS_TO_KYLE_CHO`: where that teacher's requests go
 
 Until all three are set, and the privacy page and terms are public, a published teacher's page says requests aren't open yet.

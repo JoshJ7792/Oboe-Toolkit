@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { AccountButton } from "./account-button";
+import { Logo } from "./logo";
 
 const SECTIONS = [
   ["/excerpts", "Excerpts"],
@@ -32,7 +33,7 @@ export function SiteNav({ lessons, accounts }: { lessons: boolean; accounts: boo
       >
         Skip to content
       </a>
-      <Link className="brand" href="/">Oboe toolkit</Link>
+      <Link className="brand" href="/"><Logo /></Link>
       <nav aria-label="Main">
         {(lessons ? [...SECTIONS, ["/lessons", "Lessons"]] : SECTIONS).map(([href, label]) => (
           <Link key={href} href={href} className={MOVED[href]} aria-current={pathname === href || pathname.startsWith(`${href}/`) ? "page" : undefined}>

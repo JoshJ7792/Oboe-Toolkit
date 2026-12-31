@@ -86,7 +86,7 @@ export function writeEmail(r: LessonRequest) {
   return {
     subject: `Lesson request from ${r.name}`,
     text: [
-      `${r.name} asked for a lesson through your page on the Oboe toolkit.`,
+      `${r.name} asked for a lesson through your page on BeyondOboe.`,
       guardian
         ? "The student is under 18. This is their parent or guardian, so please keep them on every message."
         : "The lessons are for the person writing, who says they are 18 or older.",

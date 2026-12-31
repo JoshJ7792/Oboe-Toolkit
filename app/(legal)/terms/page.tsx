@@ -3,14 +3,14 @@ import { ExternalLink } from "@/components/external-link";
 import { MIN_AGE } from "@/lib/age";
 import { Contact, LegalPage, legalMetadata, Needed, Owner, Part, State } from "../parts";
 
-export const metadata = legalMetadata("Terms", "The terms for using the Oboe toolkit and asking for lessons through it.");
+export const metadata = legalMetadata("Terms", "The terms for using BeyondOboe and asking for lessons through it.");
 
 export default function TermsPage() {
   return (
     <LegalPage title="Terms">
       <Part title="Using this site">
         <p>
-          The Oboe toolkit is run by <Owner />, called “we” here. By using it you agree to these terms. The{" "}
+          BeyondOboe is run by <Owner />, called “we” here. By using it you agree to these terms. The{" "}
           <Link href="/privacy">privacy page</Link> says how personal details are handled.
         </p>
         <p>

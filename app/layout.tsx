@@ -3,11 +3,13 @@ import Link from "next/link";
 import { Figtree, Newsreader } from "next/font/google";
 import { Accounts } from "@/components/accounts";
 import { ExternalLink } from "@/components/external-link";
+import { Logo } from "@/components/logo";
 import { OldLinks } from "@/components/old-links";
 import { PlayerDock } from "@/components/player-dock";
 import { SiteNav } from "@/components/site-nav";
 import { accountsOpen } from "@/lib/accounts";
 import { showPolicies } from "@/lib/legal";
+import { SITE_NAME } from "@/lib/logo";
 import { teachers } from "@/lib/teachers";
 import "./globals.css";
 
@@ -15,7 +17,10 @@ const newsreader = Newsreader({ subsets: ["latin", "latin-ext"], axes: ["opsz"],
 const figtree = Figtree({ subsets: ["latin", "latin-ext"], variable: "--font-figtree" });
 
 export const metadata: Metadata = {
-  title: { default: "Oboe toolkit", template: "%s | Oboe toolkit" },
+  title: { default: SITE_NAME, template: `%s | ${SITE_NAME}` },
+  openGraph: { siteName: SITE_NAME, type: "website" },
+  // The name under the icon on an iPhone or iPad home screen. The site still opens in the browser.
+  appleWebApp: { title: SITE_NAME, capable: false },
   description: "Orchestral excerpts, solo repertoire, audition lists and deadlines for oboists.",
 };
 
@@ -27,7 +32,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           <SiteNav lessons={teachers.length > 0} accounts={accountsOpen} />
           <main id="main" tabIndex={-1}>{children}</main>
           <footer className="band">
-            <p><b>Oboe toolkit</b></p>
+            <Logo />
             {accountsOpen && <p><Link href="/membership">Membership</Link></p>}
             {showPolicies && <p><Link href="/privacy">Privacy</Link> and <Link href="/terms">terms</Link></p>}
             <p>

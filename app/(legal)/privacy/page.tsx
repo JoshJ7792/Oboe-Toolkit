@@ -2,7 +2,7 @@ import { ExternalLink } from "@/components/external-link";
 import { MIN_AGE } from "@/lib/age";
 import { Contact, LegalPage, legalMetadata, Owner, Part } from "../parts";
 
-export const metadata = legalMetadata("Privacy", "What the Oboe toolkit collects, who sees it and how to have it deleted.");
+export const metadata = legalMetadata("Privacy", "What BeyondOboe collects, who sees it and how to have it deleted.");
 
 export default function PrivacyPage() {
   return (
@@ -15,7 +15,7 @@ export default function PrivacyPage() {
           <li>We have no ads and no visitor statistics, and we don’t sell personal details.</li>
           <li>YouTube and Spotify load only when you play something, and then they follow their own policies.</li>
         </ul>
-        <p>The Oboe toolkit is run by <Owner />, called “we” here. Write to <Contact /> about anything on this page.</p>
+        <p>BeyondOboe is run by <Owner />, called “we” here. Write to <Contact /> about anything on this page.</p>
       </Part>
 
       <Part title="When you make an account">

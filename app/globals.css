@@ -8,7 +8,7 @@
 *{box-sizing:border-box;min-width:0}
 html{background:var(--stage);scroll-padding-top:80px;interpolate-size:allow-keywords}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--font-figtree),system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3,h4,.brand{font-family:var(--display);text-wrap:balance;margin:0}
+h1,h2,h3,h4{font-family:var(--display);text-wrap:balance;margin:0}
 h1{font-size:clamp(38px,6vw,72px);font-weight:300;line-height:1.04;letter-spacing:-.02em}
 h2{font-size:clamp(27px,3.200vw,38px);font-weight:400;line-height:1.12;letter-spacing:-.01em}h3,h4{font-size:21px;font-weight:450;line-height:1.3}
 p{margin:0;max-width:68ch}ul,ol{margin:0;padding:0;list-style:none}
@@ -20,7 +20,9 @@ a{color:var(--thread);text-decoration-color:color-mix(in srgb,currentColor 35%,t
 
 .top{position:sticky;top:0;z-index:5;view-transition-name:site-top;background:var(--stage);display:flex;align-items:center;justify-content:space-between;column-gap:24px;height:60px;border-bottom:1px solid var(--stage-line)}
 .top a:not(.skip){color:var(--on-stage);text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
-.brand{font-size:23px;white-space:nowrap}.top nav{margin-left:auto;display:flex;gap:clamp(14px,3vw,34px);font-weight:500}
+/* Below about 200px wide, "Beyond" needs lines heavier than the drawing's 14 to stay readable. */
+.logo{display:block;flex:none;width:168px;height:auto;fill:currentColor}.logo .beyond{fill:none;stroke:currentColor;stroke-width:18}
+.top nav{margin-left:auto;display:flex;gap:clamp(14px,3vw,34px);font-weight:500}
 .top nav a{position:relative;white-space:nowrap;color:var(--stage-soft)}.top nav a:hover,.top nav a[aria-current]{color:var(--on-stage)}
 .top nav a::after{content:"";position:absolute;left:0;right:0;bottom:7px;height:2px;background:var(--cane);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
 .top nav a:hover::after,.top nav a[aria-current]::after{transform:none}
@@ -30,7 +32,7 @@ a{color:var(--thread);text-decoration-color:color-mix(in srgb,currentColor 35%,t
 .top :focus-visible,.hero :focus-visible,.head :focus-visible{outline-color:var(--cane)}
 @media(max-width:920px){html{background:var(--stage);scroll-padding-top:112px}.top{flex-direction:column;align-items:stretch;height:auto;padding-top:4px}.top nav{justify-content:space-between;gap:8px;font-size:clamp(13px,3.7vw,15px);overflow-x:auto}.top nav a{flex:none;white-space:nowrap}.top a{min-height:40px}.top nav a::after{bottom:4px}
 /* Five names fit on one line, so Scores and Lessons go beside the site's name. */
-.top{--beside:max(16px,4vw)}.top:has(.account){--beside:calc(max(16px,4vw) + 48px)}.top nav{margin-left:0}
+.top .logo{width:min(168px,100vw - 212px)}.top{--beside:max(16px,4vw)}.top:has(.account){--beside:calc(max(16px,4vw) + 48px)}.top nav{margin-left:0}
 .account{position:absolute;top:2px;right:calc(max(16px,4vw) - 8px)}
 .top nav :is(.nav-scores,.nav-lessons){position:absolute;top:4px;right:var(--beside)}.top nav:has(.nav-lessons) .nav-scores{right:calc(var(--beside) + 72px)}}
 @media(max-width:345px){.top nav{font-size:12px;gap:4px}}
@@ -82,7 +84,7 @@ summary::-webkit-details-marker{display:none}summary :is(h3,h4){transition:color
 summary::after{content:"+";grid-column:3;grid-row:1;width:14px;text-align:center;font-size:22px;line-height:1;color:var(--thread)}details[open]>summary::after{content:"\2212"}
 .open{padding:2px 0 24px;display:grid;gap:14px}.group{margin-top:36px}.group h2{margin-bottom:12px}
 .open>li>a{display:inline-block;padding-block:3px}.links{display:flex;flex-wrap:wrap;gap:4px 22px}.links a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
-footer{background:var(--stage);color:var(--stage-soft);font-size:15px;border-top:1px solid var(--stage-line)}footer p+p{margin-top:12px}footer a{color:inherit}footer b{color:var(--on-stage);font:400 23px var(--display)}
+footer{background:var(--stage);color:var(--stage-soft);font-size:15px;border-top:1px solid var(--stage-line)}footer p{margin-top:12px}footer a{color:inherit}footer .logo{color:var(--on-stage);width:210px;margin-bottom:20px}footer .logo .beyond{stroke-width:15}
 dialog{width:96vw;max-width:none;max-height:94vh;border:0;border-radius:8px;background:#fff;color:#1f1315;padding:14px}dialog .scroll img{scroll-margin-top:64px}dialog .scroll img+img{border-top:1px solid #e6dfd6}.close-sheet{position:sticky;top:0;left:0;z-index:1;background:#fff}dialog::backdrop{background:#1a1012d9}
 /* While something plays, the enlarged page leaves the player uncovered. */
 dialog.beside-player{position:fixed;inset:0;z-index:6;width:100%;height:100%;max-height:none;border-radius:0;overflow:auto;padding-bottom:330px}html:has(dialog[open]){overflow:hidden}
