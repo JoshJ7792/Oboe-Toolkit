@@ -30,13 +30,13 @@ function Dock({ now, player }: { now: Track & { turn: number }; player: Playable
   const { box, handle, moveTo } = useDragToCorner(corner);
   const size = small ? "Enlarge the player" : "Shrink the player";
   return (
-    <aside ref={box} className={`dock ${corner}${small ? " small" : ""}`} aria-label="Recording">
+    <aside ref={box} className={`dock ${corner}${small ? " small" : ""}${player.audio ? " sound" : ""}`} aria-label="Recording">
       <div className="dock-head" {...handle}>
         <div>
           <Link href={now.href} draggable={false} onClick={(e) => openPiece(now.href) && e.preventDefault()}>{together(now.title)}</Link>
           {now.detail && <p className="extra">{now.detail}</p>}
           <p className="who">{now.recording.performers}</p>
-          <p className="extra">{startLine(player.start)}</p>
+          {!player.audio && <p className="extra">{startLine(player.start)}</p>}
         </div>
         <div className="dock-buttons">
           <IconButton label="Move the player to the next corner" onClick={() => moveTo(nextCorner(corner))}>
@@ -48,7 +48,7 @@ function Dock({ now, player }: { now: Track & { turn: number }; player: Playable
           <IconButton label="Close the player" onClick={stop}><path d="m3 3 10 10M13 3 3 13" /></IconButton>
         </div>
       </div>
-      <YouTube key={now.turn} player={player} title={now.title} />
+      {player.audio ? <Sound key={now.turn} src={player.id} title={now.title} /> : <YouTube key={now.turn} player={player} title={now.title} />}
     </aside>
   );
 }
@@ -62,6 +62,36 @@ function IconButton({ label, onClick, children }: { label: string; onClick: () =
 }
 
 type Props = { player: Playable; title: string };
+
+/** A sound file of our own. */
+function Sound({ src, title }: { src: string; title: string }) {
+  const audio = useRef<HTMLAudioElement>(null);
+  const [trouble, setTrouble] = useState(false);
+  useEffect(() => {
+    const own = audio.current!;
+    const source = register({
+      id: src,
+      getTime: () => own.currentTime,
+      seek: (seconds) => { own.currentTime = seconds; },
+      play: () => void own.play().catch(() => {}),
+      pause: () => own.pause(),
+    });
+    const tell = () => source.setPlaying(!own.paused && !own.ended);
+    const events = ["play", "playing", "pause", "ended"];
+    events.forEach((e) => own.addEventListener(e, tell));
+    own.play().catch(() => {}); // the browser may want another tap, and the button is right there
+    return () => {
+      events.forEach((e) => own.removeEventListener(e, tell));
+      source.unregister();
+    };
+  }, [src]);
+  return (
+    <>
+      <audio ref={audio} className="player" src={src} controls preload="auto" aria-label={`Recording of ${title}`} onError={() => setTrouble(true)} />
+      {trouble && <p className="dock-note" role="status">This recording could not be loaded.</p>}
+    </>
+  );
+}
 
 /**
  * The frame plays by itself, even if YouTube's script is blocked. The script adds what other parts of the page need:

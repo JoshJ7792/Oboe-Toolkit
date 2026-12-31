@@ -12,6 +12,7 @@ import { StandMusic } from "@/components/stand-music";
 import { bookOfScans, booksOfFiles } from "@/lib/books";
 import oboeStaves from "@/data/oboe-staves.json";
 import { auditionsAskingFor, excerpts } from "@/lib/data";
+import { followed, lines } from "@/lib/follow-data";
 import { capitalize, howOften, lastName, placeOf, together, unique } from "@/lib/format";
 import { partNames, partsOf } from "@/lib/parts";
 import { scoresFor } from "@/lib/scores";
@@ -69,13 +70,15 @@ export default async function ExcerptPage({ params }: PageProps<"/excerpts/[id]"
   // The library already lists its own files.
   const links = music.filter((m) => !m.image && !files.some((s) => Number(s.imslp) === Number(m.imslp)));
   const KINDS = { part: `${capitalize(e.instrument)} part`, score: "Full score", reduction: "Reduced score" };
-  const books = editions.map((pages) => bookOfScans(partOf(pages[0]) || KINDS[pages[0].kind], pages, e.instrument === "english horn" ? "English horn" : "oboe", oboeStaves as unknown as Record<string, Stave[]>));
+  const books = editions.map((pages) => bookOfScans(partOf(pages[0]) || KINDS[pages[0].kind], pages, e.instrument === "english horn" ? "English horn" : "oboe", oboeStaves as unknown as Record<string, Stave[]>, lines));
+  const own = followed(id), recordings = [...(own.recordings ?? []), ...(e.recordings ?? [])];
   const lesson = lessonLink([`${lastName(e.composer)}, ${e.work}`, e.name || e.movement].filter(Boolean).join(": "));
   const track = { title: `${e.composer}, ${e.work}`, detail: placeOf(e), href: `/excerpts/${id}` };
   const stand = {
     title: [`${lastName(e.composer)}, ${together(e.work)}`, e.name || e.movement].filter(Boolean).join(": "),
     books: [...books, ...booksOfFiles(files)],
-    tracks: e.recordings?.map((recording) => ({ ...track, recording })),
+    tracks: recordings.map((recording) => ({ ...track, recording })),
+    timings: own.timings,
   };
   const askedBy = auditionsAskingFor(id).toSorted((a, b) => b.year - a.year || a.organization.localeCompare(b.organization, "en"));
   // A few left over aren't worth hiding.
@@ -92,10 +95,10 @@ export default async function ExcerptPage({ params }: PageProps<"/excerpts/[id]"
           <p><PracticeButton id={id} /></p>
           {lesson && <p><Link href={lesson}>Work on this with a teacher</Link></p>}
         </div>
-        {!!e.recordings?.length && (
+        {recordings.length > 0 && (
           <div>
             <h2>Recordings to learn from</h2>
-            <Recordings recordings={e.recordings} of={track} />
+            <Recordings recordings={recordings} of={track} />
           </div>
         )}
       </section>

@@ -39,11 +39,12 @@ export function startingAt(url: string, at?: number) {
   return `${url}${url.includes("?") ? "&" : "?"}t=${at}s`;
 }
 
-/** What it takes to play a recording on our own page: a YouTube video's id. */
-export type Playable = { id: string; start: Start };
+/** What it takes to play a recording on our own page: a YouTube video's id, or the address of our own sound file. */
+export type Playable = { id: string; start: Start; audio?: boolean };
 
 /** Spotify recordings stay links, because Spotify plays only short clips to anyone who isn't signed in to it. */
 export function playerFor(r: Recording): Playable | null {
+  if (r.audio) return { id: r.audio, start: { at: 0, estimated: false }, audio: true };
   const id = isYouTube(r.url) && /(?:[?&]v=|youtu\.be\/)([\w-]{11})(?![\w-])/.exec(r.url!)?.[1];
   return id ? { id, start: youtubeStart(r) } : null;
 }

@@ -7,8 +7,10 @@ import { useNowPlaying } from "@/lib/now-playing";
 import { closeStand, standLeft, type Book, type OnStand } from "@/lib/music-stand";
 import { closePdfs, openPdf, type PdfInfo } from "@/lib/pdf";
 import { usePlace } from "@/lib/player-place";
+import { placeOf, type Line } from "@/lib/follow";
 import { around, GAP, layOut, MARGIN, type Box } from "@/lib/stand-layout";
 import { ExternalLink } from "./external-link";
+import { FollowBar, FollowTimings, useFollowing, type Timings } from "./follow-bar";
 import { Highlight, HighlightButton } from "./highlight";
 import { PlayButton } from "./play-button";
 import { Rights } from "./rights";
@@ -102,51 +104,53 @@ export default function Stand({ stand }: { stand: OnStand }) {
   };
 
   const music = useBook(book);
-  const shared = { book, at, setAt, bars, toggleBars: () => (listening ? setListening(false) : setBars(!bars)) };
+  const shared = { book, at, setAt, bars, timings: stand.timings, toggleBars: () => (listening ? setListening(false) : setBars(!bars)) };
   const tracks = (stand.tracks ?? []).filter((t) => playerFor(t.recording));
   // The score of a whole symphony can hold several excerpts, each with recordings of its own.
   const several = new Set(tracks.map((t) => t.detail)).size > 1;
   return (
-    <div ref={reader} className="stand" role="dialog" aria-label={`Sheet music: ${stand.title}`} tabIndex={-1} onClick={letGo}>
-      {bars && (
-        <div className="stand-top">
-          <button type="button" onClick={closeStand}>Close</button>
-          <p className="stand-title">{stand.title}</p>
-          <div className="stand-tools">
-            {tracks.length > 0 && <button type="button" aria-expanded={listening} onClick={() => setListening(!listening)}>Listen</button>}
-            {book.player && <HighlightButton player={book.player} short />}
-            <button type="button" onClick={() => choose(way === "pages" ? "scroll" : "pages")}>{way === "pages" ? "Scroll instead" : "Turn pages"}</button>
-            <FullScreen />
-          </div>
-          {stand.books.length > 1 && (
-            <div className="stand-books" role="group" aria-label="Part or score">
-              {stand.books.map((b, i) => <button key={b.id} type="button" aria-pressed={b === book} onClick={() => setBookIndex(i)}>{b.title}</button>)}
+    <FollowTimings timings={stand.timings}>
+      <div ref={reader} className="stand" role="dialog" aria-label={`Sheet music: ${stand.title}`} tabIndex={-1} onClick={letGo}>
+        {bars && (
+          <div className="stand-top">
+            <button type="button" onClick={closeStand}>Close</button>
+            <p className="stand-title">{stand.title}</p>
+            <div className="stand-tools">
+              {tracks.length > 0 && <button type="button" aria-expanded={listening} onClick={() => setListening(!listening)}>Listen</button>}
+              {book.player && <HighlightButton player={book.player} short />}
+              <button type="button" onClick={() => choose(way === "pages" ? "scroll" : "pages")}>{way === "pages" ? "Scroll instead" : "Turn pages"}</button>
+              <FullScreen />
             </div>
-          )}
-          {listening && (
-            <ul className="stand-listen">
-              {tracks.map((track, i) => (
-                <li key={i}><div>{several && <span>{track.detail}: </span>}{track.recording.performers}{track.recording.year && <span>, {track.recording.year}</span>}</div><PlayButton track={track} /></li>
-              ))}
-            </ul>
-          )}
-        </div>
-      )}
-      {music.failed ? (
-        <div className="stand-space"><p className="stand-note">This score could not be opened here. <ExternalLink href={book.pdf}>Open the PDF</ExternalLink></p></div>
-      ) : !music.scans ? (
-        <div className="stand-space"><p className="stand-note" role="status">Opening the score</p></div>
-      ) : way === "scroll" ? (
-        <ScrollView key={book.id} scans={music.scans} {...shared} />
-      ) : (
-        <PageView key={book.id} scans={music.scans} {...shared} />
-      )}
-    </div>
+            {stand.books.length > 1 && (
+              <div className="stand-books" role="group" aria-label="Part or score">
+                {stand.books.map((b, i) => <button key={b.id} type="button" aria-pressed={b === book} onClick={() => setBookIndex(i)}>{b.title}</button>)}
+              </div>
+            )}
+            {listening && (
+              <ul className="stand-listen">
+                {tracks.map((track, i) => (
+                  <li key={i}><div>{several && <span>{track.detail}: </span>}{track.recording.performers}{track.recording.year && <span>, {track.recording.year}</span>}</div><PlayButton track={track} /></li>
+                ))}
+              </ul>
+            )}
+          </div>
+        )}
+        {music.failed ? (
+          <div className="stand-space"><p className="stand-note">This score could not be opened here. <ExternalLink href={book.pdf}>Open the PDF</ExternalLink></p></div>
+        ) : !music.scans ? (
+          <div className="stand-space"><p className="stand-note" role="status">Opening the score</p></div>
+        ) : way === "scroll" ? (
+          <ScrollView key={book.id} scans={music.scans} {...shared} />
+        ) : (
+          <PageView key={book.id} scans={music.scans} {...shared} />
+        )}
+      </div>
+    </FollowTimings>
   );
 }
 
 /** One scan or PDF page. `ratio` is its height divided by its width. */
-type Scan = { ratio: number; show: (width: number, scrolling?: boolean) => ReactNode };
+type Scan = { ratio: number; lines?: Line[]; show: (width: number, scrolling?: boolean) => ReactNode };
 
 function useBook(book: Book): { scans?: Scan[]; failed?: boolean } {
   const { pdf, pages, title } = book;
@@ -161,11 +165,13 @@ function useBook(book: Book): { scans?: Scan[]; failed?: boolean } {
     if (pages) {
       return { scans: pages.map((p) => ({
         ratio: p.height / p.width,
+        lines: p.lines,
         show: (_, scrolling) => (
           <div className="marked">
             {/* eslint-disable-next-line @next/next/no-img-element -- the untouched scans, loaded only when opened */}
             <img src={p.src} alt={p.alt} width={p.width} height={p.height} draggable={false} loading={scrolling ? "lazy" : undefined} />
             <Highlight staves={p.staves} />
+            <FollowBar lines={p.lines} />
           </div>
         ),
       })) };
@@ -190,6 +196,7 @@ type ViewProps = {
   setAt: (scan: number) => void;
   bars: boolean;
   toggleBars: () => void;
+  timings?: Timings;
 };
 
 /** The size of the space for music, and where the player covers it. */
@@ -217,6 +224,20 @@ function useSpace() {
     return () => watcher.disconnect();
   }, [playing, corner, small]);
   return { space, size };
+}
+
+/** Calls back when the recording is about to reach another line of music, so that the page can turn or scroll in time. */
+function useFollowedLine(scans: Scan[], timings: Timings | undefined, reached: (scan: number, line: Line, before?: number, lineBefore?: Line) => void) {
+  const last = useRef<{ scan: number; line: Line }>(undefined);
+  useFollowing(scans.some((s) => s.lines) ? timings : undefined, (_, ahead) => {
+    if (ahead === undefined) return;
+    const scan = scans.findIndex((s) => placeOf(s.lines, ahead));
+    const line = placeOf(scans[scan]?.lines, ahead)?.line;
+    const before = last.current;
+    if (!line || (before?.scan === scan && before.line === line)) return;
+    last.current = { scan, line };
+    reached(scan, line, before?.scan, before?.line);
+  });
 }
 
 /** True while the visitor has pinched to zoom in. Fingers then move the page around instead of turning it. */
@@ -256,7 +277,7 @@ function useTurnKeys(turn: (by: 1 | -1) => void) {
 
 const EDGE = 12;
 
-function PageView({ book, scans, at, setAt, bars, toggleBars }: ViewProps) {
+function PageView({ book, scans, at, setAt, bars, toggleBars, timings }: ViewProps) {
   const { space, size } = useSpace();
   const zoomed = useZoomed();
   const leaves = useRef<HTMLDivElement>(null);
@@ -281,6 +302,11 @@ function PageView({ book, scans, at, setAt, bars, toggleBars }: ViewProps) {
     setAt(pages[next * up][0]);
   };
   useTurnKeys((by) => go(view + by));
+  useFollowedLine(scans, timings, (scan, _, before) => {
+    const shown = pages.slice(view * up, view * up + up).flat();
+    // Someone who has turned to another page wants to stay there.
+    if (!shown.includes(scan) && (before === undefined || shown.includes(before))) go(Math.floor(pages.findIndex((p) => p.includes(scan)) / up));
+  });
 
   const down = (e: PointerEvent) => {
     dragged.current = false;
@@ -366,7 +392,7 @@ function PageView({ book, scans, at, setAt, bars, toggleBars }: ViewProps) {
   );
 }
 
-function ScrollView({ book, scans, at, setAt, bars, toggleBars }: ViewProps) {
+function ScrollView({ book, scans, at, setAt, bars, toggleBars, timings }: ViewProps) {
   const { space, size } = useSpace();
   const start = useRef(at);
   const list = () => [...space.current!.querySelectorAll<HTMLElement>(".scan")];
@@ -378,6 +404,19 @@ function ScrollView({ book, scans, at, setAt, bars, toggleBars }: ViewProps) {
   useTurnKeys((by) => {
     const calm = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     space.current!.scrollBy({ top: by * space.current!.clientHeight * 0.85, behavior: calm ? "instant" : "smooth" });
+  });
+  useFollowedLine(scans, timings, (scan, line, before, lineBefore) => {
+    const own = space.current!, view = own.getBoundingClientRect();
+    const place = (n: number, l: Line) => {
+      const box = list()[n].getBoundingClientRect();
+      return { top: box.top + (box.height * l.top) / 1000 - view.top, bottom: box.top + (box.height * l.bottom) / 1000 - view.top };
+    };
+    const inView = ({ top, bottom }: { top: number; bottom: number }) => bottom > 0 && top < view.height;
+    // Someone who has scrolled away wants to stay there.
+    if (before !== undefined && lineBefore && !inView(place(before, lineBefore))) return;
+    const { top, bottom } = place(scan, line);
+    const calm = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    own.scrollBy({ top: top - Math.max(24, (view.height - (bottom - top)) / 3), behavior: calm ? "instant" : "smooth" });
   });
   const look = () => {
     const middle = space.current!.scrollTop + space.current!.clientHeight / 2;

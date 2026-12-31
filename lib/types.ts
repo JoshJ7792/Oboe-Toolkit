@@ -13,6 +13,8 @@ export type Recording = {
   url?: string;
   start?: string;
   note?: string;
+  /** A sound file of our own in public/follow/, for recordings that are free of copyright. */
+  audio?: string;
   spotifyUrl?: string;
   /** Seconds to where the solo starts. Missing means nobody has found it yet. */
   youtubeStart?: number;
