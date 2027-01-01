@@ -8,7 +8,7 @@ export function PlayButton({ track }: { track: Track }) {
   const now = useNowPlaying();
   if (!playerFor(track.recording)) return null;
   const playing = now?.href === track.href
-    && now.recording.url === track.recording.url && now.recording.spotifyUrl === track.recording.spotifyUrl;
+    && now.recording.url === track.recording.url && now.recording.audio === track.recording.audio && now.recording.spotifyUrl === track.recording.spotifyUrl;
   return (
     <button type="button" className="play" onClick={() => (playing ? stop() : play(track))}>
       {playing ? "Stop" : "Play"}<span className="hidden"> {track.recording.performers}</span>

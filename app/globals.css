@@ -183,4 +183,9 @@ body:has(.dock) footer{padding-bottom:330px}
 .hero h1{animation:rise .8s var(--ease) both}.hero form{animation:rise .8s .1s var(--ease) both}.oboe{animation:slide-in 1.200s .1s var(--ease) both}
 @media(prefers-reduced-motion:reduce){*,::before,::after,::details-content,::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none!important;transition:none!important}}
 .practice-all{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;margin-block:18px}.practice-all>.soft{flex-basis:100%;font-size:15px}
+
+/* The bar that moves over the score with the recording. */
+.follow-bar{position:absolute;width:max(3px,.32%);margin-left:max(-1.5px,-.16%);background:#b0482f;border-radius:2px;opacity:.85;pointer-events:none;box-shadow:0 0 0 .35em #d98b5a40;scale:1 1.14}
+.follow-bar[hidden]{display:none}
+.dock.sound .player{height:54px;padding:4px 8px 8px}html:has(.dock.sound:not(.small):is(.top-left,.top-right)){--under-player:130px}
 .saved-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:center}

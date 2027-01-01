@@ -1,9 +1,10 @@
+import type { Line } from "./follow";
 import { capitalize } from "./format";
 import type { Book, Stave } from "./music-stand";
 import type { Music, ScoreFile } from "./types";
 
 /** The scans of one edition as a book for the music stand. `staves` finds the player's own line by image file name. */
-export function bookOfScans(title: string, scans: Music[], player?: string, staves: Record<string, Stave[]> = {}): Book {
+export function bookOfScans(title: string, scans: Music[], player?: string, staves: Record<string, Stave[]> = {}, lines: Record<string, Line[]> = {}): Book {
   const [{ image, source, rights, url }] = scans;
   const own = (m: Music) => staves[m.image!.replace("sheet/", "")];
   return {
@@ -14,6 +15,7 @@ export function bookOfScans(title: string, scans: Music[], player?: string, stav
       width: m.imageWidth ?? 1900,
       height: m.imageHeight ?? 2400,
       staves: own(m),
+      lines: lines[m.image!.replace("sheet/", "")],
     })),
   };
 }

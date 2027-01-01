@@ -157,3 +157,12 @@ A sheet music image can go in `public/sheet/` only once its edition is identifie
 ## The highlighted line in full scores
 
 `data/oboe-staves.json` says where the player's own line is on each full score page, by image file name, so that the excerpt pages and the full-screen reader can colour it. Each line of music is `[left, right, top at the left end, top at the right end, height]`, in thousandths of the page's width and height, since many scans lean a little. The marks belong to one exact crop: if an image is cropped again, mark it again. `npm run check-data` lists the score pages that have no marks yet; they show without colour. Piano reductions have no oboe line, so they are left out.
+
+## The bar that follows a recording
+
+While a timed recording plays, a bar moves over the printed music, in the page and in the full-screen reader, which also turns the page or scrolls. Two lists in `data/follow.json` meet at the bar numbers: `lines` says where each beat is printed, by image file name, and `excerpts` says when each beat is heard, by recording. A recording is named by its YouTube id or by the address of its sound file. `lib/follow.ts` explains the shape, and `npm run check-data` checks it. Like the highlight, `lines` belongs to one exact crop of an image.
+
+- `public/follow/` holds sound files of our own. The repository is public, so only recordings that are free of copyright belong there. The first ones are Musopen's, by the Czech National Symphony Orchestra.
+- Their times were measured by a program that compares the notes in the score with the sound. Nobody has checked them by ear yet.
+- YouTube's sound can't be measured this way, so those recordings are timed by hand. Open `/timing/<excerpt id>` (nothing links to it), play a recording and tap each bar line. The same page corrects times that are already there. Times stay in that browser until someone presses "Copy the times", saves the copied line in a file, and runs `npm run add-bar-times -- times.txt`.
+- An excerpt appears on `/timing` once its pages are in `lines`.

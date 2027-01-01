@@ -13,6 +13,10 @@ export type Recording = {
   url?: string;
   start?: string;
   note?: string;
+  /** A sound file of our own in public/follow/, for recordings that are free of copyright. */
+  audio?: string;
+  /** The bars that `audio` plays, when it isn't the whole movement: "mm. 1 to 54". */
+  passage?: string;
   spotifyUrl?: string;
   /** Seconds to where the solo starts. Missing means nobody has found it yet. */
   youtubeStart?: number;

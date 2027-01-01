@@ -58,6 +58,31 @@ for (const [image, lines] of Object.entries(staves)) {
 }
 const unmarked = [...scorePages].filter(image => !staves[image]);
 if (unmarked.length) console.log(`No highlighted line yet: ${unmarked.join(', ')}`);
+// The bar that follows a recording: both the page and the recording must only move forward, and every sound file must be here.
+const follow = read('follow.json'), sounds = new Set();
+const stretch = (at, { from, bars, end }) => {
+  const all = [...bars.flat(), end];
+  if (!Number.isInteger(from) || !bars.length || bars.some(b => !b.length)) bad.push(`${at}: needs a first bar and a number for every bar`);
+  if (all.some((n, i) => !(n >= 0) || (i && n <= all[i - 1]))) bad.push(`${at}: goes backward or stands still`);
+};
+for (const [image, lines] of Object.entries(follow.lines)) {
+  if (!cleared.has(`sheet/${image}`)) bad.push(`follow.json: unknown page ${image}`);
+  for (const l of lines) {
+    stretch(`follow.json ${image} bar ${l.from}`, l);
+    if (l.end > 1000 || !(l.top >= 0 && l.top < l.bottom && l.bottom <= 1000)) bad.push(`follow.json ${image} bar ${l.from}: outside the page`);
+  }
+}
+for (const [id, { recordings = [], timings = {} }] of Object.entries(follow.excerpts)) {
+  if (!x.has(id)) bad.push(`follow.json: unknown excerpt ${id}`);
+  for (const r of recordings) {
+    sounds.add(r.audio);
+    if (!existsSync(new URL(`../public${r.audio}`, root))) bad.push(`follow.json ${id}: no sound file ${r.audio}`);
+    if (!r.performers || !r.url || !timings[r.audio]) bad.push(`follow.json ${id}: ${r.audio} needs performers, a source and bar times`);
+  }
+  for (const [source, timing] of Object.entries(timings)) timing.forEach(s => stretch(`follow.json ${id} ${source}`, s));
+}
+// The repository is public, so only recordings that are free of copyright may sit in public/follow.
+for (const f of readdirSync(new URL('../public/follow/', import.meta.url))) if (!sounds.has(`/follow/${f}`)) bad.push(`public/follow/${f}: no entry in follow.json`);
 // The score library: every file belongs to works on this site, and a modern edition names the license its editor chose.
 const works = new Map([...all['excerpts.json'].map(e => [e.id, `${e.composer}: ${e.work}`]), ...all['repertoire.json'].map(p => [p.id, `${p.composer}: ${p.title}`])]), scores = read('scores.json'), files = new Set();
 console.log('scores.json', scores.length, 'records');

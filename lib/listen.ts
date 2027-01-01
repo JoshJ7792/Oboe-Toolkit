@@ -31,6 +31,12 @@ export function youtubeStart(r: Recording): Start {
   return { at: r.youtubeStart ?? seconds(r.start) ?? (inLink ? Number(inLink) : undefined), estimated: r.youtubeStartStatus === "estimated" };
 }
 
+/** The same recording from a little earlier, to hear the beat before the solo comes in. */
+export function withLeadIn(r: Recording, by: number): Recording {
+  const { at } = youtubeStart(r);
+  return at ? { ...r, youtubeStart: Math.max(0, at - by), youtubeStartStatus: "estimated" } : r;
+}
+
 export const spotifyStart = (r: Recording): Start => ({ at: r.spotifyStart, estimated: r.spotifyStartStatus === "estimated" });
 
 /** Adds a start time to a YouTube link that doesn't have one. */
@@ -39,11 +45,12 @@ export function startingAt(url: string, at?: number) {
   return `${url}${url.includes("?") ? "&" : "?"}t=${at}s`;
 }
 
-/** What it takes to play a recording on our own page: a YouTube video's id. */
-export type Playable = { id: string; start: Start };
+/** What it takes to play a recording on our own page: a YouTube video's id, or the address of our own sound file. */
+export type Playable = { id: string; start: Start; audio?: boolean };
 
 /** Spotify recordings stay links, because Spotify plays only short clips to anyone who isn't signed in to it. */
 export function playerFor(r: Recording): Playable | null {
+  if (r.audio) return { id: r.audio, start: { at: 0, estimated: false }, audio: true };
   const id = !r.linkOnly && isYouTube(r.url) && /(?:[?&]v=|youtu\.be\/)([\w-]{11})(?![\w-])/.exec(r.url!)?.[1];
   return id ? { id, start: youtubeStart(r) } : null;
 }
