@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useRef, useState, type ReactNode } from "react";
+import { useRef, useState } from "react";
 import { CATEGORIES, closest, lastName, matches, together, unique } from "@/lib/format";
 import { partsOf } from "@/lib/parts";
 import { hideKeyboard, scrollToElement } from "@/lib/scroll";
@@ -14,10 +14,16 @@ type Props = {
   auditions: (Pick<Audition, "id" | "organization" | "position" | "place" | "year"> & { works: string[] })[];
   /** Oboists who teach at summer festivals. */
   teachers: { id: string; name: string; festivals: string }[];
-  children: ReactNode;
+  /** Whether there is a teacher to take lessons with. */
+  lessons: boolean;
 };
 
 const SHOWN = 8;
+
+const LESSONS = { href: "/lessons", title: "Private lessons", about: "Find a teacher, online or in person", words: "lesson teacher study learn tutor reeds" };
+
+/** Everything the cards above the search don't lead to. */
+const ELSEWHERE = [["/repertoire", "Solo pieces"], ["/scores", "Full scores and parts"], ["/calendar", "Application deadlines"], ["/festivals", "Summer festivals"]];
 
 /** Pages that a search for a task, such as "fingering" or "deadline", should find. */
 const PAGES = [
@@ -29,14 +35,14 @@ const PAGES = [
   { href: "/calendar", title: "Deadline calendar", about: "Application deadlines and audition dates", words: "due apply festivals" },
 ];
 
-export function HomeSearch({ excerpts, pieces, auditions, teachers, children }: Props) {
+export function HomeSearch({ excerpts, pieces, auditions, teachers, lessons }: Props) {
   const [text, setText] = useState("");
   const results = useRef<HTMLElement>(null);
   const query = text.trim();
   const found = query
     ? {
         excerpts: excerpts.filter((e) => matches(query, [e.composer, e.work, e.movement, e.name, e.instrument, partsOf(e).map((p) => [p, p === "Oboe 2" && "second oboe"]), e.skills])),
-        pages: PAGES.filter((p) => matches(query, [p.title, p.about, p.words])),
+        pages: [...(lessons ? [LESSONS] : []), ...PAGES].filter((p) => matches(query, [p.title, p.about, p.words])),
         teachers: teachers.filter((t) => matches(query, [t.name])),
         pieces: pieces.filter((p) => matches(query, [p.composer, p.title, p.category])),
         auditions: auditions.filter((a) => matches(query, [a.organization, a.position, a.place, a.year, a.works])),
@@ -48,8 +54,8 @@ export function HomeSearch({ excerpts, pieces, auditions, teachers, children }: 
 
   return (
     <>
-      <section className={found ? "hero band searching" : "hero band"}>
-        <h1>Music and auditions for oboists</h1>
+      <section className="home-find band">
+        <h2 id="find">Looking for something else?</h2>
         <form
           role="search"
           onSubmit={(e) => {
@@ -59,12 +65,16 @@ export function HomeSearch({ excerpts, pieces, auditions, teachers, children }: 
           }}
         >
           <label>
-            Find a composer, piece or audition
+            Type a composer, piece or audition
             <input type="search" placeholder="Try Brahms" autoComplete="off" value={text} onChange={(e) => setText(e.target.value)} />
           </label>
         </form>
-        {/* The oboe makes way for the results, which would otherwise start off the screen on a phone. */}
-        <div hidden={!!found}>{children}</div>
+        {/* The links make way for the results. */}
+        {!found && (
+          <nav aria-labelledby="find">
+            <ul className="links">{ELSEWHERE.map(([href, label]) => <li key={href}><Link href={href}>{label}</Link></li>)}</ul>
+          </nav>
+        )}
         <p className="hidden" role="status">{found && !nothing && `${total} ${total === 1 ? "result" : "results"}`}</p>
       </section>
       <section className="band" ref={results} hidden={!found}>

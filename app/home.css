@@ -1,30 +1,26 @@
-/* The home page: a large oboe and the search, then straight to the excerpts. */
-.home>.parts{padding-top:clamp(28px,3.500vw,48px);gap:clamp(32px,4vw,56px)}.home>:is(.dates,.rooms){padding-block:clamp(56px,8vw,112px)}
-.dates h2{font-size:clamp(36px,4.800vw,62px);line-height:1.04}
+/* The home page: one question, a few cards that answer it, and a search for everything else. */
+.welcome{position:relative;overflow:hidden;isolation:isolate;background:var(--stage);color:var(--on-stage);padding-top:clamp(20px,2.400vw,36px);padding-bottom:clamp(20px,2.500vw,32px)}
+/* A warm light behind the instrument. */
+.welcome::before{content:"";position:absolute;z-index:-1;inset:-220px -10% auto;height:620px;background:radial-gradient(closest-side,#7d5730,#46301f 45%,transparent)}
+/* All of it on a wide screen. On smaller ones it runs off the edge, so the keys stay large. */
+.welcome .oboe{width:94vw;margin-inline:calc(50% - 47vw);margin-block:0 clamp(28px,3.200vw,48px);rotate:-1.5deg;transform-origin:50% 50%}
+.welcome h1{font-size:clamp(44px,6vw,84px);animation:rise .8s var(--ease) both}
+.welcome-question{margin-top:14px;color:var(--stage-soft);font-size:clamp(19px,1.700vw,23px);line-height:1.4;animation:rise .8s .1s var(--ease) both}
+.welcome .photo-credit{position:absolute;bottom:0;color:var(--stage-soft)}
+.welcome :focus-visible{outline-color:var(--cane);outline-offset:4px}
 
-.home .hero{display:flex;flex-direction:column;padding-top:clamp(36px,4vw,56px)}
-.home .hero::before{inset:30% -20% -50%;background:radial-gradient(closest-side,#8a6238,#4a301d 45%,transparent)}
-.home .hero h1{max-width:none;font-size:clamp(44px,6.400vw,88px);line-height:1}
-.home .hero form{width:100%;max-width:520px;margin-top:clamp(20px,2.500vw,32px)}.home .hero label{font-weight:400;color:var(--stage-soft)}
-.home .hero input{background:none;color:var(--on-stage);border-color:var(--stage-soft);min-height:52px;margin:0;font-size:21px}
-.home .hero input::placeholder{color:var(--stage-soft);opacity:1}.home .hero input:hover{border-color:var(--on-stage)}
-.home .hero input:focus-visible{outline:0;border-color:var(--cane);box-shadow:0 1px 0 var(--cane)}
-/* The oboe is larger than the screen, so the keywork fills it. */
-.home .oboe{width:max(150vw,1150px);translate:-22% 0;margin-block:clamp(12px,1.500vw,24px) clamp(12px,1.500vw,24px);rotate:-4deg;transform-origin:50% 50%}
-.home .photo-credit{color:var(--stage-soft)}
+.home-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px;margin-block:clamp(26px,3vw,44px) 40px;animation:rise .8s .2s var(--ease) both}
+.home-cards .card{display:flex;flex-direction:column;height:100%;min-height:248px;background:#2d2822;text-decoration:none;transition:background .3s}
+.home-cards h2{font-size:30px;line-height:1.1}.home-cards p{margin:12px 0 24px;color:var(--stage-soft);font-size:17px;line-height:1.5}
+.home-cards .action{display:flex;align-items:center;gap:12px;margin-top:auto;color:var(--cane);font-weight:600}
+.home-cards svg{width:24px;height:12px;flex:none;fill:none;stroke:currentColor;stroke-width:1.5;transition:translate .35s var(--ease)}
+@media(hover:hover){.home-cards .card:hover{background:#3a332a}.home-cards .card:hover svg{translate:6px 0}}
 
-.dates{background:var(--tint)}
-.next-dates{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:36px clamp(28px,5vw,72px);min-height:150px;margin-block:clamp(28px,4vw,56px) 28px}
-.next-dates a{display:block;color:inherit;text-decoration:none}.next-dates time{display:block;font:600 clamp(38px,3.800vw,52px)/1 var(--display);color:var(--brass);margin-bottom:12px}
-.next-dates h3{transition:color .25s}.next-dates a:hover h3{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+.home-find h2{margin-bottom:24px}.home-find form{max-width:620px}.home-find label{display:block;color:var(--soft)}.home-find input{min-height:56px;font-size:21px}
+.home-find .links{margin-top:22px;gap:4px 32px}.home-find+.band{padding-top:0}
 
-.rooms{background:var(--stage);color:var(--on-stage);position:relative;overflow:hidden;isolation:isolate}
-.rooms .rings{z-index:-1;width:min(56vw,620px);right:-9vw;top:-150px;opacity:.4}
-.rooms h2{font-size:clamp(40px,5.400vw,72px);line-height:1}.rooms h2+p{margin-top:16px;color:var(--stage-soft);font-size:18px;max-width:46ch}
-.rooms>ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px;margin-top:clamp(32px,4.500vw,60px)}
-.rooms .card{background:#2d2822;display:flex;flex-direction:column}.rooms .number{font:600 40px/1 var(--display);color:var(--cane);padding-bottom:14px;border-bottom:1px solid var(--stage-line);margin-bottom:16px}
-.rooms h3{font-size:28px}.rooms .card>p{color:var(--stage-soft);margin:6px 0 14px}.rooms .card ul{margin-top:auto}
-.rooms .card a{display:flex;align-items:center;min-height:44px;text-decoration:none;font-weight:500}.rooms .card a:hover{color:var(--cane)}.rooms .card li+li{border-top:1px solid var(--stage-line)}
-.rooms :focus-visible{outline-color:var(--cane)}
-@media(min-width:601px) and (max-width:1000px) and (orientation:portrait){.home .oboe{width:230vw;translate:-32% 0;margin-block:64px 48px}}
-@media(max-width:600px){.home .oboe{width:1500px;translate:-37% 0;margin-block:56px 36px}}
+/* Two by two on a tablet, so no card is left alone on a row. */
+@media(min-width:601px) and (max-width:1100px){.welcome .oboe{width:150vw;margin-inline:-6vw}.home-cards{grid-template-columns:repeat(2,minmax(0,1fr))}.home-cards .card{min-height:210px}}
+@media(max-width:600px){.home-cards{gap:12px;margin-block:22px 60px}.home-cards .card{min-height:0;padding:18px 20px}.home-cards h2{font-size:27px}.home-cards p{margin:6px 0 12px;font-size:16px}.welcome .oboe{width:820px;margin-inline:-16px;margin-bottom:22px}}
+/* An iPad on its side: all four cards fit without scrolling. */
+@media(min-width:601px) and (max-width:1100px) and (orientation:landscape){.welcome .oboe{width:94vw;margin-inline:calc(50% - 47vw);margin-bottom:24px}.home-cards{margin-block:22px 48px}.home-cards .card{min-height:168px}.home-cards p{margin-bottom:16px}}
