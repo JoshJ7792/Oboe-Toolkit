@@ -45,6 +45,10 @@ Git ignores PDFs, so that none is published by accident. To add a cleared part, 
 
 A file belongs here only when someone has opened it, its edition is known, and it is in the public domain in the United States or its license allows a site that earns money to host it.
 
+## The site's address
+
+The site is meant for https://beyondoboe.com. Vercel tells each build which domain the project has (`lib/site.ts`), so after adding or changing the domain in Vercel, redeploy. Link previews, `/sitemap.xml` and the address search engines see then follow. Make `beyondoboe.com` the main one and have `www.beyondoboe.com` redirect to it.
+
 ## Lessons
 
 `/lessons` asks a few questions and suggests teachers from `data/teachers.json` (`lib/match-teachers.ts` has the rules). Each teacher has a page with a request form, which starts with those answers. A teacher with `"draft": true` shows only in `npm run dev`, or in a build made with `SHOW_DRAFTS=1`. A draft's form sends nothing: it shows the email the teacher would get. While every teacher is a draft, the public site has no Lessons link.

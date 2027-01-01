@@ -11,6 +11,7 @@ import { SiteNav } from "@/components/site-nav";
 import { accountsOpen } from "@/lib/accounts";
 import { showPolicies } from "@/lib/legal";
 import { SITE_NAME } from "@/lib/logo";
+import { SITE_URL } from "@/lib/site";
 import { teachers } from "@/lib/teachers";
 import "./globals.css";
 
@@ -18,6 +19,9 @@ const cormorant = Cormorant_Garamond({ subsets: ["latin", "latin-ext"], style: [
 const figtree = Figtree({ subsets: ["latin", "latin-ext"], variable: "--font-figtree" });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
+  // Each page names its own address, so search engines don't list the site twice under two domains.
+  alternates: { canonical: "./" },
   title: { default: SITE_NAME, template: `%s | ${SITE_NAME}` },
   openGraph: { siteName: SITE_NAME, type: "website" },
   // The name under the icon on an iPhone or iPad home screen. The site still opens in the browser.

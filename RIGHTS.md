@@ -100,11 +100,11 @@ The Yamaha and Howarth names and logos are trademarks. The licenses don't cover 
 ## Text, fonts and code
 
 - The screw notes reword Carlos Coelho's guide and Anish Pandit's video, with links to both. Don't copy their wording or diagrams.
-- Newsreader and Figtree are under the SIL Open Font License. Next.js, React and three.js are under the MIT License. PDF.js, which draws the PDFs in the full-screen reader, is under the Apache License 2.0.
+- Cormorant Garamond and Figtree are under the SIL Open Font License. Next.js, React and three.js are under the MIT License. PDF.js, which draws the PDFs in the full-screen reader, is under the Apache License 2.0.
 
 ## Recordings
 
-The site hosts no audio. YouTube and Spotify play recordings in their own players. Nobody has checked who uploaded each YouTube video, so some may disappear.
+Apart from the Musopen passages above, the site hosts no audio. YouTube plays recordings in its own player, and Spotify is only linked. Nobody has checked who uploaded each YouTube video, so some may disappear.
 
 - [YouTube's policies](https://developers.google.com/youtube/terms/developer-policies): link to its terms and to Google's privacy policy, never cover the player, never charge people to watch.
 - [Spotify's widget terms](https://developer.spotify.com/documentation/embeds/terms): have terms and a privacy policy, never cover the player, don't use it on a site aimed at children, and don't use the Play Button for commercial purposes.

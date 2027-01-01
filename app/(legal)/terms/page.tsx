@@ -59,7 +59,7 @@ export default function TermsPage() {
 
       <Part title="Recordings">
         <p>
-          Recordings are played by YouTube, not hosted by us. By playing a YouTube video here you agree to be bound by{" "}
+          Most recordings are played by YouTube, not hosted by us. The few that play from this site are free of copyright. By playing a YouTube video here you agree to be bound by{" "}
           <ExternalLink href="https://www.youtube.com/t/terms">YouTube’s Terms of Service</ExternalLink>.
           Links to Spotify open Spotify’s own site or app.
         </p>
