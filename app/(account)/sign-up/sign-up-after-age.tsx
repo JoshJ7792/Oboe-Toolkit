@@ -4,6 +4,7 @@ import { SignUp } from "@clerk/nextjs";
 import Link from "next/link";
 import { useState, useSyncExternalStore, type FormEvent } from "react";
 import { oldEnough } from "@/lib/age";
+import { asking } from "@/lib/newsletter";
 import { useBack, withBack } from "../back";
 
 const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
@@ -25,6 +26,8 @@ export function SignUpAfterAge() {
   const saved = useSyncExternalStore(never, readAnswer, () => null);
   const back = useBack();
   const [given, setGiven] = useState<string | null>(null);
+  // Not kept for a reload or for the next person in this tab: whoever isn't asked again just doesn't get it.
+  const [newsletter, setNewsletter] = useState(false);
   const [future, setFuture] = useState(false);
   const answer = given ?? saved;
 
@@ -41,7 +44,7 @@ export function SignUpAfterAge() {
     setGiven(result);
   };
 
-  if (answer === "yes") return <SignUp routing="hash" fallbackRedirectUrl={back} signInUrl={withBack("/sign-in", back)} />;
+  if (answer === "yes") return <SignUp routing="hash" fallbackRedirectUrl={back} signInUrl={withBack("/sign-in", back)} unsafeMetadata={newsletter ? asking() : undefined} />;
   if (answer === "no") {
     return (
       <div className="empty" role="status">
@@ -68,6 +71,10 @@ export function SignUpAfterAge() {
       </div>
       <p id="year-error" role="alert">{future && "That year hasn’t happened yet. Please check it."}</p>
       <p className="soft">We check this once, in your browser, and don’t send or save the date.</p>
+      <label className="ask-newsletter">
+        <input type="checkbox" checked={newsletter} onChange={(e) => setNewsletter(e.target.checked)} />
+        <span>Email me the newsletter, with new auditions, deadlines and additions to the site. You can stop it at any time.</span>
+      </label>
       <button className="play" type="submit">Continue</button>
     </form>
   );

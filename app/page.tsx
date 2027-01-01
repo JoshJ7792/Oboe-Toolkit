@@ -4,6 +4,7 @@ import { OboePhoto } from "@/components/oboe-photo";
 import { Page } from "@/components/page";
 import { Rings } from "@/components/rings";
 import { UpcomingDeadlines } from "@/components/upcoming-deadlines";
+import { accountsOpen } from "@/lib/accounts";
 import { auditions, excerptSummaries, pieces } from "@/lib/data";
 import { festivalPeople } from "@/lib/festivals";
 import { teachers } from "@/lib/teachers";
@@ -22,7 +23,7 @@ const ROOMS = [
   {
     title: "Auditions",
     about: "What they ask for, and when it’s due",
-    links: [["/auditions", "Audition lists"], ["/calendar", "Deadlines"], ["/auditions/mock", "Mock audition"]],
+    links: [["/auditions", "Audition lists"], ["/calendar", "Deadlines"], ["/auditions/mock", "Mock audition"], ...(accountsOpen ? [["/newsletter", "Newsletter"]] : [])],
   },
   {
     title: "Study",
