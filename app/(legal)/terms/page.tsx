@@ -1,6 +1,9 @@
 import Link from "next/link";
 import { ExternalLink } from "@/components/external-link";
+import { accountsOpen } from "@/lib/accounts";
 import { MIN_AGE } from "@/lib/age";
+import { owner } from "@/lib/legal";
+import { teachers } from "@/lib/teachers";
 import { Contact, LegalPage, legalMetadata, Needed, Owner, Part, State } from "../parts";
 
 export const metadata = legalMetadata("Terms", "The terms for using BeyondOboe and asking for lessons through it.");
@@ -19,15 +22,15 @@ export default function TermsPage() {
         </p>
       </Part>
 
-      <Part title="Accounts">
+      {accountsOpen && <Part title="Accounts">
         <p>
           You need to be {MIN_AGE} or older to make an account, and to give your real month and year of birth when we ask. Keep your
           password to yourself. You can delete your account at any time. We may close an account that is used to harm the site or
           other people.
         </p>
-      </Part>
+      </Part>}
 
-      <Part title="Membership">
+      {accountsOpen && <Part title="Membership">
         <ul className="points">
           <li>Membership is optional. Its price and what it includes are on the <Link href="/membership">membership page</Link>.</li>
           <li>If you start with a free trial, you pay when it ends, unless you cancel before then. Each person gets one trial.</li>
@@ -36,7 +39,7 @@ export default function TermsPage() {
           <li>If you are under 18, a parent or guardian has to agree before you pay.</li>
           <li>Refunds: <Needed>the refund rule</Needed></li>
         </ul>
-      </Part>
+      </Part>}
 
       <Part title="Check what matters to you">
         <p>
@@ -67,6 +70,7 @@ export default function TermsPage() {
 
       <Part title="Lessons">
         <ul className="points">
+          {owner && teachers.some((t) => t.name === owner) && <li>{owner} runs this site and also teaches here. The next point is about the other teachers.</li>}
           <li>Teachers work for themselves. They are not our employees, and we don’t supervise lessons.</li>
           <li>Asking for a lesson is free and commits you to nothing. The teacher may say no.</li>
           <li>Price, schedule, cancellations and payment are agreed between you and the teacher. We don’t take payments.</li>

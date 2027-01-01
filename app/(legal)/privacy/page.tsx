@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { ExternalLink } from "@/components/external-link";
+import { accountsOpen } from "@/lib/accounts";
 import { MIN_AGE } from "@/lib/age";
 import { Contact, LegalPage, legalMetadata, Owner, Part } from "../parts";
 
@@ -10,9 +11,9 @@ export default function PrivacyPage() {
     <LegalPage title="Privacy">
       <Part title="The short version">
         <ul className="points">
-          <li>You can use everything except the lesson form without an account and without telling us who you are.</li>
-          <li>If you make an account, a company called Clerk keeps your sign-in details for us.</li>
-          <li>We email you a newsletter only if you ask for it, and you can stop it at any time.</li>
+          <li>You can use everything except the lesson form without telling us who you are{accountsOpen && ", and without an account"}.</li>
+          {accountsOpen && <li>If you make an account, a company called Clerk keeps your sign-in details for us.</li>}
+          {accountsOpen && <li>We email you a newsletter only if you ask for it, and you can stop it at any time.</li>}
           <li>What you write in the lesson form is emailed to the teacher you chose.</li>
           <li>We have no ads and no visitor statistics, and we don’t sell personal details.</li>
           <li>YouTube loads only when you play something, and then it follows its own policy.</li>
@@ -20,7 +21,7 @@ export default function PrivacyPage() {
         <p>BeyondOboe is run by <Owner />, called “we” here. Write to <Contact /> about anything on this page.</p>
       </Part>
 
-      <Part title="When you make an account">
+      {accountsOpen && <Part title="When you make an account">
         <p>
           Accounts are optional and run by <ExternalLink href="https://clerk.com/legal/privacy">Clerk</ExternalLink>, a company in
           the United States that handles sign-in for us. It may store details in other countries too. Clerk keeps:
@@ -47,9 +48,9 @@ export default function PrivacyPage() {
           So that the site knows whether you are signed in, every page loads Clerk’s code. Clerk therefore sees the IP address and
           browser of all visitors, whether or not they have an account.
         </p>
-      </Part>
+      </Part>}
 
-      <Part title="If you ask for the newsletter">
+      {accountsOpen && <Part title="If you ask for the newsletter">
         <p>
           You need an account to get it, and it is off unless you turn it on, either while making your account or on
           the <Link href="/newsletter">newsletter page</Link>. Clerk then stores the time you asked with your account. We send it to
@@ -60,7 +61,7 @@ export default function PrivacyPage() {
           account. Every issue will also have a link that stops it without signing in.
         </p>
         <p>We haven’t sent an issue yet. Before we do, this page will name the company that delivers it.</p>
-      </Part>
+      </Part>}
 
       <Part title="When you ask for a lesson">
         <p>
@@ -86,17 +87,17 @@ export default function PrivacyPage() {
       </Part>
 
       <Part title="Students under 18">
-        <p>
+        {accountsOpen && <p>
           You need to be {MIN_AGE} or older to make an account. The sign-up page asks for the month and year you were born, checks
           them in your browser, and sends us neither. The rest of the site works without an account at any age.
-        </p>
+        </p>}
         <p>
           We ask a parent or guardian to fill in the form for anyone under 18, and the teacher writes to that adult. Please
           leave out the student’s full name, school and address.
         </p>
         <p>
           This site is not aimed at children under 13, and we don’t knowingly collect personal details from them. If you think
-          a child has used the form, or that someone under {MIN_AGE} has an account, write to <Contact />. We will delete what we have
+          a child has used the form{accountsOpen && `, or that someone under ${MIN_AGE} has an account`}, write to <Contact />. We will delete what we have
           and ask the teacher to do the same.
         </p>
       </Part>
@@ -106,10 +107,10 @@ export default function PrivacyPage() {
           Your practice list, and the size and corner you choose for the player, are saved in your own browser and never sent to
           us. Clearing this site’s data in your browser removes them.
         </p>
-        <p>
+        {accountsOpen && <p>
           Clerk sets cookies that keep you signed in and protect sign-in from bots. They aren’t used for ads or to follow you
           across other sites.
-        </p>
+        </p>}
       </Part>
 
       <Part title="YouTube">

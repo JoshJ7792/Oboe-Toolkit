@@ -134,6 +134,8 @@ Before the first issue:
 2. Set `SITE_OWNER` (the legal name of whoever runs the site), `SITE_CONTACT_EMAIL` and `SITE_STATE` (whose law applies) on the host, never in the repository.
 3. In `lib/legal.ts`, set `DRAFT` to `false` and `EFFECTIVE` to the date, then redeploy.
 
+The parts about accounts, membership and the newsletter show only while accounts are open. On the public site that also takes Clerk's live keys (`pk_live_`), so test keys never offer visitors a test account or a pretend checkout.
+
 `RIGHTS.md` records where every image, model and font came from and why the site may use it.
 
 ## Add solo repertoire from a list
