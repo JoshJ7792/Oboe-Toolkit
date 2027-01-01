@@ -47,7 +47,7 @@ A file belongs here only when someone has opened it, its edition is known, and i
 
 ## The site's address
 
-The site is meant for https://beyondoboe.com. Vercel tells each build which domain the project has (`lib/site.ts`), so after adding or changing the domain in Vercel, redeploy. Link previews, `/sitemap.xml` and the address search engines see then follow. Make `beyondoboe.com` the main one and have `www.beyondoboe.com` redirect to it.
+The site is at https://www.beyondoboe.com. Vercel tells each build which domain the project has (`lib/site.ts`), so after adding or changing the domain in Vercel, redeploy. Link previews, `/sitemap.xml` and the address search engines see then follow. `beyondoboe.com` redirects to `www.beyondoboe.com`.
 
 ## Lessons
 

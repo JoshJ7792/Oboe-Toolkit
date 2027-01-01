@@ -84,7 +84,7 @@ export function Profile({ teacher: t, open, testing }: { teacher: Teacher; open:
               </Suspense>
             ) : <p>{name} isn’t taking requests here yet. Please check back soon.</p>}
           </div>
-          <HowItWorks teacher={name} />
+          {open && <HowItWorks teacher={name} />}
         </div>
       </section>
     </>

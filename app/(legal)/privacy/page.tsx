@@ -75,7 +75,7 @@ export default function PrivacyPage() {
             <b>Resend</b>, the company that delivers the email, stores it in the United States and{" "}
             <ExternalLink href="https://resend.com/security/gdpr">keeps it for 30 days</ExternalLink>.
           </li>
-          <li><b>Our hosting company</b> carries the form from your browser to Resend.</li>
+          <li><b>Vercel</b>, the company that hosts this site, carries the form from your browser to Resend.</li>
         </ul>
         <p>The website itself keeps no copy. If sending fails, it records that it failed, but not who you are or what you wrote.</p>
         <p>To stop floods of requests, the server notes your IP address when you send one. It keeps that only in memory for a while and never saves it.</p>
@@ -125,7 +125,7 @@ export default function PrivacyPage() {
 
       <Part title="Visits to the site">
         <p>
-          Like almost every website, ours is delivered by a hosting company that handles your IP address, browser type and the
+          This site is delivered by a hosting company, <ExternalLink href="https://vercel.com/legal/privacy-notice">Vercel</ExternalLink>, which handles your IP address, browser type and the
           pages you open, to deliver the site and keep it secure. If you subscribe to the deadline calendar, your calendar app
           fetches it from us in the same way.
         </p>
