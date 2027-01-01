@@ -2,19 +2,39 @@ import Link from "next/link";
 import { HomeSearch } from "@/components/home-search";
 import { OboePhoto } from "@/components/oboe-photo";
 import { Page } from "@/components/page";
+import { Rings } from "@/components/rings";
 import { UpcomingDeadlines } from "@/components/upcoming-deadlines";
+import { accountsOpen } from "@/lib/accounts";
 import { auditions, excerptSummaries, pieces } from "@/lib/data";
 import { festivalPeople } from "@/lib/festivals";
+import { teachers } from "@/lib/teachers";
 import { AllExcerpts } from "./excerpts/all-excerpts";
 import "./home.css";
 
 export const ensureStatic = "navigation";
 
-const MORE = [
-  { href: "/repertoire", title: "Solo repertoire", about: `${pieces.length} concertos, sonatas and other pieces` },
-  { href: "/scores", title: "Scores and parts", about: "Complete music for excerpts and solos" },
-  { href: "/auditions/mock", title: "Mock audition", about: "A real list, one excerpt at a time" },
-  { href: "/repair", title: "The Oboe", about: "Every fingering and adjustment screw in 3D" },
+/** What the site holds, room by room. Lessons join once there is a teacher to show. */
+const ROOMS = [
+  {
+    title: "Music",
+    about: "What to play, with the page in front of you",
+    links: [["/excerpts", "Orchestral excerpts"], ["/repertoire", "Solo repertoire"], ["/scores", "Scores and parts"]],
+  },
+  {
+    title: "Auditions",
+    about: "What they ask for, and when it’s due",
+    links: [["/auditions", "Audition lists"], ["/calendar", "Deadlines"], ["/auditions/mock", "Mock audition"], ...(accountsOpen ? [["/newsletter", "Newsletter"]] : [])],
+  },
+  {
+    title: "Study",
+    about: "Who to learn from, and where",
+    links: [...(teachers.length ? [["/lessons", "Private lessons"]] : []), ["/festivals", "Summer festivals"], ["/festivals/teachers", "Festival teachers"]],
+  },
+  {
+    title: "The Oboe",
+    about: "How the instrument works, in 3D",
+    links: [["/repair", "Fingerings and screws"]],
+  },
 ];
 
 export default function Home() {
@@ -44,10 +64,18 @@ export default function Home() {
           />
           <Link className="more" href="/calendar">See every deadline</Link>
         </section>
-        <nav className="band also" aria-label="More on this site">
+        <nav className="band rooms" aria-labelledby="rooms">
+          <Rings />
+          <h2 id="rooms">A home for oboists</h2>
+          <p>Music, auditions and teachers, all in one place.</p>
           <ul>
-            {MORE.map((m) => (
-              <li key={m.href}><Link href={m.href}><span>{m.title}</span><span>{m.about}</span></Link></li>
+            {ROOMS.map((room, i) => (
+              <li className="card" key={room.title}>
+                <span className="number" aria-hidden="true">{String(i + 1).padStart(2, "0")}</span>
+                <h3>{room.title}</h3>
+                <p>{room.about}</p>
+                <ul>{room.links.map(([href, label]) => <li key={href}><Link href={href}>{label}</Link></li>)}</ul>
+              </li>
             ))}
           </ul>
         </nav>

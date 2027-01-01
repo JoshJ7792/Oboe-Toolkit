@@ -10,15 +10,15 @@ import { PrintedMusic } from "@/components/printed-music";
 import { Recordings } from "@/components/recordings";
 import { ScoreFiles } from "@/components/score-files";
 import { StandMusic } from "@/components/stand-music";
-import { bookOfScans, booksOfFiles } from "@/lib/books";
-import oboeStaves from "@/data/oboe-staves.json";
+import { booksOfFiles } from "@/lib/books";
 import { auditionsAskingFor, excerpts } from "@/lib/data";
+import { followed } from "@/lib/follow-data";
 import { capitalize, howOften, lastName, placeOf, together, unique } from "@/lib/format";
 import { partNames, partsOf } from "@/lib/parts";
 import { scoresFor } from "@/lib/scores";
 import { lessonLink } from "@/lib/teachers";
-import type { Stave } from "@/lib/music-stand";
-import type { Audition, Music } from "@/lib/types";
+import { printedMusic } from "@/lib/printed-music";
+import type { Audition } from "@/lib/types";
 
 export const ensureStatic = "navigation";
 
@@ -35,7 +35,6 @@ export async function generateMetadata({ params }: PageProps<"/excerpts/[id]">):
   return { title: [`${lastName(e.composer)}, ${e.work}`, e.name || e.movement].filter(Boolean).join(": "), description: e.context };
 }
 
-const ORDER = ["score", "reduction", "part"];
 const ASKED_AT_FIRST = 6;
 
 function AskedBy({ auditions }: { auditions: Audition[] }) {
@@ -59,24 +58,19 @@ export default async function ExcerptPage({ params }: PageProps<"/excerpts/[id]"
   if (index < 0) notFound();
   const e = excerpts[index];
   const [previous, next] = [excerpts[index - 1], excerpts[index + 1]];
-  const music = (e.music ?? []).toSorted((a, b) => ORDER.indexOf(a.kind) - ORDER.indexOf(b.kind));
-  // The player's own part comes first, then what the rest of the orchestra has.
-  const images = [...music.filter((m) => m.kind === "part"), ...music.filter((m) => m.kind !== "part")].filter((m) => m.image);
-  // "Oboe 2 part (mm. 1-29)" is for another player than "Oboe 1 part (mm. 1-29)", so they aren't page 1 and page 2.
-  const partOf = (m: Music) => (m.kind === "part" && /^.*? part\b/.exec(m.label)?.[0]) || "";
-  const editionOf = (m: Music) => [m.kind, partOf(m), m.source, m.url].join(" ");
-  const editions = unique(images.map(editionOf)).map((edition) => images.filter((m) => editionOf(m) === edition));
+  const { music, editions, books, kinds } = printedMusic(e);
   const files = scoresFor(id);
   // The library already lists its own files.
   const links = music.filter((m) => !m.image && !files.some((s) => Number(s.imslp) === Number(m.imslp)));
-  const KINDS = { part: `${capitalize(e.instrument)} part`, score: "Full score", reduction: "Reduced score" };
-  const books = editions.map((pages) => bookOfScans(partOf(pages[0]) || KINDS[pages[0].kind], pages, e.instrument === "english horn" ? "English horn" : "oboe", oboeStaves as unknown as Record<string, Stave[]>));
+  const own = followed(id), recordings = [...(own.recordings ?? []), ...(e.recordings ?? [])];
   const lesson = lessonLink([`${lastName(e.composer)}, ${e.work}`, e.name || e.movement].filter(Boolean).join(": "));
   const track = { title: `${e.composer}, ${e.work}`, detail: placeOf(e), href: `/excerpts/${id}` };
   const stand = {
     title: [`${lastName(e.composer)}, ${together(e.work)}`, e.name || e.movement].filter(Boolean).join(": "),
     books: [...books, ...booksOfFiles(files)],
-    tracks: e.recordings?.map((recording) => ({ ...track, recording })),
+    tracks: recordings.map((recording) => ({ ...track, recording })),
+    timings: own.timings,
+    piece: id,
   };
   const askedBy = auditionsAskingFor(id).toSorted((a, b) => b.year - a.year || a.organization.localeCompare(b.organization, "en"));
   // A few left over aren't worth hiding.
@@ -93,10 +87,10 @@ export default async function ExcerptPage({ params }: PageProps<"/excerpts/[id]"
           <p><PracticeButton id={id} /></p>
           {lesson && <p><Link href={lesson}>Work on this with a teacher</Link></p>}
         </div>
-        {!!e.recordings?.length && (
+        {recordings.length > 0 && (
           <div>
             <h2>Recordings to learn from</h2>
-            <Recordings recordings={e.recordings} of={track} />
+            <Recordings recordings={recordings} of={track} />
           </div>
         )}
       </section>
@@ -116,7 +110,7 @@ export default async function ExcerptPage({ params }: PageProps<"/excerpts/[id]"
           <ul className="editions">
             {links.map((m, i) => (
               <li key={i}>
-                <h3>{KINDS[m.kind]}</h3>
+                <h3>{kinds[m.kind]}</h3>
                 <p className="soft">{[m.label, m.source].filter(Boolean).join(". ")}</p>
                 {m.rights && <p className="soft">{m.rights}</p>}
                 <div className="links">

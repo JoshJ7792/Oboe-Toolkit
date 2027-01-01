@@ -9,8 +9,8 @@ export const contentType = "image/png";
 export default function LinkPicture() {
   return new ImageResponse(
     (
-      <div style={{ width: "100%", height: "100%", display: "flex", alignItems: "center", justifyContent: "center", background: "#17100f" }}>
-        <img src={logoPicture("#f5eddf")} width={894} height={140} alt="" />
+      <div style={{ width: "100%", height: "100%", display: "flex", alignItems: "center", justifyContent: "center", background: "#211d19" }}>
+        <img src={logoPicture("#faf5ea")} width={894} height={140} alt="" />
       </div>
     ),
     size,

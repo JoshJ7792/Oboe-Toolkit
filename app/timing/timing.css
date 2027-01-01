@@ -1,0 +1,8 @@
+.tapping{display:grid;gap:14px;padding-bottom:calc(var(--under-player,0px) + 24px)}
+.tapping .marked img{display:block;width:100%;height:auto;background:#fff}
+.tap-controls{position:sticky;top:60px;z-index:4;display:grid;gap:8px;padding-block:10px;background:var(--bg)}@media(max-width:600px){.tap-controls{top:92px}}
+.tap-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.tapping button:disabled{opacity:.45;cursor:default}
+.tap-here{min-height:72px;font-size:20px;touch-action:manipulation;user-select:none;-webkit-user-select:none}.tap-here:not(:disabled){background:var(--ink);color:var(--bg)}.tap-here:not(:disabled):active{background:#b0482f}
+.tap-bar input{width:5em;min-height:44px;margin-left:6px;padding:4px 8px;border:1px solid var(--line);border-radius:2px;background:var(--bg)}
+.tap-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:6px}.tap-list button{width:100%;padding:4px 8px;font-weight:400;font-variant-numeric:tabular-nums}
+.tap-list [aria-current]{background:var(--ink);color:var(--bg)}.tap-list .odd{border:2px solid #b0482f}

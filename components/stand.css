@@ -9,7 +9,7 @@ body:has(.stand) .dock:is(.top-left,.top-right){top:calc(var(--stand-top,0px) + 
 .stand button[aria-disabled=true]{opacity:.4;cursor:default}
 .stand-top,.stand-bottom{flex:none;padding:8px max(12px,env(safe-area-inset-left))}
 .stand-top{position:relative;z-index:1;display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:8px 14px;border-bottom:1px solid var(--stage-line)}
-.stand-title{font:400 20px/1.25 var(--display);overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.stand-title{font:600 22px/1.2 var(--display);overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
 .stand-tools{display:flex;gap:8px}
 .stand-books{grid-column:1/-1;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:3px;margin:-3px}
 .stand-books button{flex:none}

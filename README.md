@@ -45,6 +45,10 @@ Git ignores PDFs, so that none is published by accident. To add a cleared part, 
 
 A file belongs here only when someone has opened it, its edition is known, and it is in the public domain in the United States or its license allows a site that earns money to host it.
 
+## The site's address
+
+The site is meant for https://beyondoboe.com. Vercel tells each build which domain the project has (`lib/site.ts`), so after adding or changing the domain in Vercel, redeploy. Link previews, `/sitemap.xml` and the address search engines see then follow. Make `beyondoboe.com` the main one and have `www.beyondoboe.com` redirect to it.
+
 ## Lessons
 
 `/lessons` asks a few questions and suggests teachers from `data/teachers.json` (`lib/match-teachers.ts` has the rules). Each teacher has a page with a request form, which starts with those answers. A teacher with `"draft": true` shows only in `npm run dev`, or in a build made with `SHOW_DRAFTS=1`. A draft's form sends nothing: it shows the email the teacher would get. While every teacher is a draft, the public site has no Lessons link.
@@ -108,6 +112,20 @@ To try paying with test cards, Clerk needs an account that owns the test app:
 
 Real payments also need a Stripe account in the owner's legal name, a refund rule in the terms, and the steps under Accounts.
 
+## Newsletter
+
+`/newsletter` has one button to get the newsletter and to stop it, and the sign-up page has a box for it that starts empty. Both need accounts, so the page is hidden until those are open. **Nothing sends it yet.** The site only records who asked.
+
+- The choice is kept with each account at Clerk, as `newsletter` in the person's unsafe metadata: the time they asked, or nothing. `lib/newsletter.ts` reads and writes it. "Unsafe" means people can change their own from the browser.
+- To make the mailing list, go through the app's users with Clerk's backend API and keep those for whom `wantsNewsletter(user.unsafeMetadata)` is true and whose main address is verified. Make it afresh for each issue, so nobody who left gets one.
+
+Before the first issue:
+
+1. Verify a domain you own with the company that sends it, such as Resend, and name that company on the privacy page.
+2. Put a link in every issue that stops it in one step without signing in, and have it clear `newsletter` at Clerk too. The privacy page promises this, and [US law](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business) requires a working way out.
+3. Put a postal address in every issue, which the same law requires. A PO box counts.
+4. Turn off tracking of opens and clicks, or describe it on the privacy page.
+
 ## Privacy page and terms
 
 `/privacy` and `/terms` are drafts, so only `npm run dev` or a build made with `SHOW_DRAFTS=1` shows them. YouTube and Spotify both require them of a site that uses their players, so finish them before the site goes public:
@@ -157,3 +175,12 @@ A sheet music image can go in `public/sheet/` only once its edition is identifie
 ## The highlighted line in full scores
 
 `data/oboe-staves.json` says where the player's own line is on each full score page, by image file name, so that the excerpt pages and the full-screen reader can colour it. Each line of music is `[left, right, top at the left end, top at the right end, height]`, in thousandths of the page's width and height, since many scans lean a little. The marks belong to one exact crop: if an image is cropped again, mark it again. `npm run check-data` lists the score pages that have no marks yet; they show without colour. Piano reductions have no oboe line, so they are left out.
+
+## The bar that follows a recording
+
+While a timed recording plays, a bar moves over the printed music, in the page and in the full-screen reader, which also turns the page or scrolls. Two lists in `data/follow.json` meet at the bar numbers: `lines` says where each beat is printed, by image file name, and `excerpts` says when each beat is heard, by recording. A recording is named by its YouTube id or by the address of its sound file. `lib/follow.ts` explains the shape, and `npm run check-data` checks it. Like the highlight, `lines` belongs to one exact crop of an image.
+
+- `public/follow/` holds sound files of our own. The repository is public, so only recordings that are free of copyright belong there. The first ones are Musopen's, by the Czech National Symphony Orchestra.
+- Their times were measured by a program that compares the notes in the score with the sound. Nobody has checked them by ear yet.
+- YouTube's sound can't be measured this way, so those recordings are timed by hand. Open `/timing/<excerpt id>` (nothing links to it), play a recording and tap each bar line. The same page corrects times that are already there. Times stay in that browser until someone presses "Copy the times", saves the copied line in a file, and runs `npm run add-bar-times -- times.txt`.
+- An excerpt appears on `/timing` once its pages are in `lines`.

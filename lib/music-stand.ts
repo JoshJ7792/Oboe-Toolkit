@@ -1,16 +1,17 @@
 "use client";
 
 import { useSyncExternalStore } from "react";
+import type { Line, Timing } from "./follow";
 import type { Track } from "./now-playing";
 
 /** One line of music on a scan: left, right, top at the left end, top at the right end, height. In thousandths of the page. */
 export type Stave = [number, number, number, number, number];
-export type StandPage = { src: string; alt: string; width: number; height: number; staves?: Stave[] };
+export type StandPage = { src: string; alt: string; width: number; height: number; staves?: Stave[]; /** Where each bar is printed, for the bar that follows a recording. */ lines?: Line[] };
 
 /** One edition: either scans of its pages or a PDF. */
 export type Book = { id: string; title: string; source?: string; rights?: string; url?: string; pages?: StandPage[]; pdf?: string; /** Whose line `staves` mark: "oboe". */ player?: string };
 
-export type Music = { title: string; books: Book[]; tracks?: Track[] };
+export type Music = { title: string; books: Book[]; tracks?: Track[]; /** When each bar is heard, by recording. */ timings?: Record<string, Timing>; /** The excerpt's id, to find times that were tapped in this browser. */ piece?: string };
 export type OnStand = Music & { book: number; page: number; path: string; opener: Element | null };
 
 // One reader for the whole site. It sits in the layout beside the player, so both can be used at once.

@@ -34,6 +34,13 @@ Every URL should be one you opened. Links go to the page that hosts the file (fo
 - music items may also have fileUrl (direct PDF) and imslp (file number)
 - sources: array of {title*, url*}
 
+## follow.json  (where bars are printed, and when they are heard)
+- lines: by image file name, a list of lines of music: top, bottom (thousandths of the page's height), from (first bar number), bars (for each bar, the place of each beat in thousandths of the page's width), end
+- excerpts: by excerpt id
+  - recordings: our own sound files, each a recording as in excerpts.json plus audio (its address, "/follow/...mp3") and passage (the bars it plays)
+  - timings: by YouTube video id or sound file address, a list of stretches: from, bars (for each bar, the second each beat is heard), end. A repeat or a cut starts another stretch. An upbeat is bar 0.
+- Tapped times come from /timing/<excerpt id> and go in with `npm run add-bar-times`.
+
 ## repertoire.json  (one record per piece)
 - id*, composer*, dates ("1756-1791"), title*, year (number) or yearText ("c. 1715")
 - category*: "concerto" | "sonata" | "solo" | "with piano" | "chamber" | "english horn"

@@ -69,6 +69,10 @@ The four images of Mozart's Oboe Concerto, K. 314, are from a modern edition by 
 
 The Don Juan pages print a 1904 copyright and a 1932 renewal, and the Ravel pages a 1919 copyright. United States copyright on works from those years has ended, renewed or not.
 
+## Recordings kept on the site
+
+The sound files in `public/follow/` are passages from Musopen's recordings of the Czech National Symphony Orchestra, which its [collection on the Internet Archive](https://archive.org/details/MusopenCollectionAsFlac) offers free of copyright (its items are marked CC0 or Public Domain Mark). They were shortened, made louder and faded at the ends. The music itself is by Beethoven, Brahms and Mendelssohn.
+
 ## Score library
 
 `data/scores.json` lists the 93 PDFs on `/scores`, each with its edition, IMSLP page and, for modern editions, its license. Each was opened and compared with its IMSLP listing on 2026-12-28. The old editions are in the public domain in the United States. The modern ones are CC BY, CC BY-SA or CC0, and the page names the editor and license. 48 of them, the parts, are copied into this repository (`public/scores/`); the others link to IMSLP. Held back:
@@ -96,11 +100,11 @@ The Yamaha and Howarth names and logos are trademarks. The licenses don't cover 
 ## Text, fonts and code
 
 - The screw notes reword Carlos Coelho's guide and Anish Pandit's video, with links to both. Don't copy their wording or diagrams.
-- Newsreader and Figtree are under the SIL Open Font License. Next.js, React and three.js are under the MIT License. PDF.js, which draws the PDFs in the full-screen reader, is under the Apache License 2.0.
+- Cormorant Garamond and Figtree are under the SIL Open Font License. Next.js, React and three.js are under the MIT License. PDF.js, which draws the PDFs in the full-screen reader, is under the Apache License 2.0.
 
 ## Recordings
 
-The site hosts no audio. YouTube and Spotify play recordings in their own players. Nobody has checked who uploaded each YouTube video, so some may disappear.
+Apart from the Musopen passages above, the site hosts no audio. YouTube plays recordings in its own player, and Spotify is only linked. Nobody has checked who uploaded each YouTube video, so some may disappear.
 
 - [YouTube's policies](https://developers.google.com/youtube/terms/developer-policies): link to its terms and to Google's privacy policy, never cover the player, never charge people to watch.
 - [Spotify's widget terms](https://developer.spotify.com/documentation/embeds/terms): have terms and a privacy policy, never cover the player, don't use it on a site aimed at children, and don't use the Play Button for commercial purposes.

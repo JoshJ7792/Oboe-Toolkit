@@ -1,2 +1,6 @@
-.compare{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:40px clamp(32px,5vw,72px)}.compare h2{margin-bottom:8px}
+.unlocks{width:100%;border-collapse:collapse;margin-top:clamp(24px,3vw,40px);background:var(--card)}
+.unlocks thead th{background:var(--stage);color:var(--on-stage);padding:14px 16px;font-weight:600}.unlocks :is(td,thead th:not(:first-child)){width:110px;text-align:center}
+.unlocks tbody th{text-align:start;font-weight:400;padding:16px}.unlocks tbody tr:nth-child(even){background:var(--tint)}.unlocks b{display:block;font-weight:600}.unlocks th span{color:var(--soft)}
+.unlocks .yes{display:inline-block;width:8px;height:15px;border:solid var(--brass);border-width:0 2.5px 2.5px 0;rotate:42deg}.unlocks .no{display:inline-block;width:12px;height:1px;background:var(--soft)}
+@media(max-width:600px){.unlocks :is(td,thead th:not(:first-child)){width:66px;padding-inline:4px}.unlocks thead th{font-size:14px}}
 .price{background:var(--tint);display:grid;grid-template-columns:minmax(0,1fr);gap:18px}

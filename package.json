@@ -10,6 +10,7 @@
     "typecheck": "next typegen && tsc --noEmit",
     "test": "node --test scripts/*.test.mjs",
     "add-repertoire": "node scripts/add-repertoire.mjs",
+    "add-bar-times": "node scripts/add-bar-times.mjs",
     "confirm-starts": "node scripts/confirm-starts.mjs",
     "check-data": "node scripts/check-data.mjs"
   },

@@ -1,6 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import Link from "next/link";
-import { Figtree, Newsreader } from "next/font/google";
+import { Cormorant_Garamond, Figtree } from "next/font/google";
 import { Accounts } from "@/components/accounts";
 import { ExternalLink } from "@/components/external-link";
 import { Logo } from "@/components/logo";
@@ -11,13 +11,17 @@ import { SiteNav } from "@/components/site-nav";
 import { accountsOpen } from "@/lib/accounts";
 import { showPolicies } from "@/lib/legal";
 import { SITE_NAME } from "@/lib/logo";
+import { SITE_URL } from "@/lib/site";
 import { teachers } from "@/lib/teachers";
 import "./globals.css";
 
-const newsreader = Newsreader({ subsets: ["latin", "latin-ext"], axes: ["opsz"], variable: "--font-display" });
+const cormorant = Cormorant_Garamond({ subsets: ["latin", "latin-ext"], style: ["normal", "italic"], variable: "--font-display" });
 const figtree = Figtree({ subsets: ["latin", "latin-ext"], variable: "--font-figtree" });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
+  // Each page names its own address, so search engines don't list the site twice under two domains.
+  alternates: { canonical: "./" },
   title: { default: SITE_NAME, template: `%s | ${SITE_NAME}` },
   openGraph: { siteName: SITE_NAME, type: "website" },
   // The name under the icon on an iPhone or iPad home screen. The site still opens in the browser.
@@ -26,18 +30,18 @@ export const metadata: Metadata = {
 };
 
 /** The header's color, which is dark in light and dark mode alike. Browsers tint their own bars with it. */
-export const viewport: Viewport = { themeColor: "#17100f" };
+export const viewport: Viewport = { themeColor: "#211d19" };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en" className={`${newsreader.variable} ${figtree.variable}`}>
+    <html lang="en" className={`${cormorant.variable} ${figtree.variable}`}>
       <body>
         <Accounts>
           <SiteNav lessons={teachers.length > 0} accounts={accountsOpen} />
           <main id="main" tabIndex={-1}>{children}</main>
           <footer className="band">
             <Logo />
-            {accountsOpen && <p><Link href="/membership">Membership</Link></p>}
+            {accountsOpen && <p><Link href="/membership">Membership</Link> and <Link href="/newsletter">newsletter</Link></p>}
             {showPolicies && <p><Link href="/privacy">Privacy</Link> and <Link href="/terms">terms</Link></p>}
             <p>
               Sheet music links go to the sites that host it. Check that a score is in the public domain where you live
