@@ -4,3 +4,5 @@
 .unlocks .yes{display:inline-block;width:8px;height:15px;border:solid var(--brass);border-width:0 2.5px 2.5px 0;rotate:42deg}.unlocks .no{display:inline-block;width:12px;height:1px;background:var(--soft)}
 @media(max-width:600px){.unlocks :is(td,thead th:not(:first-child)){width:66px;padding-inline:4px}.unlocks thead th{font-size:14px}}
 .price{background:var(--tint);display:grid;grid-template-columns:minmax(0,1fr);gap:18px}
+.promo{display:grid;grid-template-columns:minmax(0,1fr);gap:14px}.promo form{display:flex;flex-wrap:wrap;align-items:center;gap:10px}.promo label{flex-basis:100%;font-weight:500}
+.promo input{min-height:48px;width:min(100%,280px);padding:8px 14px;border:1px solid color-mix(in srgb,var(--ink) 45%,transparent);border-radius:4px;background:var(--bg);color:var(--ink);font:inherit}.promo form .play{min-height:48px}

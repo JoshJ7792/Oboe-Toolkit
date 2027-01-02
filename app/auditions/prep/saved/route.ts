@@ -1,17 +1,18 @@
 import { auth, clerkClient } from "@clerk/nextjs/server";
 import { accountsOpen } from "@/lib/accounts";
 import { PLAN } from "@/lib/membership";
+import { hasGift } from "@/lib/promo";
 import { applyChange, onlyDeletes, readChange, readPrep, writePrep, type Answer } from "@/lib/prep";
 
 const answer = (body: Answer, status = 200) => Response.json(body, { status, headers: { "cache-control": "no-store" } });
 
-/** The signed-in person. Members pay through Clerk, or have `{"member": true}` as public metadata there, as a gift. */
+/** The signed-in person. Members pay through Clerk, or have a free membership (lib/promo.ts). */
 async function whoIsThis() {
   const { userId, has } = await auth();
   if (!userId) return undefined;
   const { users } = await clerkClient();
   const user = await users.getUser(userId);
-  return { users, userId, member: has({ plan: PLAN }) || user.publicMetadata.member === true, prep: readPrep(user.privateMetadata.prep) };
+  return { users, userId, member: has({ plan: PLAN }) || hasGift(user.publicMetadata), prep: readPrep(user.privateMetadata.prep) };
 }
 
 const failed = (error: unknown) => {
