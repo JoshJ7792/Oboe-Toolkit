@@ -41,7 +41,7 @@ export default function TermsPage() {
       <Part title="Check what matters to you">
         <p>
           We work to keep the site accurate, but it can be wrong or out of date. Confirm audition lists, dates and rules with the
-          organization itself. Adjusting an oboe can damage it, so if you aren’t sure, take it to a repair technician.
+          organization itself.
         </p>
       </Part>
 

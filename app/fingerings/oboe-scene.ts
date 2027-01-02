@@ -6,7 +6,6 @@ import {
 import { RoomEnvironment } from "three/addons/environments/RoomEnvironment.js";
 import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
 import { KEY_LIST, KEYS, type KeyId } from "./keys";
-import { SPOTS } from "./spots";
 
 const DEGREE = Math.PI / 180;
 const TOP = 68; // the oboe's height in centimeters
@@ -17,18 +16,14 @@ const BESIDE = 60; // seen from further away than this, a drag only spins the ob
 type View = { angle: number; height: number; span: number };
 
 export const VIEWS = {
+  hands: { height: 41, span: 39, angle: 0 },
   upper: { height: 48, span: 27, angle: -28 * DEGREE },
   lower: { height: 24, span: 28, angle: 0 },
-  whole: { height: 34, span: 74 },
-  hands: { height: 41, span: 39, angle: 0 },
   thumb: { height: 49, span: 20, angle: 200 * DEGREE },
 };
 
 export type OboeScene = {
-  /** Turns to a screw and lights up the keys it links. */
-  show(screw: number): void;
-  light(screw: number): void;
-  /** Lights up the keys of a fingering and labels them in place of the screws. */
+  /** Lights up and labels the keys of a fingering. */
   press(keys: KeyId[]): void;
   look(view: Partial<View>): void;
   zoom(by: number): void;
@@ -125,24 +120,14 @@ export async function createOboe(stage: HTMLElement, signal: AbortSignal): Promi
     const lead = stage.querySelector<SVGGElement>(`[data-lead="${id}"]`)!;
     return {
       id, at: new Vector3(...at), lead, side,
-      button: stage.querySelector<HTMLElement>(`[data-key="${id}"]`)!,
+      tag: stage.querySelector<HTMLElement>(`[data-key="${id}"]`)!,
       line: lead.querySelector("line")!, dot: lead.querySelector("circle")!,
     };
   });
-  const pins = Object.entries(SPOTS).map(([screw, { at }]) => {
-    const lead = stage.querySelector<SVGGElement>(`[data-lead="${screw}"]`)!;
-    return {
-      screw: Number(screw), at: new Vector3(...at), lead,
-      button: stage.querySelector<HTMLButtonElement>(`[data-screw="${screw}"]`)!,
-      line: lead.querySelector("line")!, dot: lead.querySelector("circle")!,
-    };
-  });
-
   const calm = window.matchMedia("(prefers-reduced-motion: reduce)");
-  const view: View = { ...VIEWS.upper };
+  const view: View = { ...VIEWS.hands };
   const goal: View = { ...view };
-  let chosen = 0;
-  let pressed: KeyId[] | null = null;
+  let pressed: KeyId[] = [];
   let width = 1;
   let height = 1;
   let waiting = 0;
@@ -173,7 +158,7 @@ export async function createOboe(stage: HTMLElement, signal: AbortSignal): Promi
     camera.lookAt(0, view.height, 0);
     camera.updateMatrixWorld();
     renderer.render(scene, camera);
-    placePins();
+    placeLabels();
     if (moving) waiting = requestAnimationFrame(draw);
   }
 
@@ -185,35 +170,20 @@ export async function createOboe(stage: HTMLElement, signal: AbortSignal): Promi
     return { x: ((spot.x + 1) / 2) * width, y: ((1 - spot.y) / 2) * height };
   }
 
-  /** Numbers stand beside the oboe, spread so they never overlap, and hide when their screw is around the back. */
-  function placePins() {
+  /** Labels stand beside the oboe, spread so they never overlap. */
+  function placeLabels() {
     const middle = width / 2;
-    const scale = height / view.span;
     const front = Math.cos(view.angle) >= 0;
     // A label stays even when its key is around the back, because every key in a fingering matters.
-    const named = labels.flatMap((label) => {
+    const shown = labels.flatMap((label) => {
       const { x, y } = onScreen(label.at);
-      const seen = !!pressed?.includes(label.id) && y > 4 && y < height - 4;
-      label.button.hidden = !seen;
+      const seen = pressed.includes(label.id) && y > 4 && y < height - 4;
+      label.tag.hidden = !seen;
       label.lead.style.display = seen ? "" : "none";
       label.lead.classList.toggle("behind", facing(label.at) < -0.12);
       return seen ? [{ ...label, x, y, labelY: y, left: (label.side === "left") === front }] : [];
     });
-    spread(named, Math.min(scale * 4.6 + 26, middle - 40));
-    const shown = pins.flatMap((pin) => {
-      const { x, y } = onScreen(pin.at);
-      const seen = !pressed && facing(pin.at) > -0.12 && y > 4 && y < height - 4 && (view.span < 45 || pin.screw === chosen);
-      pin.button.hidden = !seen;
-      pin.lead.style.display = seen ? "" : "none";
-      return seen ? [{ ...pin, x, y, labelY: y, left: x < middle }] : [];
-    });
-    spread(shown, Math.min(scale * 3.2 + 44, middle - 26));
-  }
-
-  type Placed = { x: number; y: number; labelY: number; left: boolean; button: HTMLElement; line: SVGLineElement; dot: SVGCircleElement };
-
-  function spread(shown: Placed[], beside: number) {
-    const middle = width / 2;
+    const beside = Math.min((height / view.span) * 4.6 + 26, middle - 40);
     for (const left of [true, false]) {
       const side = shown.filter((p) => p.left === left).sort((a, b) => a.y - b.y);
       const gap = 36;
@@ -226,7 +196,7 @@ export async function createOboe(stage: HTMLElement, signal: AbortSignal): Promi
       const labelX = middle + (left ? -beside : beside);
       for (const p of side) {
         const labelY = Math.max(20, p.labelY);
-        p.button.style.transform = `translate(${labelX}px, ${labelY}px) translate(-50%, -50%)`;
+        p.tag.style.transform = `translate(${labelX}px, ${labelY}px) translate(-50%, -50%)`;
         for (const [name, value] of Object.entries({ x1: p.x, y1: p.y, x2: labelX, y2: labelY })) p.line.setAttribute(name, String(value));
         p.dot.setAttribute("cx", String(p.x));
         p.dot.setAttribute("cy", String(p.y));
@@ -251,21 +221,11 @@ export async function createOboe(stage: HTMLElement, signal: AbortSignal): Promi
     wake();
   }
 
-  function light(screw: number) {
-    chosen = screw;
-    pressed = null;
-    paint(SPOTS[screw]?.parts ?? []);
-  }
-
   function press(keys: KeyId[]) {
-    chosen = 0;
     pressed = keys;
-    paint(keys.filter((id) => !halves.has(id)).map((id) => KEYS[id].part));
-  }
-
-  function paint(names: string[]) {
+    const names = keys.filter((id) => !halves.has(id)).map((id) => KEYS[id].part);
     for (const part of parts) part.material = names.includes(part.name) ? lit : plain;
-    for (const [id, half] of halves) half.visible = !!pressed?.includes(id);
+    for (const [id, half] of halves) half.visible = keys.includes(id);
     wake();
   }
 
@@ -315,7 +275,7 @@ export async function createOboe(stage: HTMLElement, signal: AbortSignal): Promi
   });
   on("keydown", (e) => {
     const action = {
-      // Without Shift, left and right go to the next note or screw.
+      // Without Shift, left and right go to the next note.
       ...(e.shiftKey && { ArrowLeft: () => (goal.angle -= 0.25), ArrowRight: () => (goal.angle += 0.25) }),
       ArrowUp: () => (goal.height += goal.span * 0.12), ArrowDown: () => (goal.height -= goal.span * 0.12),
       "+": () => (goal.span /= 1.25), "=": () => (goal.span /= 1.25), "-": () => (goal.span *= 1.25),
@@ -343,12 +303,7 @@ export async function createOboe(stage: HTMLElement, signal: AbortSignal): Promi
   resizing.observe(stage);
 
   return {
-    show(screw) {
-      light(screw);
-      const [x, y, z] = SPOTS[screw].at;
-      look({ angle: Math.atan2(x, z) * 0.8, height: y, span: Math.min(goal.span, 17) });
-    },
-    light, press, look, zoom,
+    press, look, zoom,
     destroy() {
       stop.abort();
       resizing.disconnect();

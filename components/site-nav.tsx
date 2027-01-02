@@ -26,7 +26,7 @@ const AUDITIONS: Section = {
   ],
 };
 const PREP: Page = { href: "/auditions/prep", label: "Prep plan" };
-const OBOE: Section = { label: "The Oboe", pages: [{ href: "/repair", label: "The Oboe" }] };
+const OBOE: Section = { label: "The Oboe", pages: [{ href: "/fingerings", label: "The Oboe" }] };
 const LESSONS: Section = { label: "Lessons", pages: [{ href: "/lessons", label: "Lessons" }] };
 
 const isIn = (pathname: string, { href }: Page) => pathname === href || pathname.startsWith(`${href}/`);

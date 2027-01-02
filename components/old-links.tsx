@@ -4,7 +4,7 @@ import { usePathname, useRouter } from "next/navigation";
 import { useEffect } from "react";
 
 const PAGES: Record<string, string> = {
-  home: "/", excerpts: "/excerpts", repertoire: "/repertoire", packets: "/auditions", calendar: "/calendar", repair: "/repair",
+  home: "/", excerpts: "/excerpts", repertoire: "/repertoire", packets: "/auditions", calendar: "/calendar", repair: "/fingerings",
 };
 
 function newAddress(hash: string) {

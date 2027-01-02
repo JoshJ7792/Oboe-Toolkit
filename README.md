@@ -1,6 +1,6 @@
 # BeyondOboe
 
-A reference site for oboists: orchestral excerpts, solo repertoire, audition lists, a deadline calendar and a 3D oboe with fingerings and adjustment screws. Built with [Next.js](https://nextjs.org) and TypeScript.
+A reference site for oboists: orchestral excerpts, solo repertoire, audition lists, a deadline calendar and a fingering chart on a 3D oboe. Built with [Next.js](https://nextjs.org) and TypeScript.
 
 ## Run it
 
@@ -24,7 +24,7 @@ Then open http://localhost:3000. Before you push, run `npm run lint`, `npm run t
 - `app/auditions/mock/` is the mock audition. `lib/mock-audition.ts` makes the long list, draws each round from it and decides where the panel stops the player. The address holds the list and the draw, so the same address gives the same audition. The sheet music comes from the cleared images in `excerpts.json`: an oboe part if there is one, then a full score, then a reduction. A new part image shows up here by itself. Start its label with "Oboe 1 part", "Oboe 2 part" or "English horn part", so each player gets their own page. `part` in `excerpts.json` decides which list an excerpt is in. When a list leaves English horn up to the player, the page asks first.
 - The random buttons on the excerpts and repertoire pages play anything whose `recordings` include a YouTube video.
 - `images/oboe.webp` is [Yamaha’s photo of its YOB-831](https://commons.wikimedia.org/wiki/File:Yamaha_Oboe_YOB-831.tif) with the background removed. Photo and cut-out are under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), so keep the credit on the home page.
-- `public/oboe/` is the 3D oboe on the page called The Oboe (`/repair`), a [model by WarderiiK](https://sketchfab.com/3d-models/oboe-howarth-conservatoire-s20c-instrument-bfa1bb7fd7ef4f7c9d3c843f481a38c8) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), so keep the credit on that page. `app/repair/spots.ts` says where each screw sits on it, `app/repair/keys.ts` where each key is, and `app/repair/fingerings.ts` which keys each note uses.
+- `public/oboe/` is the 3D oboe on the page called The Oboe (`/fingerings`), a [model by WarderiiK](https://sketchfab.com/3d-models/oboe-howarth-conservatoire-s20c-instrument-bfa1bb7fd7ef4f7c9d3c843f481a38c8) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), so keep the credit on that page. `app/fingerings/keys.ts` says where each key is, and `app/fingerings/fingerings.ts` which keys each note uses. The adjustment screws are on the branch `oboe-adjustments`, until oboists agree on them.
 - `components/stand.tsx` is the full-screen reader for sheet music, with pages that turn by swipe, tap, arrow keys or a page-turn pedal. `lib/stand-layout.ts` decides which scans share a page and whether two pages fit side by side, and keeps them clear of the player. It opens scans from `public/sheet/` and, through [PDF.js](https://mozilla.github.io/pdf.js/) (`lib/pdf.ts`), any PDF this site can reach. `scripts/copy-pdfjs.mjs` copies the files PDF.js needs to `public/pdfjs/`.
 - `data/` holds the content: `excerpts.json`, `repertoire.json` and `audition-packets.json`. `data/SCHEMA.md` lists every field.
 

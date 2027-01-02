@@ -4,7 +4,7 @@ import { policiesReady } from "@/lib/legal";
 import { SITE_URL } from "@/lib/site";
 import { teachers } from "@/lib/teachers";
 
-const PAGES = ["/", "/excerpts", "/repertoire", "/scores", "/auditions", "/auditions/mock", "/calendar", "/festivals", "/festivals/teachers", "/repair"];
+const PAGES = ["/", "/excerpts", "/repertoire", "/scores", "/auditions", "/auditions/mock", "/calendar", "/festivals", "/festivals/teachers", "/fingerings"];
 
 /** The pages search engines should find. Lessons and the privacy page join once they are public. */
 export default function sitemap(): MetadataRoute.Sitemap {
