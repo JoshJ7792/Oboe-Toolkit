@@ -7,8 +7,8 @@ import { ScoreLibrary } from "./score-library";
 export const ensureStatic = "navigation";
 
 export const metadata: Metadata = {
-  title: "Score library",
-  description: "Complete oboe parts and scores for the excerpts and solo repertoire on this site, free to open and print.",
+  title: "Free oboe sheet music: parts and full scores",
+  description: "Complete oboe parts and full scores for orchestral excerpts and solo repertoire, free to open and print.",
 };
 
 export default function ScoresPage() {

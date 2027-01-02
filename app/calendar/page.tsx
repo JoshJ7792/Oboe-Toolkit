@@ -10,8 +10,8 @@ import { NotPostedYet } from "./not-posted-yet";
 export const ensureStatic = "navigation";
 
 export const metadata: Metadata = {
-  title: "Deadline calendar",
-  description: "Application deadlines and audition dates for orchestras and festivals, with a calendar feed to subscribe to.",
+  title: "Oboe audition calendar: deadlines and dates",
+  description: "Application deadlines and audition dates for oboists at orchestras and summer festivals, with a calendar feed to subscribe to.",
 };
 
 export default function CalendarPage() {

@@ -10,7 +10,7 @@ import "./mock.css";
 export const ensureStatic = "navigation";
 
 export const metadata: Metadata = {
-  title: "Mock audition",
+  title: "Mock oboe audition from real excerpt lists",
   description: "Draw a short list from a real oboe audition list and play it for a panel that can stop you at any point.",
 };
 

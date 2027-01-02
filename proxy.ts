@@ -6,6 +6,8 @@ import { hasKeys } from "@/lib/accounts";
 export default hasKeys ? clerkMiddleware() : () => NextResponse.next();
 
 export const config = {
-  // Every page, but not Next.js’s own files, PDF.js, images, scores or the calendar feed.
-  matcher: ["/((?!_next|pdfjs/|[^?]*\\.(?:html?|css|js(?!on)|jpe?g|webp|png|gif|svg|ttf|woff2?|ico|ics|pdf|glb|bin)).*)"],
+  // Only the addresses whose server code calls `auth()`. Never add a page that search engines should read: with test keys
+  // Clerk sends each new visitor to its own site and back to leave a cookie, and Google keeps no cookies, so it goes
+  // round in circles and never sees the page. Pages find out who is signed in from the browser instead.
+  matcher: ["/auditions/prep/saved"],
 };

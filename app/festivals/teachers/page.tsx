@@ -8,7 +8,7 @@ import { TeacherList } from "./teacher-list";
 export const ensureStatic = "navigation";
 
 export const metadata: Metadata = {
-  title: "Find a festival by its oboe teacher",
+  title: "Oboe teachers at summer festivals and camps",
   description: "Search for an oboist and see which summer festivals and camps they teach at.",
 };
 

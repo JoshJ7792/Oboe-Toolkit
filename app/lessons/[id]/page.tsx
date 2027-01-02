@@ -18,7 +18,7 @@ export async function generateMetadata({ params }: PageProps<"/lessons/[id]">): 
   if (!teacher) return {};
   return {
     title: `Oboe lessons with ${teacher.name}`,
-    description: teacher.headline,
+    description: [teacher.headline && `${teacher.headline}.`, teacher.summary].filter(Boolean).join(" "),
     robots: teacher.draft ? { index: false } : undefined,
   };
 }

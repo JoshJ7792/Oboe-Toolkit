@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { Exercises, TeacherAdvice } from "@/components/advice";
 import { ExternalLink } from "@/components/external-link";
 import { Facts } from "@/components/facts";
+import { JsonLd } from "@/components/json-ld";
 import { Page } from "@/components/page";
 import { PracticeButton } from "@/components/practice-button";
 import { PrintedMusic } from "@/components/printed-music";
@@ -16,6 +17,8 @@ import { followed } from "@/lib/follow-data";
 import { capitalize, howOften, lastName, placeOf, together, unique } from "@/lib/format";
 import { partNames, partsOf } from "@/lib/parts";
 import { scoresFor } from "@/lib/scores";
+import { excerptDescription, excerptTitle } from "@/lib/search-text";
+import { SITE_URL } from "@/lib/site";
 import { lessonLink } from "@/lib/teachers";
 import { printedMusic } from "@/lib/printed-music";
 import type { Audition } from "@/lib/types";
@@ -32,7 +35,7 @@ export async function generateMetadata({ params }: PageProps<"/excerpts/[id]">):
   const { id } = await params;
   const e = excerpts.find((x) => x.id === id);
   if (!e) return { title: "Page not found" };
-  return { title: [`${lastName(e.composer)}, ${e.work}`, e.name || e.movement].filter(Boolean).join(": "), description: e.context };
+  return { title: excerptTitle(e), description: excerptDescription(e) };
 }
 
 const ASKED_AT_FIRST = 6;
@@ -78,6 +81,15 @@ export default async function ExcerptPage({ params }: PageProps<"/excerpts/[id]"
 
   return (
     <Page>
+      <JsonLd
+        data={{
+          "@type": "BreadcrumbList",
+          itemListElement: [
+            { "@type": "ListItem", position: 1, name: "Oboe orchestral excerpts", item: `${SITE_URL}/excerpts` },
+            { "@type": "ListItem", position: 2, name: excerptTitle(e) },
+          ],
+        }}
+      />
       <section className="head band with-recordings">
         <div>
           <Link className="back" href="/excerpts">All excerpts</Link>

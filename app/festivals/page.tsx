@@ -9,8 +9,8 @@ import { FestivalViews } from "./views";
 export const ensureStatic = "navigation";
 
 export const metadata: Metadata = {
-  title: "Summer festivals and camps",
-  description: "Summer programs for oboists: who teaches there, when they run, what they cost and how you get in.",
+  title: "Summer oboe festivals and camps",
+  description: "Summer programs for oboists: who teaches the oboe there, when they run, what they cost and how you get in.",
 };
 
 export default function FestivalsPage() {

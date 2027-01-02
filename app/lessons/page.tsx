@@ -8,8 +8,8 @@ import { TeacherQuestions } from "./teacher-questions";
 export const ensureStatic = "navigation";
 
 export const metadata: Metadata = {
-  title: "Find an oboe teacher",
-  description: "Oboe lessons with teachers who can help with excerpts, solo repertoire, auditions and reeds.",
+  title: "Oboe lessons: find a teacher",
+  description: "Oboe lessons, online or in person, with teachers who can help with excerpts, solo repertoire, auditions and reeds.",
 };
 
 export default function LessonsPage() {

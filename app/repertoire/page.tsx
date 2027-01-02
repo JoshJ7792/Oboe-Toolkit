@@ -8,8 +8,8 @@ import { PieceList } from "./piece-list";
 export const ensureStatic = "navigation";
 
 export const metadata: Metadata = {
-  title: "Solo repertoire",
-  description: "Concertos, sonatas, unaccompanied works and chamber music for oboe and English horn.",
+  title: "Oboe solo repertoire: concertos, sonatas and more",
+  description: "Oboe concertos, sonatas, unaccompanied works and chamber music, by composer or era, with recordings and links to free scores.",
 };
 
 export default function RepertoirePage() {
