@@ -27,7 +27,7 @@ const ELSEWHERE = [["/repertoire", "Solo pieces"], ["/scores", "Full scores and 
 
 /** Pages that a search for a task, such as "fingering" or "deadline", should find. */
 const PAGES = [
-  { href: "/repair", title: "The Oboe", about: "Fingerings for every note, and the adjustment screws", words: "fingering chart notes flat sharp keys 3d repair adjusting" },
+  { href: "/fingerings", title: "The Oboe", about: "Fingerings for every note, on a 3D oboe", words: "fingering chart notes flat sharp keys 3d" },
   { href: "/auditions/mock", title: "Mock audition", about: "Draws a short list and stops you like a real panel", words: "practice round excerpts" },
   { href: "/scores", title: "Score library", about: "Complete parts and scores", words: "sheet music pdf imslp download" },
   { href: "/festivals", title: "Summer festivals and camps", about: "Who teaches there, dates, costs and how you get in", words: "summer program camp masterclass tuition no audition" },

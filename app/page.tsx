@@ -33,7 +33,7 @@ const CARDS = [
       }]
     : []),
   {
-    href: "/repair",
+    href: "/fingerings",
     title: "Learn the fingerings",
     about: "Pick any note and see which keys to press on a 3D oboe.",
     action: "Pick a note",

@@ -1,0 +1,29 @@
+/* The fingerings page. Everything is nested under .fingerings so it can't affect other pages. */
+.fingerings{
+.map{background:#f4eee3;color:#1f1315}.map :focus-visible{outline-color:#1f3fd6}
+.band:not(.head,.map)+.band{padding-top:0}
+.work{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(300px,1fr);gap:24px clamp(20px,3vw,48px);align-items:start}
+.stage{position:relative;height:min(78vh,820px);min-height:460px;overflow:hidden;cursor:grab;user-select:none;-webkit-user-select:none;touch-action:pan-y;scroll-margin-top:80px}.stage.close{touch-action:none}.stage.dragging{cursor:grabbing}
+.stage canvas,.stage svg{position:absolute;inset:0;width:100%;height:100%;display:block}.stage svg{pointer-events:none}
+.stage line{stroke:#1f1315;stroke-width:1.5}.stage circle{fill:#f6cf4e;stroke:#1f1315;stroke-width:1.5}.stage .on line{stroke:#b3202c;stroke-width:3}.stage .on circle{fill:#e4404c}
+.press{position:absolute;left:0;top:0;min-width:32px;padding:3px 9px;border-radius:16px;background:#b3202c;color:#fff;font-weight:700;font-size:15px;line-height:26px;text-align:center;white-space:nowrap;pointer-events:none}.press[hidden]{display:none}.stage .behind line{stroke-dasharray:5 5}.stage .behind circle{fill:#fff;stroke:#b3202c}
+.notes{position:relative;display:flex;flex-wrap:wrap;gap:14px 28px;margin-bottom:24px}.notes p{font-size:14px;margin:0 0 4px}.notes p b{font-size:15px;margin-right:4px}.notes div div{display:flex;flex-wrap:wrap;gap:5px}.notes button{min-width:46px;padding:8px 4px;background:#fff;white-space:nowrap}.notes button[aria-pressed=true]{background:#b3202c;border-color:#b3202c;color:#fff}
+.staff{flex:none;width:96px;fill:currentColor}.staff .lines{stroke:currentColor;stroke-width:1.2}.note small{display:block;font:400 17px var(--font-figtree),system-ui,sans-serif;color:var(--soft);margin-top:4px}
+.ways{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}.ways button{min-width:44px}.panel .ways button[aria-pressed=true]{color:var(--bg)}
+dd li+li{margin-top:3px}dd b{font-weight:600}
+.notes+.work .stage{height:min(68vh,760px)}
+.arrows{font-size:14px;margin-top:10px}@media(hover:none){.arrows{display:none}}
+.wait{position:absolute;inset:0;display:grid;place-content:center;font-weight:600}
+.views{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.views button{min-width:44px}.views button:disabled,.steps button:disabled{opacity:.5}
+svg{display:block;width:100%;height:auto;font:600 17px var(--font-figtree),system-ui,sans-serif}
+.panel button{color:inherit}
+.panel{background:var(--bg);color:var(--ink);border-radius:2px;padding:20px 22px;position:sticky;top:80px}
+.panel .t{display:flex;gap:14px;align-items:center}.panel h2{font-size:25px}
+dl{margin:16px 0 0;display:grid;grid-template-columns:minmax(0,1fr);gap:12px}dt{color:var(--soft);font-size:14px}dd{margin:0;font-weight:400}
+.no-test{margin-top:12px}
+.steps{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+button{padding:8px 12px}
+.written h3{margin-top:28px}.written dl{gap:0;margin-top:8px}.written dl div{display:grid;grid-template-columns:120px minmax(0,1fr);gap:12px;padding:9px 0;border-bottom:1px solid var(--line)}.written dt{color:inherit;font-size:16px;font-weight:600}.written small{font-size:14px;font-weight:400;color:var(--soft)}.written ol{list-style:decimal;padding-left:20px}
+h2+p{margin-top:8px}.soft{color:var(--soft)}p+p{margin-top:10px}
+@media(max-width:860px){.notes+.work .stage{height:48vh}.notes>div{flex:none}.notes{flex-wrap:nowrap;overflow-x:auto;margin-inline:-16px;padding:4px 16px 10px;gap:22px}.notes div div{flex-wrap:nowrap}.staff{width:72px}.work{grid-template-columns:minmax(0,1fr)}.stage{height:48vh;min-height:320px}.views{gap:5px}.views button{padding:8px 5px;font-size:14px;min-width:40px}.panel{position:static}.panel h2{font-size:19px}dl{margin-top:8px;gap:5px}dl div{display:grid;grid-template-columns:108px minmax(0,1fr);font-size:15px;line-height:1.35}.written dl div{grid-template-columns:84px minmax(0,1fr)}.written small{display:block}.steps{margin-top:6px}.panel .soft{font-size:14px;line-height:1.35}}
+}
