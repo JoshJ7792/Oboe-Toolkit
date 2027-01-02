@@ -86,7 +86,7 @@ Running `clerk init` in this repository would overwrite our own set-up, which is
 
 - `lib/accounts.ts` decides whether accounts are open. They need the keys, and like the lesson form they wait until the privacy page and terms are public.
 - `lib/age.ts` holds the lowest age, 16. [Clerk's terms](https://clerk.com/legal/standard-terms) don't allow details of anyone younger without proof that a parent agreed. The sign-up page asks for a month and year of birth and saves neither. The sign-in page can't create accounts, so it doesn't skip the question.
-- `proxy.ts` lets server code ask who is signed in. It doesn't protect any page by itself.
+- `proxy.ts` lets server code ask who is signed in, only at the addresses that need it. It doesn't protect any page by itself. Don't add pages to it: Clerk would send Google in circles, and Google would never see them.
 
 Before real people sign up:
 

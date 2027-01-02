@@ -1,9 +1,12 @@
 import Link from "next/link";
+import { JsonLd } from "@/components/json-ld";
 import { HomeSearch } from "@/components/home-search";
 import { OboePhoto } from "@/components/oboe-photo";
 import { Page } from "@/components/page";
 import { auditions, excerptSummaries, pieces } from "@/lib/data";
 import { festivalPeople } from "@/lib/festivals";
+import { SITE_NAME } from "@/lib/logo";
+import { SITE_URL } from "@/lib/site";
 import { teachers } from "@/lib/teachers";
 import "./home.css";
 
@@ -43,6 +46,7 @@ const CARDS = [
 export default function Home() {
   return (
     <Page>
+      <JsonLd data={{ "@type": "WebSite", name: SITE_NAME, alternateName: ["Beyond Oboe", "beyondoboe.com"], url: `${SITE_URL}/` }} />
       <div className="home">
         <section className="welcome band">
           <OboePhoto />

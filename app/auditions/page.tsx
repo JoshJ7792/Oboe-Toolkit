@@ -9,8 +9,8 @@ import { AuditionList } from "./audition-list";
 export const ensureStatic = "navigation";
 
 export const metadata: Metadata = {
-  title: "Audition packets",
-  description: "What orchestras and summer festivals have asked oboists to play, year by year.",
+  title: "Oboe auditions: excerpt lists from orchestras and festivals",
+  description: "What orchestras and summer festivals ask oboists to play, year by year, with deadlines, packets and practice pages for the excerpts.",
 };
 
 export default function AuditionsPage() {

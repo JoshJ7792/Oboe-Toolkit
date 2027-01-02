@@ -6,8 +6,8 @@ import { AllExcerpts } from "./all-excerpts";
 export const ensureStatic = "navigation";
 
 export const metadata: Metadata = {
-  title: "Orchestral excerpts",
-  description: "Major orchestral excerpts for oboe and English horn, with sheet music links, recordings and what to focus on.",
+  title: "Oboe orchestral excerpts: sheet music and recordings",
+  description: "The major orchestral excerpts for oboe, second oboe and English horn, with sheet music, recordings to learn from and practice advice.",
 };
 
 export default function ExcerptsPage() {

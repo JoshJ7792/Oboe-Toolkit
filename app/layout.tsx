@@ -22,11 +22,11 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   // Each page names its own address, so search engines don't list the site twice under two domains.
   alternates: { canonical: "./" },
-  title: { default: SITE_NAME, template: `%s | ${SITE_NAME}` },
+  title: { default: `${SITE_NAME}: oboe excerpts, auditions and fingerings`, template: `%s | ${SITE_NAME}` },
   openGraph: { siteName: SITE_NAME, type: "website" },
   // The name under the icon on an iPhone or iPad home screen. The site still opens in the browser.
   appleWebApp: { title: SITE_NAME, capable: false },
-  description: "Orchestral excerpts, solo repertoire, audition lists and deadlines for oboists.",
+  description: "Free help for oboists: orchestral excerpts with sheet music and recordings, audition lists and deadlines, solo repertoire, and fingerings on a 3D oboe.",
 };
 
 /** The header's color, which is dark in light and dark mode alike. Browsers tint their own bars with it. */
