@@ -37,7 +37,8 @@ export default function PrivacyPage() {
         <p>
           If you are a member, Clerk also stores what you save here for us: your own lists, your plan, your mock rounds with
           which pieces felt shaky and your notes, and the festivals on your list. You can delete each of these on the audition prep
-          and festival list pages, and deleting your account deletes them all.
+          and festival list pages, and deleting your account deletes them all. If you use a code for a free membership, Clerk also
+          keeps the code and the day it ends.
         </p>
         <p>
           Membership is paid through <ExternalLink href="https://stripe.com/privacy">Stripe</ExternalLink>, which gets your card

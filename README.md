@@ -102,7 +102,9 @@ Before real people sign up:
 - `lib/membership.ts` has the plan's key (`member`), its price and the length of its free trial. Clerk's dashboard decides what people pay, so change both together.
 - `lib/prep.ts` has every change a member can make, and `app/auditions/prep/saved/route.ts` checks on the server that the person is a member before saving one. `lib/prep-plan.ts` sets out the days.
 - What members save is kept in their private metadata at Clerk, which holds 8 KB for each person. That saves running a database, but old rounds are dropped when it fills up. To move to a database later, change where that route reads and writes.
-- To give someone a free membership, set `{"member": true}` as their public metadata in Clerk's dashboard.
+- To give one person a free membership with no end, set `{"member": true}` as their public metadata in Clerk's dashboard.
+- To give testers a free membership, set `PROMO_CODES` on the host, such as `EXAMPLE-CODE=60, OTHER-CODE=365`: each code, then how many days it gives. People type theirs on `/membership`. It needs no card, no Stripe account and no Clerk Billing. A code has 6 to 30 letters, numbers and hyphens, and each person can use it once. Take a code out and redeploy to stop new people using it: those who have used it keep their days. Never put a real code in this public repository. Who used which one is in their public metadata at Clerk.
+- Clerk has [promo codes](https://clerk.com/docs/guides/billing/discounts) of its own, for money off at checkout. Those go in the checkout's own box and, on the live site, need the Stripe account.
 
 To try paying with test cards, Clerk needs an account that owns the test app:
 

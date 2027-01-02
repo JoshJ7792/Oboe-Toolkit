@@ -7,6 +7,7 @@ import { PageHead } from "@/components/page-head";
 import { Rings } from "@/components/rings";
 import { accountsOpen } from "@/lib/accounts";
 import { onSale, PRICE, TRIAL_DAYS } from "@/lib/membership";
+import { PromoCode } from "./promo-code";
 import "./membership.css";
 
 export const ensureStatic = "navigation";
@@ -69,6 +70,7 @@ export default function MembershipPage() {
           </>
         )}
       </section>
+      <PromoCode />
     </Page>
   );
 }
