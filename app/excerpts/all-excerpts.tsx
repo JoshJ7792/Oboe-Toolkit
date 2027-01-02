@@ -4,7 +4,7 @@ import { placeOf } from "@/lib/format";
 import { ExcerptList } from "./excerpt-list";
 import { SavedExcerpts } from "./saved-excerpts";
 
-/** The random button, the visitor's practice list and every excerpt, for the excerpts page and the home page. */
+/** The random button, the visitor's practice list and every excerpt. */
 export function AllExcerpts() {
   return (
     <div className="band parts">
